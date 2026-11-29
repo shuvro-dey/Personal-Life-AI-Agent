@@ -142,8 +142,8 @@ export function HeroAIAssistant({
           </div>
 
           {/* Contextual Quick Actions */}
-          <div className="flex flex-wrap items-center gap-2 pt-1">
-            <span className="text-[11px] font-medium text-slate-400 mr-1 hidden sm:inline">
+          <div className="flex flex-wrap items-center gap-2.5 pt-2">
+            <span className="text-xs md:text-sm font-medium text-slate-300 mr-1 hidden sm:inline">
               Suggested:
             </span>
             {quickActions.map((action) => {
@@ -153,9 +153,9 @@ export function HeroAIAssistant({
                   key={action.id}
                   type="button"
                   onClick={() => handleQuickAction(action.template)}
-                  className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-element bg-white/5 hover:bg-white/10 active:bg-white/15 border border-white/10 text-[11px] font-medium text-slate-200 transition-colors cursor-pointer"
+                  className="inline-flex items-center gap-2 px-4 py-2.5 rounded-card-sm bg-white/10 hover:bg-white/15 active:bg-white/20 border border-white/15 hover:border-indigo-400/50 text-xs md:text-sm font-medium text-slate-100 transition-all cursor-pointer shadow-sm"
                 >
-                  <ActionIcon className="w-3.5 h-3.5 text-indigo-300" />
+                  <ActionIcon className="w-4 h-4 text-indigo-300 shrink-0" />
                   <span>{action.label}</span>
                 </button>
               );
