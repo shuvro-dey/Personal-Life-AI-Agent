@@ -16,9 +16,10 @@ def check_due_reminders_job():
         current_date = today_dhaka()
         current_time = now_dhaka().time()
 
-        # Query pending reminders whose scheduled datetime has arrived
+        # Query un-notified pending reminders whose scheduled datetime has arrived
         due_reminders = db.query(Reminder).filter(
             Reminder.status == "pending",
+            Reminder.notified_at.is_(None),
             (
                 (Reminder.due_date < current_date) |
                 ((Reminder.due_date == current_date) & (Reminder.due_time <= current_time))

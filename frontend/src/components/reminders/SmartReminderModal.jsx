@@ -6,6 +6,7 @@ import { HelpCircle, Calendar, Clock, Check } from "lucide-react";
 import { reminderService } from "../../services/reminderService";
 import { useI18n } from "../../context/I18nContext";
 import { useToast } from "../common/Toast";
+import { getDhakaFutureDateTime } from "../../utils/dateUtils";
 
 export function SmartReminderModal({
   isOpen,
@@ -36,18 +37,19 @@ export function SmartReminderModal({
       setParseResult(res);
 
       if (res.status === "ready" && res.data) {
+        const defaults = getDhakaFutureDateTime(5);
         setEditTitle(res.data.title || naturalText);
-        setEditDate(res.data.due_date || "");
+        setEditDate(res.data.due_date || defaults.date);
         setEditTime(
-          res.data.due_time ? res.data.due_time.substring(0, 5) : "09:00"
+          res.data.due_time ? res.data.due_time.substring(0, 5) : defaults.time
         );
         setEditRepeat(res.data.repeat || "none");
       } else {
         // Needs clarification
+        const defaults = getDhakaFutureDateTime(5);
         setEditTitle(naturalText);
-        const todayStr = new Date().toISOString().split("T")[0];
-        setEditDate(todayStr);
-        setEditTime("09:00");
+        setEditDate(defaults.date);
+        setEditTime(defaults.time);
       }
     } catch (err) {
       addToast("Failed to parse reminder. Please enter manually.", "danger");

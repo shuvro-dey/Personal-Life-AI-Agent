@@ -9,16 +9,19 @@ export const reminderService = {
 
   async createReminder(data) {
     const res = await api.post("/reminders", data);
+    window.dispatchEvent(new Event("reminders-updated"));
     return res.data;
   },
 
   async updateReminder(reminderId, data) {
     const res = await api.put(`/reminders/${reminderId}`, data);
+    window.dispatchEvent(new Event("reminders-updated"));
     return res.data;
   },
 
   async toggleReminder(reminderId) {
     const res = await api.patch(`/reminders/${reminderId}/toggle`);
+    window.dispatchEvent(new Event("reminders-updated"));
     return res.data;
   },
 

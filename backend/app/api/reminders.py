@@ -149,16 +149,25 @@ def update_reminder(
             detail="Reminder not found"
         )
 
+    schedule_changed = False
     if payload.title is not None and payload.title.strip():
         reminder.title = payload.title.strip()
-    if payload.due_date is not None:
+    if payload.due_date is not None and payload.due_date != reminder.due_date:
         reminder.due_date = payload.due_date
-    if payload.due_time is not None:
+        schedule_changed = True
+    if payload.due_time is not None and payload.due_time != reminder.due_time:
         reminder.due_time = payload.due_time
-    if payload.repeat is not None:
+        schedule_changed = True
+    if payload.repeat is not None and payload.repeat != reminder.repeat:
         reminder.repeat = payload.repeat
+        schedule_changed = True
     if payload.status is not None:
+        if payload.status == "pending" and reminder.status != "pending":
+            schedule_changed = True
         reminder.status = payload.status
+
+    if schedule_changed:
+        reminder.notified_at = None
 
     db.commit()
     db.refresh(reminder)
@@ -183,6 +192,8 @@ def toggle_reminder_status(
         )
 
     reminder.status = "pending" if reminder.status == "done" else "done"
+    if reminder.status == "pending":
+        reminder.notified_at = None
     db.commit()
     db.refresh(reminder)
     return ReminderResponse.model_validate(reminder)

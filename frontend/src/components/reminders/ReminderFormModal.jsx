@@ -3,6 +3,7 @@ import { Modal } from "../common/Modal";
 import { Button } from "../common/Button";
 import { Input } from "../common/Input";
 import { useI18n } from "../../context/I18nContext";
+import { getDhakaFutureDateTime } from "../../utils/dateUtils";
 
 export function ReminderFormModal({
   isOpen,
@@ -13,29 +14,28 @@ export function ReminderFormModal({
 }) {
   const { t } = useI18n();
 
-  // Get current date string in YYYY-MM-DD
-  const todayStr = new Date().toISOString().split("T")[0];
-
   const [title, setTitle] = useState("");
-  const [dueDate, setDueDate] = useState(todayStr);
-  const [dueTime, setDueTime] = useState("09:00");
+  const [dueDate, setDueDate] = useState(() => getDhakaFutureDateTime(5).date);
+  const [dueTime, setDueTime] = useState(() => getDhakaFutureDateTime(5).time);
   const [repeat, setRepeat] = useState("none");
 
   useEffect(() => {
     if (initialData) {
+      const defaults = getDhakaFutureDateTime(5);
       setTitle(initialData.title || "");
-      setDueDate(initialData.due_date || todayStr);
+      setDueDate(initialData.due_date || defaults.date);
       setDueTime(
-        initialData.due_time ? initialData.due_time.substring(0, 5) : "09:00"
+        initialData.due_time ? initialData.due_time.substring(0, 5) : defaults.time
       );
       setRepeat(initialData.repeat || "none");
-    } else {
+    } else if (isOpen) {
+      const defaults = getDhakaFutureDateTime(5);
       setTitle("");
-      setDueDate(todayStr);
-      setDueTime("09:00");
+      setDueDate(defaults.date);
+      setDueTime(defaults.time);
       setRepeat("none");
     }
-  }, [initialData, isOpen, todayStr]);
+  }, [initialData, isOpen]);
 
   const handleSubmit = (e) => {
     e.preventDefault();
