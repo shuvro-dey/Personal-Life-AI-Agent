@@ -48,6 +48,17 @@ export function RemindersPage() {
 
   useEffect(() => {
     loadReminders();
+    const handleUpdated = () => loadReminders();
+    window.addEventListener("reminders-updated", handleUpdated);
+    return () => window.removeEventListener("reminders-updated", handleUpdated);
+  }, [loadReminders]);
+
+  useEffect(() => {
+    const handleSync = () => {
+      loadReminders();
+    };
+    window.addEventListener("reminders-updated", handleSync);
+    return () => window.removeEventListener("reminders-updated", handleSync);
   }, [loadReminders]);
 
   const handleToggle = async (reminderId) => {
@@ -156,6 +167,23 @@ export function RemindersPage() {
           <Button variant="primary" size="sm" onClick={requestPermission}>
             Enable alerts
           </Button>
+        </div>
+      )}
+
+      {permission === "denied" && (
+        <div className="p-3 bg-slate-50 dark:bg-slate-800/50 border border-edge-light dark:border-edge-dark rounded-card flex items-center gap-2 text-xs text-slate-600 dark:text-slate-300">
+          <Bell className="w-4 h-4 shrink-0 text-slate-400" />
+          <span>
+            Browser popup notifications are blocked in your browser site settings. In-app reminder banners and sound alerts remain active.
+          </span>
+        </div>
+      )}
+      {permission === "denied" && (
+        <div className="p-3 bg-slate-50 dark:bg-slate-800/50 border border-edge-light dark:border-edge-dark rounded-card flex items-center gap-2 text-xs text-slate-600 dark:text-slate-400">
+          <Bell className="w-4 h-4 shrink-0 text-slate-400" />
+          <span>
+            Browser desktop notifications are blocked in site settings. In-app alert banners and audio chimes remain active.
+          </span>
         </div>
       )}
 
