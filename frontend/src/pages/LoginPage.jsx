@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { Eye, EyeOff, Globe } from "lucide-react";
+import { Eye, EyeOff, Globe, Compass, ShieldCheck, ArrowRight } from "lucide-react";
 import { useAuth } from "../context/AuthContext";
 import { useI18n } from "../context/I18nContext";
 import { Button } from "../components/common/Button";
@@ -41,35 +41,35 @@ export function LoginPage({ onNavigateRegister }) {
   };
 
   return (
-    <div className="min-h-screen bg-page-light dark:bg-page-dark flex flex-col justify-center py-12 px-4 sm:px-6 lg:px-8">
+    <div className="min-h-screen bg-page-light dark:bg-page-dark editorial-canvas flex flex-col justify-center py-12 px-4 sm:px-6 lg:px-8 relative">
       {/* Top Language Toggle */}
-      <div className="absolute top-4 right-4">
+      <div className="absolute top-5 right-5 z-10">
         <button
           type="button"
           onClick={toggleLanguage}
-          className="flex items-center gap-1.5 px-2.5 py-1.5 rounded-element text-xs font-medium text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
+          className="flex items-center gap-1.5 px-3 py-1.5 rounded-element bg-surface-light dark:bg-surface-dark border border-edge-light dark:border-edge-dark text-xs font-medium text-ink-secondary dark:text-stone-300 hover:border-edge-strong transition-colors shadow-subtle"
         >
-          <Globe className="w-3.5 h-3.5" />
+          <Globe className="w-3.5 h-3.5 text-forest-700 dark:text-forest-300" />
           <span className="uppercase">{language}</span>
         </button>
       </div>
 
-      <div className="sm:mx-auto sm:w-full sm:max-w-md">
+      <div className="sm:mx-auto sm:w-full sm:max-w-md relative z-10">
         <div className="text-center">
-          <div className="inline-flex items-center justify-center w-10 h-10 rounded-card bg-brand-50 dark:bg-brand-500/10 text-brand-600 dark:text-brand-400 mb-3 border border-brand-500/20">
-            <span className="w-3 h-3 rounded-full bg-brand-500"></span>
+          <div className="inline-flex items-center justify-center w-11 h-11 rounded-card bg-forest-700 text-white mb-4 shadow-subtle">
+            <Compass className="w-5 h-5" />
           </div>
-          <h2 className="text-lg font-semibold text-slate-900 dark:text-slate-100 tracking-tight">
+          <h2 className="font-display text-3xl font-medium text-ink-primary dark:text-stone-100 tracking-tight">
             {t("app.name")}
           </h2>
-          <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">
+          <p className="mt-1.5 text-xs sm:text-sm text-ink-secondary dark:text-stone-400">
             {t("auth.loginTitle")}
           </p>
         </div>
 
-        <div className="mt-8 bg-surface-light dark:bg-surface-dark py-8 px-6 border border-edge-light dark:border-edge-dark rounded-card sm:px-8 shadow-sm">
+        <div className="mt-7 bg-surface-light dark:bg-surface-dark py-8 px-6 border border-edge-light dark:border-edge-dark rounded-card-lg sm:px-8 shadow-card">
           {errorMessage && (
-            <div className="mb-4 p-3 rounded-element bg-red-50 dark:bg-red-950/30 border border-red-200 dark:border-red-900/50 text-xs text-status-danger font-medium">
+            <div className="mb-5 p-3.5 rounded-element bg-red-50 dark:bg-red-950/30 border border-red-200 dark:border-red-900/50 text-xs text-status-danger font-medium">
               {errorMessage}
             </div>
           )}
@@ -97,7 +97,7 @@ export function LoginPage({ onNavigateRegister }) {
               <button
                 type="button"
                 onClick={() => setShowPassword(!showPassword)}
-                className="absolute right-2.5 top-[27px] text-slate-400 hover:text-slate-600 dark:hover:text-slate-300 p-1"
+                className="absolute right-2.5 top-[30px] text-ink-muted hover:text-forest-700 dark:hover:text-forest-300 p-1 rounded"
                 aria-label={showPassword ? t("auth.hidePassword") : t("auth.showPassword")}
               >
                 {showPassword ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
@@ -106,24 +106,31 @@ export function LoginPage({ onNavigateRegister }) {
 
             <Button
               type="submit"
+              size="lg"
               className="w-full mt-2"
               loading={loading}
               loadingText={t("common.working")}
             >
-              {t("auth.submitLogin")}
+              <span>{t("auth.submitLogin")}</span>
+              <ArrowRight className="w-4 h-4" />
             </Button>
           </form>
 
-          <div className="mt-6 text-center text-xs text-slate-500 dark:text-slate-400 border-t border-edge-light dark:border-edge-dark pt-4">
+          <div className="mt-6 text-center text-xs text-ink-secondary dark:text-stone-400 border-t border-edge-light dark:border-edge-dark pt-5">
             <span>{t("auth.noAccount")} </span>
             <button
               type="button"
               onClick={onNavigateRegister}
-              className="text-brand-600 dark:text-brand-400 font-semibold hover:underline"
+              className="text-forest-700 dark:text-forest-300 font-semibold hover:underline"
             >
               {t("auth.signUpLink")}
             </button>
           </div>
+        </div>
+
+        <div className="mt-5 flex items-center justify-center gap-1.5 text-[11px] text-ink-muted dark:text-stone-500">
+          <ShieldCheck className="w-3.5 h-3.5 text-forest-700 dark:text-forest-300" />
+          <span>Protected workspace with JWT & user-isolated data</span>
         </div>
       </div>
     </div>

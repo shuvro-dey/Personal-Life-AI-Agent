@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { Upload, FileText, AlignLeft, Check } from "lucide-react";
+import { Upload, FileText, AlignLeft, BookOpen } from "lucide-react";
 import { Button } from "../common/Button";
 import { Input } from "../common/Input";
 import { useI18n } from "../../context/I18nContext";
@@ -9,7 +9,7 @@ export function DocumentUploader({ onStartSession, loading = false }) {
   const { t } = useI18n();
   const { addToast } = useToast();
 
-  const [mode, setMode] = useState("paste"); // "paste" | "upload"
+  const [mode, setMode] = useState("paste");
   const [title, setTitle] = useState("");
   const [pastedText, setPastedText] = useState("");
   const [selectedFile, setSelectedFile] = useState(null);
@@ -60,14 +60,19 @@ export function DocumentUploader({ onStartSession, loading = false }) {
   };
 
   return (
-    <div className="bg-surface-light dark:bg-surface-dark border border-edge-light dark:border-edge-dark rounded-card p-5 max-w-xl mx-auto shadow-sm">
-      <div className="border-b border-edge-light dark:border-edge-dark pb-3 mb-4">
-        <h3 className="text-base font-semibold text-slate-900 dark:text-slate-100">
-          {t("study.newSession")}
-        </h3>
-        <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
-          Provide study materials for summary, explanation, and quiz generation.
-        </p>
+    <div className="bg-surface-light dark:bg-surface-dark border border-edge-light dark:border-edge-dark rounded-card-lg p-6 max-w-2xl mx-auto shadow-card">
+      <div className="border-b border-edge-light dark:border-edge-dark pb-4 mb-5 flex items-center gap-3">
+        <div className="w-9 h-9 rounded-element bg-forest-700 text-white flex items-center justify-center">
+          <BookOpen className="w-4 h-4" />
+        </div>
+        <div>
+          <h3 className="text-base font-semibold text-ink-primary dark:text-stone-100">
+            {t("study.newSession")}
+          </h3>
+          <p className="text-xs text-ink-secondary dark:text-stone-400 mt-0.5">
+            Provide study materials for summary, explanation, and quiz generation.
+          </p>
+        </div>
       </div>
 
       <form onSubmit={handleSubmit} className="space-y-4">
@@ -80,19 +85,18 @@ export function DocumentUploader({ onStartSession, loading = false }) {
           autoFocus
         />
 
-        {/* Input Mode Selector */}
         <div>
-          <label className="block text-xs font-medium text-slate-700 dark:text-slate-300 mb-1.5">
+          <label className="block text-xs font-medium text-ink-secondary dark:text-stone-300 mb-1.5">
             Material Source
           </label>
-          <div className="grid grid-cols-2 gap-2">
+          <div className="grid grid-cols-2 gap-2.5">
             <button
               type="button"
               onClick={() => setMode("paste")}
-              className={`flex items-center justify-center gap-2 py-2 px-3 text-xs font-medium rounded-element border transition-colors ${
+              className={`flex items-center justify-center gap-2 py-2.5 px-3 text-xs font-semibold rounded-element border transition-colors ${
                 mode === "paste"
-                  ? "bg-brand-50/70 dark:bg-brand-500/10 border-brand-500 text-brand-600 dark:text-brand-400 font-semibold"
-                  : "border-edge-light dark:border-edge-dark text-slate-600 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-800"
+                  ? "bg-forest-50 dark:bg-forest-900/30 border-forest-600 text-forest-800 dark:text-forest-200"
+                  : "border-edge-light dark:border-edge-dark text-ink-secondary dark:text-stone-400 hover:bg-surface-warm dark:hover:bg-stone-800"
               }`}
             >
               <AlignLeft className="w-3.5 h-3.5" />
@@ -102,10 +106,10 @@ export function DocumentUploader({ onStartSession, loading = false }) {
             <button
               type="button"
               onClick={() => setMode("upload")}
-              className={`flex items-center justify-center gap-2 py-2 px-3 text-xs font-medium rounded-element border transition-colors ${
+              className={`flex items-center justify-center gap-2 py-2.5 px-3 text-xs font-semibold rounded-element border transition-colors ${
                 mode === "upload"
-                  ? "bg-brand-50/70 dark:bg-brand-500/10 border-brand-500 text-brand-600 dark:text-brand-400 font-semibold"
-                  : "border-edge-light dark:border-edge-dark text-slate-600 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-800"
+                  ? "bg-forest-50 dark:bg-forest-900/30 border-forest-600 text-forest-800 dark:text-forest-200"
+                  : "border-edge-light dark:border-edge-dark text-ink-secondary dark:text-stone-400 hover:bg-surface-warm dark:hover:bg-stone-800"
               }`}
             >
               <Upload className="w-3.5 h-3.5" />
@@ -121,20 +125,20 @@ export function DocumentUploader({ onStartSession, loading = false }) {
               value={pastedText}
               onChange={(e) => setPastedText(e.target.value)}
               placeholder="Paste lecture notes, book chapters, or revision materials..."
-              className="w-full p-3 text-xs font-mono bg-surface-light dark:bg-surface-dark border border-edge-light dark:border-edge-dark rounded-element text-slate-900 dark:text-slate-100 placeholder:text-slate-400 dark:placeholder:text-slate-500 focus:outline-none focus:ring-2 focus:ring-brand-500"
+              className="w-full p-3.5 text-xs font-mono bg-surface-light dark:bg-stone-900/70 border border-edge-light dark:border-edge-dark rounded-element text-ink-primary dark:text-stone-100 placeholder:text-stone-400 dark:placeholder:text-stone-500 focus:outline-none focus:ring-2 focus:ring-forest-600/20 focus:border-forest-600 transition-colors"
             />
-            <p className="mt-1 text-[11px] text-slate-500 text-right">
+            <p className="mt-1 text-[11px] text-ink-muted text-right">
               {pastedText.length} characters
             </p>
           </div>
         ) : (
           <div>
-            <label className="flex flex-col items-center justify-center p-6 border-2 border-dashed border-edge-light dark:border-edge-dark rounded-card bg-slate-50/50 dark:bg-slate-800/30 hover:bg-slate-100/50 dark:hover:bg-slate-800/50 cursor-pointer transition-colors">
-              <FileText className="w-8 h-8 text-slate-400 mb-2 stroke-[1.5]" />
-              <span className="text-xs font-medium text-slate-700 dark:text-slate-300">
+            <label className="flex flex-col items-center justify-center p-7 border-2 border-dashed border-edge-strong dark:border-edge-dark rounded-card bg-surface-warm/70 dark:bg-stone-800/30 hover:bg-forest-50/40 dark:hover:bg-stone-800/50 cursor-pointer transition-colors">
+              <FileText className="w-8 h-8 text-forest-700 dark:text-forest-300 mb-2.5 stroke-[1.6]" />
+              <span className="text-xs sm:text-sm font-medium text-ink-primary dark:text-stone-200">
                 {selectedFile ? selectedFile.name : "Select PDF or plain text file"}
               </span>
-              <span className="text-[11px] text-slate-500 dark:text-slate-400 mt-1">
+              <span className="text-[11px] text-ink-muted dark:text-stone-400 mt-1">
                 {t("study.uploadHelp")}
               </span>
               <input
@@ -147,19 +151,18 @@ export function DocumentUploader({ onStartSession, loading = false }) {
           </div>
         )}
 
-        {/* Output Language Selection */}
         <div>
-          <label className="block text-xs font-medium text-slate-700 dark:text-slate-300 mb-1">
+          <label className="block text-xs font-medium text-ink-secondary dark:text-stone-300 mb-1.5">
             {t("study.languageSelect")}
           </label>
-          <div className="flex gap-2">
+          <div className="flex gap-2.5">
             <button
               type="button"
               onClick={() => setLanguage("en")}
-              className={`flex-1 py-1.5 px-3 text-xs font-medium rounded-element border transition-colors ${
+              className={`flex-1 py-2 px-3 text-xs font-semibold rounded-element border transition-colors ${
                 language === "en"
-                  ? "bg-brand-50 dark:bg-brand-500/10 border-brand-500 text-brand-600 dark:text-brand-400 font-semibold"
-                  : "border-edge-light dark:border-edge-dark text-slate-600 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-800"
+                  ? "bg-forest-50 dark:bg-forest-900/30 border-forest-600 text-forest-800 dark:text-forest-200"
+                  : "border-edge-light dark:border-edge-dark text-ink-secondary dark:text-stone-400 hover:bg-surface-warm dark:hover:bg-stone-800"
               }`}
             >
               {t("study.langEn")}
@@ -167,10 +170,10 @@ export function DocumentUploader({ onStartSession, loading = false }) {
             <button
               type="button"
               onClick={() => setLanguage("bn")}
-              className={`flex-1 py-1.5 px-3 text-xs font-medium rounded-element border transition-colors ${
+              className={`flex-1 py-2 px-3 text-xs font-semibold rounded-element border transition-colors ${
                 language === "bn"
-                  ? "bg-brand-50 dark:bg-brand-500/10 border-brand-500 text-brand-600 dark:text-brand-400 font-semibold"
-                  : "border-edge-light dark:border-edge-dark text-slate-600 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-800"
+                  ? "bg-forest-50 dark:bg-forest-900/30 border-forest-600 text-forest-800 dark:text-forest-200"
+                  : "border-edge-light dark:border-edge-dark text-ink-secondary dark:text-stone-400 hover:bg-surface-warm dark:hover:bg-stone-800"
               }`}
             >
               {t("study.langBn")}
@@ -180,6 +183,7 @@ export function DocumentUploader({ onStartSession, loading = false }) {
 
         <Button
           type="submit"
+          size="lg"
           className="w-full mt-2"
           loading={loading}
           loadingText={t("common.working")}

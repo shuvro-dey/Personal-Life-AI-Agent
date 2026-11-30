@@ -3,9 +3,7 @@ import {
   CalendarClock,
   Plus,
   Bell,
-  CheckCircle2,
-  Calendar,
-  Clock,
+  Sparkles,
 } from "lucide-react";
 import { reminderService } from "../services/reminderService";
 import { ReminderCard } from "../components/reminders/ReminderCard";
@@ -27,7 +25,6 @@ export function RemindersPage() {
   const [reminders, setReminders] = useState([]);
   const [loading, setLoading] = useState(true);
 
-  // Modals state
   const [isFormOpen, setIsFormOpen] = useState(false);
   const [isSmartOpen, setIsSmartOpen] = useState(false);
   const [editTarget, setEditTarget] = useState(null);
@@ -53,17 +50,8 @@ export function RemindersPage() {
     return () => window.removeEventListener("reminders-updated", handleUpdated);
   }, [loadReminders]);
 
-  useEffect(() => {
-    const handleSync = () => {
-      loadReminders();
-    };
-    window.addEventListener("reminders-updated", handleSync);
-    return () => window.removeEventListener("reminders-updated", handleSync);
-  }, [loadReminders]);
-
   const handleToggle = async (reminderId) => {
     try {
-      // Optimistic update
       setReminders((prev) =>
         prev.map((r) =>
           r.id === reminderId
@@ -73,7 +61,6 @@ export function RemindersPage() {
       );
 
       await reminderService.toggleReminder(reminderId);
-      // Reload after slight delay to respect view filtering
       setTimeout(() => {
         loadReminders();
       }, 250);
@@ -124,34 +111,38 @@ export function RemindersPage() {
   return (
     <div className="space-y-6">
       {/* Header */}
-      <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 pb-4 border-b border-edge-light dark:border-edge-dark">
+      <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 pb-5 border-b border-edge-light dark:border-edge-dark">
         <div>
-          <h2 className="text-xl font-semibold tracking-tight text-slate-900 dark:text-slate-100">
+          <span className="text-[11px] font-semibold uppercase tracking-[0.12em] text-forest-700 dark:text-forest-300">
+            Schedule & Tasks
+          </span>
+          <h2 className="font-display text-2xl sm:text-3xl font-medium tracking-tight text-ink-primary dark:text-stone-100 mt-1">
             {t("reminders.title")}
           </h2>
-          <p className="text-xs text-slate-500 dark:text-slate-400 mt-1">
+          <p className="text-xs sm:text-sm text-ink-secondary dark:text-stone-400 mt-1">
             {t("reminders.subtitle")}
           </p>
         </div>
 
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-2.5">
           <Button
             variant="secondary"
-            size="sm"
+            size="md"
             onClick={() => {
               setEditTarget(null);
               setIsFormOpen(true);
             }}
           >
-            <Plus className="w-3.5 h-3.5" />
+            <Plus className="w-4 h-4" />
             <span>{t("reminders.newReminder")}</span>
           </Button>
 
           <Button
             variant="primary"
-            size="sm"
+            size="md"
             onClick={() => setIsSmartOpen(true)}
           >
+            <Sparkles className="w-4 h-4" />
             <span>{t("reminders.smartAdd")}</span>
           </Button>
         </div>
@@ -159,9 +150,9 @@ export function RemindersPage() {
 
       {/* Browser Notification Permission Banner */}
       {permission === "default" && (
-        <div className="p-3 bg-brand-50 dark:bg-brand-500/10 border border-brand-500/20 rounded-card flex items-center justify-between text-xs">
-          <div className="flex items-center gap-2 text-brand-700 dark:text-brand-300">
-            <Bell className="w-4 h-4 shrink-0" />
+        <div className="p-4 bg-forest-50/75 dark:bg-forest-900/20 border border-forest-100 dark:border-forest-800/40 border-l-[3px] border-l-forest-700 rounded-r-card rounded-l-sm flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs">
+          <div className="flex items-center gap-2.5 text-forest-900 dark:text-forest-100 font-medium">
+            <Bell className="w-4 h-4 shrink-0 text-forest-700 dark:text-forest-300" />
             <span>Enable browser alerts for timely due reminder notifications.</span>
           </div>
           <Button variant="primary" size="sm" onClick={requestPermission}>
@@ -171,46 +162,44 @@ export function RemindersPage() {
       )}
 
       {permission === "denied" && (
-        <div className="p-3 bg-slate-50 dark:bg-slate-800/50 border border-edge-light dark:border-edge-dark rounded-card flex items-center gap-2 text-xs text-slate-600 dark:text-slate-300">
-          <Bell className="w-4 h-4 shrink-0 text-slate-400" />
+        <div className="p-3.5 bg-surface-warm dark:bg-stone-900/40 border border-edge-light dark:border-edge-dark rounded-card flex items-center gap-2.5 text-xs text-ink-secondary dark:text-stone-300">
+          <Bell className="w-4 h-4 shrink-0 text-ink-muted" />
           <span>
-            Browser popup notifications are blocked in your browser site settings. In-app reminder banners and sound alerts remain active.
-          </span>
-        </div>
-      )}
-      {permission === "denied" && (
-        <div className="p-3 bg-slate-50 dark:bg-slate-800/50 border border-edge-light dark:border-edge-dark rounded-card flex items-center gap-2 text-xs text-slate-600 dark:text-slate-400">
-          <Bell className="w-4 h-4 shrink-0 text-slate-400" />
-          <span>
-            Browser desktop notifications are blocked in site settings. In-app alert banners and audio chimes remain active.
+            Browser popup notifications are blocked in site settings. In-app alert banners and audio chimes remain active.
           </span>
         </div>
       )}
 
       {/* Segmented View Switcher */}
-      <div className="flex items-center border-b border-edge-light dark:border-edge-dark gap-2">
-        {tabs.map((tab) => (
-          <button
-            key={tab.id}
-            type="button"
-            onClick={() => setView(tab.id)}
-            className={`px-3 py-2 text-xs font-medium border-b-2 transition-colors -mb-px ${
-              view === tab.id
-                ? "border-brand-500 text-brand-600 dark:text-brand-400 font-semibold"
-                : "border-transparent text-slate-500 hover:text-slate-800 dark:hover:text-slate-300"
-            }`}
-          >
-            {tab.label}
-          </button>
-        ))}
+      <div className="flex items-center justify-between gap-3 flex-wrap">
+        <div className="inline-flex items-center p-1 rounded-element bg-surface-sidebar dark:bg-surface-dark-sidebar border border-edge-light dark:border-edge-dark gap-1">
+          {tabs.map((tab) => (
+            <button
+              key={tab.id}
+              type="button"
+              onClick={() => setView(tab.id)}
+              className={`px-3.5 py-1.5 text-xs font-semibold rounded-md transition-colors ${
+                view === tab.id
+                  ? "bg-surface-light dark:bg-surface-dark text-forest-700 dark:text-forest-300 shadow-subtle"
+                  : "text-ink-secondary dark:text-stone-400 hover:text-ink-primary dark:hover:text-stone-200"
+              }`}
+            >
+              {tab.label}
+            </button>
+          ))}
+        </div>
+
+        <span className="text-xs font-medium text-ink-muted dark:text-stone-400">
+          {formatNumber(reminders.length)} {reminders.length === 1 ? "item" : "items"}
+        </span>
       </div>
 
       {/* Reminders List */}
       {loading ? (
-        <div className="space-y-2 py-2">
-          <div className="h-14 bg-slate-100 dark:bg-slate-800 rounded-card animate-pulse" />
-          <div className="h-14 bg-slate-100 dark:bg-slate-800 rounded-card animate-pulse" />
-          <div className="h-14 bg-slate-100 dark:bg-slate-800 rounded-card animate-pulse" />
+        <div className="space-y-2.5 py-2">
+          <div className="h-16 bg-stone-200/70 dark:bg-stone-800 rounded-card animate-pulse" />
+          <div className="h-16 bg-stone-200/70 dark:bg-stone-800 rounded-card animate-pulse" />
+          <div className="h-16 bg-stone-200/70 dark:bg-stone-800 rounded-card animate-pulse" />
         </div>
       ) : reminders.length === 0 ? (
         <EmptyState
@@ -230,7 +219,7 @@ export function RemindersPage() {
           }}
         />
       ) : (
-        <div className="space-y-2">
+        <div className="space-y-2.5">
           {reminders.map((reminder) => (
             <ReminderCard
               key={reminder.id}
@@ -246,7 +235,6 @@ export function RemindersPage() {
         </div>
       )}
 
-      {/* Manual Reminder Form Modal */}
       <ReminderFormModal
         isOpen={isFormOpen}
         onClose={() => {
@@ -258,14 +246,12 @@ export function RemindersPage() {
         loading={savingForm}
       />
 
-      {/* Smart Reminder Modal */}
       <SmartReminderModal
         isOpen={isSmartOpen}
         onClose={() => setIsSmartOpen(false)}
         onSuccess={loadReminders}
       />
 
-      {/* Delete Confirmation Dialog */}
       <ConfirmDialog
         isOpen={!!deleteTarget}
         onClose={() => setDeleteTarget(null)}

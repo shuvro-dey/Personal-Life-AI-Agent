@@ -1,7 +1,7 @@
 import React from "react";
 import {
   LayoutDashboard,
-  ShoppingCart,
+  ShoppingBag,
   CalendarClock,
   BookOpen,
   Settings,
@@ -13,14 +13,14 @@ export function MobileNav({ currentTab, onSelectTab }) {
 
   const navItems = [
     { id: "dashboard", label: t("nav.dashboard"), icon: LayoutDashboard },
-    { id: "shopping", label: t("nav.shopping"), icon: ShoppingCart },
     { id: "reminders", label: t("nav.reminders"), icon: CalendarClock },
+    { id: "shopping", label: t("nav.shopping"), icon: ShoppingBag },
     { id: "study", label: t("nav.study"), icon: BookOpen },
     { id: "settings", label: t("nav.settings"), icon: Settings },
   ];
 
   return (
-    <nav className="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-surface-light/95 dark:bg-surface-dark/95 backdrop-blur-md border-t border-edge-light dark:border-edge-dark flex items-center justify-around h-16 px-2 safe-bottom shadow-card">
+    <nav className="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-surface-warm/95 dark:bg-surface-dark-sidebar/95 backdrop-blur-md border-t border-edge-light dark:border-edge-dark flex items-center justify-around h-16 px-2 safe-bottom shadow-card">
       {navItems.map((item) => {
         const Icon = item.icon;
         const isActive = currentTab === item.id;
@@ -29,16 +29,16 @@ export function MobileNav({ currentTab, onSelectTab }) {
             key={item.id}
             type="button"
             onClick={() => onSelectTab(item.id)}
-            className={`relative flex flex-col items-center justify-center min-h-[44px] min-w-[50px] px-2 py-1.5 rounded-element transition-all ${
+            className={`relative flex flex-col items-center justify-center min-h-[44px] min-w-[54px] px-2.5 py-1.5 rounded-element transition-colors ${
               isActive
-                ? "text-indigo-600 dark:text-indigo-400 font-semibold"
-                : "text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200"
+                ? "text-forest-700 dark:text-forest-300 font-semibold bg-forest-50/90 dark:bg-forest-900/30"
+                : "text-ink-secondary dark:text-stone-400 hover:text-ink-primary dark:hover:text-stone-200"
             }`}
           >
             {isActive && (
-              <span className="absolute top-1 w-6 h-0.5 rounded-full bg-indigo-500 dark:bg-indigo-400" />
+              <span className="absolute top-0.5 w-5 h-[2.5px] rounded-full bg-forest-700 dark:bg-forest-300" />
             )}
-            <Icon className={`w-4 h-4 stroke-[2] ${isActive ? "scale-110" : ""}`} />
+            <Icon className="w-4 h-4 stroke-[1.9]" />
             <span className="text-[10px] mt-1 leading-none tracking-tight">
               {item.label}
             </span>
