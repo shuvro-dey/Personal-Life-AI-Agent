@@ -1,34 +1,64 @@
-import React, { useState, useRef } from "react";
+import React, { useState, useRef, useEffect } from "react";
+import { motion, AnimatePresence } from "framer-motion";
 import {
-  Sparkles,
   Send,
-  CornerDownLeft,
   CalendarPlus,
   ShoppingBag,
   BookOpen,
   ArrowRight,
-  CheckCircle2,
-  AlertCircle,
   HelpCircle,
-  Loader2,
+  Compass,
+  RotateCcw,
 } from "lucide-react";
 import { Button } from "../common/Button";
-import { useI18n } from "../../context/I18nContext";
 
 export function HeroAIAssistant({
   onExecuteCommand,
   loading = false,
   feedback = null,
   onNavigateTab,
+  inputRef: externalInputRef,
 }) {
-  const { t } = useI18n();
   const [query, setQuery] = useState("");
-  const inputRef = useRef(null);
+  const [messages, setMessages] = useState([]);
+  const internalInputRef = useRef(null);
+  const inputRef = externalInputRef || internalInputRef;
+  const messagesEndRef = useRef(null);
+  const lastFeedbackRef = useRef(null);
+
+  useEffect(() => {
+    if (feedback && feedback !== lastFeedbackRef.current) {
+      lastFeedbackRef.current = feedback;
+      setMessages((prev) => [
+        ...prev,
+        {
+          id: `assistant-${Date.now()}`,
+          role: "assistant",
+          feedback,
+        },
+      ]);
+    }
+  }, [feedback]);
+
+  useEffect(() => {
+    if (messages.length > 0) {
+      messagesEndRef.current?.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    }
+  }, [messages, loading]);
 
   const handleSubmit = (e) => {
     e.preventDefault();
     if (!query.trim() || loading) return;
-    onExecuteCommand(query.trim());
+    const trimmed = query.trim();
+    setMessages((prev) => [
+      ...prev,
+      {
+        id: `user-${Date.now()}`,
+        role: "user",
+        text: trimmed,
+      },
+    ]);
+    onExecuteCommand(trimmed);
     setQuery("");
   };
 
@@ -42,109 +72,230 @@ export function HeroAIAssistant({
   const quickActions = [
     {
       id: "remind",
-      label: "Add Reminder",
+      label: "Schedule a reminder",
       icon: CalendarPlus,
       template: "Remind me tomorrow at 9 AM to review notes",
     },
     {
       id: "shopping",
-      label: "Parse Groceries",
+      label: "Extract groceries",
       icon: ShoppingBag,
       template: "Buy 2 kg rice, 1 liter milk, 6 eggs, and salt",
     },
     {
       id: "study",
-      label: "Start Study Session",
+      label: "Start study session",
       icon: BookOpen,
       template: "Study session for Operating Systems virtual memory",
     },
   ];
 
-  const getIntentStyles = (intent) => {
+  const getIntentMeta = (intent) => {
     switch (intent) {
       case "reminder":
         return {
-          badge: "bg-indigo-50 dark:bg-indigo-950/40 text-indigo-700 dark:text-indigo-300 border-indigo-200 dark:border-indigo-800/50",
+          pill: "bg-forest-50 dark:bg-forest-900/40 text-forest-800 dark:text-forest-200 border-forest-200 dark:border-forest-800/50",
           icon: CalendarPlus,
-          title: "Reminder Created / Clarification",
+          label: "Reminder",
         };
       case "shopping":
         return {
-          badge: "bg-emerald-50 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-300 border-emerald-200 dark:border-emerald-800/50",
+          pill: "bg-emerald-50 dark:bg-emerald-950/40 text-emerald-800 dark:text-emerald-300 border-emerald-200 dark:border-emerald-800/40",
           icon: ShoppingBag,
-          title: "Grocery Items Extracted",
+          label: "Shopping",
         };
       case "study":
         return {
-          badge: "bg-cyan-50 dark:bg-cyan-950/40 text-cyan-700 dark:text-cyan-300 border-cyan-200 dark:border-cyan-800/50",
+          pill: "bg-ochre-50 dark:bg-ochre-700/20 text-ochre-700 dark:text-ochre-200 border-ochre-200 dark:border-ochre-700/40",
           icon: BookOpen,
-          title: "Study Material Routed",
+          label: "Study",
         };
       default:
         return {
-          badge: "bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-700",
+          pill: "bg-stone-100 dark:bg-stone-800 text-ink-secondary dark:text-stone-300 border-edge-light dark:border-edge-dark",
           icon: HelpCircle,
-          title: "AI Response",
+          label: intent || "Guidance",
         };
     }
   };
 
   return (
-    <div className="relative rounded-card-lg bg-gradient-to-b from-navy-900 to-navy-950 text-white p-6 md:p-8 shadow-card border border-navy-800 overflow-hidden">
-      {/* Background Subtle Accent Gradients */}
-      <div className="absolute top-0 right-0 -mt-12 -mr-12 w-96 h-96 rounded-full bg-indigo-500/10 blur-3xl pointer-events-none" />
-      <div className="absolute bottom-0 left-0 -mb-12 -ml-12 w-80 h-80 rounded-full bg-cyan-500/10 blur-3xl pointer-events-none" />
-
-      <div className="relative z-10 max-w-3xl space-y-6">
-        {/* AI Identity Header */}
-        <div className="space-y-2">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-500/15 border border-indigo-400/20 text-indigo-300 text-xs font-semibold tracking-wide backdrop-blur-sm">
-            <Sparkles className="w-3.5 h-3.5 text-indigo-400" />
-            <span>AI Command Center</span>
+    <section className="rounded-card-lg bg-surface-light dark:bg-surface-dark border border-edge-light dark:border-edge-dark shadow-card overflow-hidden">
+      {/* Calm Companion Header */}
+      <div className="px-5 py-4 sm:px-6 border-b border-edge-light dark:border-edge-dark bg-surface-warm dark:bg-stone-900/50 flex items-center justify-between gap-3">
+        <div className="flex items-center gap-3">
+          <div className="w-8 h-8 rounded-element bg-forest-700 text-white flex items-center justify-center shrink-0">
+            <Compass className="w-4 h-4 stroke-[2]" />
           </div>
-
-          <h2 className="text-xl md:text-2xl lg:text-3xl font-bold tracking-tight text-white leading-tight">
-            How can I help you today?
-          </h2>
-
-          <p className="text-xs md:text-sm text-slate-300 max-w-xl leading-relaxed">
-            Execute tasks in natural language: schedule smart reminders, parse grocery lists, or analyze study documents.
-          </p>
+          <div>
+            <h2 className="text-sm font-semibold text-ink-primary dark:text-stone-100">
+              AI Life Companion
+            </h2>
+            <p className="text-[11px] text-ink-secondary dark:text-stone-400">
+              Natural language routing for reminders, grocery parsing, and study planning
+            </p>
+          </div>
         </div>
 
-        {/* Large Message Composer */}
-        <form onSubmit={handleSubmit} className="space-y-3">
-          <div className="relative flex items-center rounded-card bg-white/10 dark:bg-black/20 backdrop-blur-md border border-white/15 focus-within:border-indigo-400 focus-within:ring-2 focus-within:ring-indigo-400/30 transition-all p-1.5 shadow-sm">
+        {messages.length > 0 && (
+          <button
+            type="button"
+            onClick={() => setMessages([])}
+            className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-element text-[11px] font-medium text-ink-secondary hover:text-ink-primary dark:text-stone-400 dark:hover:text-stone-200 hover:bg-stone-200/60 dark:hover:bg-stone-800 transition-colors"
+          >
+            <RotateCcw className="w-3 h-3" />
+            <span>Reset</span>
+          </button>
+        )}
+      </div>
+
+      <div className="p-5 sm:p-6 space-y-5">
+        {/* Conversation Area */}
+        <AnimatePresence initial={false}>
+          {(messages.length > 0 || loading) && (
+            <motion.div
+              initial={{ opacity: 0, height: 0 }}
+              animate={{ opacity: 1, height: "auto" }}
+              exit={{ opacity: 0, height: 0 }}
+              transition={{ duration: 0.2 }}
+              className="rounded-card bg-page-light/70 dark:bg-stone-900/50 border border-edge-light dark:border-edge-dark p-4 max-h-80 overflow-y-auto space-y-3.5"
+            >
+              {messages.map((msg) => {
+                if (msg.role === "user") {
+                  return (
+                    <motion.div
+                      key={msg.id}
+                      initial={{ opacity: 0, y: 6 }}
+                      animate={{ opacity: 1, y: 0 }}
+                      transition={{ duration: 0.16 }}
+                      className="flex justify-end"
+                    >
+                      <div className="max-w-[82%] px-4 py-2.5 rounded-2xl rounded-br-sm bg-forest-700 text-white text-xs sm:text-sm leading-relaxed shadow-subtle">
+                        {msg.text}
+                      </div>
+                    </motion.div>
+                  );
+                }
+
+                const fb = msg.feedback;
+                const meta = getIntentMeta(fb.intent);
+                const IntentIcon = meta.icon;
+
+                return (
+                  <motion.div
+                    key={msg.id}
+                    initial={{ opacity: 0, y: 6 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    transition={{ duration: 0.18 }}
+                    className="flex items-start gap-3"
+                  >
+                    <div className="w-7 h-7 rounded-full bg-forest-50 dark:bg-forest-900/50 border border-forest-200 dark:border-forest-800 text-forest-700 dark:text-forest-300 flex items-center justify-center shrink-0 mt-0.5">
+                      <Compass className="w-3.5 h-3.5" />
+                    </div>
+
+                    <div className="max-w-[88%] flex-1 sm:flex-initial p-4 rounded-2xl rounded-tl-sm bg-surface-light dark:bg-surface-dark border border-edge-light dark:border-edge-dark shadow-subtle space-y-2.5">
+                      <div className="flex flex-wrap items-center justify-between gap-2">
+                        <span
+                          className={`inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-semibold border ${meta.pill}`}
+                        >
+                          <IntentIcon className="w-3 h-3" />
+                          <span>{meta.label}</span>
+                        </span>
+
+                        {fb.action_url && onNavigateTab && (
+                          <button
+                            type="button"
+                            onClick={() => {
+                              const tab = fb.action_url.replace("/", "");
+                              onNavigateTab(tab);
+                            }}
+                            className="inline-flex items-center gap-1 text-xs font-semibold text-forest-700 dark:text-forest-300 hover:underline"
+                          >
+                            <span>Open {fb.intent}</span>
+                            <ArrowRight className="w-3 h-3" />
+                          </button>
+                        )}
+                      </div>
+
+                      <p className="text-xs sm:text-sm leading-relaxed text-ink-primary dark:text-stone-200">
+                        {fb.message}
+                      </p>
+
+                      {fb.payload?.items && fb.payload.items.length > 0 && (
+                        <div className="pt-2 border-t border-edge-light dark:border-edge-dark space-y-1.5">
+                          <p className="text-[10px] font-semibold text-ink-muted uppercase tracking-wider">
+                            Parsed Items ({fb.payload.items.length})
+                          </p>
+                          <div className="flex flex-wrap gap-1.5">
+                            {fb.payload.items.map((item, idx) => (
+                              <span
+                                key={idx}
+                                className="px-2.5 py-1 rounded-element bg-surface-warm dark:bg-stone-800 border border-edge-light dark:border-edge-dark text-[11px] font-medium text-ink-primary dark:text-stone-200"
+                              >
+                                {item.name} · {item.quantity} {item.unit}
+                              </span>
+                            ))}
+                          </div>
+                        </div>
+                      )}
+                    </div>
+                  </motion.div>
+                );
+              })}
+
+              {loading && (
+                <div className="flex items-start gap-3">
+                  <div className="w-7 h-7 rounded-full bg-forest-50 dark:bg-forest-900/50 border border-forest-200 dark:border-forest-800 text-forest-700 dark:text-forest-300 flex items-center justify-center shrink-0">
+                    <Compass className="w-3.5 h-3.5 animate-pulse" />
+                  </div>
+                  <div className="px-4 py-3 rounded-2xl rounded-tl-sm bg-surface-light dark:bg-surface-dark border border-edge-light dark:border-edge-dark flex items-center gap-2.5">
+                    <span className="flex items-center gap-1">
+                      <span className="w-1.5 h-1.5 rounded-full bg-forest-600 animate-bounce [animation-delay:-0.3s]" />
+                      <span className="w-1.5 h-1.5 rounded-full bg-forest-600 animate-bounce [animation-delay:-0.15s]" />
+                      <span className="w-1.5 h-1.5 rounded-full bg-forest-600 animate-bounce" />
+                    </span>
+                    <span className="text-xs text-ink-secondary dark:text-stone-400">
+                      Coordinating your request...
+                    </span>
+                  </div>
+                </div>
+              )}
+              <div ref={messagesEndRef} />
+            </motion.div>
+          )}
+        </AnimatePresence>
+
+        {/* Composer */}
+        <form onSubmit={handleSubmit} className="space-y-3.5">
+          <div className="flex items-center gap-2 rounded-card bg-surface-warm dark:bg-stone-900/70 border border-edge-light dark:border-edge-dark focus-within:border-forest-600 focus-within:ring-2 focus-within:ring-forest-600/15 transition-all p-1.5">
             <input
               ref={inputRef}
               type="text"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder="Ask me anything: e.g. 'Add 2 kg rice to shopping' or 'Remind me tomorrow at 9 AM to review notes'..."
+              placeholder="Write in plain English or Bangla — e.g. 'Remind me tomorrow at 8 AM to prepare slides'..."
               disabled={loading}
-              className="w-full h-11 pl-3.5 pr-28 text-xs md:text-sm bg-transparent text-white placeholder:text-slate-400 focus:outline-none"
+              className="w-full h-10 pl-3 pr-2 text-xs sm:text-sm bg-transparent text-ink-primary dark:text-stone-100 placeholder:text-stone-400 dark:placeholder:text-stone-500 focus:outline-none"
             />
 
-            <div className="absolute right-2 flex items-center gap-1.5">
-              <Button
-                type="submit"
-                size="sm"
-                variant="primary"
-                loading={loading}
-                loadingText="Routing"
-                disabled={!query.trim() || loading}
-                className="h-8 text-xs px-3 bg-indigo-500 hover:bg-indigo-600 text-white rounded-element shadow-indigo"
-              >
-                <span className="hidden sm:inline">Execute</span>
-                <CornerDownLeft className="w-3.5 h-3.5" />
-              </Button>
-            </div>
+            <Button
+              type="submit"
+              size="md"
+              variant="primary"
+              loading={loading}
+              loadingText="Working"
+              disabled={!query.trim() || loading}
+              className="shrink-0 px-4"
+            >
+              <span className="hidden sm:inline">Send</span>
+              <Send className="w-3.5 h-3.5" />
+            </Button>
           </div>
 
-          {/* Contextual Quick Actions */}
-          <div className="flex flex-wrap items-center gap-2.5 pt-2">
-            <span className="text-xs md:text-sm font-medium text-slate-300 mr-1 hidden sm:inline">
-              Suggested:
+          {/* Suggested Prompts */}
+          <div className="flex flex-wrap items-center gap-2">
+            <span className="text-[11px] font-medium text-ink-muted dark:text-stone-400 mr-0.5 hidden sm:inline">
+              Try asking:
             </span>
             {quickActions.map((action) => {
               const ActionIcon = action.icon;
@@ -153,76 +304,16 @@ export function HeroAIAssistant({
                   key={action.id}
                   type="button"
                   onClick={() => handleQuickAction(action.template)}
-                  className="inline-flex items-center gap-2 px-4 py-2.5 rounded-card-sm bg-white/10 hover:bg-white/15 active:bg-white/20 border border-white/15 hover:border-indigo-400/50 text-xs md:text-sm font-medium text-slate-100 transition-all cursor-pointer shadow-sm"
+                  className="inline-flex items-center gap-2 px-3.5 py-2 rounded-element bg-surface-warm dark:bg-stone-900/60 hover:bg-forest-50 dark:hover:bg-forest-900/30 border border-edge-light dark:border-edge-dark hover:border-forest-300 dark:hover:border-forest-700 text-xs font-medium text-ink-secondary dark:text-stone-300 hover:text-forest-800 dark:hover:text-forest-200 transition-colors cursor-pointer"
                 >
-                  <ActionIcon className="w-4 h-4 text-indigo-300 shrink-0" />
+                  <ActionIcon className="w-3.5 h-3.5 text-forest-700 dark:text-forest-300 shrink-0" />
                   <span>{action.label}</span>
                 </button>
               );
             })}
           </div>
         </form>
-
-        {/* AI Response Feedback Card */}
-        {feedback && (
-          <div className="p-4 rounded-card bg-surface-light dark:bg-surface-dark text-slate-900 dark:text-slate-100 border border-edge-light dark:border-edge-dark shadow-card animate-in fade-in duration-200 space-y-3">
-            <div className="flex items-start justify-between gap-3">
-              <div className="flex items-center gap-2">
-                {(() => {
-                  const style = getIntentStyles(feedback.intent);
-                  const Icon = style.icon;
-                  return (
-                    <span
-                      className={`inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-semibold border ${style.badge}`}
-                    >
-                      <Icon className="w-3.5 h-3.5" />
-                      <span className="capitalize">{feedback.intent}</span>
-                    </span>
-                  );
-                })()}
-              </div>
-
-              {feedback.action_url && (
-                <Button
-                  variant="secondary"
-                  size="sm"
-                  className="h-7 text-xs px-2.5 shrink-0"
-                  onClick={() => {
-                    const tab = feedback.action_url.replace("/", "");
-                    onNavigateTab(tab);
-                  }}
-                >
-                  <span>Open {feedback.intent}</span>
-                  <ArrowRight className="w-3 h-3" />
-                </Button>
-              )}
-            </div>
-
-            <p className="text-xs md:text-sm leading-relaxed text-slate-700 dark:text-slate-300 font-normal">
-              {feedback.message}
-            </p>
-
-            {/* If structured shopping items were parsed */}
-            {feedback.payload?.items && feedback.payload.items.length > 0 && (
-              <div className="p-2.5 rounded-element bg-slate-50 dark:bg-slate-800/50 border border-edge-light dark:border-edge-dark text-xs space-y-1.5">
-                <p className="text-[11px] font-semibold text-slate-500 uppercase tracking-wider">
-                  Extracted Items ({feedback.payload.items.length}):
-                </p>
-                <div className="flex flex-wrap gap-1.5">
-                  {feedback.payload.items.map((item, idx) => (
-                    <span
-                      key={idx}
-                      className="px-2 py-0.5 rounded bg-surface-light dark:bg-surface-dark border border-edge-light dark:border-edge-dark text-[11px] text-slate-800 dark:text-slate-200"
-                    >
-                      {item.name} ({item.quantity} {item.unit})
-                    </span>
-                  ))}
-                </div>
-              </div>
-            )}
-          </div>
-        )}
       </div>
-    </div>
+    </section>
   );
 }

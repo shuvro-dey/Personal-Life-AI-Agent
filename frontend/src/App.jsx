@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { AnimatePresence, motion } from "framer-motion";
 import { AuthProvider, useAuth } from "./context/AuthContext";
 import { I18nProvider } from "./context/I18nContext";
 import { ThemeProvider } from "./context/ThemeContext";
@@ -20,8 +21,8 @@ function MainContent() {
 
   if (loading) {
     return (
-      <div className="min-h-screen flex items-center justify-center bg-page-light dark:bg-page-dark text-slate-500 text-xs">
-        Loading...
+      <div className="min-h-screen flex items-center justify-center bg-page-light dark:bg-page-dark text-ink-secondary text-xs">
+        Loading workspace...
       </div>
     );
   }
@@ -36,13 +37,23 @@ function MainContent() {
 
   return (
     <AppLayout currentTab={currentTab} onSelectTab={setCurrentTab}>
-      {currentTab === "dashboard" && (
-        <DashboardPage onNavigateTab={(tab) => setCurrentTab(tab)} />
-      )}
-      {currentTab === "shopping" && <ShoppingPage />}
-      {currentTab === "reminders" && <RemindersPage />}
-      {currentTab === "study" && <StudyPage />}
-      {currentTab === "settings" && <SettingsPage />}
+      <AnimatePresence mode="wait">
+        <motion.div
+          key={currentTab}
+          initial={{ opacity: 0, y: 6 }}
+          animate={{ opacity: 1, y: 0 }}
+          exit={{ opacity: 0, y: -4 }}
+          transition={{ duration: 0.16, ease: "easeOut" }}
+        >
+          {currentTab === "dashboard" && (
+            <DashboardPage onNavigateTab={(tab) => setCurrentTab(tab)} />
+          )}
+          {currentTab === "shopping" && <ShoppingPage />}
+          {currentTab === "reminders" && <RemindersPage />}
+          {currentTab === "study" && <StudyPage />}
+          {currentTab === "settings" && <SettingsPage />}
+        </motion.div>
+      </AnimatePresence>
     </AppLayout>
   );
 }

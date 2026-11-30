@@ -1,107 +1,110 @@
 import React from "react";
 import {
   CalendarClock,
-  ShoppingBag,
-  BookOpen,
   CheckCircle2,
+  Clock,
+  AlertCircle,
   ArrowUpRight,
 } from "lucide-react";
 import { useI18n } from "../../context/I18nContext";
+import { getDhakaDateString } from "../../utils/dateUtils";
 
-export function MetricsGrid({ overview, onNavigateTab }) {
-  const { t, formatNumber } = useI18n();
+export function MetricsGrid({
+  overview,
+  allReminders = [],
+  onNavigateTab,
+}) {
+  const { formatNumber } = useI18n();
+  const todayKey = getDhakaDateString();
 
-  const todayRemindersCount = overview?.today_reminders_count || 0;
-  const shoppingListsCount = overview?.shopping_lists_count || 0;
-  const studySessionsCount = overview?.study_sessions_count || 0;
+  const todayPrioritiesCount = overview?.today_reminders_count || 0;
+  const upcomingCount = allReminders.filter(
+    (r) => r.status !== "done" && r.due_date > todayKey
+  ).length;
+  const pendingCount = allReminders.filter((r) => r.status !== "done").length;
+  const completedCount = allReminders.filter((r) => r.status === "done").length;
+  const overdueDeadlinesCount = allReminders.filter(
+    (r) => r.status !== "done" && r.due_date < todayKey
+  ).length;
 
-  // Calculate today completed reminders if present
-  const todayReminders = overview?.today_reminders || [];
-  const completedTodayCount = todayReminders.filter((r) => r.status === "done").length;
-  const totalTodayScheduled = todayReminders.length;
-  const completionPercentage = totalTodayScheduled > 0
-    ? Math.round((completedTodayCount / totalTodayScheduled) * 100)
-    : 100;
-
-  const cards = [
+  const stats = [
     {
-      id: "reminders",
-      title: "Today's Reminders",
-      value: todayRemindersCount,
-      subtitle: `${todayRemindersCount} pending scheduled for today`,
+      id: "today",
+      label: "Today's Priorities",
+      value: todayPrioritiesCount,
+      detail: todayPrioritiesCount > 0 ? "Scheduled for today" : "All clear today",
       icon: CalendarClock,
-      badgeColor: "bg-indigo-50 dark:bg-indigo-950/40 text-indigo-600 dark:text-indigo-400 border-indigo-200 dark:border-indigo-800/40",
-      tint: "hover:border-indigo-300 dark:hover:border-indigo-800/60",
-      actionTab: "reminders",
+      accent: "text-forest-700 dark:text-forest-300",
     },
     {
-      id: "shopping",
-      title: "Active Shopping Lists",
-      value: shoppingListsCount,
-      subtitle: "Lists with deterministic totals",
-      icon: ShoppingBag,
-      badgeColor: "bg-emerald-50 dark:bg-emerald-950/40 text-emerald-600 dark:text-emerald-400 border-emerald-200 dark:border-emerald-800/40",
-      tint: "hover:border-emerald-300 dark:hover:border-emerald-800/60",
-      actionTab: "shopping",
+      id: "upcoming",
+      label: "Upcoming Tasks",
+      value: upcomingCount,
+      detail: `${formatNumber(pendingCount)} total pending`,
+      icon: Clock,
+      accent: "text-ink-secondary dark:text-stone-300",
     },
     {
-      id: "study",
-      title: "Study Sessions",
-      value: studySessionsCount,
-      subtitle: "Summaries, explanations & quizzes",
-      icon: BookOpen,
-      badgeColor: "bg-cyan-50 dark:bg-cyan-950/40 text-cyan-600 dark:text-cyan-400 border-cyan-200 dark:border-cyan-800/40",
-      tint: "hover:border-cyan-300 dark:hover:border-cyan-800/60",
-      actionTab: "study",
-    },
-    {
-      id: "status",
-      title: "Daily Focus Status",
-      value: `${completionPercentage}%`,
-      subtitle: totalTodayScheduled > 0
-        ? `${completedTodayCount} of ${totalTodayScheduled} tasks marked done`
-        : "Schedule clear for today",
+      id: "completed",
+      label: "Completed Tasks",
+      value: completedCount,
+      detail:
+        allReminders.length > 0
+          ? `${Math.round((completedCount / allReminders.length) * 100)}% completion rate`
+          : "No tasks logged yet",
       icon: CheckCircle2,
-      badgeColor: "bg-navy-50 dark:bg-slate-800 text-navy-900 dark:text-slate-100 border-slate-200 dark:border-slate-700",
-      tint: "hover:border-slate-400 dark:hover:border-slate-600",
-      actionTab: "reminders",
+      accent: "text-status-success dark:text-emerald-400",
+    },
+    {
+      id: "deadlines",
+      label: "Important Deadlines",
+      value: overdueDeadlinesCount > 0 ? overdueDeadlinesCount : todayPrioritiesCount + upcomingCount,
+      detail:
+        overdueDeadlinesCount > 0
+          ? "Overdue items needing review"
+          : "Active upcoming commitments",
+      icon: AlertCircle,
+      accent:
+        overdueDeadlinesCount > 0
+          ? "text-ochre-600 dark:text-ochre-200"
+          : "text-forest-700 dark:text-forest-300",
     },
   ];
 
   return (
-    <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
-      {cards.map((card) => {
-        const CardIcon = card.icon;
+    <section
+      aria-label="Daily overview metrics"
+      className="rounded-card bg-surface-light dark:bg-surface-dark border border-edge-light dark:border-edge-dark shadow-subtle grid grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-edge-light dark:divide-edge-dark overflow-hidden"
+    >
+      {stats.map((item) => {
+        const Icon = item.icon;
         return (
-          <div
-            key={card.id}
-            onClick={() => onNavigateTab(card.actionTab)}
-            className={`group p-4 md:p-5 rounded-card bg-surface-light dark:bg-surface-dark border border-edge-light dark:border-edge-dark shadow-subtle hover:shadow-card-hover transition-all duration-200 cursor-pointer flex flex-col justify-between ${card.tint}`}
+          <button
+            key={item.id}
+            type="button"
+            onClick={() => onNavigateTab("reminders")}
+            className="group p-4 sm:p-5 text-left hover:bg-surface-warm dark:hover:bg-stone-800/40 transition-colors flex flex-col justify-between gap-3"
           >
-            <div className="flex items-start justify-between gap-2">
-              <div className={`w-9 h-9 rounded-element border flex items-center justify-center shrink-0 ${card.badgeColor}`}>
-                <CardIcon className="w-4 h-4 stroke-[2]" />
-              </div>
-
-              <span className="p-1 text-slate-400 group-hover:text-indigo-500 transition-colors">
-                <ArrowUpRight className="w-3.5 h-3.5" />
+            <div className="flex items-center justify-between w-full">
+              <span className="text-[11px] font-semibold uppercase tracking-[0.08em] text-ink-secondary dark:text-stone-400">
+                {item.label}
               </span>
+              <Icon className={`w-4 h-4 stroke-[1.9] ${item.accent}`} />
             </div>
 
-            <div className="mt-4 space-y-1">
-              <span className="text-2xl md:text-3xl font-bold tracking-tight text-navy-900 dark:text-slate-100 font-sans">
-                {typeof card.value === "number" ? formatNumber(card.value) : card.value}
+            <div className="flex items-baseline justify-between gap-2">
+              <span className="text-2xl sm:text-3xl font-bold tracking-tight text-ink-primary dark:text-stone-100 tabular-nums">
+                {formatNumber(item.value)}
               </span>
-              <h3 className="text-xs font-semibold text-slate-700 dark:text-slate-300">
-                {card.title}
-              </h3>
-              <p className="text-[11px] text-slate-500 dark:text-slate-400 line-clamp-1">
-                {card.subtitle}
-              </p>
+              <ArrowUpRight className="w-3.5 h-3.5 text-ink-muted opacity-0 group-hover:opacity-100 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
             </div>
-          </div>
+
+            <p className="text-[11px] text-ink-muted dark:text-stone-400 truncate">
+              {item.detail}
+            </p>
+          </button>
         );
       })}
-    </div>
+    </section>
   );
 }

@@ -8,68 +8,77 @@ export default {
   theme: {
     extend: {
       colors: {
-        navy: {
-          50: "#f0f3fa",
-          100: "#e0e7f5",
-          700: "#22386e",
-          800: "#18274e",
-          900: "#111c3a", // Primary Deep Navy
-          950: "#0a0f1d",
+        ink: {
+          primary: "#1C1E1C",
+          secondary: "#575B56",
+          muted: "#7A7E78",
         },
-        indigo: {
-          50: "#eef0fd",
-          100: "#e0e4fb",
-          500: "#635bee", // Accent Electric Indigo
-          600: "#5249e0",
-          700: "#4338ca",
+        forest: {
+          50: "#EFF6F4",
+          100: "#D7EAE5",
+          200: "#B2D6CD",
+          500: "#1F7A6E",
+          600: "#176359",
+          700: "#115E59",
+          800: "#0F4C46",
+          900: "#0B3834",
         },
-        cyan: {
-          50: "#e9f9ff", // Secondary Soft Cyan
-          100: "#d5f3ff",
-          500: "#00a3c4",
-          600: "#0891b2",
+        ochre: {
+          50: "#FDF8EE",
+          100: "#F9ECD4",
+          200: "#F2D7A4",
+          500: "#C97A16",
+          600: "#B45309",
+          700: "#92400E",
         },
         brand: {
-          50: "#eef0fd",
-          100: "#e0e4fb",
-          500: "#635bee", // Electric Indigo primary brand
-          600: "#5249e0",
-          700: "#111c3a", // Deep Navy
+          50: "#EFF6F4",
+          100: "#D7EAE5",
+          200: "#B2D6CD",
+          300: "#82BEB0",
+          400: "#3D9A8B",
+          500: "#176359",
+          600: "#115E59",
+          700: "#0F4C46",
         },
         surface: {
-          light: "#ffffff",
-          dark: "#111827",
+          light: "#FFFFFF",
+          warm: "#FBF9F5",
+          sidebar: "#F2EFE9",
+          dark: "#181A17",
+          "dark-sidebar": "#131512",
         },
         page: {
-          light: "#f5f7fb", // Soft neutral white
-          dark: "#0b0f19",
+          light: "#F7F5F0",
+          dark: "#101210",
         },
         edge: {
-          light: "#e5e9f2",
-          dark: "#1f293d",
+          light: "#E6E2D8",
+          strong: "#D5CFC2",
+          dark: "#272B25",
         },
         status: {
-          success: "#059669",
-          warning: "#d97706",
-          danger: "#dc2626",
-          info: "#0284c7",
+          success: "#15803D",
+          warning: "#B45309",
+          danger: "#B91C1C",
+          info: "#115E59",
         }
       },
       fontFamily: {
         sans: ["'Plus Jakarta Sans'", "Inter", "system-ui", "-apple-system", "sans-serif"],
+        display: ["'Newsreader'", "Georgia", "serif"],
         bangla: ["'Hind Siliguri'", "sans-serif"],
       },
       borderRadius: {
-        card: "18px",
-        "card-sm": "12px",
-        "card-lg": "22px",
+        card: "14px",
+        "card-sm": "10px",
+        "card-lg": "18px",
         element: "8px",
       },
       boxShadow: {
-        subtle: "0 1px 3px 0 rgba(17, 28, 58, 0.04), 0 1px 2px 0 rgba(17, 28, 58, 0.02)",
-        card: "0 4px 20px -2px rgba(17, 28, 58, 0.05), 0 2px 6px -1px rgba(17, 28, 58, 0.03)",
-        "card-hover": "0 12px 28px -4px rgba(17, 28, 58, 0.08), 0 4px 12px -2px rgba(17, 28, 58, 0.04)",
-        indigo: "0 8px 24px -4px rgba(99, 91, 238, 0.25)",
+        subtle: "0 1px 2px rgba(28, 30, 28, 0.04)",
+        card: "0 2px 10px -2px rgba(28, 30, 28, 0.06), 0 1px 3px rgba(28, 30, 28, 0.04)",
+        "card-hover": "0 8px 24px -6px rgba(28, 30, 28, 0.09), 0 2px 6px rgba(28, 30, 28, 0.04)",
       }
     },
   },

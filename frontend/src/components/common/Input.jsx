@@ -19,7 +19,7 @@ export const Input = forwardRef(function Input(
       {label && (
         <label
           htmlFor={inputId}
-          className="block text-xs font-medium text-slate-700 dark:text-slate-300 mb-1"
+          className="block text-xs font-medium text-ink-secondary dark:text-stone-300 mb-1.5"
         >
           {label}
         </label>
@@ -28,18 +28,18 @@ export const Input = forwardRef(function Input(
         ref={ref}
         id={inputId}
         type={type}
-        className={`w-full h-9 px-3 text-sm bg-surface-light dark:bg-surface-dark border rounded-element transition-colors placeholder:text-slate-400 dark:placeholder:text-slate-500 text-slate-900 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-brand-500 disabled:opacity-50 disabled:bg-slate-100 dark:disabled:bg-slate-800 ${
+        className={`w-full h-10 px-3.5 text-sm bg-surface-light dark:bg-stone-900/70 border rounded-element transition-colors placeholder:text-stone-400 dark:placeholder:text-stone-500 text-ink-primary dark:text-stone-100 focus:outline-none focus:ring-2 focus:ring-forest-600/20 focus:border-forest-600 disabled:opacity-50 disabled:bg-stone-100 dark:disabled:bg-stone-800 ${
           error
-            ? "border-status-danger focus:ring-status-danger focus:border-status-danger"
-            : "border-edge-light dark:border-edge-dark hover:border-slate-400 dark:hover:border-slate-600"
+            ? "border-status-danger focus:ring-red-600/20 focus:border-status-danger"
+            : "border-edge-light dark:border-edge-dark hover:border-edge-strong dark:hover:border-stone-600"
         } ${className}`}
         {...props}
       />
       {error && (
-        <p className="mt-1 text-xs text-status-danger">{error}</p>
+        <p className="mt-1.5 text-xs text-status-danger font-medium">{error}</p>
       )}
       {!error && helperText && (
-        <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">{helperText}</p>
+        <p className="mt-1.5 text-xs text-ink-muted dark:text-stone-400">{helperText}</p>
       )}
     </div>
   );

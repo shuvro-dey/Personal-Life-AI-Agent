@@ -21,16 +21,20 @@ export function ConfirmDialog({
       title={title || t("common.delete")}
       maxWidth="max-w-md"
     >
-      <div className="space-y-4">
-        <p className="text-sm text-slate-600 dark:text-slate-300">
+      <div className="space-y-5">
+        <p className="text-sm text-ink-secondary dark:text-stone-300 leading-relaxed">
           {message || (
             <>
-              Are you sure you want to delete <span className="font-semibold text-slate-900 dark:text-slate-100">{itemName}</span>? This action cannot be undone.
+              Are you sure you want to delete{" "}
+              <span className="font-semibold text-ink-primary dark:text-stone-100">
+                {itemName}
+              </span>
+              ? This action cannot be undone.
             </>
           )}
         </p>
 
-        <div className="flex items-center justify-end gap-2 pt-2">
+        <div className="flex items-center justify-end gap-2.5 pt-3 border-t border-edge-light dark:border-edge-dark">
           <Button
             variant="secondary"
             onClick={onClose}
