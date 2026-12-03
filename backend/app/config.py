@@ -26,6 +26,11 @@ class Settings(BaseSettings):
     # Timezone
     DEFAULT_TIMEZONE: str = "Asia/Dhaka"
 
+    # Personal Cloud Storage
+    STORAGE_UPLOAD_DIR: str = "uploads/storage"
+    STORAGE_QUOTA_BYTES: int = 5 * 1024 * 1024 * 1024  # 5 GB soft quota per user
+    STORAGE_MAX_FILE_BYTES: int = 50 * 1024 * 1024     # 50 MB max single file upload
+
     model_config = SettingsConfigDict(
         env_file=".env",
         env_file_encoding="utf-8",
