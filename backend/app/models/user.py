@@ -22,3 +22,5 @@ class User(Base):
     reminders = relationship("Reminder", back_populates="user", cascade="all, delete-orphan")
     study_sessions = relationship("StudySession", back_populates="user", cascade="all, delete-orphan")
     audit_logs = relationship("AuditLog", back_populates="user", cascade="all, delete-orphan")
+    storage_folders = relationship("StorageFolder", back_populates="user", cascade="all, delete-orphan")
+    storage_files = relationship("StorageFile", back_populates="user", cascade="all, delete-orphan")

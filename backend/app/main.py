@@ -9,6 +9,7 @@ from app.api.shopping import router as shopping_router
 from app.api.reminders import router as reminders_router
 from app.api.study import router as study_router
 from app.api.dashboard import router as dashboard_router
+from app.api.storage import router as storage_router
 from app.services.scheduler_service import start_scheduler, stop_scheduler
 
 settings = get_settings()
@@ -51,6 +52,7 @@ app.include_router(shopping_router, prefix="/api")
 app.include_router(reminders_router, prefix="/api")
 app.include_router(study_router, prefix="/api")
 app.include_router(dashboard_router, prefix="/api")
+app.include_router(storage_router, prefix="/api")
 
 
 @app.get("/api/health", tags=["System"])
