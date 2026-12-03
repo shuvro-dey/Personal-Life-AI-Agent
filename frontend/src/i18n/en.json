@@ -8,6 +8,7 @@
     "shopping": "Shopping",
     "reminders": "Reminders",
     "study": "Study",
+    "storage": "Storage",
     "settings": "Settings",
     "logout": "Sign out"
   },
@@ -160,5 +161,74 @@
     "themeSystem": "Follow system",
     "timezone": "Timezone",
     "account": "Account details"
+  },
+  "storage": {
+    "title": "Storage",
+    "subtitle": "Your personal cloud drive for documents, photos, audio, and study files — organized and ready for AI search.",
+    "upload": "Upload",
+    "newFolder": "New Folder",
+    "emptyTrash": "Empty Trash",
+    "searchPlaceholder": "Search files and folders...",
+    "dropzoneTitle": "Drop files here to upload",
+    "dropzoneHint": "Supports PDF, DOC, DOCX, TXT, JPG, PNG, MP4, MP3, ZIP up to 50 MB per file",
+    "uploading": "Uploading files...",
+    "sections": {
+      "my_drive": "My Drive",
+      "shared": "Shared With Me",
+      "recent": "Recent",
+      "starred": "Starred",
+      "trash": "Trash",
+      "all": "All Files"
+    },
+    "filters": {
+      "all": "All Types",
+      "document": "Documents",
+      "image": "Images",
+      "audio": "Audio",
+      "video": "Video",
+      "archive": "Archives"
+    },
+    "sort": {
+      "date": "Sort by Date",
+      "name": "Sort by Name",
+      "size": "Sort by Size"
+    },
+    "views": {
+      "grid": "Grid",
+      "list": "List"
+    },
+    "usage": {
+      "used": "Used",
+      "total": "Total capacity",
+      "available": "Available",
+      "quotaHint": "of {quota} personal storage quota"
+    },
+    "actions": {
+      "open": "Open",
+      "download": "Download",
+      "rename": "Rename",
+      "move": "Move to folder",
+      "share": "Share",
+      "star": "Add star",
+      "unstar": "Remove star",
+      "details": "Details",
+      "moveToTrash": "Move to Trash",
+      "restore": "Restore",
+      "deleteForever": "Delete permanently"
+    },
+    "empty": {
+      "my_drive": "This folder is empty",
+      "my_driveDesc": "Upload files or create a new folder to start organizing your drive.",
+      "shared": "No files shared with you yet",
+      "sharedDesc": "Files that other registered users share with your account will appear here.",
+      "recent": "No recent files",
+      "recentDesc": "Files you upload or open will appear here for quick access.",
+      "starred": "No starred files",
+      "starredDesc": "Star important files to keep them easy to find.",
+      "trash": "Trash is empty",
+      "trashDesc": "Deleted files and folders stay here until you restore or permanently delete them.",
+      "all": "No files stored yet",
+      "allDesc": "Upload your first document, image, or media file."
+    }
   }
 }
