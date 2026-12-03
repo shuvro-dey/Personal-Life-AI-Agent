@@ -4,6 +4,7 @@ import {
   ShoppingBag,
   CalendarClock,
   BookOpen,
+  HardDrive,
   Settings,
   LogOut,
   Sun,
@@ -28,6 +29,7 @@ export function Sidebar({ currentTab, onSelectTab }) {
     { id: "reminders", label: t("nav.reminders"), icon: CalendarClock },
     { id: "shopping", label: t("nav.shopping"), icon: ShoppingBag },
     { id: "study", label: t("nav.study"), icon: BookOpen },
+    { id: "storage", label: t("nav.storage"), icon: HardDrive },
     { id: "settings", label: t("nav.settings"), icon: Settings },
   ];
 
