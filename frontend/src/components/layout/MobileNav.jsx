@@ -5,6 +5,7 @@ import {
   CalendarClock,
   BookOpen,
   HardDrive,
+  Map,
   Settings,
 } from "lucide-react";
 import { useI18n } from "../../context/I18nContext";
@@ -18,6 +19,7 @@ export function MobileNav({ currentTab, onSelectTab }) {
     { id: "shopping", label: t("nav.shopping"), icon: ShoppingBag },
     { id: "study", label: t("nav.study"), icon: BookOpen },
     { id: "storage", label: t("nav.storage"), icon: HardDrive },
+    { id: "map", label: t("nav.map"), icon: Map },
     { id: "settings", label: t("nav.settings"), icon: Settings },
   ];
 

@@ -13,6 +13,7 @@ import { ShoppingPage } from "./pages/ShoppingPage";
 import { RemindersPage } from "./pages/RemindersPage";
 import { StudyPage } from "./pages/StudyPage";
 import { StoragePage } from "./pages/StoragePage";
+import { MapPage } from "./pages/MapPage";
 import { SettingsPage } from "./pages/SettingsPage";
 
 function MainContent() {
@@ -53,6 +54,7 @@ function MainContent() {
           {currentTab === "reminders" && <RemindersPage />}
           {currentTab === "study" && <StudyPage />}
           {currentTab === "storage" && <StoragePage />}
+          {currentTab === "map" && <MapPage />}
           {currentTab === "settings" && <SettingsPage />}
         </motion.div>
       </AnimatePresence>
