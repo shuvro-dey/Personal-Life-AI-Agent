@@ -39,6 +39,7 @@ export function DistrictDetailPanel({
   aiLoading,
   aiError,
   quickDistricts = [],
+  activeDivision = "all",
   onSelectQuickDistrict,
   language = "en",
 }) {
@@ -71,7 +72,13 @@ export function DistrictDetailPanel({
           {quickDistricts.length > 0 && (
             <div className="mt-5 w-full max-w-sm">
               <p className="text-[11px] font-semibold uppercase tracking-wider text-sky-700 dark:text-sky-300 mb-2">
-                {language === "bn" ? "জনপ্রিয় জেলা" : "Quick explore"}
+                {activeDivision !== "all"
+                  ? language === "bn"
+                    ? `${activeDivision} বিভাগের জেলাসমূহ`
+                    : `Districts in ${activeDivision}`
+                  : language === "bn"
+                  ? "জনপ্রিয় জেলা"
+                  : "Quick explore"}
               </p>
               <div className="flex flex-wrap items-center justify-center gap-1.5">
                 {quickDistricts.map((qd) => (
