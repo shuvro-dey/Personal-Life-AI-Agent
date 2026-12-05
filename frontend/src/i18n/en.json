@@ -9,6 +9,7 @@
     "reminders": "Reminders",
     "study": "Study",
     "storage": "Storage",
+    "map": "Map",
     "settings": "Settings",
     "logout": "Sign out"
   },
@@ -230,5 +231,16 @@
       "all": "No files stored yet",
       "allDesc": "Upload your first document, image, or media file."
     }
+  },
+  "map": {
+    "title": "Map of Bangladesh",
+    "subtitle": "All 64 districts of Bangladesh — real boundaries. Tap any district for its famous places, weather and an AI answer.",
+    "statsDistricts": "Districts",
+    "statsDivisions": "Divisions",
+    "statsFamous": "Famous places",
+    "searchPlaceholder": "Type a district name — Bangla or English...",
+    "viewFlat": "Flat",
+    "view3d": "3D",
+    "allDivisions": "All divisions"
   }
 }
