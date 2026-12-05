@@ -1,7 +1,11 @@
-import React, { useEffect, useRef, useState } from "react";
-import { Map as MapLibreMap } from "maplibre-gl";
+import React, { useEffect, useMemo, useRef, useState } from "react";
+import { Map as MapLibreMap, setWorkerUrl } from "maplibre-gl";
+import maplibreWorkerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?url";
 import "maplibre-gl/dist/maplibre-gl.css";
 import { Compass, Maximize2, Minimize2 } from "lucide-react";
+
+// Ensure Vite dev & production bundles resolve the MapLibre worker cleanly
+setWorkerUrl(maplibreWorkerUrl);
 
 const BANGLADESH_BOUNDS = [
   [87.9, 20.6],
@@ -42,6 +46,100 @@ function computeFeatureBounds(featureOrCollection) {
   ];
 }
 
+function projectLonLatToSvg(lon, lat) {
+  const minLon = 88.0;
+  const maxLon = 92.75;
+  const minLat = 20.65;
+  const maxLat = 26.68;
+  const width = 520;
+  const height = 620;
+  const x = ((lon - minLon) / (maxLon - minLon)) * width;
+  const y = ((maxLat - lat) / (maxLat - minLat)) * height;
+  return [x, y];
+}
+
+function geometryToSvgPath(geometry) {
+  if (!geometry) return "";
+  const buildRing = (ring) =>
+    ring
+      .map((pt, idx) => {
+        const [x, y] = projectLonLatToSvg(pt[0], pt[1]);
+        return `${idx === 0 ? "M" : "L"}${x.toFixed(1)},${y.toFixed(1)}`;
+      })
+      .join(" ") + " Z";
+
+  if (geometry.type === "Polygon") {
+    return (geometry.coordinates || []).map(buildRing).join(" ");
+  }
+  if (geometry.type === "MultiPolygon") {
+    return (geometry.coordinates || [])
+      .map((poly) => (poly || []).map(buildRing).join(" "))
+      .join(" ");
+  }
+  return "";
+}
+
+function SvgFallbackMap({
+  geojson,
+  viewMode,
+  activeDivision,
+  selectedDistrictId,
+  onSelectDistrict,
+  zoomLevel,
+  hoveredDistrict,
+  setHoveredDistrict,
+  setHoverPos,
+}) {
+  const paths = useMemo(() => {
+    return (geojson?.features || []).map((f) => ({
+      id: f.properties?.id,
+      props: f.properties || {},
+      d: geometryToSvgPath(f.geometry),
+    }));
+  }, [geojson]);
+
+  return (
+    <div className="w-full h-full flex items-center justify-center overflow-hidden">
+      <svg
+        viewBox="0 0 520 620"
+        className="w-full h-full max-h-full transition-transform duration-300 ease-out"
+        style={{
+          transform: `scale(${zoomLevel}) ${
+            viewMode === "3d" ? "perspective(900px) rotateX(24deg) rotateZ(-4deg)" : ""
+          }`,
+        }}
+      >
+        {paths.map((item) => {
+          const isSelected = item.id === selectedDistrictId;
+          const isInDivision =
+            activeDivision === "all" || item.props.division_en === activeDivision;
+          const isHovered = hoveredDistrict?.id === item.id;
+          return (
+            <path
+              key={item.id}
+              d={item.d}
+              fill={item.props.division_color || "#2563EB"}
+              fillOpacity={isSelected ? 1 : isInDivision ? (isHovered ? 0.96 : 0.85) : 0.22}
+              stroke={isSelected ? "#1d4ed8" : isHovered ? "#0f172a" : "#ffffff"}
+              strokeWidth={isSelected ? 2.4 : isHovered ? 1.8 : 0.9}
+              className="cursor-pointer transition-opacity duration-150"
+              onMouseMove={(e) => {
+                const rect = e.currentTarget.ownerSVGElement?.getBoundingClientRect();
+                if (rect) {
+                  setHoverPos({ x: e.clientX - rect.left, y: e.clientY - rect.top });
+                }
+                setHoveredDistrict(item.props);
+              }}
+              onMouseLeave={() => setHoveredDistrict(null)}
+              onClick={() => item.id && onSelectDistrict(item.id)}
+            />
+          );
+        })}
+      </svg>
+    </div>
+  );
+}
+
 export function BangladeshMapCanvas({
   geojson,
   viewMode = "3d",
@@ -56,7 +154,12 @@ export function BangladeshMapCanvas({
   const containerRef = useRef(null);
   const wrapperRef = useRef(null);
   const mapRef = useRef(null);
+  const geojsonRef = useRef(geojson);
+  geojsonRef.current = geojson;
+
   const [mapReady, setMapReady] = useState(false);
+  const [useFallbackSvg, setUseFallbackSvg] = useState(false);
+  const [svgZoom, setSvgZoom] = useState(1);
   const [hoveredDistrict, setHoveredDistrict] = useState(null);
   const [hoverPos, setHoverPos] = useState({ x: 0, y: 0 });
   const [isFullscreen, setIsFullscreen] = useState(false);
@@ -66,37 +169,71 @@ export function BangladeshMapCanvas({
 
   // Initialize MapLibre instance once
   useEffect(() => {
-    if (!containerRef.current || mapRef.current) return;
+    if (!containerRef.current || mapRef.current || useFallbackSvg) return;
 
-    const map = new MapLibreMap({
-      container: containerRef.current,
-      style: {
-        version: 8,
-        sources: {},
-        layers: [
-          {
-            id: "sky-ocean-bg",
-            type: "background",
-            paint: {
-              "background-color": "#dceeff",
+    let map;
+    try {
+      map = new MapLibreMap({
+        container: containerRef.current,
+        style: {
+          version: 8,
+          sources: {},
+          layers: [
+            {
+              id: "sky-ocean-bg",
+              type: "background",
+              paint: {
+                "background-color": "#dceeff",
+              },
             },
-          },
-        ],
-      },
-      bounds: BANGLADESH_BOUNDS,
-      fitBoundsOptions: { padding: 28 },
-      pitch: viewMode === "3d" ? 44 : 0,
-      bearing: viewMode === "3d" ? -10 : 0,
-      maxZoom: 12,
-      minZoom: 5.2,
-      attributionControl: false,
+          ],
+        },
+        bounds: BANGLADESH_BOUNDS,
+        fitBoundsOptions: { padding: 28 },
+        pitch: viewMode === "3d" ? 44 : 0,
+        bearing: viewMode === "3d" ? -10 : 0,
+        maxZoom: 12,
+        minZoom: 4.5,
+        attributionControl: false,
+      });
+    } catch {
+      setUseFallbackSvg(true);
+      return;
+    }
+
+    const canvas = map.getCanvas?.();
+    const onWebglLost = () => setUseFallbackSvg(true);
+    if (canvas) {
+      canvas.addEventListener("webglcontextcreationerror", onWebglLost);
+    }
+
+    let loadTimedOut = false;
+    const fallbackTimer = setTimeout(() => {
+      if (!map.loaded()) {
+        loadTimedOut = true;
+        setUseFallbackSvg(true);
+      }
+    }, 5000);
+
+    map.on("error", (err) => {
+      const msg = String(err?.error?.message || "");
+      if (msg.toLowerCase().includes("webgl") || msg.toLowerCase().includes("worker")) {
+        setUseFallbackSvg(true);
+      }
     });
 
     map.on("load", () => {
-      map.addSource("bd-districts", {
-        type: "geojson",
-        data: geojson || { type: "FeatureCollection", features: [] },
-      });
+      if (loadTimedOut) return;
+      clearTimeout(fallbackTimer);
+
+      const initialData = geojsonRef.current || { type: "FeatureCollection", features: [] };
+
+      if (!map.getSource("bd-districts")) {
+        map.addSource("bd-districts", {
+          type: "geojson",
+          data: initialData,
+        });
+      }
 
       // Flat 2D Fill Layer
       map.addLayer({
@@ -136,7 +273,7 @@ export function BangladeshMapCanvas({
         paint: {
           "line-color": "#ffffff",
           "line-width": 1.25,
-          "line-opacity": 0.9,
+          "line-opacity": 0.92,
         },
       });
 
@@ -192,33 +329,40 @@ export function BangladeshMapCanvas({
         });
       });
 
+      // Ensure dimensions are measured after Framer Motion page transition
+      map.resize();
+      setTimeout(() => map.resize(), 220);
       setMapReady(true);
     });
 
     mapRef.current = map;
 
     return () => {
+      clearTimeout(fallbackTimer);
+      if (canvas) {
+        canvas.removeEventListener("webglcontextcreationerror", onWebglLost);
+      }
       map.remove();
       mapRef.current = null;
       setMapReady(false);
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
+  }, [useFallbackSvg]);
 
   // Update GeoJSON data whenever loaded or changed
   useEffect(() => {
     const map = mapRef.current;
-    if (!map || !mapReady || !geojson) return;
+    if (!map || !mapReady || !geojson || useFallbackSvg) return;
     const source = map.getSource("bd-districts");
     if (source) {
       source.setData(geojson);
     }
-  }, [geojson, mapReady]);
+  }, [geojson, mapReady, useFallbackSvg]);
 
   // Update 2D / 3D mode smoothly
   useEffect(() => {
     const map = mapRef.current;
-    if (!map || !mapReady) return;
+    if (!map || !mapReady || useFallbackSvg) return;
 
     if (viewMode === "3d") {
       map.setLayoutProperty("districts-fill", "visibility", "none");
@@ -229,12 +373,12 @@ export function BangladeshMapCanvas({
       map.setLayoutProperty("districts-fill", "visibility", "visible");
       map.easeTo({ pitch: 0, bearing: 0, duration: 550 });
     }
-  }, [viewMode, mapReady]);
+  }, [viewMode, mapReady, useFallbackSvg]);
 
   // Apply Division filter & Selected highlight
   useEffect(() => {
     const map = mapRef.current;
-    if (!map || !mapReady) return;
+    if (!map || !mapReady || useFallbackSvg) return;
 
     const divFilter =
       activeDivision && activeDivision !== "all"
@@ -267,12 +411,12 @@ export function BangladeshMapCanvas({
       ["get", "id"],
       selectedDistrictId || "",
     ]);
-  }, [activeDivision, selectedDistrictId, mapReady]);
+  }, [activeDivision, selectedDistrictId, mapReady, useFallbackSvg]);
 
   // Fly to selected district
   useEffect(() => {
     const map = mapRef.current;
-    if (!map || !mapReady || !geojson || !selectedDistrictId) return;
+    if (!map || !mapReady || !geojson || !selectedDistrictId || useFallbackSvg) return;
 
     const feature = geojson.features?.find(
       (f) => f.properties?.id === selectedDistrictId
@@ -287,12 +431,12 @@ export function BangladeshMapCanvas({
         bearing: viewMode === "3d" ? -10 : 0,
       });
     }
-  }, [selectedDistrictId, geojson, mapReady, viewMode]);
+  }, [selectedDistrictId, geojson, mapReady, viewMode, useFallbackSvg]);
 
   // Zoom to selected division when changed (if no specific district selected)
   useEffect(() => {
     const map = mapRef.current;
-    if (!map || !mapReady || !geojson) return;
+    if (!map || !mapReady || !geojson || useFallbackSvg) return;
     if (selectedDistrictId) return;
 
     if (activeDivision === "all") {
@@ -319,30 +463,40 @@ export function BangladeshMapCanvas({
         });
       }
     }
-  }, [activeDivision, geojson, mapReady, selectedDistrictId, viewMode]);
+  }, [activeDivision, geojson, mapReady, selectedDistrictId, viewMode, useFallbackSvg]);
 
   // Handle Zoom In / Zoom Out signals
   useEffect(() => {
+    if (zoomSignal === 0) return;
+    if (useFallbackSvg) {
+      setSvgZoom((z) => Math.min(2.4, Math.max(0.85, z + (zoomDelta > 0 ? 0.2 : -0.2))));
+      return;
+    }
     const map = mapRef.current;
-    if (!map || !mapReady || zoomSignal === 0) return;
+    if (!map || !mapReady) return;
     if (zoomDelta > 0) {
       map.zoomIn({ duration: 280 });
     } else if (zoomDelta < 0) {
       map.zoomOut({ duration: 280 });
     }
-  }, [zoomSignal, zoomDelta, mapReady]);
+  }, [zoomSignal, zoomDelta, mapReady, useFallbackSvg]);
 
   // Handle Reset View signal
   useEffect(() => {
+    if (resetSignal === 0) return;
+    if (useFallbackSvg) {
+      setSvgZoom(1);
+      return;
+    }
     const map = mapRef.current;
-    if (!map || !mapReady || resetSignal === 0) return;
+    if (!map || !mapReady) return;
     map.fitBounds(BANGLADESH_BOUNDS, {
       padding: 28,
       duration: 600,
       pitch: viewMode === "3d" ? 44 : 0,
       bearing: viewMode === "3d" ? -10 : 0,
     });
-  }, [resetSignal, mapReady, viewMode]);
+  }, [resetSignal, mapReady, viewMode, useFallbackSvg]);
 
   const toggleFullscreen = async () => {
     if (!wrapperRef.current) return;
@@ -373,8 +527,21 @@ export function BangladeshMapCanvas({
       ref={wrapperRef}
       className="relative w-full h-[380px] sm:h-[440px] lg:h-[490px] rounded-[20px] overflow-hidden border border-sky-200/90 dark:border-sky-900/50 shadow-[0_14px_34px_-12px_rgba(37,99,235,0.22)] bg-gradient-to-b from-sky-200 via-sky-100 to-blue-200"
     >
-      {/* MapLibre GL Canvas */}
-      <div ref={containerRef} className="w-full h-full" />
+      {useFallbackSvg ? (
+        <SvgFallbackMap
+          geojson={geojson}
+          viewMode={viewMode}
+          activeDivision={activeDivision}
+          selectedDistrictId={selectedDistrictId}
+          onSelectDistrict={onSelectDistrict}
+          zoomLevel={svgZoom}
+          hoveredDistrict={hoveredDistrict}
+          setHoveredDistrict={setHoveredDistrict}
+          setHoverPos={setHoverPos}
+        />
+      ) : (
+        <div ref={containerRef} className="w-full h-full" />
+      )}
 
       {/* Compass Rose Badge (Top Right) */}
       <div className="absolute top-3.5 right-3.5 z-10 w-10 h-10 rounded-full bg-slate-900/80 text-white backdrop-blur-md border border-white/25 flex flex-col items-center justify-center shadow-md pointer-events-none select-none">

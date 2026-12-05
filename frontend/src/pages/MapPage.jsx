@@ -88,10 +88,12 @@ export function MapPage() {
     [districts, selectedDistrictId]
   );
 
-  const quickDistricts = useMemo(
-    () => QUICK_DISTRICT_IDS.map((id) => districts.find((d) => d.id === id)).filter(Boolean),
-    [districts]
-  );
+  const quickDistricts = useMemo(() => {
+    if (activeDivision !== "all") {
+      return districts.filter((d) => d.division_en === activeDivision);
+    }
+    return QUICK_DISTRICT_IDS.map((id) => districts.find((d) => d.id === id)).filter(Boolean);
+  }, [districts, activeDivision]);
 
   const searchMatches = useMemo(() => {
     const q = searchText.trim().toLowerCase();
@@ -472,6 +474,7 @@ export function MapPage() {
               aiLoading={aiLoading}
               aiError={aiError}
               quickDistricts={quickDistricts}
+              activeDivision={activeDivision}
               onSelectQuickDistrict={handleSelectDistrict}
               language={language}
             />
