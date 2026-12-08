@@ -31,6 +31,13 @@ class Settings(BaseSettings):
     STORAGE_QUOTA_BYTES: int = 5 * 1024 * 1024 * 1024  # 5 GB soft quota per user
     STORAGE_MAX_FILE_BYTES: int = 50 * 1024 * 1024     # 50 MB max single file upload
 
+    # Social & Media (Feed, Videos, Music)
+    SOCIAL_UPLOAD_DIR: str = "uploads/social"
+    MUSIC_UPLOAD_DIR: str = "uploads/music"
+    SOCIAL_MAX_IMAGE_BYTES: int = 5 * 1024 * 1024      # 5 MB max image upload
+    SOCIAL_MAX_VIDEO_BYTES: int = 100 * 1024 * 1024    # 100 MB max video upload
+    MUSIC_MAX_AUDIO_BYTES: int = 50 * 1024 * 1024      # 50 MB max audio upload
+
     model_config = SettingsConfigDict(
         env_file=".env",
         env_file_encoding="utf-8",
