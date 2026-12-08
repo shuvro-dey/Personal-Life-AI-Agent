@@ -1,0 +1,1271 @@
+{
+  "version": "1.0",
+  "date": "2026-12-06",
+  "domain": "health",
+  "language": "bn+en",
+  "counts": {
+    "total": 129
+  },
+  "sources": [
+    "https://bn.wikipedia.org/wiki/%E0%A6%9A%E0%A6%BF%E0%A6%A8%E0%A6%BF",
+    "https://bn.wikipedia.org/wiki/%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A5%E0%A6%AE%E0%A6%BF%E0%A6%95_%E0%A6%9A%E0%A6%BF%E0%A6%95%E0%A6%BF%E0%A7%8E%E0%A6%B8%E0%A6%BE",
+    "https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%B9%E0%A7%81%E0%A6%AE%E0%A7%82%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%B0%E0%A7%8B%E0%A6%97",
+    "https://bn.wikipedia.org/wiki/%E0%A6%AD%E0%A6%BF%E0%A6%9F%E0%A6%BE%E0%A6%AE%E0%A6%BF%E0%A6%A8",
+    "https://bn.wikipedia.org/wiki/%E0%A6%B6%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A6%B0%E0%A6%BE",
+    "https://bn.wikipedia.org/wiki/%E0%A6%B8%E0%A7%81%E0%A6%B7%E0%A6%AE_%E0%A6%96%E0%A6%BE%E0%A6%A6%E0%A7%8D%E0%A6%AF",
+    "https://en.wikipedia.org/wiki/Antibiotic",
+    "https://en.wikipedia.org/wiki/B_vitamins",
+    "https://en.wikipedia.org/wiki/Blood_type",
+    "https://en.wikipedia.org/wiki/Blood_volume",
+    "https://en.wikipedia.org/wiki/Body_water",
+    "https://en.wikipedia.org/wiki/Bone",
+    "https://en.wikipedia.org/wiki/Bone_healing",
+    "https://en.wikipedia.org/wiki/Calcium",
+    "https://en.wikipedia.org/wiki/Cardiopulmonary_resuscitation",
+    "https://en.wikipedia.org/wiki/Choking",
+    "https://en.wikipedia.org/wiki/Circulatory_system",
+    "https://en.wikipedia.org/wiki/Common_cold",
+    "https://en.wikipedia.org/wiki/Dental_hygiene",
+    "https://en.wikipedia.org/wiki/Dietary_fiber",
+    "https://en.wikipedia.org/wiki/Drinking_water",
+    "https://en.wikipedia.org/wiki/Ear",
+    "https://en.wikipedia.org/wiki/Exercise",
+    "https://en.wikipedia.org/wiki/Eye",
+    "https://en.wikipedia.org/wiki/Fat",
+    "https://en.wikipedia.org/wiki/First_aid",
+    "https://en.wikipedia.org/wiki/First_aid_kit",
+    "https://en.wikipedia.org/wiki/Health_effects_of_salt",
+    "https://en.wikipedia.org/wiki/Hearing_range",
+    "https://en.wikipedia.org/wiki/Heart",
+    "https://en.wikipedia.org/wiki/Heart_rate",
+    "https://en.wikipedia.org/wiki/Hepatitis",
+    "https://en.wikipedia.org/wiki/Human_body",
+    "https://en.wikipedia.org/wiki/Human_brain",
+    "https://en.wikipedia.org/wiki/Human_skeleton",
+    "https://en.wikipedia.org/wiki/Human_skin",
+    "https://en.wikipedia.org/wiki/Human_tooth",
+    "https://en.wikipedia.org/wiki/Hygiene",
+    "https://en.wikipedia.org/wiki/Immune_system",
+    "https://en.wikipedia.org/wiki/Kidney",
+    "https://en.wikipedia.org/wiki/Liver",
+    "https://en.wikipedia.org/wiki/Major_depressive_disorder",
+    "https://en.wikipedia.org/wiki/Mental_health",
+    "https://en.wikipedia.org/wiki/Mineral_(nutrient)",
+    "https://en.wikipedia.org/wiki/Muscle",
+    "https://en.wikipedia.org/wiki/Nosebleed",
+    "https://en.wikipedia.org/wiki/Organ_system",
+    "https://en.wikipedia.org/wiki/Prenatal_care",
+    "https://en.wikipedia.org/wiki/Protein_(nutrient)",
+    "https://en.wikipedia.org/wiki/Respiratory_system",
+    "https://en.wikipedia.org/wiki/Sense",
+    "https://en.wikipedia.org/wiki/Skeletal_muscle",
+    "https://en.wikipedia.org/wiki/Skin",
+    "https://en.wikipedia.org/wiki/Sleep",
+    "https://en.wikipedia.org/wiki/Small_intestine",
+    "https://en.wikipedia.org/wiki/Stapes",
+    "https://en.wikipedia.org/wiki/Stomach",
+    "https://en.wikipedia.org/wiki/Stress_management",
+    "https://en.wikipedia.org/wiki/Stroke",
+    "https://en.wikipedia.org/wiki/Sunburn",
+    "https://en.wikipedia.org/wiki/Tooth_decay",
+    "https://en.wikipedia.org/wiki/Vaccine",
+    "https://en.wikipedia.org/wiki/Vitamin_D",
+    "https://en.wikipedia.org/wiki/Walking",
+    "https://en.wikipedia.org/wiki/Warm-up",
+    "https://kidshealth.org/ETCH/en/teens/myplate.html",
+    "https://medlineplus.gov/ency/article/000052.htm",
+    "https://medlineplus.gov/ency/article/000053.htm",
+    "https://medlineplus.gov/vitamins.html",
+    "https://refills.umms.org/patient-resources/article/1703012435418/screens-are-everywhere-resolve-to-protect-your-vision",
+    "https://www.cdc.gov/clean-hands/about/",
+    "https://www.cdc.gov/clean-hands/data-research/facts-stats/index.html",
+    "https://www.cdc.gov/flu/about/coldflu.html",
+    "https://www.freemalaysiatoday.com/category/leisure/health/2022/10/20/take-heart-of-your-heart-fascinating-facts-about-this-essential-organ",
+    "https://www.redcross.org.uk/first-aid/learn-first-aid/burns",
+    "https://www.usda.gov/about-usda/news/blog/2017/09/26/back-basics-all-about-myplate-food-groups",
+    "https://www.who.int/docs/default-source/infographics-pdf/food-safety/five-keys-to-safer-food.pdf",
+    "https://www.who.int/news-room/fact-sheets/detail/anaemia",
+    "https://www.who.int/news-room/fact-sheets/detail/cholera",
+    "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue",
+    "https://www.who.int/news-room/fact-sheets/detail/diabetes",
+    "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease",
+    "https://www.who.int/news-room/fact-sheets/detail/drinking-water",
+    "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding",
+    "https://www.who.int/news-room/fact-sheets/detail/malaria",
+    "https://www.who.int/news-room/fact-sheets/detail/measles",
+    "https://www.who.int/news-room/fact-sheets/detail/poliomyelitis",
+    "https://www.who.int/news-room/fact-sheets/detail/tuberculosis",
+    "https://en.wikipedia.org/wiki/Blood",
+    "https://en.wikipedia.org/wiki/Breakfast",
+    "https://www.redcross.org.uk/first-aid/learn-first-aid/broken-bone",
+    "https://medlineplus.gov/ency/article/000031.htm",
+    "https://medlineplus.gov/ency/article/003090.htm",
+    "https://en.wikipedia.org/wiki/Hypertension",
+    "https://en.wikipedia.org/wiki/Perspiration",
+    "https://www.redcross.org.uk/first-aid/learn-first-aid/heart-attack",
+    "https://www.redcross.org.uk/first-aid/learn-first-aid/allergic-reaction"
+  ],
+  "entries": [
+    {
+      "id": "hea-001",
+      "topic": "মানবদেহ",
+      "question_bn": "মানবদেহ কয়টি প্রধান অঙ্গতন্ত্র নিয়ে গঠিত?",
+      "answer_bn": "মানবদেহে ১১টি প্রধান অঙ্গতন্ত্র আছে: শ্বসন, পরিপাক ও রেচন, সংবহন, মূত্র, ত্বক (ইন্টেগুমেন্টারি), কঙ্কাল, পেশি, অন্তঃক্ষরা, লসিকা, স্নায়ু ও প্রজনন তন্ত্র।",
+      "question_en": "How many major organ systems does the human body have?",
+      "answer_en": "The human body has 11 major organ systems: respiratory, digestive and excretory, circulatory, urinary, integumentary, skeletal, muscular, endocrine, lymphatic, nervous and reproductive.",
+      "source": "https://en.wikipedia.org/wiki/Organ_system"
+    },
+    {
+      "id": "hea-002",
+      "topic": "মানবদেহ",
+      "question_bn": "মানবদেহে কতগুলো কোষ আছে?",
+      "answer_bn": "মানবদেহ ট্রিলিয়ন ট্রিলিয়ন কোষ দিয়ে তৈরি; প্রায় ৩০ ট্রিলিয়ন কোষ আছে বলে অনুমান করা হয়।",
+      "question_en": "How many cells are in the human body?",
+      "answer_en": "The human body is made of trillions of cells, estimated at about 30 trillion.",
+      "source": "https://en.wikipedia.org/wiki/Human_body"
+    },
+    {
+      "id": "hea-003",
+      "topic": "হৃৎপিণ্ড",
+      "question_bn": "হৃৎপিণ্ডের কাজ কী?",
+      "answer_bn": "হৃৎপিণ্ড একটি পেশিবহুল অঙ্গ, যা পাম্পের মতো কাজ করে সারা শরীরে রক্ত পাঠায়, যাতে কোষে অক্সিজেন ও পুষ্টি পৌঁছায়।",
+      "question_en": "What does the heart do?",
+      "answer_en": "The heart is a muscular organ that works like a pump, sending blood around the body so cells receive oxygen and nutrients.",
+      "source": "https://en.wikipedia.org/wiki/Heart"
+    },
+    {
+      "id": "hea-004",
+      "topic": "হৃৎপিণ্ড",
+      "question_bn": "হৃৎপিণ্ড দিনে কতবার স্পন্দিত হয়?",
+      "answer_bn": "হৃৎপিণ্ড দিনে প্রায় ১,০০,০০০ বার স্পন্দিত হয় এবং প্রায় ৭,৫৭০ লিটার রক্ত পাম্প করে।",
+      "question_en": "How many times does the heart beat in a day?",
+      "answer_en": "The heart beats about 100,000 times a day, pumping roughly 7,570 litres of blood.",
+      "source": "https://www.freemalaysiatoday.com/category/leisure/health/2022/10/20/take-heart-of-your-heart-fascinating-facts-about-this-essential-organ"
+    },
+    {
+      "id": "hea-005",
+      "topic": "হৃৎপিণ্ড",
+      "question_bn": "সুস্থ প্রাপ্তবয়স্কের হৃৎস্পন্দন কত হওয়া স্বাভাবিক?",
+      "answer_bn": "সুস্থ প্রাপ্তবয়স্কের বিশ্রাম অবস্থায় হৃৎস্পন্দন সাধারণত মিনিটে ৬০ থেকে ১০০ বার হয়।",
+      "question_en": "What is a normal resting heart rate for a healthy adult?",
+      "answer_en": "A healthy adult's resting heart rate is usually 60 to 100 beats per minute.",
+      "source": "https://en.wikipedia.org/wiki/Heart_rate"
+    },
+    {
+      "id": "hea-006",
+      "topic": "হৃৎপিণ্ড",
+      "question_bn": "হৃৎপিণ্ডে কয়টি প্রকোষ্ঠ থাকে?",
+      "answer_bn": "হৃৎপিণ্ডে চারটি প্রকোষ্ঠ থাকে—ডান অলিন্দ, ডান নিলয়, বাম অলিন্দ ও বাম নিলয়।",
+      "question_en": "How many chambers does the heart have?",
+      "answer_en": "The heart has four chambers: the right atrium, right ventricle, left atrium and left ventricle.",
+      "source": "https://en.wikipedia.org/wiki/Heart"
+    },
+    {
+      "id": "hea-007",
+      "topic": "হৃৎপিণ্ড",
+      "question_bn": "রক্ত সংবহন তন্ত্র কী কী নিয়ে গঠিত?",
+      "answer_bn": "রক্ত সংবহন তন্ত্র হৃৎপিণ্ড, রক্তনালী ও রক্ত নিয়ে গঠিত; এটি সারা শরীরে রক্ত সঞ্চালন করে।",
+      "question_en": "What makes up the circulatory system?",
+      "answer_en": "The circulatory system is made up of the heart, blood vessels and blood; it circulates blood throughout the body.",
+      "source": "https://en.wikipedia.org/wiki/Circulatory_system"
+    },
+    {
+      "id": "hea-008",
+      "topic": "রক্ত",
+      "question_bn": "শরীরে কত লিটার রক্ত থাকে?",
+      "answer_bn": "প্রাপ্তবয়স্ক মানুষের শরীরে প্রায় ৫ লিটার রক্ত থাকে।",
+      "question_en": "How much blood is in the human body?",
+      "answer_en": "An adult human body contains about 5 litres of blood.",
+      "source": "https://en.wikipedia.org/wiki/Blood_volume"
+    },
+    {
+      "id": "hea-009",
+      "topic": "রক্ত",
+      "question_bn": "রক্তের কাজ কী?",
+      "answer_bn": "রক্ত শরীরের কোষে অক্সিজেন ও পুষ্টি পৌঁছে দেয়, কার্বন ডাই-অক্সাইড ও বর্জ্য সরিয়ে নেয় এবং সংক্রমণের বিরুদ্ধে লড়ে।",
+      "question_en": "What does blood do?",
+      "answer_en": "Blood delivers oxygen and nutrients to the body's cells, carries away carbon dioxide and waste, and fights infections.",
+      "source": "https://en.wikipedia.org/wiki/Blood"
+    },
+    {
+      "id": "hea-010",
+      "topic": "রক্ত",
+      "question_bn": "ধমনি ও শিরার পার্থক্য কী?",
+      "answer_bn": "ধমনি অক্সিজেনযুক্ত রক্ত হৃৎপিণ্ড থেকে শরীরে নিয়ে যায়, আর শিরা অক্সিজেনবিহীন রক্ত শরীর থেকে হৃৎপিণ্ডে ফিরিয়ে আনে।",
+      "question_en": "What is the difference between arteries and veins?",
+      "answer_en": "Arteries carry oxygenated blood away from the heart to the body, while veins carry deoxygenated blood back to the heart.",
+      "source": "https://en.wikipedia.org/wiki/Circulatory_system"
+    },
+    {
+      "id": "hea-011",
+      "topic": "রক্ত",
+      "question_bn": "রক্তের গ্রুপ কয়টি?",
+      "answer_bn": "প্রধান রক্তের গ্রুপ চারটি—A, B, AB ও O; এছাড়া প্রতিটি গ্রুপ Rh পজিটিভ বা Rh নেগেটিভ হতে পারে।",
+      "question_en": "How many blood groups are there?",
+      "answer_en": "There are four main blood groups: A, B, AB and O; each can also be Rh positive or Rh negative.",
+      "source": "https://en.wikipedia.org/wiki/Blood_type"
+    },
+    {
+      "id": "hea-012",
+      "topic": "ফুসফুস",
+      "question_bn": "ফুসফুসের কাজ কী?",
+      "answer_bn": "ফুসফুস শ্বাসের মাধ্যমে বাতাস থেকে অক্সিজেন নেয় এবং কার্বন ডাই-অক্সাইড বের করে দেয়।",
+      "question_en": "What do the lungs do?",
+      "answer_en": "The lungs take oxygen from the air we breathe in and release carbon dioxide when we breathe out.",
+      "source": "https://en.wikipedia.org/wiki/Human_body"
+    },
+    {
+      "id": "hea-013",
+      "topic": "ফুসফুস",
+      "question_bn": "মানুষ মিনিটে কতবার শ্বাস নেয়?",
+      "answer_bn": "গড়ে মানুষ মিনিটে প্রায় ১২ থেকে ১৬ বার শ্বাস নেয়; ফুসফুস পূর্ণ হলে প্রায় ৬ লিটার বাতাস ধারণ করতে পারে।",
+      "question_en": "How many times do humans breathe in a minute?",
+      "answer_en": "On average a person breathes about 12 to 16 times a minute; the lungs can hold about 6 litres of air when full.",
+      "source": "https://en.wikipedia.org/wiki/Respiratory_system"
+    },
+    {
+      "id": "hea-014",
+      "topic": "মস্তিষ্ক",
+      "question_bn": "মস্তিষ্কের কাজ কী?",
+      "answer_bn": "মস্তিষ্ক শরীরের নিয়ন্ত্রণকেন্দ্র; এটি চলাফেরা, চিন্তা, অনুভূতি ও স্মৃতি পরিচালনা করে।",
+      "question_en": "What does the brain do?",
+      "answer_en": "The brain is the body's control centre; it manages movement, thinking, feelings and memory.",
+      "source": "https://en.wikipedia.org/wiki/Human_brain"
+    },
+    {
+      "id": "hea-015",
+      "topic": "মস্তিষ্ক",
+      "question_bn": "মস্তিষ্কে কতগুলো নিউরন থাকে?",
+      "answer_bn": "মানব মস্তিষ্কে প্রায় ৮৬ বিলিয়ন নিউরন (স্নায়ু কোষ) থাকে।",
+      "question_en": "How many neurons are in the human brain?",
+      "answer_en": "The human brain contains about 86 billion neurons (nerve cells).",
+      "source": "https://en.wikipedia.org/wiki/Human_brain"
+    },
+    {
+      "id": "hea-016",
+      "topic": "মস্তিষ্ক",
+      "question_bn": "মস্তিষ্ক কতটা শক্তি ব্যবহার করে?",
+      "answer_bn": "মস্তিষ্ক শরীরের ওজনের মাত্র ২ শতাংশ হলেও শরীরের মোট শক্তির প্রায় ২০ শতাংশ ব্যবহার করে।",
+      "question_en": "How much energy does the brain use?",
+      "answer_en": "The brain is only about 2 percent of body weight, yet it uses about 20 percent of the body's total energy.",
+      "source": "https://en.wikipedia.org/wiki/Human_brain"
+    },
+    {
+      "id": "hea-017",
+      "topic": "মস্তিষ্ক",
+      "question_bn": "মস্তিষ্কের প্রধান অংশগুলো কী কী?",
+      "answer_bn": "মস্তিষ্কের প্রধান অংশগুলো হলো ফ্রন্টাল, প্যারাইটাল, অক্সিপিটাল ও টেম্পোরাল লোব, সেরিবেলাম এবং ব্রেইনস্টেম।",
+      "question_en": "What are the main parts of the brain?",
+      "answer_en": "The main structures of the brain are the frontal, parietal, occipital and temporal lobes, the cerebellum and the brainstem.",
+      "source": "https://en.wikipedia.org/wiki/Human_brain"
+    },
+    {
+      "id": "hea-018",
+      "topic": "মস্তিষ্ক",
+      "question_bn": "স্নায়ুতন্ত্র কী?",
+      "answer_bn": "স্নায়ুতন্ত্র শরীরের তারের ব্যবস্থা; এটি মস্তিষ্ক থেকে শরীরের সব জায়গায় বার্তা পাঠায় ও ফিরিয়ে আনে, যার মধ্যে হজম ও রক্তচাপের মতো স্বয়ংক্রিয় বার্তাও আছে।",
+      "question_en": "What is the nervous system?",
+      "answer_en": "The nervous system is the body's wiring system; it carries messages between the brain and the rest of the body, including automatic signals like digestion and blood pressure.",
+      "source": "https://en.wikipedia.org/wiki/Human_body"
+    },
+    {
+      "id": "hea-019",
+      "topic": "হাড়",
+      "question_bn": "প্রাপ্তবয়স্ক মানুষের কঙ্কালে কয়টি হাড় থাকে?",
+      "answer_bn": "প্রাপ্তবয়স্ক মানুষের কঙ্কালে ২০৬টি হাড় থাকে; শিশুরা প্রায় ২৭০টি হাড় নিয়ে জন্মায়।",
+      "question_en": "How many bones are in an adult skeleton?",
+      "answer_en": "An adult human skeleton has 206 bones; babies are born with about 270 bones.",
+      "source": "https://en.wikipedia.org/wiki/Human_skeleton"
+    },
+    {
+      "id": "hea-020",
+      "topic": "হাড়",
+      "question_bn": "শরীরের সবচেয়ে বড় ও ছোট হাড় কোনটি?",
+      "answer_bn": "সবচেয়ে বড় হাড় হলো ঊরুর ফিমার, আর সবচেয়ে ছোট হাড় হলো কানের স্টেপিস।",
+      "question_en": "Which are the largest and smallest bones in the body?",
+      "answer_en": "The largest bone is the femur, or thigh bone, and the smallest is the stapes in the ear.",
+      "source": "https://en.wikipedia.org/wiki/Bone"
+    },
+    {
+      "id": "hea-021",
+      "topic": "হাড়",
+      "question_bn": "হাড় ভেঙে গেলে সেরে ওঠে কীভাবে?",
+      "answer_bn": "হাড় ভাঙলে শরীর নিজে নতুন হাড়ের কলা তৈরি করে ধীরে ধীরে জোড়া লাগায়; তাই ভাঙা হাড় স্থির রাখা জরুরি।",
+      "question_en": "How does a broken bone heal?",
+      "answer_en": "When a bone breaks, the body slowly builds new bone tissue to join it back together, which is why a broken bone must be kept still.",
+      "source": "https://en.wikipedia.org/wiki/Bone_healing"
+    },
+    {
+      "id": "hea-022",
+      "topic": "হাড়",
+      "question_bn": "হাড় মজবুত রাখতে কী দরকার?",
+      "answer_bn": "হাড় মজবুত রাখতে খাবারে ক্যালসিয়াম দরকার, সঙ্গে ভিটামিন ডি ও নিয়মিত ব্যায়াম সাহায্য করে।",
+      "question_en": "What keeps bones strong?",
+      "answer_en": "Bones need calcium in the diet to stay strong, along with vitamin D and regular exercise.",
+      "source": "https://en.wikipedia.org/wiki/Bone"
+    },
+    {
+      "id": "hea-023",
+      "topic": "পেশি",
+      "question_bn": "মানবদেহে কয়টি পেশি আছে?",
+      "answer_bn": "মানবদেহে ৬০০টির বেশি পেশি আছে, যা শরীরের ওজনের প্রায় ৪০ শতাংশ; এগুলো চলাফেরা, ভারসাম্য ও স্থিতিশীলতা দেয়।",
+      "question_en": "How many muscles are in the human body?",
+      "answer_en": "The human body has more than 600 muscles, making up about 40 percent of total body weight; they enable movement, balance and stability.",
+      "source": "https://en.wikipedia.org/wiki/Skeletal_muscle"
+    },
+    {
+      "id": "hea-024",
+      "topic": "পেশি",
+      "question_bn": "পেশির তিন ধরন কী কী?",
+      "answer_bn": "মানবদেহে তিন ধরনের পেশি আছে: কঙ্কাল পেশি, মসৃণ পেশি ও হৃৎপেশি।",
+      "question_en": "What are the three types of muscle?",
+      "answer_en": "There are three types of muscle in the human body: skeletal, smooth and cardiac muscle.",
+      "source": "https://en.wikipedia.org/wiki/Muscle"
+    },
+    {
+      "id": "hea-025",
+      "topic": "পেশি",
+      "question_bn": "স্বেচ্ছা ও অনৈচ্ছিক পেশি কী?",
+      "answer_bn": "স্বেচ্ছা পেশি আমরা ইচ্ছা করে নিয়ন্ত্রণ করতে পারি, যেমন হাতের পেশি; অনৈচ্ছিক পেশি নিজে থেকে নিয়ন্ত্রিত হয়, যেমন হৃৎপিণ্ডের পেশি।",
+      "question_en": "What are voluntary and involuntary muscles?",
+      "answer_en": "Voluntary muscles are ones we can control at will, like arm muscles; involuntary muscles are controlled automatically, like the heart muscle.",
+      "source": "https://en.wikipedia.org/wiki/Muscle"
+    },
+    {
+      "id": "hea-026",
+      "topic": "ত্বক",
+      "question_bn": "ত্বক শরীরের কোন অঙ্গ?",
+      "answer_bn": "ত্বক শরীরের সবচেয়ে বড় অঙ্গ; প্রাপ্তবয়স্কের ত্বকের ওজন প্রায় ৩.৩ কিলোগ্রাম এবং ক্ষেত্রফল প্রায় ১.৫ থেকে ২.০ বর্গমিটার।",
+      "question_en": "Which organ is the skin?",
+      "answer_en": "The skin is the largest organ of the body; in adults it weighs about 3.3 kilograms and covers about 1.5 to 2.0 square metres.",
+      "source": "https://en.wikipedia.org/wiki/Human_skin"
+    },
+    {
+      "id": "hea-027",
+      "topic": "ত্বক",
+      "question_bn": "ত্বকের কাজ কী?",
+      "answer_bn": "ত্বক শরীরকে রক্ষা করে, তাপমাত্রা নিয়ন্ত্রণে সাহায্য করে, স্পর্শ অনুভব করে এবং ভিটামিন ডি তৈরি করে।",
+      "question_en": "What does the skin do?",
+      "answer_en": "The skin protects the body, helps control temperature, senses touch, and makes vitamin D.",
+      "source": "https://en.wikipedia.org/wiki/Skin"
+    },
+    {
+      "id": "hea-028",
+      "topic": "পরিপাক",
+      "question_bn": "পরিপাকতন্ত্র কীভাবে কাজ করে?",
+      "answer_bn": "পরিপাকতন্ত্র খাবার ভেঙে পুষ্টি শোষণ করে: মুখে চিবানো শুরু হয়, পাকস্থলীতে অ্যাসিড খাবার গলায়, আর ক্ষুদ্রান্ত্রে বেশিরভাগ পুষ্টি শোষিত হয়।",
+      "question_en": "How does the digestive system work?",
+      "answer_en": "The digestive system breaks down food and absorbs nutrients: chewing starts in the mouth, stomach acid dissolves food, and most nutrients are absorbed in the small intestine.",
+      "source": "https://en.wikipedia.org/wiki/Human_body"
+    },
+    {
+      "id": "hea-029",
+      "topic": "পরিপাক",
+      "question_bn": "ক্ষুদ্রান্ত্র কত লম্বা?",
+      "answer_bn": "ক্ষুদ্রান্ত্র প্রায় ৬.৫ মিটার (২১ ফুট) লম্বা এবং এখানেই খাবারের বেশিরভাগ পরিপাক ও পুষ্টি শোষণ হয়।",
+      "question_en": "How long is the small intestine?",
+      "answer_en": "The small intestine is about 6.5 metres (21 feet) long, and most digestion and nutrient absorption happens there.",
+      "source": "https://en.wikipedia.org/wiki/Small_intestine"
+    },
+    {
+      "id": "hea-030",
+      "topic": "পরিপাক",
+      "question_bn": "যকৃৎ (লিভার) কী করে?",
+      "answer_bn": "যকৃৎ শরীরের সবচেয়ে বড় অভ্যন্তরীণ অঙ্গ; এটি বিষাক্ত পদার্থ পরিষ্কার করা, বিপাক ও পুষ্টি সংরক্ষণসহ প্রায় ৫০০টি কাজ করে।",
+      "question_en": "What does the liver do?",
+      "answer_en": "The liver is the largest internal organ; it performs around 500 functions, including detoxification, metabolism and nutrient storage.",
+      "source": "https://en.wikipedia.org/wiki/Liver"
+    },
+    {
+      "id": "hea-031",
+      "topic": "পরিপাক",
+      "question_bn": "বৃক্ক (কিডনি) কী করে?",
+      "answer_bn": "বৃক্ক প্রতিদিন প্রায় ১৮০ লিটার তরল ছেঁকে বর্জ্য ও অতিরিক্ত পানি সরিয়ে প্রায় ১ থেকে ২ লিটার প্রস্রাব তৈরি করে।",
+      "question_en": "What do the kidneys do?",
+      "answer_en": "The kidneys filter about 180 litres of fluid each day to remove waste and excess fluid, producing about 1 to 2 litres of urine.",
+      "source": "https://en.wikipedia.org/wiki/Kidney"
+    },
+    {
+      "id": "hea-032",
+      "topic": "পরিপাক",
+      "question_bn": "পাকস্থলীর অ্যাসিড কি পাকস্থলীকে গলিয়ে ফেলে?",
+      "answer_bn": "পাকস্থলী হাইড্রোক্লোরিক অ্যাসিড তৈরি করে, কিন্তু শ্লেষ্মা ও বাইকার্বোনেটের সুরক্ষা স্তর একে নিজেকে হজম করা থেকে রক্ষা করে।",
+      "question_en": "Does stomach acid digest the stomach itself?",
+      "answer_en": "The stomach produces hydrochloric acid, but a protective layer of mucus and bicarbonate stops it from digesting itself.",
+      "source": "https://en.wikipedia.org/wiki/Stomach"
+    },
+    {
+      "id": "hea-033",
+      "topic": "ইন্দ্রিয়",
+      "question_bn": "মানুষের পাঁচটি ইন্দ্রিয় কী কী?",
+      "answer_bn": "মানুষের পাঁচটি ইন্দ্রিয় হলো দৃষ্টি, শ্রবণ, ঘ্রাণ, স্বাদ ও স্পর্শ।",
+      "question_en": "What are the five human senses?",
+      "answer_en": "The five human senses are sight, hearing, smell, taste and touch.",
+      "source": "https://en.wikipedia.org/wiki/Sense"
+    },
+    {
+      "id": "hea-034",
+      "topic": "ইন্দ্রিয়",
+      "question_bn": "মানুষ কোন কম্পাঙ্কের শব্দ শুনতে পায়?",
+      "answer_bn": "মানুষের কান ২০ Hz থেকে ২০,০০০ Hz পর্যন্ত শব্দ শুনতে পারে।",
+      "question_en": "What range of sound can the human ear hear?",
+      "answer_en": "The human ear can hear sounds ranging from 20 Hz to 20,000 Hz.",
+      "source": "https://en.wikipedia.org/wiki/Hearing_range"
+    },
+    {
+      "id": "hea-035",
+      "topic": "ইন্দ্রিয়",
+      "question_bn": "শরীরের সবচেয়ে ছোট হাড় কোথায়?",
+      "answer_bn": "শরীরের সবচেয়ে ছোট হাড় কানে থাকে—স্টেপিস, যা মাত্র প্রায় ২ থেকে ৩ মিলিমিটার লম্বা।",
+      "question_en": "Where is the smallest bone in the body?",
+      "answer_en": "The smallest bone in the body is in the ear, called the stapes, and it is only about 2 to 3 millimetres long.",
+      "source": "https://en.wikipedia.org/wiki/Stapes"
+    },
+    {
+      "id": "hea-036",
+      "topic": "পানি",
+      "question_bn": "শরীরে পানির ভূমিকা কী?",
+      "answer_bn": "শরীরের প্রায় ৬৫ শতাংশ পানি; পানি পুষ্টি পরিবহনের দ্রাবক, বর্জ্য বের করার মাধ্যম ও তাপ নিয়ন্ত্রণের উপায় হিসেবে কাজ করে।",
+      "question_en": "What is the role of water in the body?",
+      "answer_en": "The human body is about 65 percent water; water is a solvent for transporting nutrients, a medium for excretion and a means of controlling heat.",
+      "source": "https://en.wikipedia.org/wiki/Body_water"
+    },
+    {
+      "id": "hea-037",
+      "topic": "পানি",
+      "question_bn": "দিনে কত পানি খাওয়া উচিত?",
+      "answer_bn": "সাধারণত প্রাপ্তবয়স্কদের দিনে পর্যাপ্ত পানি খাওয়া উচিত; তৃষ্ণা, গরম আবহাওয়া ও পরিশ্রমের মাত্রা অনুযায়ী চাহিদা বদলায়—তাই তৃষ্ণা পেলেই পানি খাওয়া ভালো অভ্যাস।",
+      "question_en": "How much water should you drink in a day?",
+      "answer_en": "Adults should drink enough water each day; needs change with thirst, hot weather and exercise, so drinking when thirsty is a good habit.",
+      "source": "https://en.wikipedia.org/wiki/Drinking_water"
+    },
+    {
+      "id": "hea-038",
+      "topic": "ঘুম",
+      "question_bn": "ঘুম কেন দরকার?",
+      "answer_bn": "ঘুমের সময় মস্তিষ্ক স্মৃতি গোছায়, শরীর মেরামত হয় এবং রোগ প্রতিরোধ ক্ষমতা শক্তিশালী হয়।",
+      "question_en": "Why is sleep needed?",
+      "answer_en": "During sleep the brain organises memories, the body repairs itself, and the immune system grows stronger.",
+      "source": "https://en.wikipedia.org/wiki/Sleep"
+    },
+    {
+      "id": "hea-039",
+      "topic": "ঘুম",
+      "question_bn": "প্রাপ্তবয়স্কদের কত ঘণ্টা ঘুম দরকার?",
+      "answer_bn": "১৮ থেকে ৬৪ বছর বয়সী প্রাপ্তবয়স্কদের সাধারণত রাতে ৭ থেকে ৯ ঘণ্টা ঘুম দরকার; শিশুদের আরও বেশি দরকার।",
+      "question_en": "How many hours of sleep do adults need?",
+      "answer_en": "Adults aged 18 to 64 generally need 7 to 9 hours of sleep a night; children need more.",
+      "source": "https://en.wikipedia.org/wiki/Sleep"
+    },
+    {
+      "id": "hea-040",
+      "topic": "ভিটামিন",
+      "question_bn": "ভিটামিন কী?",
+      "answer_bn": "ভিটামিন হলো জৈব খাদ্য উপাদান, যা খাবারে অতি অল্প পরিমাণে থেকে দেহের স্বাভাবিক পুষ্টি ও বৃদ্ধিতে সহায়তা করে এবং রোগ প্রতিরোধে সাহায্য করে। ভিটামিন থেকে কোনো শক্তি পাওয়া যায় না।",
+      "question_en": "What is a vitamin?",
+      "answer_en": "A vitamin is an organic nutrient found in food in very small amounts that supports normal growth and nutrition and helps prevent disease. Vitamins provide no energy themselves.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%AD%E0%A6%BF%E0%A6%9F%E0%A6%BE%E0%A6%AE%E0%A6%BF%E0%A6%A8"
+    },
+    {
+      "id": "hea-041",
+      "topic": "ভিটামিন",
+      "question_bn": "ভিটামিন এ-এর অভাবে কী হয়?",
+      "answer_bn": "ভিটামিন এ-এর অভাবে চোখের দৃষ্টিশক্তি ক্ষতিগ্রস্ত হয়; রাতকানা রোগ হতে পারে।",
+      "question_en": "What happens with vitamin A deficiency?",
+      "answer_en": "Lack of vitamin A damages eyesight and can cause night blindness.",
+      "source": "https://medlineplus.gov/vitamins.html"
+    },
+    {
+      "id": "hea-042",
+      "topic": "ভিটামিন",
+      "question_bn": "ভিটামিন সি-এর অভাবে কী হয়?",
+      "answer_bn": "ভিটামিন সি-এর অভাবে ত্বকে সমস্যা দেখা দেয় এবং স্কার্ভি রোগ হয়।",
+      "question_en": "What happens with vitamin C deficiency?",
+      "answer_en": "Lack of vitamin C causes skin problems and scurvy.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%AD%E0%A6%BF%E0%A6%9F%E0%A6%BE%E0%A6%AE%E0%A6%BF%E0%A6%A8"
+    },
+    {
+      "id": "hea-043",
+      "topic": "ভিটামিন",
+      "question_bn": "ভিটামিন ডি কোথা থেকে পাওয়া যায়?",
+      "answer_bn": "ভিটামিন ডি সূর্যের আলো থেকে ত্বকে তৈরি হয় এবং মাছ, ডিম ও দুধের মতো খাবারেও থাকে; এটি হাড় মজবুত রাখতে সাহায্য করে।",
+      "question_en": "Where do we get vitamin D?",
+      "answer_en": "Vitamin D is made in the skin from sunlight and is also found in foods like fish, eggs and milk; it helps keep bones strong.",
+      "source": "https://en.wikipedia.org/wiki/Vitamin_D"
+    },
+    {
+      "id": "hea-044",
+      "topic": "পুষ্টি",
+      "question_bn": "সুষম খাবার কী?",
+      "answer_bn": "সুষম খাবারে শর্করা, আমিষ, চর্বি, ভিটামিন, খনিজ লবণ ও পানি সঠিক অনুপাতে থাকে—যেমন ভাত, ডাল, সবজি, মাছ বা মাংস ও ফল।",
+      "question_en": "What is a balanced diet?",
+      "answer_en": "A balanced diet contains carbohydrates, protein, fat, vitamins, minerals and water in the right proportions, for example rice, lentils, vegetables, fish or meat, and fruit.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%B8%E0%A7%81%E0%A6%B7%E0%A6%AE_%E0%A6%96%E0%A6%BE%E0%A6%A6%E0%A7%8D%E0%A6%AF"
+    },
+    {
+      "id": "hea-045",
+      "topic": "পুষ্টি",
+      "question_bn": "আমিষের কাজ কী?",
+      "answer_bn": "আমিষ শরীরের বৃদ্ধি ও মেরামতের কাজ করে; মাছ, মাংস, ডিম, ডাল ও দুধ আমিষের ভালো উৎস।",
+      "question_en": "What does protein do?",
+      "answer_en": "Protein builds and repairs the body; fish, meat, eggs, lentils and milk are good sources of protein.",
+      "source": "https://en.wikipedia.org/wiki/Protein_(nutrient)"
+    },
+    {
+      "id": "hea-046",
+      "topic": "পুষ্টি",
+      "question_bn": "শর্করার কাজ কী?",
+      "answer_bn": "শর্করা শরীরের প্রধান শক্তির উৎস; ভাত, রুটি, আলু ও ফলে শর্করা থাকে।",
+      "question_en": "What do carbohydrates do?",
+      "answer_en": "Carbohydrates are the body's main source of energy; rice, bread, potatoes and fruit contain carbohydrates.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%B6%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A6%B0%E0%A6%BE"
+    },
+    {
+      "id": "hea-047",
+      "topic": "পুষ্টি",
+      "question_bn": "চর্বির কাজ কী?",
+      "answer_bn": "চর্বি শক্তি জমিয়ে রাখে, শরীরকে উষ্ণ রাখে এবং কিছু ভিটামিন শোষণে সাহায্য করে; তবে অতিরিক্ত চর্বি ক্ষতিকর।",
+      "question_en": "What does fat do?",
+      "answer_en": "Fat stores energy, keeps the body warm and helps absorb some vitamins; but too much fat is harmful.",
+      "source": "https://en.wikipedia.org/wiki/Fat"
+    },
+    {
+      "id": "hea-048",
+      "topic": "পুষ্টি",
+      "question_bn": "খনিজ লবণ কেন দরকার?",
+      "answer_bn": "ক্যালসিয়াম হাড় মজবুত করে এবং লোহা রক্তে অক্সিজেন বহন করতে সাহায্য করে।",
+      "question_en": "Why are minerals needed?",
+      "answer_en": "Calcium strengthens bones and iron helps blood carry oxygen.",
+      "source": "https://en.wikipedia.org/wiki/Mineral_(nutrient)"
+    },
+    {
+      "id": "hea-049",
+      "topic": "পুষ্টি",
+      "question_bn": "আঁশযুক্ত খাবার কেন ভালো?",
+      "answer_bn": "আঁশ (ফাইবার) হজমে সাহায্য করে ও কোষ্ঠকাঠিন্য রোধ করে; শাকসবজি, ফল ও ডালে প্রচুর আঁশ থাকে।",
+      "question_en": "Why is fibre-rich food good?",
+      "answer_en": "Fibre helps digestion and prevents constipation; vegetables, fruit and lentils are rich in fibre.",
+      "source": "https://en.wikipedia.org/wiki/Dietary_fiber"
+    },
+    {
+      "id": "hea-050",
+      "topic": "পুষ্টি",
+      "question_bn": "সকালের নাশতা কেন গুরুত্বপূর্ণ?",
+      "answer_bn": "সকালের নাশতা রাতের উপবাসের পর শরীরকে শক্তি দেয় এবং পড়াশোনা ও কাজে মনোযোগ বাড়াতে সাহায্য করে।",
+      "question_en": "Why is breakfast important?",
+      "answer_en": "Breakfast gives the body energy after the night's fast and helps concentration in study and work.",
+      "source": "https://en.wikipedia.org/wiki/Breakfast"
+    },
+    {
+      "id": "hea-051",
+      "topic": "পুষ্টি",
+      "question_bn": "অতিরিক্ত চিনি কেন ক্ষতিকর?",
+      "answer_bn": "অতিরিক্ত চিনি দাঁতের ক্ষয়, ওজন বৃদ্ধি ও ডায়াবেটিসের ঝুঁকি বাড়ায়।",
+      "question_en": "Why is too much sugar harmful?",
+      "answer_en": "Too much sugar increases the risk of tooth decay, weight gain and diabetes.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%9A%E0%A6%BF%E0%A6%A8%E0%A6%BF"
+    },
+    {
+      "id": "hea-052",
+      "topic": "পুষ্টি",
+      "question_bn": "লবণ বেশি খেলে কী হয়?",
+      "answer_bn": "অতিরিক্ত লবণ রক্তচাপ বাড়াতে পারে, যা হৃদরোগের ঝুঁকি বাড়ায়।",
+      "question_en": "What happens if you eat too much salt?",
+      "answer_en": "Too much salt can raise blood pressure, which increases the risk of heart disease.",
+      "source": "https://en.wikipedia.org/wiki/Health_effects_of_salt"
+    },
+    {
+      "id": "hea-053",
+      "topic": "প্রাথমিক চিকিৎসা",
+      "question_bn": "প্রাথমিক চিকিৎসা কী?",
+      "answer_bn": "প্রাথমিক চিকিৎসা হলো চিকিৎসা জরুরি অবস্থায় কোনো ব্যক্তিকে দেওয়া প্রথম ও তাৎক্ষণিক সহায়তা, যা জীবন বাঁচাতে ও অবস্থার অবনতি রোধে সাহায্য করে।",
+      "question_en": "What is first aid?",
+      "answer_en": "First aid is the first and immediate help given to a person in a medical emergency, which can save a life and stop the condition from getting worse.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A5%E0%A6%AE%E0%A6%BF%E0%A6%95_%E0%A6%9A%E0%A6%BF%E0%A6%95%E0%A6%BF%E0%A7%8E%E0%A6%B8%E0%A6%BE"
+    },
+    {
+      "id": "hea-054",
+      "topic": "প্রাথমিক চিকিৎসা",
+      "question_bn": "প্রাথমিক চিকিৎসা দিবস কবে পালিত হয়?",
+      "answer_bn": "প্রতি বছর সেপ্টেম্বর মাসের দ্বিতীয় শনিবার প্রাথমিক চিকিৎসা দিবস পালিত হয়।",
+      "question_en": "When is First Aid Day observed?",
+      "answer_en": "First Aid Day is observed every year on the second Saturday of September.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A5%E0%A6%AE%E0%A6%BF%E0%A6%95_%E0%A6%9A%E0%A6%BF%E0%A6%95%E0%A6%BF%E0%A7%8E%E0%A6%B8%E0%A6%BE"
+    },
+    {
+      "id": "hea-055",
+      "topic": "প্রাথমিক চিকিৎসা",
+      "question_bn": "জরুরি অবস্থায় প্রথমে কী করতে হবে?",
+      "answer_bn": "প্রথমে নিজের নিরাপত্তা নিশ্চিত করুন, তারপর আহত ব্যক্তিকে সাহায্য করুন এবং জরুরি নম্বরে কল করুন।",
+      "question_en": "What should you do first in an emergency?",
+      "answer_en": "First make sure you are safe, then help the injured person and call the emergency number.",
+      "source": "https://en.wikipedia.org/wiki/First_aid"
+    },
+    {
+      "id": "hea-056",
+      "topic": "প্রাথমিক চিকিৎসা",
+      "question_bn": "রক্তপাত বন্ধ করতে কী করতে হবে?",
+      "answer_bn": "পরিষ্কার কাপড় বা ব্যান্ডেজ দিয়ে ক্ষতস্থানে দৃঢ়ভাবে চাপ দিন এবং চাপ ধরে রাখুন।",
+      "question_en": "How do you stop bleeding?",
+      "answer_en": "Press firmly on the wound with a clean cloth or bandage and keep the pressure on.",
+      "source": "https://en.wikipedia.org/wiki/First_aid"
+    },
+    {
+      "id": "hea-057",
+      "topic": "প্রাথমিক চিকিৎসা",
+      "question_bn": "সিপিআর কী?",
+      "answer_bn": "সিপিআর হলো বুকের ওপর চাপ দিয়ে ও শ্বাস দিয়ে হৃৎপিণ্ড বন্ধ হয়ে যাওয়া ব্যক্তির রক্ত সঞ্চালন চালু রাখার পদ্ধতি; প্রতি মিনিটে ১০০ থেকে ১২০ বার চাপ দিতে হয়।",
+      "question_en": "What is CPR?",
+      "answer_en": "CPR is a method of keeping blood flowing in a person whose heart has stopped, by pressing on the chest and giving breaths; compressions are given 100 to 120 times a minute.",
+      "source": "https://en.wikipedia.org/wiki/Cardiopulmonary_resuscitation"
+    },
+    {
+      "id": "hea-058",
+      "topic": "প্রাথমিক চিকিৎসা",
+      "question_bn": "সিপিআরে বুক কতটা চাপ দিতে হয়?",
+      "answer_bn": "প্রাপ্তবয়স্কের বুকে প্রায় ৫ থেকে ৬ সেন্টিমিটার গভীরে চাপ দিতে হয় এবং প্রতি ৩০টি চাপের পর ২টি শ্বাস দিতে হয়।",
+      "question_en": "How deep should chest compressions be in CPR?",
+      "answer_en": "For an adult, press the chest about 5 to 6 centimetres deep, and give 2 breaths after every 30 compressions.",
+      "source": "https://en.wikipedia.org/wiki/Cardiopulmonary_resuscitation"
+    },
+    {
+      "id": "hea-059",
+      "topic": "প্রাথমিক চিকিৎসা",
+      "question_bn": "গলায় কিছু আটকে গেলে (শ্বাসরোধ) কী করতে হবে?",
+      "answer_bn": "কাঁধের হাড়ের মাঝে পিঠে চাপড় দিন, তারপর পেটে ধাক্কা (হাইমলিক) দিন; এই চক্রটি চালিয়ে যান যতক্ষণ না আটকে থাকা জিনিস বের হয়।",
+      "question_en": "What should you do if someone is choking?",
+      "answer_en": "Give back blows between the shoulder blades, then abdominal thrusts (Heimlich manoeuvre); repeat the cycle until the object comes out.",
+      "source": "https://en.wikipedia.org/wiki/Choking"
+    },
+    {
+      "id": "hea-060",
+      "topic": "প্রাথমিক চিকিৎসা",
+      "question_bn": "পোড়া জায়গায় কী করতে হবে?",
+      "answer_bn": "পোড়া জায়গায় কমপক্ষে ২০ মিনিট ধরে ঠান্ডা প্রবাহিত পানি ঢালুন; মাখন, ক্রিম বা টুথপেস্ট লাগাবেন না।",
+      "question_en": "What should you do for a burn?",
+      "answer_en": "Cool the burn under cold running water for at least 20 minutes; never put butter, cream or toothpaste on it.",
+      "source": "https://www.redcross.org.uk/first-aid/learn-first-aid/burns"
+    },
+    {
+      "id": "hea-061",
+      "topic": "প্রাথমিক চিকিৎসা",
+      "question_bn": "অজ্ঞান কিন্তু শ্বাস নিচ্ছে এমন ব্যক্তিকে কীভাবে রাখতে হবে?",
+      "answer_bn": "তাকে পুনরুদ্ধার অবস্থানে (এক পাশে কাত করে) শুইয়ে রাখুন, যাতে শ্বাসনালী খোলা থাকে।",
+      "question_en": "How should you position an unconscious person who is breathing?",
+      "answer_en": "Place them in the recovery position, lying on their side, so the airway stays open.",
+      "source": "https://en.wikipedia.org/wiki/First_aid"
+    },
+    {
+      "id": "hea-062",
+      "topic": "প্রাথমিক চিকিৎসা",
+      "question_bn": "হাড় ভাঙা সন্দেহ হলে কী করতে হবে?",
+      "answer_bn": "আহত অংশটি অপ্রয়োজনে নাড়াবেন না; হাত, বালিশ বা কাপড় দিয়ে ঠেকিয়ে রাখুন যাতে অপ্রয়োজনে না নড়ে, এবং চিকিৎসা সাহায্যের জন্য হাসপাতালে নিন।",
+      "question_en": "What should you do if a bone may be broken?",
+      "answer_en": "Do not move the injured part unnecessarily; support it with a hand, cushion or clothing to prevent unnecessary movement, and take the person to hospital for medical help.",
+      "source": "https://www.redcross.org.uk/first-aid/learn-first-aid/broken-bone"
+    },
+    {
+      "id": "hea-063",
+      "topic": "প্রাথমিক চিকিৎসা",
+      "question_bn": "সাপে কামড়ালে কী করতে হবে?",
+      "answer_bn": "আক্রান্ত ব্যক্তিকে শান্ত রাখুন, কামড়ের জায়গাটি নাড়াবেন না, চুষে বিষ বের করার চেষ্টা করবেন না এবং দ্রুত হাসপাতালে নিন।",
+      "question_en": "What should you do for a snake bite?",
+      "answer_en": "Keep the person calm, do not move the bitten area, never try to suck out the venom, and take them to hospital quickly.",
+      "source": "https://medlineplus.gov/ency/article/000031.htm"
+    },
+    {
+      "id": "hea-064",
+      "topic": "প্রাথমিক চিকিৎসা",
+      "question_bn": "জ্বরে কী করতে হবে?",
+      "answer_bn": "পর্যাপ্ত পানি ও বিশ্রাম নিন, কুসুম গরম পানিতে শরীর মুছে ঠান্ডা করুন এবং জ্বর বেশি হলে বা দীর্ঘস্থায়ী হলে চিকিৎসকের পরামর্শ নিন।",
+      "question_en": "What should you do for a fever?",
+      "answer_en": "Drink plenty of fluids, rest, sponge the body with tepid water to cool it, and see a doctor if the fever is high or lasts long.",
+      "source": "https://medlineplus.gov/ency/article/003090.htm"
+    },
+    {
+      "id": "hea-065",
+      "topic": "প্রাথমিক চিকিৎসা",
+      "question_bn": "ডায়রিয়ায় সবচেয়ে জরুরি চিকিৎসা কী?",
+      "answer_bn": "ডায়রিয়ায় সবচেয়ে জরুরি হলো পানিশূন্যতা রোধ করা—নিরাপদ পানিতে খাবার স্যালাইন (ওআরএস) খাওয়ান এবং খাবার চালিয়ে যান।",
+      "question_en": "What is the most urgent treatment for diarrhoea?",
+      "answer_en": "The most urgent treatment for diarrhoea is preventing dehydration: give oral rehydration salts (ORS) made with safe water, and keep feeding.",
+      "source": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
+    },
+    {
+      "id": "hea-066",
+      "topic": "স্বাস্থ্যবিধি",
+      "question_bn": "হাত ধোয়া কেন গুরুত্বপূর্ণ?",
+      "answer_bn": "হাত ধোয়া জীবাণু দূর করে এবং ডায়রিয়া, সর্দি ও অন্যান্য সংক্রামক রোগ ছড়ানো রোধ করে; খাওয়ার আগে ও টয়লেটের পরে সাবান দিয়ে হাত ধোয়া উচিত।",
+      "question_en": "Why is hand-washing important?",
+      "answer_en": "Hand-washing removes germs and stops diarrhoea, colds and other infections from spreading; wash with soap before eating and after using the toilet.",
+      "source": "https://www.cdc.gov/clean-hands/about/"
+    },
+    {
+      "id": "hea-067",
+      "topic": "স্বাস্থ্যবিধি",
+      "question_bn": "দাঁতের যত্ন কীভাবে নিতে হবে?",
+      "answer_bn": "দিনে দুবার ফ্লোরাইড টুথপেস্ট দিয়ে দাঁত ব্রাশ করুন, মিষ্টি কম খান এবং নিয়মিত দাঁতের চিকিৎসকের কাছে যান।",
+      "question_en": "How should you care for your teeth?",
+      "answer_en": "Brush twice a day with fluoride toothpaste, eat less sugar, and visit a dentist regularly.",
+      "source": "https://en.wikipedia.org/wiki/Dental_hygiene"
+    },
+    {
+      "id": "hea-068",
+      "topic": "স্বাস্থ্যবিধি",
+      "question_bn": "নিরাপদ পানি কী?",
+      "answer_bn": "নিরাপদ পানি হলো দূষণমুক্ত পানি; জীবাণু দ্বারা দূষিত পানি ডায়রিয়া ও কলেরার মতো রোগ ছড়াতে পারে।",
+      "question_en": "What is safe water?",
+      "answer_en": "Safe water is water free of contamination; microbiologically contaminated drinking water can transmit diseases such as diarrhoea and cholera.",
+      "source": "https://www.who.int/news-room/fact-sheets/detail/drinking-water"
+    },
+    {
+      "id": "hea-069",
+      "topic": "স্বাস্থ্যবিধি",
+      "question_bn": "মশার কামড় থেকে বাঁচার উপায় কী?",
+      "answer_bn": "মশারি ব্যবহার করুন, জমে থাকা পরিষ্কার পানি সরিয়ে ফেলুন, লম্বা পোশাক পরুন ও মশা তাড়ানোর ক্রিম ব্যবহার করুন।",
+      "question_en": "How can you protect yourself from mosquito bites?",
+      "answer_en": "Use a mosquito net, remove standing clean water, wear long clothes and use mosquito repellent.",
+      "source": "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue"
+    },
+    {
+      "id": "hea-070",
+      "topic": "স্বাস্থ্যবিধি",
+      "question_bn": "টিকা কেন দেওয়া হয়?",
+      "answer_bn": "টিকা শরীরকে নির্দিষ্ট রোগের বিরুদ্ধে লড়ার ক্ষমতা দেয়, ফলে পোলিও, হাম, যক্ষ্মার মতো রোগ থেকে সুরক্ষা মেলে।",
+      "question_en": "Why are vaccines given?",
+      "answer_en": "Vaccines train the body to fight specific diseases, protecting against illnesses like polio, measles and tuberculosis.",
+      "source": "https://en.wikipedia.org/wiki/Vaccine"
+    },
+    {
+      "id": "hea-071",
+      "topic": "স্বাস্থ্যবিধি",
+      "question_bn": "ব্যায়াম কেন দরকার?",
+      "answer_bn": "নিয়মিত ব্যায়াম হৃৎপিণ্ড, পেশি ও হাড় মজবুত করে এবং ওজন নিয়ন্ত্রণে রাখে।",
+      "question_en": "Why is exercise needed?",
+      "answer_en": "Regular exercise strengthens the heart, muscles and bones and controls weight.",
+      "source": "https://en.wikipedia.org/wiki/Exercise"
+    },
+    {
+      "id": "hea-072",
+      "topic": "রোগ",
+      "question_bn": "ডায়রিয়া কী?",
+      "answer_bn": "ডায়রিয়া হলো দিনে তিন বা তার বেশি বার পাতলা পায়খানা হওয়া; এর মূল বিপদ হলো পানিশূন্যতা।",
+      "question_en": "What is diarrhoea?",
+      "answer_en": "Diarrhoea is passing three or more loose stools a day; its main danger is dehydration.",
+      "source": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
+    },
+    {
+      "id": "hea-073",
+      "topic": "রোগ",
+      "question_bn": "ডায়রিয়া কেন হয়?",
+      "answer_bn": "ডায়রিয়া হয় দূষিত পানি ও খাবারের জীবাণু, রোটাভাইরাস, ই-কোলাই বা কলেরার জীবাণুর সংক্রমণে।",
+      "question_en": "What causes diarrhoea?",
+      "answer_en": "Diarrhoea is caused by germs in contaminated water and food, such as rotavirus, E. coli or the cholera germ.",
+      "source": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
+    },
+    {
+      "id": "hea-074",
+      "topic": "রোগ",
+      "question_bn": "কলেরা কী?",
+      "answer_bn": "কলেরা হলো ভিব্রিও কলেরি জীবাণুর সংক্রমণে হওয়া তীব্র ডায়রিয়া, যা দূষিত পানি ও খাবারের মাধ্যমে ছড়ায় এবং দ্রুত পানিশূন্যতা ঘটায়।",
+      "question_en": "What is cholera?",
+      "answer_en": "Cholera is severe diarrhoea caused by the Vibrio cholerae germ, spread through contaminated water and food, causing rapid dehydration.",
+      "source": "https://www.who.int/news-room/fact-sheets/detail/cholera"
+    },
+    {
+      "id": "hea-075",
+      "topic": "রোগ",
+      "question_bn": "ম্যালেরিয়া কীভাবে ছড়ায়?",
+      "answer_bn": "ম্যালেরিয়া ছড়ায় স্ত্রী অ্যানোফিলিস মশার কামড়ে, যা প্লাজমোডিয়াম পরজীবী বহন করে; মশারি ও মশা নিয়ন্ত্রণই প্রতিরোধের উপায়।",
+      "question_en": "How does malaria spread?",
+      "answer_en": "Malaria spreads through the bite of female Anopheles mosquitoes carrying the Plasmodium parasite; bed nets and mosquito control prevent it.",
+      "source": "https://www.who.int/news-room/fact-sheets/detail/malaria"
+    },
+    {
+      "id": "hea-076",
+      "topic": "রোগ",
+      "question_bn": "ডেঙ্গু কীভাবে ছড়ায়?",
+      "answer_bn": "ডেঙ্গু ছড়ায় স্ত্রী এডিস মশার কামড়ে, যা দিনের বেলায় কামড়ায়; জমে থাকা পরিষ্কার পানি সরিয়ে মশার বংশবৃদ্ধি রোধ করা যায়।",
+      "question_en": "How does dengue spread?",
+      "answer_en": "Dengue spreads through the bite of female Aedes mosquitoes, which bite during the day; removing standing clean water stops them breeding.",
+      "source": "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue"
+    },
+    {
+      "id": "hea-077",
+      "topic": "রোগ",
+      "question_bn": "ডেঙ্গুর লক্ষণ কী?",
+      "answer_bn": "ডেঙ্গুতে উচ্চ জ্বর, তীব্র মাথাব্যথা, চোখের পেছনে ব্যথা ও গাঁটে ব্যথা হয়; সন্দেহ হলে প্যারাসিটামল খেয়ে চিকিৎসকের কাছে যান, আইবুপ্রোফেন বা অ্যাসপিরিন এড়িয়ে চলুন।",
+      "question_en": "What are the symptoms of dengue?",
+      "answer_en": "Dengue causes high fever, severe headache, pain behind the eyes and joint pain; take paracetamol and see a doctor, and avoid ibuprofen or aspirin.",
+      "source": "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue"
+    },
+    {
+      "id": "hea-078",
+      "topic": "রোগ",
+      "question_bn": "যক্ষ্মা (টিবি) কী?",
+      "answer_bn": "যক্ষ্মা হলো ব্যাকটেরিয়ার সংক্রমণে হওয়া রোগ, যা মূলত ফুসফুসে হয়; দীর্ঘদিন কাশি, জ্বর ও ওজন কমা এর লক্ষণ, আর নিয়মিত ওষুধে এটি সারে।",
+      "question_en": "What is tuberculosis (TB)?",
+      "answer_en": "Tuberculosis is a bacterial infection, mainly of the lungs; long-lasting cough, fever and weight loss are signs, and regular medicine cures it.",
+      "source": "https://www.who.int/news-room/fact-sheets/detail/tuberculosis"
+    },
+    {
+      "id": "hea-079",
+      "topic": "রোগ",
+      "question_bn": "হেপাটাইটিস কী?",
+      "answer_bn": "হেপাটাইটিস হলো যকৃতের প্রদাহ; হেপাটাইটিস এ ও ই দূষিত খাবার-পানির মাধ্যমে ছড়ায়, আর বি ও সি রক্ত ও শারীরিক তরলের মাধ্যমে ছড়ায়।",
+      "question_en": "What is hepatitis?",
+      "answer_en": "Hepatitis is inflammation of the liver; types A and E spread through contaminated food and water, while B and C spread through blood and body fluids.",
+      "source": "https://en.wikipedia.org/wiki/Hepatitis"
+    },
+    {
+      "id": "hea-081",
+      "topic": "রোগ",
+      "question_bn": "সর্দি-কাশি কীভাবে ছড়ায়?",
+      "answer_bn": "সর্দি-কাশি ভাইরাসের মাধ্যমে ছড়ায়—আক্রান্ত ব্যক্তির হাঁচি-কাশির ফোঁটা ও দূষিত হাতের স্পর্শে; হাত ধোয়া ও মুখ ঢেকে হাঁচি দেওয়া প্রতিরোধে সাহায্য করে।",
+      "question_en": "How do colds spread?",
+      "answer_en": "Colds spread through viruses in droplets from sneezing and coughing and through contaminated hands; hand-washing and covering your mouth when sneezing help prevent them.",
+      "source": "https://en.wikipedia.org/wiki/Common_cold"
+    },
+    {
+      "id": "hea-082",
+      "topic": "রোগ",
+      "question_bn": "অ্যান্টিবায়োটিক কখন কাজ করে?",
+      "answer_bn": "অ্যান্টিবায়োটিক শুধু ব্যাকটেরিয়ার সংক্রমণে কাজ করে; ডেঙ্গু, সর্দি ও ফ্লুর মতো ভাইরাসের রোগে এটি কাজ করে না।",
+      "question_en": "When do antibiotics work?",
+      "answer_en": "Antibiotics work only against bacterial infections; they do not work against viral diseases like dengue, colds or flu.",
+      "source": "https://en.wikipedia.org/wiki/Antibiotic"
+    },
+    {
+      "id": "hea-083",
+      "topic": "রোগ",
+      "question_bn": "রক্তচাপ বেশি হলে কী হয়?",
+      "answer_bn": "উচ্চ রক্তচাপ হৃদরোগ ও স্ট্রোকের ঝুঁকি বাড়ায়; লবণ কম খাওয়া, ব্যায়াম ও ওজন নিয়ন্ত্রণ রক্তচাপ কমাতে সাহায্য করে।",
+      "question_en": "What happens with high blood pressure?",
+      "answer_en": "High blood pressure increases the risk of heart disease and stroke; eating less salt, exercising and controlling weight help lower it.",
+      "source": "https://en.wikipedia.org/wiki/Hypertension"
+    },
+    {
+      "id": "hea-084",
+      "topic": "রোগ",
+      "question_bn": "মানসিক স্বাস্থ্য কেন গুরুত্বপূর্ণ?",
+      "answer_bn": "মানসিক স্বাস্থ্য ভালো থাকলে চাপ সামলানো, উৎপাদনশীলভাবে কাজ করা ও সম্পর্ক ভালো রাখা যায়; চিকিৎসক ও থেরাপিস্টরা থেরাপি, কাউন্সেলিং ও ওষুধের মতো চিকিৎসা দিয়ে মানসিক অসুখ নিয়ন্ত্রণে সাহায্য করতে পারেন।",
+      "question_en": "Why is mental health important?",
+      "answer_en": "Good mental health helps a person handle stress, work productively and keep relationships; doctors and therapists can help manage mental illness with treatments such as therapy, counselling and medication.",
+      "source": "https://en.wikipedia.org/wiki/Mental_health"
+    },
+    {
+      "id": "hea-085",
+      "topic": "চোখ",
+      "question_bn": "চোখ কীভাবে দেখে?",
+      "answer_bn": "আলো চোখের লেন্স দিয়ে রেটিনায় পড়ে, রেটিনার কোষ সংকেত তৈরি করে এবং মস্তিষ্ক সেই সংকেতকে ছবি হিসেবে বোঝে।",
+      "question_en": "How do eyes see?",
+      "answer_en": "Light passes through the lens of the eye onto the retina, whose cells create signals that the brain reads as images.",
+      "source": "https://en.wikipedia.org/wiki/Eye"
+    },
+    {
+      "id": "hea-086",
+      "topic": "চোখ",
+      "question_bn": "চোখের যত্ন কীভাবে নিতে হবে?",
+      "answer_bn": "দীর্ঘক্ষণ স্ক্রিনের দিকে তাকিয়ে থাকলে মাঝে মাঝে দূরে তাকিয়ে চোখকে বিশ্রাম দিন: প্রতি ২০ মিনিটে ২০ ফুট দূরের কিছু ২০ সেকেন্ড দেখুন। স্ক্রিন থেকে এক হাত দূরে বসুন এবং স্ক্রিনের উজ্জ্বলতা ঘরের আলোর সঙ্গে মানিয়ে নিন।",
+      "question_en": "How should you care for your eyes?",
+      "answer_en": "Rest your eyes by looking far away after long screen use: every 20 minutes, look at something 20 feet away for at least 20 seconds. Sit an arm's length from the screen and adjust its brightness to match the room.",
+      "source": "https://refills.umms.org/patient-resources/article/1703012435418/screens-are-everywhere-resolve-to-protect-your-vision"
+    },
+    {
+      "id": "hea-087",
+      "topic": "কান",
+      "question_bn": "কান কীভাবে শোনে?",
+      "answer_bn": "শব্দতরঙ্গ কানের পর্দাকে কাঁপায়, কানের ছোট তিনটি হাড় সেই কম্পন ভেতরের কানে পৌঁছে দেয় এবং স্নায়ু সংকেত মস্তিষ্কে যায়।",
+      "question_en": "How do ears hear?",
+      "answer_en": "Sound waves vibrate the eardrum, the three tiny bones in the ear pass the vibration to the inner ear, and nerves carry the signal to the brain.",
+      "source": "https://en.wikipedia.org/wiki/Ear"
+    },
+    {
+      "id": "hea-088",
+      "topic": "কান",
+      "question_bn": "কানে কিছু ঢুকলে কী করতে হবে?",
+      "answer_bn": "কানে কিছু ঢুকলে খোঁচাখুঁচি করবেন না; মাথা কাত করে দেখুন বের হয় কিনা, না হলে চিকিৎসকের কাছে যান।",
+      "question_en": "What should you do if something gets in your ear?",
+      "answer_en": "Do not poke inside the ear; tilt the head to see if it comes out, and if not, see a doctor.",
+      "source": "https://medlineplus.gov/ency/article/000052.htm"
+    },
+    {
+      "id": "hea-089",
+      "topic": "দাঁত",
+      "question_bn": "দাঁত কত ধরনের?",
+      "answer_bn": "মানুষের দাঁতে চার ধরন আছে: ছেদক, শ্বদন্ত, প্রিমোলার ও মোলার; প্রাপ্তবয়স্কের মুখে ৩২টি দাঁত থাকে।",
+      "question_en": "How many types of teeth are there?",
+      "answer_en": "Human teeth come in four types: incisors, canines, premolars and molars; an adult has 32 teeth.",
+      "source": "https://en.wikipedia.org/wiki/Human_tooth"
+    },
+    {
+      "id": "hea-090",
+      "topic": "দাঁত",
+      "question_bn": "দাঁতের ক্ষয় কেন হয়?",
+      "answer_bn": "মিষ্টি খাবারের ওপর মুখের ব্যাকটেরিয়া অ্যাসিড তৈরি করে, যা দাঁতের এনামেল ক্ষয় করে; নিয়মিত ব্রাশ এই ক্ষয় রোধ করে।",
+      "question_en": "Why do teeth decay?",
+      "answer_en": "Bacteria in the mouth make acid from sugary food, and the acid wears away tooth enamel; regular brushing prevents this decay.",
+      "source": "https://en.wikipedia.org/wiki/Tooth_decay"
+    },
+    {
+      "id": "hea-091",
+      "topic": "ত্বক",
+      "question_bn": "রোদে পোড়া থেকে বাঁচার উপায় কী?",
+      "answer_bn": "দুপুরের কড়া রোদ এড়িয়ে চলুন, ছায়ায় থাকুন, টুপি ও লম্বা পোশাক পরুন এবং প্রয়োজনে সানস্ক্রিন ব্যবহার করুন।",
+      "question_en": "How can you avoid sunburn?",
+      "answer_en": "Avoid strong midday sun, stay in shade, wear a hat and long clothes, and use sunscreen when needed.",
+      "source": "https://en.wikipedia.org/wiki/Sunburn"
+    },
+    {
+      "id": "hea-092",
+      "topic": "ত্বক",
+      "question_bn": "ঘাম কেন হয়?",
+      "answer_bn": "ঘাম শরীরকে ঠান্ডা রাখে; গরমে বা ব্যায়ামে ঘামের গ্রন্থি পানি বের করে, যা বাষ্প হয়ে শরীর ঠান্ডা করে।",
+      "question_en": "Why do we sweat?",
+      "answer_en": "Sweating cools the body; in heat or exercise, sweat glands release water that evaporates and cools the skin.",
+      "source": "https://en.wikipedia.org/wiki/Perspiration"
+    },
+    {
+      "id": "hea-093",
+      "topic": "রোগ প্রতিরোধ",
+      "question_bn": "রোগ প্রতিরোধ ক্ষমতা কী?",
+      "answer_bn": "রোগ প্রতিরোধ ক্ষমতা হলো শরীরের জীবাণুর বিরুদ্ধে লড়ার ব্যবস্থা; খাবার, ঘুম, ব্যায়াম ও টিকা—সবই এর কার্যকারিতায় প্রভাব ফেলে।",
+      "question_en": "What is the immune system?",
+      "answer_en": "The immune system is the body's defence against germs; diet, sleep, exercise and vaccines all affect how well it works.",
+      "source": "https://en.wikipedia.org/wiki/Immune_system"
+    },
+    {
+      "id": "hea-094",
+      "topic": "রোগ প্রতিরোধ",
+      "question_bn": "জ্বর কেন হয়?",
+      "answer_bn": "জ্বর হলো শরীরের সংক্রমণের বিরুদ্ধে লড়াইয়ের উপায়; শরীরের তাপমাত্রা বাড়িয়ে জীবাণুর বৃদ্ধি কঠিন করা হয়।",
+      "question_en": "Why do we get a fever?",
+      "answer_en": "Fever is the body's way of fighting infection; raising body temperature makes it harder for germs to grow.",
+      "source": "https://medlineplus.gov/ency/article/003090.htm"
+    },
+    {
+      "id": "hea-095",
+      "topic": "ব্যায়াম",
+      "question_bn": "হাঁটা কেন ভালো ব্যায়াম?",
+      "answer_bn": "হাঁটা হৃৎপিণ্ড ও পেশি শক্তিশালী করে, ওজন নিয়ন্ত্রণে রাখে এবং মন ভালো করে; নিয়মিত হাঁটা ভালো অভ্যাস।",
+      "question_en": "Why is walking good exercise?",
+      "answer_en": "Walking strengthens the heart and muscles, controls weight and lifts mood; regular walking is a good habit.",
+      "source": "https://en.wikipedia.org/wiki/Walking"
+    },
+    {
+      "id": "hea-096",
+      "topic": "ব্যায়াম",
+      "question_bn": "ব্যায়ামের আগে ওয়ার্ম-আপ কেন দরকার?",
+      "answer_bn": "ওয়ার্ম-আপ পেশি ও গাঁটকে ধীরে ধীরে প্রস্তুত করে, ফলে আঘাতের ঝুঁকি কমে।",
+      "question_en": "Why warm up before exercise?",
+      "answer_en": "Warming up slowly prepares muscles and joints, which lowers the risk of injury.",
+      "source": "https://en.wikipedia.org/wiki/Warm-up"
+    },
+    {
+      "id": "hea-097",
+      "topic": "খাবার",
+      "question_bn": "খাবার সংরক্ষণের নিয়ম কী?",
+      "answer_bn": "রান্না করা খাবার ঠান্ডা করে ফ্রিজে রাখুন, কাঁচা ও রান্না খাবার আলাদা রাখুন এবং বাসি খাবার গরম করে খান।",
+      "question_en": "How should food be stored?",
+      "answer_en": "Cool cooked food and keep it in the fridge; keep raw and cooked food separate, and reheat leftover food before eating.",
+      "source": "https://www.who.int/docs/default-source/infographics-pdf/food-safety/five-keys-to-safer-food.pdf"
+    },
+    {
+      "id": "hea-098",
+      "topic": "খাবার",
+      "question_bn": "খাবার আগে হাত ধোয়া কেন জরুরি?",
+      "answer_bn": "হাতে থাকা জীবাণু খাবারের সঙ্গে পেটে গিয়ে ডায়রিয়া ও অন্যান্য রোগ ঘটাতে পারে; তাই খাবার আগে সাবান দিয়ে হাত ধোয়া জরুরি।",
+      "question_en": "Why wash hands before eating?",
+      "answer_en": "Germs on hands can travel with food into the stomach and cause diarrhoea and other illnesses, so washing hands with soap before eating is essential.",
+      "source": "https://www.cdc.gov/clean-hands/about/"
+    },
+    {
+      "id": "hea-099",
+      "topic": "পুষ্টি",
+      "question_bn": "আয়রনের অভাবে কী হয়?",
+      "answer_bn": "আয়রনের অভাবে রক্তস্বল্পতা (অ্যানিমিয়া) হয়—ক্লান্তি ও মাথা ঘোরা দেখা দেয়; চর্বিহীন লাল মাংস, মাছ, ডাল ও গাঢ় সবুজ পাতাযুক্ত শাকসবজিতে আয়রন থাকে।",
+      "question_en": "What happens with iron deficiency?",
+      "answer_en": "Lack of iron causes anaemia, bringing tiredness and dizziness; lean red meat, fish, lentils and dark green leafy vegetables contain iron.",
+      "source": "https://www.who.int/news-room/fact-sheets/detail/anaemia"
+    },
+    {
+      "id": "hea-100",
+      "topic": "পুষ্টি",
+      "question_bn": "ক্যালসিয়াম কোন খাবারে থাকে?",
+      "answer_bn": "দুধ, দই, পনির ও ছোট মাছে প্রচুর ক্যালসিয়াম থাকে, যা হাড় মজবুত রাখে।",
+      "question_en": "Which foods contain calcium?",
+      "answer_en": "Milk, yoghurt, cheese and small fish are rich in calcium, which keeps bones strong.",
+      "source": "https://en.wikipedia.org/wiki/Calcium"
+    },
+    {
+      "id": "hea-101",
+      "topic": "পুষ্টি",
+      "question_bn": "ভিটামিন বি কেন দরকার?",
+      "answer_bn": "ভিটামিন বি শক্তি তৈরিতে সাহায্য করে; ডাল, ডিম, মাছ ও শাকসবজিতে ভিটামিন বি থাকে।",
+      "question_en": "Why is vitamin B needed?",
+      "answer_en": "Vitamin B helps make energy; beans, eggs, fish and vegetables contain B vitamins.",
+      "source": "https://en.wikipedia.org/wiki/B_vitamins"
+    },
+    {
+      "id": "hea-102",
+      "topic": "প্রাথমিক চিকিৎসা",
+      "question_bn": "প্রাথমিক চিকিৎসার বাক্সে কী কী থাকা উচিত?",
+      "answer_bn": "প্রাথমিক চিকিৎসার বাক্সে গ্লাভস, জীবাণুনাশক ওয়াইপস, ব্যান্ডেজ, তুলা, কাঁচি ও ওআরএসের প্যাকেট থাকা উচিত।",
+      "question_en": "What should a first aid box contain?",
+      "answer_en": "A first aid box should contain gloves, antiseptic wipes, bandages, cotton, scissors and ORS packets.",
+      "source": "https://en.wikipedia.org/wiki/First_aid_kit"
+    },
+    {
+      "id": "hea-103",
+      "topic": "প্রাথমিক চিকিৎসা",
+      "question_bn": "নাক দিয়ে রক্ত পড়লে কী করতে হবে?",
+      "answer_bn": "মাথা সামান্য সামনে ঝুঁকিয়ে নাকের নরম অংশ কমপক্ষে ৫ মিনিট চেপে ধরুন; মাথা পেছনে হেলাবেন না।",
+      "question_en": "What should you do for a nosebleed?",
+      "answer_en": "Lean the head slightly forward and pinch the soft part of the nose for at least 5 minutes; do not tilt the head back.",
+      "source": "https://en.wikipedia.org/wiki/Nosebleed"
+    },
+    {
+      "id": "hea-104",
+      "topic": "প্রাথমিক চিকিৎসা",
+      "question_bn": "বিদ্যুৎস্পৃষ্ট হলে কী করতে হবে?",
+      "answer_bn": "প্রথমে বিদ্যুৎ সংযোগ বন্ধ করুন; বন্ধ করা না গেলে শুকনো, বিদ্যুৎ অপরিবাহী বস্তু দিয়ে আহত ব্যক্তিকে তার থেকে সরিয়ে নিন; খালি হাতে আহত ব্যক্তিকে ধরবেন না, তারপর চিকিৎসা সাহায্য নিন।",
+      "question_en": "What should you do for an electric shock?",
+      "answer_en": "First switch off the power; if it cannot be switched off, push the person away from the source with a dry, non-conducting object; never touch the person with bare hands, then get medical help.",
+      "source": "https://medlineplus.gov/ency/article/000053.htm"
+    },
+    {
+      "id": "hea-105",
+      "topic": "প্রাথমিক চিকিৎসা",
+      "question_bn": "পানিতে ডোবা ব্যক্তিকে উদ্ধারের পর কী করতে হবে?",
+      "answer_bn": "নিরাপদে পানি থেকে তুলে শ্বাস পরীক্ষা করুন; শ্বাস না থাকলে সিপিআর শুরু করুন, শ্বাস থাকলে পুনরুদ্ধার অবস্থানে রাখুন।",
+      "question_en": "What should you do after rescuing a drowning person?",
+      "answer_en": "After bringing them safely out of the water, check breathing; if they are not breathing, start CPR, and if they are breathing, place them in the recovery position.",
+      "source": "https://en.wikipedia.org/wiki/First_aid"
+    },
+    {
+      "id": "hea-106",
+      "topic": "প্রাথমিক চিকিৎসা",
+      "question_bn": "হৃদরোগের (হার্ট অ্যাটাক) লক্ষণ কী?",
+      "answer_bn": "বুকে চাপ বা ব্যথা, বাম হাত বা চোয়ালে ব্যথা ছড়ানো, শ্বাসকষ্ট ও ঘাম—এসব দেখা দিলে দ্রুত চিকিৎসা সাহায্য নিন।",
+      "question_en": "What are the signs of a heart attack?",
+      "answer_en": "Pressure or pain in the chest, pain spreading to the left arm or jaw, breathlessness and sweating: get medical help fast if these appear.",
+      "source": "https://www.redcross.org.uk/first-aid/learn-first-aid/heart-attack"
+    },
+    {
+      "id": "hea-107",
+      "topic": "প্রাথমিক চিকিৎসা",
+      "question_bn": "স্ট্রোকের লক্ষণ কী?",
+      "answer_bn": "মুখ একদিকে বেঁকে যাওয়া, এক হাত দুর্বল হওয়া ও কথা বলতে অসুবিধা স্ট্রোকের লক্ষণ হতে পারে; দ্রুত হাসপাতালে নিতে হবে।",
+      "question_en": "What are the signs of a stroke?",
+      "answer_en": "A face drooping on one side, weakness in one arm and speech difficulty can be signs of a stroke; take the person to hospital at once.",
+      "source": "https://en.wikipedia.org/wiki/Stroke"
+    },
+    {
+      "id": "hea-108",
+      "topic": "প্রাথমিক চিকিৎসা",
+      "question_bn": "অ্যালার্জির তীব্র প্রতিক্রিয়া দেখা দিলে কী করতে হবে?",
+      "answer_bn": "শ্বাসকষ্ট, জিভ বা গলা ফুলে যাওয়া দেখা দিলে দ্রুত জরুরি চিকিৎসা সাহায্য নিন।",
+      "question_en": "What should you do for a severe allergic reaction?",
+      "answer_en": "If there is difficulty breathing or swelling of the tongue or throat, call emergency medical help at once.",
+      "source": "https://www.redcross.org.uk/first-aid/learn-first-aid/allergic-reaction"
+    },
+    {
+      "id": "hea-109",
+      "topic": "রোগ",
+      "question_bn": "পোলিও কী?",
+      "answer_bn": "পোলিও হলো পোলিওভাইরাসের সংক্রমণে হওয়া রোগ, যা মল-মুখের পথে ছড়ায় ও পক্ষাঘাত ঘটাতে পারে; টিকাই এর প্রতিরোধ।",
+      "question_en": "What is polio?",
+      "answer_en": "Polio is a disease caused by poliovirus, spread through the faecal-oral route, which can cause paralysis; vaccination prevents it.",
+      "source": "https://www.who.int/news-room/fact-sheets/detail/poliomyelitis"
+    },
+    {
+      "id": "hea-110",
+      "topic": "রোগ",
+      "question_bn": "হাম কী?",
+      "answer_bn": "হাম হলো ভাইরাসজনিত সংক্রামক রোগ, যাতে জ্বর, কাশি ও সারা শরীরে লাল ফুসকুড়ি হয়; টিকা এর প্রতিরোধ করে।",
+      "question_en": "What is measles?",
+      "answer_en": "Measles is a contagious viral disease causing fever, cough and a red rash all over the body; vaccination prevents it.",
+      "source": "https://www.who.int/news-room/fact-sheets/detail/measles"
+    },
+    {
+      "id": "hea-111",
+      "topic": "রোগ",
+      "question_bn": "যক্ষ্মা কীভাবে ছড়ায়?",
+      "answer_bn": "যক্ষ্মা আক্রান্ত ব্যক্তির কাশি-হাঁচির ফোঁটার মাধ্যমে বাতাসে ছড়ায়।",
+      "question_en": "How does tuberculosis spread?",
+      "answer_en": "Tuberculosis spreads through the air in droplets from an infected person's coughs and sneezes.",
+      "source": "https://www.who.int/news-room/fact-sheets/detail/tuberculosis"
+    },
+    {
+      "id": "hea-112",
+      "topic": "রোগ",
+      "question_bn": "ডায়াবেটিস নিয়ন্ত্রণে কী সাহায্য করে?",
+      "answer_bn": "সুষম খাবার, নিয়মিত ব্যায়াম, ওজন নিয়ন্ত্রণ ও চিকিৎসকের পরামর্শ অনুযায়ী ওষুধ ডায়াবেটিস নিয়ন্ত্রণে সাহায্য করে।",
+      "question_en": "What helps control diabetes?",
+      "answer_en": "A balanced diet, regular exercise, weight control and medicine as advised by a doctor help control diabetes.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%B9%E0%A7%81%E0%A6%AE%E0%A7%82%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%B0%E0%A7%8B%E0%A6%97"
+    },
+    {
+      "id": "hea-113",
+      "topic": "রোগ",
+      "question_bn": "সর্দি ও ফ্লুর পার্থক্য কী?",
+      "answer_bn": "সর্দি সাধারণত হালকা হয়—নাক দিয়ে পানি পড়া; ফ্লুতে উচ্চ জ্বর, শরীর ব্যথা ও ক্লান্তি বেশি হয়।",
+      "question_en": "What is the difference between a cold and flu?",
+      "answer_en": "A cold is usually mild, with a runny nose; flu brings higher fever, body aches and much more tiredness.",
+      "source": "https://www.cdc.gov/flu/about/coldflu.html"
+    },
+    {
+      "id": "hea-114",
+      "topic": "স্বাস্থ্যবিধি",
+      "question_bn": "টয়লেট ব্যবহারের পর হাত ধোয়া কেন জরুরি?",
+      "answer_bn": "টয়লেটের পর হাতে জীবাণু লেগে থাকে, যা খাবার ও অন্যের শরীরে গিয়ে ডায়রিয়া ও অন্যান্য রোগ ছড়াতে পারে।",
+      "question_en": "Why wash hands after using the toilet?",
+      "answer_en": "Germs stay on hands after using the toilet and can spread diarrhoea and other diseases through food and contact with others.",
+      "source": "https://www.cdc.gov/clean-hands/about/"
+    },
+    {
+      "id": "hea-115",
+      "topic": "স্বাস্থ্যবিধি",
+      "question_bn": "নখ কাটা কেন জরুরি?",
+      "answer_bn": "লম্বা নখের নিচে ময়লা ও জীবাণু জমে ব্যাকটেরিয়া ছড়াতে পারে; তাই নিয়মিত নখ কাটা উচিত।",
+      "question_en": "Why keep nails trimmed?",
+      "answer_en": "Dirt and germs collect under long nails and can spread bacteria, so nails should be trimmed regularly.",
+      "source": "https://en.wikipedia.org/wiki/Hygiene"
+    },
+    {
+      "id": "hea-116",
+      "topic": "স্বাস্থ্যবিধি",
+      "question_bn": "পরিষ্কার জামাকাপড় কেন দরকার?",
+      "answer_bn": "পরিষ্কার জামাকাপড় পরা ভালো স্বাস্থ্যবিধির অংশ এবং শরীরকে সুস্থ রাখতে সাহায্য করে।",
+      "question_en": "Why wear clean clothes?",
+      "answer_en": "Wearing clean clothes is part of good hygiene and helps keep the body healthy.",
+      "source": "https://en.wikipedia.org/wiki/Hygiene"
+    },
+    {
+      "id": "hea-117",
+      "topic": "মানসিক স্বাস্থ্য",
+      "question_bn": "মানসিক চাপ কমানোর উপায় কী?",
+      "answer_bn": "নিয়মিত ব্যায়াম, পর্যাপ্ত ঘুম, গভীর শ্বাস নেওয়া, প্রিয়জনের সঙ্গে কথা বলা ও কাজের চাপ ভাগ করে নেওয়া মানসিক চাপ কমায়।",
+      "question_en": "How can stress be reduced?",
+      "answer_en": "Regular exercise, enough sleep, deep breathing, talking with loved ones and sharing workload all reduce stress.",
+      "source": "https://en.wikipedia.org/wiki/Stress_management"
+    },
+    {
+      "id": "hea-118",
+      "topic": "মানসিক স্বাস্থ্য",
+      "question_bn": "বিষণ্নতা কী?",
+      "answer_bn": "বিষণ্নতা হলো দীর্ঘস্থায়ী মন খারাপ, আগ্রহ হারানো ও ক্লান্তি; এটি একটি অসুখ এবং চিকিৎসকের সাহায্যে সারে।",
+      "question_en": "What is depression?",
+      "answer_en": "Depression is long-lasting low mood, loss of interest and fatigue; it is an illness that improves with a doctor's help.",
+      "source": "https://en.wikipedia.org/wiki/Major_depressive_disorder"
+    },
+    {
+      "id": "hea-119",
+      "topic": "শিশুস্বাস্থ্য",
+      "question_bn": "শিশুকে কত মাস শুধু বুকের দুধ খাওয়াতে হবে?",
+      "answer_bn": "জন্মের পর প্রথম ৬ মাস শিশুকে শুধু বুকের দুধ খাওয়ানো উচিত; এতে শিশুর রোগ প্রতিরোধ ক্ষমতা বাড়ে।",
+      "question_en": "How long should a baby be exclusively breastfed?",
+      "answer_en": "A baby should be exclusively breastfed for the first 6 months of life; this strengthens the baby's immunity.",
+      "source": "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding"
+    },
+    {
+      "id": "hea-120",
+      "topic": "শিশুস্বাস্থ্য",
+      "question_bn": "শিশুর ডায়রিয়ায় কী করতে হবে?",
+      "answer_bn": "শিশুকে ওআরএস খাওয়ান, বুকের দুধ ও খাবার চালিয়ে যান এবং পানিশূন্যতার লক্ষণ দেখা দিলে দ্রুত চিকিৎসকের কাছে নিন।",
+      "question_en": "What should you do for a baby with diarrhoea?",
+      "answer_en": "Give the baby ORS, keep breastfeeding and feeding, and take the baby to a doctor quickly if signs of dehydration appear.",
+      "source": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
+    },
+    {
+      "id": "hea-121",
+      "topic": "গর্ভাবস্থা",
+      "question_bn": "গর্ভবতী মায়ের কী ধরনের যত্ন দরকার?",
+      "answer_bn": "গর্ভবতী মায়ের নিয়মিত স্বাস্থ্য পরীক্ষা ও স্বাস্থ্যকর জীবনযাপনের পরামর্শ দরকার, যার মধ্যে ভালো জন্মপূর্ব পুষ্টি ও জন্মপূর্ব ভিটামিনও আছে।",
+      "question_en": "What care does a pregnant mother need?",
+      "answer_en": "A pregnant mother needs regular medical checkups and healthy lifestyle advice, including good prenatal nutrition and a prenatal vitamin.",
+      "source": "https://en.wikipedia.org/wiki/Prenatal_care"
+    },
+    {
+      "id": "hea-122",
+      "topic": "গর্ভাবস্থা",
+      "question_bn": "গর্ভকালীন ডায়াবেটিস কী?",
+      "answer_bn": "গর্ভকালীন ডায়াবেটিস হলো গর্ভাবস্থায় প্রথম শনাক্ত হওয়া উচ্চ রক্তশর্করা; চিকিৎসকের তত্ত্বাবধানে খাবার ও ওষুধে এটি নিয়ন্ত্রণ করা যায়।",
+      "question_en": "What is gestational diabetes?",
+      "answer_en": "Gestational diabetes is high blood sugar first found during pregnancy; it can be controlled with diet and medicine under a doctor's care.",
+      "source": "https://www.who.int/news-room/fact-sheets/detail/diabetes"
+    },
+    {
+      "id": "hea-123",
+      "topic": "স্বাস্থ্যবিধি",
+      "question_bn": "সঠিকভাবে হাত ধোয়ার পাঁচটি ধাপ কী?",
+      "answer_bn": "সঠিক হাত ধোয়ার পাঁচটি ধাপ: ভেজানো, সাবান দিয়ে ফেনা করা, কমপক্ষে ২০ সেকেন্ড ঘষা, ধুয়ে ফেলা ও শুকানো।",
+      "question_en": "What are the five steps of proper handwashing?",
+      "answer_en": "The five steps of proper handwashing are: wet, lather, scrub for at least 20 seconds, rinse, and dry.",
+      "source": "https://www.cdc.gov/clean-hands/about/"
+    },
+    {
+      "id": "hea-124",
+      "topic": "স্বাস্থ্যবিধি",
+      "question_bn": "হাত ধোয়ার সময় কতক্ষণ ঘষতে হয়?",
+      "answer_bn": "হাত কমপক্ষে ২০ সেকেন্ড ধরে সাবান দিয়ে ঘষতে হয়; 'হ্যাপি বার্থডে' গানটি দুবার গাইলে প্রায় ২০ সেকেন্ড হয়।",
+      "question_en": "How long should you scrub your hands?",
+      "answer_en": "Scrub your hands with soap for at least 20 seconds; humming the 'Happy Birthday' song twice takes about 20 seconds.",
+      "source": "https://www.cdc.gov/clean-hands/about/"
+    },
+    {
+      "id": "hea-125",
+      "topic": "স্বাস্থ্যবিধি",
+      "question_bn": "হাত ধোয়া কতটা রোগ প্রতিরোধ করে?",
+      "answer_bn": "সঠিক হাত ধোয়া প্রতি ৩টি ডায়রিয়াজনিত অসুস্থতার ১টি এবং প্রতি ৫টি শ্বাসযন্ত্রের সংক্রমণের ১টি প্রতিরোধ করতে পারে।",
+      "question_en": "How much illness does handwashing prevent?",
+      "answer_en": "Proper handwashing can prevent 1 in 3 diarrhoeal illnesses and 1 in 5 respiratory infections like the common cold or flu.",
+      "source": "https://www.cdc.gov/clean-hands/data-research/facts-stats/index.html"
+    },
+    {
+      "id": "hea-126",
+      "topic": "স্বাস্থ্যবিধি",
+      "question_bn": "হাত কখন ধুতে হয়?",
+      "answer_bn": "খাবার তৈরি ও খাওয়ার আগে-পরে, টয়লেট ব্যবহারের পর, হাঁচি-কাশির পর, পশু ধরার পর এবং আবর্জনা ধরার পর হাত ধুতে হয়।",
+      "question_en": "When should you wash your hands?",
+      "answer_en": "Wash your hands before, during and after preparing food, before eating, after using the toilet, after sneezing or coughing, after touching animals and after touching garbage.",
+      "source": "https://www.cdc.gov/clean-hands/about/"
+    },
+    {
+      "id": "hea-127",
+      "topic": "স্বাস্থ্যবিধি",
+      "question_bn": "হ্যান্ড স্যানিটাইজারে কত শতাংশ অ্যালকোহল থাকা উচিত?",
+      "answer_bn": "সাবান-পানি না থাকলে কমপক্ষে ৬০ শতাংশ অ্যালকোহলযুক্ত হ্যান্ড স্যানিটাইজার ব্যবহার করা যায়।",
+      "question_en": "How much alcohol should hand sanitizer contain?",
+      "answer_en": "If soap and water are not available, use a hand sanitizer that contains at least 60% alcohol.",
+      "source": "https://www.cdc.gov/clean-hands/about/"
+    },
+    {
+      "id": "hea-129",
+      "topic": "পুষ্টি",
+      "question_bn": "খাবারের পাঁচটি দল কী কী?",
+      "answer_bn": "ইউএসডিএ-র মাইপ্লেট অনুযায়ী খাবারের পাঁচটি দল হলো: ফল, শাকসবজি, শস্য, প্রোটিনজাত খাবার ও দুগ্ধজাত খাবার।",
+      "question_en": "What are the five food groups?",
+      "answer_en": "According to the USDA's MyPlate, the five food groups are Fruits, Vegetables, Grains, Protein Foods, and Dairy.",
+      "source": "https://www.usda.gov/about-usda/news/blog/2017/09/26/back-basics-all-about-myplate-food-groups"
+    },
+    {
+      "id": "hea-130",
+      "topic": "পুষ্টি",
+      "question_bn": "প্লেটের কতটুকু ফল ও শাকসবজি হওয়া উচিত?",
+      "answer_bn": "মাইপ্লেট অনুযায়ী ফল ও শাকসবজি মিলে প্লেটের অর্ধেক হওয়া উচিত।",
+      "question_en": "How much of your plate should be fruits and vegetables?",
+      "answer_en": "According to MyPlate, fruits and vegetables together should fill half your plate.",
+      "source": "https://kidshealth.org/ETCH/en/teens/myplate.html"
+    },
+    {
+      "id": "hea-131",
+      "topic": "পুষ্টি",
+      "question_bn": "শস্যের কতটুকু পূর্ণ শস্য (হোল গ্রেইন) হওয়া উচিত?",
+      "answer_bn": "মাইপ্লেটের পরামর্শ অনুযায়ী আপনার শস্যের কমপক্ষে অর্ধেক পূর্ণ শস্য হওয়া উচিত।",
+      "question_en": "How much of your grains should be whole grains?",
+      "answer_en": "According to MyPlate, at least half of your grains should be whole grains.",
+      "source": "https://kidshealth.org/ETCH/en/teens/myplate.html"
+    }
+  ]
+}

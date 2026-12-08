@@ -1,0 +1,1245 @@
+{
+  "version": "1.0",
+  "date": "2026-12-06",
+  "domain": "life_skills",
+  "language": "bn+en",
+  "counts": {
+    "total": 126
+  },
+  "sources": [
+    "https://bdadvocacy.com/guides/tin-certificate-bangladesh/",
+    "https://bdglobaltimes.com/en/how-cyber-fraudsters-empty-bank-and-mobile-money-accounts/",
+    "https://bdlaws.minlaw.gov.bd/act-367/part-details-205.html",
+    "https://bdmarketinsights.com/guides/smart-nid-card-application-correction-guide-bangladesh/",
+    "https://bdnews24.com/bangladesh/02efd7cb8d6a",
+    "https://bprglobal.co/resources/bangladesh-legal-services/birth-registration/",
+    "https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams",
+    "https://daymaxplanner.com/blog/guides/how-to-plan-your-day/",
+    "https://en.prothomalo.com/amp/story/bangladesh/q9047rr4z2",
+    "https://en.wikipedia.org/wiki/999_(emergency_telephone_number)",
+    "https://en.wikipedia.org/wiki/Active_listening",
+    "https://en.wikipedia.org/wiki/Active_recall",
+    "https://en.wikipedia.org/wiki/Automated_teller_machine",
+    "https://en.wikipedia.org/wiki/Bangladeshi_passport",
+    "https://en.wikipedia.org/wiki/Bank_account",
+    "https://en.wikipedia.org/wiki/Birth_certificate",
+    "https://en.wikipedia.org/wiki/Budget",
+    "https://en.wikipedia.org/wiki/Communication",
+    "https://en.wikipedia.org/wiki/Compound_interest",
+    "https://en.wikipedia.org/wiki/Cover_letter",
+    "https://en.wikipedia.org/wiki/Cycling",
+    "https://en.wikipedia.org/wiki/Deed",
+    "https://en.wikipedia.org/wiki/Deep_work",
+    "https://en.wikipedia.org/wiki/Desirable_difficulty",
+    "https://en.wikipedia.org/wiki/Driving_licence_in_Bangladesh",
+    "https://en.wikipedia.org/wiki/Efficient_energy_use",
+    "https://en.wikipedia.org/wiki/Experiential_learning",
+    "https://en.wikipedia.org/wiki/Financial_inclusion",
+    "https://en.wikipedia.org/wiki/Flashcard",
+    "https://en.wikipedia.org/wiki/Getting_Things_Done",
+    "https://en.wikipedia.org/wiki/Goal_setting",
+    "https://en.wikipedia.org/wiki/Habit",
+    "https://en.wikipedia.org/wiki/Human_multitasking",
+    "https://en.wikipedia.org/wiki/Learning_by_teaching",
+    "https://en.wikipedia.org/wiki/Loan",
+    "https://en.wikipedia.org/wiki/Mind_map",
+    "https://en.wikipedia.org/wiki/Mobile_banking",
+    "https://en.wikipedia.org/wiki/National_identity_card_%28Bangladesh%29",
+    "https://en.wikipedia.org/wiki/Negotiation",
+    "https://en.wikipedia.org/wiki/Netiquette",
+    "https://en.wikipedia.org/wiki/Note-taking",
+    "https://en.wikipedia.org/wiki/Passbook",
+    "https://en.wikipedia.org/wiki/Password_strength",
+    "https://en.wikipedia.org/wiki/Personal_finance",
+    "https://en.wikipedia.org/wiki/Pomodoro_Technique",
+    "https://en.wikipedia.org/wiki/Presentation",
+    "https://en.wikipedia.org/wiki/Procrastination",
+    "https://en.wikipedia.org/wiki/R%C3%A9sum%C3%A9",
+    "https://en.wikipedia.org/wiki/SMART_criteria",
+    "https://en.wikipedia.org/wiki/Savings_account",
+    "https://en.wikipedia.org/wiki/Spaced_repetition",
+    "https://en.wikipedia.org/wiki/Speed_reading",
+    "https://en.wikipedia.org/wiki/Study_group",
+    "https://en.wikipedia.org/wiki/Study_skills",
+    "https://en.wikipedia.org/wiki/Test_anxiety",
+    "https://en.wikipedia.org/wiki/Time_deposit",
+    "https://en.wikipedia.org/wiki/Time_management",
+    "https://en.wikipedia.org/wiki/Timeblocking",
+    "https://en.wiktionary.org/wiki/budget",
+    "https://en.wiktionary.org/wiki/punctual",
+    "https://guides.lib.uoguelph.ca/c.php?g=697429&p=5156400",
+    "https://hbr.org/2022/11/how-to-write-a-thank-you-email-after-an-interview",
+    "https://laen.ee/en/news/is-saving-for-a-purchase-always-smarter-than-borrowing",
+    "https://mics.edu.gh/how-to-create-a-productive-study-environment/",
+    "https://sitechai.com/blog/what-to-do-if-your-phone-is-lost-or-stolen-in-bangladesh-2026-guide",
+    "https://studybd.org/how-to-open-bank-account-in-bangladesh/",
+    "https://successworks.wisc.edu/the-basics/preparing-for-your-interview-2/the-star-method/",
+    "https://usabite.com/how-to-cook-rice/",
+    "https://wakesharp.app/blog/morning-routine-that-sticks",
+    "https://www.bb.org.bd//pub/special/sp2025-02.pdf",
+    "https://www.bbcgoodfood.com/howto/guide/how-boil-egg",
+    "https://www.bentofocus.com/guides/how-to-focus-during-online-classes",
+    "https://www.bkash.com/en/page/security-tips",
+    "https://www.cdc.gov/clean-hands/about/",
+    "https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/",
+    "https://www.eisenhower.me/eisenhower-matrix/",
+    "https://www.epa.gov/watersense/start-saving",
+    "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-fresh-and-frozen-seafood-safely",
+    "https://www.indeed.com/career-advice/interviewing/introduce-yourself-in-interview",
+    "https://www.indeed.com/career-advice/resumes-cover-letters/how-to-quantify-resume",
+    "https://www.indeed.com/career-advice/resumes-cover-letters/lying-on-resume",
+    "https://www.mediabangladesh.net/e-passport-apply-online-bangladesh/",
+    "https://www.millersville.edu/business/files/archived/lombardo-college-of-business-email-etiquette-guidelines.pdf",
+    "https://www.mirecc.va.gov/visn5/EBT/STAIR/Session-8-Effective-Ways-of-Saying-No-508.pdf",
+    "https://www.pond.com/home/cleaning-routine",
+    "https://www.sofi.com/learn/content/withdraw-money-from-bank-account/",
+    "https://www.towerhamlets.gov.uk/lgnl/business/health_and_safety/fire_safety/fire_safety_at_home.aspx",
+    "https://www.who.int/docs/librariesprovider2/default-document-library/5keys_en.pdf?sfvrsn=6bcc97c1_14",
+    "https://www.who.int/news-room/fact-sheets/detail/salt-reduction",
+    "https://fs.blog/feynman-technique/",
+    "https://en.wikipedia.org/wiki/Sleep_and_memory",
+    "https://en.wikipedia.org/wiki/Glossophobia",
+    "https://www.indeed.com/career-advice/interviewing/how-to-prepare-for-an-interview",
+    "https://www.indeed.com/career-advice/interviewing/questions-to-ask-in-an-interview",
+    "https://en.wikipedia.org/wiki/Water_purification",
+    "https://en.wikipedia.org/wiki/Conflict_resolution",
+    "https://www.govinfo.gov/content/pkg/GOVPUB-FT-PURL-gpo18584/pdf/GOVPUB-FT-PURL-gpo18584.pdf",
+    "https://www.hartlepool.gov.uk/public-transport/travel-safe-hartlepool/3"
+  ],
+  "entries": [
+    {
+      "id": "lif-001",
+      "topic": "পড়াশোনা",
+      "question_bn": "পোমোডোরো পদ্ধতি কী?",
+      "answer_bn": "পোমোডোরো পদ্ধতিতে ২৫ মিনিট মনোযোগ দিয়ে পড়া হয়, তারপর সাধারণত ৫-১০ মিনিটের ছোট বিরতি; চারটি পোমোডোরোর পর সাধারণত ২০-৩০ মিনিটের লম্বা বিরতি নেওয়া হয়।",
+      "question_en": "What is the Pomodoro Technique?",
+      "answer_en": "In the Pomodoro Technique you study with full focus for 25 minutes, then take a short break of typically 5-10 minutes; after four pomodoros you take a longer break of typically 20 to 30 minutes.",
+      "source": "https://en.wikipedia.org/wiki/Pomodoro_Technique"
+    },
+    {
+      "id": "lif-002",
+      "topic": "পড়াশোনা",
+      "question_bn": "পোমোডোরো পদ্ধতি কে আবিষ্কার করেন?",
+      "answer_bn": "পোমোডোরো পদ্ধতি ১৯৮০-এর দশকের শেষ দিকে ফ্রান্সেসকো সিরিলো তৈরি করেন; টমেটো আকৃতির রান্নাঘরের টাইমারের নামে এর নামকরণ হয়।",
+      "question_en": "Who created the Pomodoro Technique?",
+      "answer_en": "The Pomodoro Technique was created by Francesco Cirillo in the late 1980s; it is named after the tomato-shaped kitchen timer he used.",
+      "source": "https://en.wikipedia.org/wiki/Pomodoro_Technique"
+    },
+    {
+      "id": "lif-003",
+      "topic": "পড়াশোনা",
+      "question_bn": "স্পেসড রিপিটিশন কী?",
+      "answer_bn": "স্পেসড রিপিটিশনে পড়া বারবার কিন্তু ক্রমবর্ধমান বিরতিতে পুনরাবৃত্তি করা হয়; এতে দীর্ঘমেয়াদি স্মৃতি তৈরি হয়।",
+      "question_en": "What is spaced repetition?",
+      "answer_en": "Spaced repetition means reviewing material again and again at increasing intervals; this builds long-term memory.",
+      "source": "https://en.wikipedia.org/wiki/Spaced_repetition"
+    },
+    {
+      "id": "lif-004",
+      "topic": "পড়াশোনা",
+      "question_bn": "অ্যাকটিভ রিকল কী?",
+      "answer_bn": "অ্যাকটিভ রিকলে বই বন্ধ করে নিজেকে পরীক্ষা করা হয়—যা মনে আছে তা লিখে বা বলে দেখা হয়; শুধু বারবার পড়ার চেয়ে এতে মনে রাখা ভালো হয়।",
+      "question_en": "What is active recall?",
+      "answer_en": "Active recall means closing the book and testing yourself—writing or saying what you remember; it builds stronger memory than simply re-reading.",
+      "source": "https://en.wikipedia.org/wiki/Active_recall"
+    },
+    {
+      "id": "lif-005",
+      "topic": "পড়াশোনা",
+      "question_bn": "ফাইনম্যান পদ্ধতি কী?",
+      "answer_bn": "ফাইনম্যান পদ্ধতিতে কোনো বিষয় এমনভাবে ব্যাখ্যা লেখা হয় যেন শিশু বুঝতে পারে, প্রয়োজনে নিজের উদাহরণ দিয়ে; যেখানে স্বচ্ছন্দে ব্যাখ্যা করা যায় না, সেখানে ফিরে গিয়ে আবার পড়তে বা গবেষণা করতে হয়।",
+      "question_en": "What is the Feynman Technique?",
+      "answer_en": "In the Feynman Technique you write an explanation of a topic in a way that a child could understand, using original analogies where necessary; wherever you cannot explain it comfortably, you go back and re-read or research the topic.",
+      "source": "https://en.wikipedia.org/wiki/Learning_by_teaching"
+    },
+    {
+      "id": "lif-006",
+      "topic": "পড়াশোনা",
+      "question_bn": "ফাইনম্যান পদ্ধতির ধাপগুলো কী?",
+      "answer_bn": "ফাইনম্যান টেকনিক ব্যবহার করুন: প্রথমে একটি ধারণা বেছে নিন এবং সে সম্পর্কে যা জানেন তা সাজান; দ্বিতীয়ত, শিশু বুঝবে এমন সহজ ভাষায় তা ব্যাখ্যা করুন; তৃতীয়ত, যেখানে আটকে যান সেখানে ফিরে গিয়ে শুধরে নিন; চতুর্থত, অন্য কাউকে শিখিয়ে আপনার বোঝাপড়া যাচাই করুন।",
+      "question_en": "What are the steps of the Feynman Technique?",
+      "answer_en": "Use the Feynman Technique: first, choose a concept and map what you know about it; second, explain it in words a child would understand; third, review and refine where you get stuck; fourth, test your understanding by teaching it to someone else.",
+      "source": "https://fs.blog/feynman-technique/"
+    },
+    {
+      "id": "lif-007",
+      "topic": "পড়াশোনা",
+      "question_bn": "ফ্ল্যাশকার্ড কীভাবে ব্যবহার করতে হয়?",
+      "answer_bn": "ফ্ল্যাশকার্ডের এক পাশে প্রশ্ন বা সংজ্ঞা ও অন্য পাশে উত্তর বা লক্ষ্য শব্দ লিখুন; নিজেকে পরীক্ষা করুন এবং কঠিন কার্ডগুলো বেশি দেখান।",
+      "question_en": "How do you use flashcards?",
+      "answer_en": "Write a question or definition on one side of a flashcard and the answer or target term on the other; test yourself, and show the more difficult cards more often.",
+      "source": "https://en.wikipedia.org/wiki/Flashcard"
+    },
+    {
+      "id": "lif-008",
+      "topic": "পড়াশোনা",
+      "question_bn": "পরীক্ষার আগে মুখস্থ না করে কীভাবে পড়তে হয়?",
+      "answer_bn": "সব পড়া এক লম্বা সেশনে গুঁজে না পড়ে পড়া সময়জুড়ে ছড়িয়ে দিন — স্পেসিং বা বণ্টিত শেখা — এতে তথ্য দীর্ঘদিন মনে থাকে।",
+      "question_en": "How should you study before an exam without cramming?",
+      "answer_en": "Instead of cramming all study materials into one long session, spread your study over time — spacing, also called distributed learning — which helps you remember information for a longer period of time.",
+      "source": "https://en.wikipedia.org/wiki/Study_skills"
+    },
+    {
+      "id": "lif-009",
+      "topic": "পড়াশোনা",
+      "question_bn": "নোট নেওয়ার ভালো উপায় কী?",
+      "answer_bn": "কর্নেল নোট পদ্ধতি ব্যবহার করুন: এক কলামে পাঠের নোট, এক কলামে প্রশ্ন ও মূল শব্দ, আর নিচে সারসংক্ষেপ; নোট এমনভাবে সাজান যাতে পরে সম্পাদনা ও পুনরাবৃত্তি করা যায়।",
+      "question_en": "What is a good way to take notes?",
+      "answer_en": "Use a method like Cornell Notes: a notes column for the lesson, a cues column for questions and key words, and a summary strip at the bottom; organise your notes so you can edit and review them.",
+      "source": "https://en.wikipedia.org/wiki/Note-taking"
+    },
+    {
+      "id": "lif-010",
+      "topic": "পড়াশোনা",
+      "question_bn": "মাইন্ড ম্যাপ কী?",
+      "answer_bn": "মাইন্ড ম্যাপ হলো একটি বিষয়ের মূল ধারণা মাঝখানে রেখে শাখা-প্রশাখায় সম্পর্কিত ধারণাগুলো সাজানো; এতে বিষয়টি এক নজরে বোঝা যায়।",
+      "question_en": "What is a mind map?",
+      "answer_en": "A mind map puts the main idea in the centre and branches related ideas around it, so the whole topic can be seen at a glance.",
+      "source": "https://en.wikipedia.org/wiki/Mind_map"
+    },
+    {
+      "id": "lif-011",
+      "topic": "পড়াশোনা",
+      "question_bn": "ইন্টারলিভিং কী?",
+      "answer_bn": "ইন্টারলিভিং হলো একটানা এক বিষয় না পড়ে এক সেশনে ভিন্ন ভিন্ন বিষয় মিশিয়ে পড়া; অন্য বিষয় পড়ার ফলে পুনরাবৃত্তির মাঝে যে বিরতি তৈরি হয় তা দীর্ঘমেয়াদি ফলাফল ভালো করে।",
+      "question_en": "What is interleaving?",
+      "answer_en": "Interleaving means mixing different topics in one study session instead of studying one topic for hours; the delay between repetitions created by studying another subject improves long-term performance.",
+      "source": "https://en.wikipedia.org/wiki/Desirable_difficulty"
+    },
+    {
+      "id": "lif-012",
+      "topic": "পড়াশোনা",
+      "question_bn": "পড়ার জন্য ভালো পরিবেশ কেমন?",
+      "answer_bn": "পড়ার জন্য ভালো জায়গা হলো নির্দিষ্ট, শান্ত স্থান যেখানে ভালো আলো আছে; গভীর মনোযোগের জন্য সোশ্যাল মিডিয়া ও নোটিফিকেশনের মতো ডিজিটাল বিক্ষেপ সীমিত করা জরুরি।",
+      "question_en": "What is a good study environment?",
+      "answer_en": "A good study place is a dedicated, quiet spot with good lighting; limiting digital distractions such as social media and notifications is crucial for deep, focused work.",
+      "source": "https://mics.edu.gh/how-to-create-a-productive-study-environment/"
+    },
+    {
+      "id": "lif-013",
+      "topic": "পড়াশোনা",
+      "question_bn": "পরীক্ষার চাপ কীভাবে কমানো যায়?",
+      "answer_bn": "পরীক্ষার চাপ কমাতে ঘুম, সঠিক পুষ্টি, ব্যায়াম ও ধ্যান করুন, চাপ ছাড়া পড়ুন এবং পরীক্ষার সময় চাপ কমানোর অভ্যাস গড়ুন, যেমন ধীরে শ্বাস নেওয়া।",
+      "question_en": "How can exam stress be reduced?",
+      "answer_en": "Reduce exam stress with sleep, proper nutrition, exercise and meditation, studying without stress, and habits that reduce stress during the test, such as slow breathing.",
+      "source": "https://en.wikipedia.org/wiki/Test_anxiety"
+    },
+    {
+      "id": "lif-014",
+      "topic": "পড়াশোনা",
+      "question_bn": "ভালোভাবে শেখার জন্য ঘুম কেন দরকার?",
+      "answer_bn": "ঘুমের সময় স্মৃতি স্থিতিশীল হয় এবং আরও ভালোভাবে সংহত হয়, তাই পড়াশোনার পর যথেষ্ট ঘুমালে যা শিখেছেন তা মনে রাখতে সাহায্য হয়।",
+      "question_en": "Why is sleep needed for good learning?",
+      "answer_en": "During sleep, memories are stabilized and better consolidated, so getting enough sleep after studying helps you remember what you learned.",
+      "source": "https://en.wikipedia.org/wiki/Sleep_and_memory"
+    },
+    {
+      "id": "lif-015",
+      "topic": "সময় ব্যবস্থাপনা",
+      "question_bn": "টাইম ব্লকিং কী?",
+      "answer_bn": "টাইম ব্লকিং হলো একটি দিন বা সপ্তাহকে ছোট ছোট ভাগে বা ব্লকে ভাগ করা, যেখানে প্রতিটি ব্লক একটি নির্দিষ্ট কাজের জন্য।",
+      "question_en": "What is time blocking?",
+      "answer_en": "Time blocking means dividing a day or week into smaller segments or blocks, each assigned to a specific task.",
+      "source": "https://en.wikipedia.org/wiki/Timeblocking"
+    },
+    {
+      "id": "lif-016",
+      "topic": "সময় ব্যবস্থাপনা",
+      "question_bn": "কাজের তালিকা (টু-ডু লিস্ট) কীভাবে বানাতে হয়?",
+      "answer_bn": "দিনের কাজগুলো গুরুত্ব অনুযায়ী সাজিয়ে তালিকা করুন এবং সেই ক্রমে একটা একটা করে করুন।",
+      "question_en": "How do you make a to-do list?",
+      "answer_en": "List the day's tasks in order of importance and do them in that order, one at a time.",
+      "source": "https://en.wikipedia.org/wiki/Time_management"
+    },
+    {
+      "id": "lif-017",
+      "topic": "সময় ব্যবস্থাপনা",
+      "question_bn": "প্রোক্রাস্টিনেশন (কাজ ফেলে রাখা) কীভাবে কমানো যায়?",
+      "answer_bn": "বড় কাজ একবারে পুরোটা করার চেষ্টা না করে ছোট ছোট সময়ের ব্লকে ভাগ করে করুন, যাতে কাজটি ভয়ঙ্কর মনে না হয়।",
+      "question_en": "How can procrastination be reduced?",
+      "answer_en": "Approach a big task in small blocks of time instead of attempting the whole problem at once, which can feel intimidating.",
+      "source": "https://en.wikipedia.org/wiki/Procrastination"
+    },
+    {
+      "id": "lif-018",
+      "topic": "সময় ব্যবস্থাপনা",
+      "question_bn": "গভীর কাজ (ডিপ ওয়ার্ক) কী?",
+      "answer_bn": "গভীর কাজ হলো ইমেইল ও সোশ্যাল মিডিয়ার মতো বিক্ষেপ ছাড়া মনোযোগের টুকরো সময়ে বুদ্ধিবৃত্তিক কঠিন কাজ করা।",
+      "question_en": "What is deep work?",
+      "answer_en": "Deep work is studying or working for focused chunks of time on intellectually demanding tasks, without distractions such as email and social media.",
+      "source": "https://en.wikipedia.org/wiki/Deep_work"
+    },
+    {
+      "id": "lif-019",
+      "topic": "সময় ব্যবস্থাপনা",
+      "question_bn": "দিনের পরিকল্পনা কখন করা ভালো?",
+      "answer_bn": "দিনের পরিকল্পনা আগের রাতে বা সকালে করা ভালো; এতে দিনের কাজগুলো স্পষ্ট থাকে ও সময় নষ্ট কম হয়।",
+      "question_en": "When is the best time to plan the day?",
+      "answer_en": "It is best to plan the day the night before or in the morning, so the day's tasks are clear and less time is wasted.",
+      "source": "https://daymaxplanner.com/blog/guides/how-to-plan-your-day/"
+    },
+    {
+      "id": "lif-020",
+      "topic": "সময় ব্যবস্থাপনা",
+      "question_bn": "মাল্টিটাস্কিং কেন খারাপ?",
+      "answer_bn": "একসঙ্গে অনেক কাজ করলে মনোযোগ ভাগ হয়ে যায় ও ভুলের সম্ভাবনা বাড়ে; কাজের মধ্যে বারবার বদল করলে সময়ও নষ্ট হয়, তাই একবারে একটি কাজে মনোযোগ দিলে কাজ ভালো হয়।",
+      "question_en": "Why is multitasking bad?",
+      "answer_en": "Doing many things at once splits attention and makes you prone to errors; switching between tasks also wastes time, so focusing on one task at a time gives better results.",
+      "source": "https://en.wikipedia.org/wiki/Human_multitasking"
+    },
+    {
+      "id": "lif-021",
+      "topic": "যোগাযোগ",
+      "question_bn": "ভালো যোগাযোগের মূল উপাদান কী?",
+      "answer_bn": "ভালো যোগাযোগে স্পষ্ট কথা, মনোযোগ দিয়ে শোনা, সঠিক শারীরিক ভাষা ও অন্যের দৃষ্টিভঙ্গি বোঝা জরুরি।",
+      "question_en": "What are the key parts of good communication?",
+      "answer_en": "Good communication needs clear speech, careful listening, appropriate body language and understanding the other person's view.",
+      "source": "https://en.wikipedia.org/wiki/Communication"
+    },
+    {
+      "id": "lif-022",
+      "topic": "যোগাযোগ",
+      "question_bn": "সক্রিয়ভাবে শোনা (অ্যাকটিভ লিসেনিং) কী?",
+      "answer_bn": "সক্রিয়ভাবে শোনা মানে বক্তা কী বোঝাতে চাইছেন তাতে মনোযোগ দেওয়া এবং প্রয়োজনে স্পষ্ট করে জিজ্ঞাসা করা; নিজের ভাষায় আবার বলা ও খোলামেলা প্রশ্ন করা এতে সাহায্য করে।",
+      "question_en": "What is active listening?",
+      "answer_en": "Active listening means paying attention to what the speaker is trying to communicate and asking for clarification where necessary; paraphrasing and asking open-ended questions help.",
+      "source": "https://en.wikipedia.org/wiki/Active_listening"
+    },
+    {
+      "id": "lif-023",
+      "topic": "যোগাযোগ",
+      "question_bn": "জনসমক্ষে কথা বলার ভয় কীভাবে কমানো যায়?",
+      "answer_bn": "বক্তৃতা দেওয়ার আগে ভালোভাবে প্রস্তুতি নিন ও মহড়া দিন; পাবলিক স্পিকিংয়ের প্রশিক্ষণ কোর্স ও টোস্টমাস্টার্স ইন্টারন্যাশনালের মতো সংগঠন বক্তৃতার ভয়কে সহনীয় মাত্রায় কমাতে সাহায্য করতে পারে।",
+      "question_en": "How can fear of public speaking be reduced?",
+      "answer_en": "Prepare and rehearse well before speaking; training courses in public speaking and organisations such as Toastmasters International can help reduce the fear of public speaking to manageable levels.",
+      "source": "https://en.wikipedia.org/wiki/Glossophobia"
+    },
+    {
+      "id": "lif-024",
+      "topic": "ইমেইল",
+      "question_bn": "ভালো পেশাদার ইমেইলের গঠন কেমন?",
+      "answer_bn": "ভালো পেশাদার ইমেইলে স্পষ্ট ও সংক্ষিপ্ত বিষয়-লাইন, ভদ্র অভিবাদন এবং উদ্দেশ্য স্পষ্ট ও সরাসরি বলা সংক্ষিপ্ত বার্তা থাকে।",
+      "question_en": "What is the structure of a good professional email?",
+      "answer_en": "A good professional email has a clear and concise subject line, a polite greeting, and a short message that states its purpose clearly and directly.",
+      "source": "https://www.millersville.edu/business/files/archived/lombardo-college-of-business-email-etiquette-guidelines.pdf"
+    },
+    {
+      "id": "lif-025",
+      "topic": "ইমেইল",
+      "question_bn": "ইমেইল লেখার সময় কী এড়ানো উচিত?",
+      "answer_bn": "সব বড় হাতের অক্ষরে লিখবেন না, এটি চিৎকার করার মতো মনে হয়; স্পষ্ট ও সংক্ষেপে লিখুন, বানান যাচাই করুন এবং মনে রাখুন যে পোস্ট সহজেই সবার কাছে পৌঁছে যেতে পারে।",
+      "question_en": "What should be avoided when writing an email?",
+      "answer_en": "Avoid writing in all capital letters, which is considered shouting; write clearly and briefly, check your spelling, and remember that posts can easily become public.",
+      "source": "https://en.wikipedia.org/wiki/Netiquette"
+    },
+    {
+      "id": "lif-026",
+      "topic": "ইমেইল",
+      "question_bn": "ইমেইলের বিষয় (সাবজেক্ট) কেন গুরুত্বপূর্ণ?",
+      "answer_bn": "বিষয় দেখেই গ্রহণকারী বোঝে ইমেইলটি কী নিয়ে; স্পষ্ট বিষয়-লাইন প্রাপকদের তাদের ইমেইল অগ্রাধিকার দিতে ও আপনার ইমেইলের উদ্দেশ্য বুঝতে সাহায্য করে।",
+      "question_en": "Why is the email subject line important?",
+      "answer_en": "The recipient understands what an email is about from its subject; a clear subject line helps recipients prioritize their emails and understand the purpose of yours.",
+      "source": "https://www.millersville.edu/business/files/archived/lombardo-college-of-business-email-etiquette-guidelines.pdf"
+    },
+    {
+      "id": "lif-027",
+      "topic": "ইমেইল",
+      "question_bn": "ধন্যবাদ ইমেইল কখন পাঠাতে হয়?",
+      "answer_bn": "সাক্ষাৎকার বা সভার পর ২৪ ঘণ্টার মধ্যে ধন্যবাদ ইমেইল পাঠানো ভালো অভ্যাস; এতে একটি মূল আলোচনার বিষয় উল্লেখ করুন।",
+      "question_en": "When should a thank-you email be sent?",
+      "answer_en": "Send a thank-you email within 24 hours of an interview or meeting; mention one key point from the conversation.",
+      "source": "https://hbr.org/2022/11/how-to-write-a-thank-you-email-after-an-interview"
+    },
+    {
+      "id": "lif-028",
+      "topic": "সিভি",
+      "question_bn": "সিভি কী?",
+      "answer_bn": "সিভি হলো আপনার পটভূমি, দক্ষতা ও অর্জন তুলে ধরা একটি নথি, সাধারণত চাকরির জন্য আবেদন করার সময় ব্যবহৃত আপনার প্রাসঙ্গিক কাজের অভিজ্ঞতা ও শিক্ষার সংক্ষিপ্ত সারসংক্ষেপ।",
+      "question_en": "What is a CV?",
+      "answer_en": "A CV is a document that presents your background, skills and accomplishments, usually a short summary of your relevant job experience and education, used when applying for a job.",
+      "source": "https://en.wikipedia.org/wiki/R%C3%A9sum%C3%A9"
+    },
+    {
+      "id": "lif-029",
+      "topic": "সিভি",
+      "question_bn": "ভালো সিভিতে কী কী থাকা উচিত?",
+      "answer_bn": "ভালো সিভিতে শিক্ষাগত যোগ্যতা, কাজের অভিজ্ঞতা ও দক্ষতা থাকে, যা প্রতিটি চাকরির আবেদন অনুযায়ী সাজানো হয়।",
+      "question_en": "What should a good CV contain?",
+      "answer_en": "A good CV contains education, work experience and skills, adapted to each job you apply for.",
+      "source": "https://en.wikipedia.org/wiki/R%C3%A9sum%C3%A9"
+    },
+    {
+      "id": "lif-030",
+      "topic": "সিভি",
+      "question_bn": "সিভিতে সংখ্যা ব্যবহার করা কেন ভালো?",
+      "answer_bn": "সিভিতে সংখ্যা দিয়ে ফলাফল দেখানো ভালো—যেমন 'বিক্রি ২০ শতাংশ বাড়িয়েছি' বা '১০ জনের দল পরিচালনা করেছি'—এতে আপনার কাজের প্রমাণ মেলে।",
+      "question_en": "Why use numbers in a CV?",
+      "answer_en": "Showing results with numbers on a CV—such as 'increased sales by 20 percent' or 'managed a team of 10'—gives proof of your work.",
+      "source": "https://www.indeed.com/career-advice/resumes-cover-letters/how-to-quantify-resume"
+    },
+    {
+      "id": "lif-031",
+      "topic": "সিভি",
+      "question_bn": "সিভিতে অ্যাকশন ভার্ব কী?",
+      "answer_bn": "কার্যকর সিভিতে দায়িত্ব ও অর্জন তুলে ধরতে ক্রিয়াপদ ব্যাপকভাবে ব্যবহার করা হয়।",
+      "question_en": "What are action verbs in a CV?",
+      "answer_en": "Effective CVs make heavy use of action verbs to display duties and accomplishments in a flattering manner.",
+      "source": "https://en.wikipedia.org/wiki/R%C3%A9sum%C3%A9"
+    },
+    {
+      "id": "lif-032",
+      "topic": "সিভি",
+      "question_bn": "সিভি কত পৃষ্ঠার হওয়া উচিত?",
+      "answer_bn": "সিভি সাধারণত ১-২ পৃষ্ঠার হওয়া উচিত; অপ্রয়োজনীয় তথ্য না দিয়ে সংক্ষিপ্ত ও প্রাসঙ্গিক রাখুন।",
+      "question_en": "How long should a CV be?",
+      "answer_en": "A CV should usually be 1-2 pages; keep it short and relevant without unnecessary details.",
+      "source": "https://en.wikipedia.org/wiki/R%C3%A9sum%C3%A9"
+    },
+    {
+      "id": "lif-033",
+      "topic": "সাক্ষাৎকার",
+      "question_bn": "চাকরির সাক্ষাৎকারের প্রস্তুতি কীভাবে নিতে হয়?",
+      "answer_bn": "সাক্ষাৎকারের আগে প্রতিষ্ঠান সম্পর্কে জানুন, সাধারণ প্রশ্নের উত্তর অনুশীলন করুন এবং নিজের অভিজ্ঞতার উদাহরণ প্রস্তুত রাখুন।",
+      "question_en": "How do you prepare for a job interview?",
+      "answer_en": "Before an interview, learn about the organisation, practise answers to common questions, and prepare examples from your own experience.",
+      "source": "https://www.indeed.com/career-advice/interviewing/how-to-prepare-for-an-interview"
+    },
+    {
+      "id": "lif-034",
+      "topic": "সাক্ষাৎকার",
+      "question_bn": "সাক্ষাৎকারে STAR পদ্ধতি কী?",
+      "answer_bn": "STAR পদ্ধতিতে অভিজ্ঞতা বলা হয় চার ধাপে: পরিস্থিতি (Situation), কাজ (Task), কর্ম (Action) ও ফলাফল (Result)।",
+      "question_en": "What is the STAR method in interviews?",
+      "answer_en": "The STAR method describes experience in four steps: Situation, Task, Action and Result.",
+      "source": "https://successworks.wisc.edu/the-basics/preparing-for-your-interview-2/the-star-method/"
+    },
+    {
+      "id": "lif-035",
+      "topic": "সাক্ষাৎকার",
+      "question_bn": "সাক্ষাৎকারে কী প্রশ্ন করা যেতে পারে?",
+      "answer_bn": "সাক্ষাৎকারে আপনি ভূমিকা, দল, সাফল্য কেমন দেখায় এবং প্রক্রিয়ার পরবর্তী ধাপ সম্পর্কে প্রশ্ন করতে পারেন।",
+      "question_en": "What questions can you ask in an interview?",
+      "answer_en": "In an interview you can ask about the role, the team, what success looks like, and the next steps in the process.",
+      "source": "https://www.indeed.com/career-advice/interviewing/questions-to-ask-in-an-interview"
+    },
+    {
+      "id": "lif-036",
+      "topic": "সাক্ষাৎকার",
+      "question_bn": "সাক্ষাৎকারের পর কী করতে হয়?",
+      "answer_bn": "সাক্ষাৎকারের পর ২৪ ঘণ্টার মধ্যে সংক্ষিপ্ত ও আন্তরিক ধন্যবাদ ইমেইল পাঠান।",
+      "question_en": "What should you do after an interview?",
+      "answer_en": "After an interview, send a short, sincere thank-you email within 24 hours.",
+      "source": "https://hbr.org/2022/11/how-to-write-a-thank-you-email-after-an-interview"
+    },
+    {
+      "id": "lif-037",
+      "topic": "জাতীয় পরিচয়পত্র",
+      "question_bn": "জাতীয় পরিচয়পত্র (এনআইডি) কী?",
+      "answer_bn": "জাতীয় পরিচয়পত্র প্রত্যেক বাংলাদেশি নাগরিককে ১৬ বছর বয়স পূর্ণ হলে দেওয়া হয়; ২০১৬ সালের অক্টোবর থেকে কাগজের কার্ডের বদলে বায়োমেট্রিক, মাইক্রোচিপ-সম্বলিত স্মার্ট এনআইডি কার্ড দেওয়া হচ্ছে।",
+      "question_en": "What is the National Identity Card (NID)?",
+      "answer_en": "The National Identity Card is an identity card issued to every Bangladeshi citizen upon turning 16 years of age; since October 2016, the paper cards have been replaced by biometric, microchip-embedded Smart NID cards.",
+      "source": "https://en.wikipedia.org/wiki/National_identity_card_%28Bangladesh%29"
+    },
+    {
+      "id": "lif-038",
+      "topic": "জাতীয় পরিচয়পত্র",
+      "question_bn": "এনআইডি কার্ড কে পেতে পারে?",
+      "answer_bn": "বাংলাদেশের যে কোনো নাগরিক যার বয়স ১৬ বছর বা তার বেশি, তিনি এনআইডি কার্ডের জন্য আবেদন করতে পারেন।",
+      "question_en": "Who can get an NID card?",
+      "answer_en": "Any citizen of Bangladesh who is 16 years or older can apply for an NID card.",
+      "source": "https://en.wikipedia.org/wiki/National_identity_card_%28Bangladesh%29"
+    },
+    {
+      "id": "lif-039",
+      "topic": "জাতীয় পরিচয়পত্র",
+      "question_bn": "এনআইডির জন্য অনলাইনে আবেদন কীভাবে করতে হয়?",
+      "answer_bn": "প্রথমে services.nidw.gov.bd-তে অনলাইনে নিবন্ধন করে ব্যক্তিগত তথ্য জমা দিন, ফরম-২ প্রিন্ট করুন, তারপর সহায়ক কাগজপত্র নিয়ে নির্ধারিত উপজেলা বা থানা নির্বাচন অফিসে গিয়ে বায়োমেট্রিক নিবন্ধন করুন।",
+      "question_en": "How do you apply for an NID online?",
+      "answer_en": "First register online on services.nidw.gov.bd and submit your personal details, print Form-2, then visit the designated Upazila or Thana Election Office with your supporting documents for biometric enrolment.",
+      "source": "https://bdmarketinsights.com/guides/smart-nid-card-application-correction-guide-bangladesh/"
+    },
+    {
+      "id": "lif-040",
+      "topic": "জাতীয় পরিচয়পত্র",
+      "question_bn": "এনআইডির জন্য কী কী কাগজপত্র লাগে?",
+      "answer_bn": "এনআইডির জন্য জন্ম নিবন্ধন সনদ, এসএসসি সার্টিফিকেট, নাগরিকত্ব সনদ, ঠিকানার প্রমাণ (বিদ্যুৎ বিল) এবং বাবা-মা বা স্বামী/স্ত্রীর এনআইডির কপি লাগতে পারে।",
+      "question_en": "What documents are needed for an NID?",
+      "answer_en": "For an NID you may need a birth registration certificate, SSC certificate, citizenship certificate, proof of address (electricity bill) and copies of parents' or spouse's NID.",
+      "source": "https://bdmarketinsights.com/guides/smart-nid-card-application-correction-guide-bangladesh/"
+    },
+    {
+      "id": "lif-041",
+      "topic": "জাতীয় পরিচয়পত্র",
+      "question_bn": "এনআইডির বায়োমেট্রিক নিবন্ধন কী?",
+      "answer_bn": "অনলাইন আবেদনের পর স্থানীয় নির্বাচন অফিসে গিয়ে ছবি, আঙুলের ছাপ, আইরিস স্ক্যান ও স্বাক্ষর দিতে হয়; এটাই বায়োমেট্রিক নিবন্ধন।",
+      "question_en": "What is biometric enrolment for NID?",
+      "answer_en": "After applying online, you must visit the local election office to give your photograph, fingerprints, iris scan and signature; this is biometric enrolment.",
+      "source": "https://bdmarketinsights.com/guides/smart-nid-card-application-correction-guide-bangladesh/"
+    },
+    {
+      "id": "lif-042",
+      "topic": "জাতীয় পরিচয়পত্র",
+      "question_bn": "এনআইডি কার্ড কী কী কাজে লাগে?",
+      "answer_bn": "এনআইডি ১৮ বছর পূর্ণ হলে ভোট দেওয়া, ড্রাইভিং লাইসেন্স বা পাসপোর্ট করা, জমি কেনা-বেচা, ব্যাংক অ্যাকাউন্ট খোলা, ব্যাংক ঋণ নেওয়া এবং সরকারি পেনশন ও আর্থিক সহায়তা পেতে ব্যবহার করা হয়।",
+      "question_en": "What is an NID card used for?",
+      "answer_en": "An NID is used to vote after turning 18, get a driving licence or passport, buy or sell land, open a bank account, take a bank loan, and receive government pensions and financial aid.",
+      "source": "https://en.wikipedia.org/wiki/National_identity_card_%28Bangladesh%29"
+    },
+    {
+      "id": "lif-043",
+      "topic": "জন্ম নিবন্ধন",
+      "question_bn": "জন্ম নিবন্ধন সনদ কী?",
+      "answer_bn": "জন্ম নিবন্ধন সনদ হলো জন্মের সরকারি প্রমাণপত্র; এতে নাম, জন্ম তারিখ, জন্মস্থান ও বাবা-মায়ের নাম থাকে।",
+      "question_en": "What is a birth registration certificate?",
+      "answer_en": "A birth registration certificate is the official proof of birth; it records the name, date of birth, place of birth and parents' names.",
+      "source": "https://en.wikipedia.org/wiki/Birth_certificate"
+    },
+    {
+      "id": "lif-044",
+      "topic": "জন্ম নিবন্ধন",
+      "question_bn": "জন্ম নিবন্ধন কেন দরকার?",
+      "answer_bn": "জন্ম নিবন্ধন সনদ স্কুলে ভর্তি, এনআইডি, পাসপোর্ট ও অন্যান্য সরকারি কাজে দরকার হয়।",
+      "question_en": "Why is birth registration needed?",
+      "answer_en": "A birth registration certificate is needed for school admission, NID, passport and other official work.",
+      "source": "https://bprglobal.co/resources/bangladesh-legal-services/birth-registration/"
+    },
+    {
+      "id": "lif-045",
+      "topic": "পাসপোর্ট",
+      "question_bn": "বাংলাদেশের পাসপোর্ট কী?",
+      "answer_bn": "বাংলাদেশের পাসপোর্ট হলো নাগরিকের পরিচয় ও বিদেশ ভ্রমণের সরকারি দলিল; বর্তমানে ই-পাসপোর্ট দেওয়া হয়।",
+      "question_en": "What is a Bangladeshi passport?",
+      "answer_en": "A Bangladeshi passport is the official document of a citizen's identity and foreign travel; e-passports are now issued.",
+      "source": "https://en.wikipedia.org/wiki/Bangladeshi_passport"
+    },
+    {
+      "id": "lif-046",
+      "topic": "পাসপোর্ট",
+      "question_bn": "পাসপোর্টের জন্য কী কী কাগজপত্র লাগে?",
+      "answer_bn": "পাসপোর্টের জন্য সাধারণত এনআইডি বা জন্ম নিবন্ধন সনদ, ছবি ও আবেদন ফরম লাগে; প্রক্রিয়া ও ফি পরিবর্তন হতে পারে বলে অফিসিয়াল তথ্য দেখে নেওয়া উচিত।",
+      "question_en": "What documents are needed for a passport?",
+      "answer_en": "A passport usually needs an NID or birth registration certificate, photographs and an application form; as the process and fees can change, check the official information first.",
+      "source": "https://www.mediabangladesh.net/e-passport-apply-online-bangladesh/"
+    },
+    {
+      "id": "lif-047",
+      "topic": "ব্যাংক",
+      "question_bn": "ব্যাংক অ্যাকাউন্ট কী?",
+      "answer_bn": "ব্যাংক অ্যাকাউন্ট হলো ব্যাংক পরিচালিত একটি আর্থিক হিসাব, যেখানে ব্যাংক ও গ্রাহকের মধ্যে আর্থিক লেনদেন লেখা থাকে; হিসাবের শর্ত অনুযায়ী টাকা জমা ও তোলা যায়।",
+      "question_en": "What is a bank account?",
+      "answer_en": "A bank account is a financial account maintained by a bank in which the financial transactions between the bank and a customer are recorded; funds can be deposited and withdrawn in line with the account's terms.",
+      "source": "https://en.wikipedia.org/wiki/Bank_account"
+    },
+    {
+      "id": "lif-048",
+      "topic": "ব্যাংক",
+      "question_bn": "সঞ্চয়ী হিসাব (সেভিংস অ্যাকাউন্ট) কী?",
+      "answer_bn": "সঞ্চয়ী হিসাবে টাকা জমা রাখা যায় ও প্রয়োজনে তোলা যায় এবং জমা টাকার ওপর সুদ পাওয়া যায়।",
+      "question_en": "What is a savings account?",
+      "answer_en": "In a savings account you can deposit money, withdraw it when needed, and earn interest on the deposited money.",
+      "source": "https://en.wikipedia.org/wiki/Savings_account"
+    },
+    {
+      "id": "lif-049",
+      "topic": "ব্যাংক",
+      "question_bn": "স্থায়ী আমানত (ফিক্সড ডিপোজিট) কী?",
+      "answer_bn": "স্থায়ী আমানত হলো আর্থিক প্রতিষ্ঠানে নির্দিষ্ট মেয়াদপূর্তির তারিখ বা মেয়াদসহ জমা, যাকে সাধারণত এর 'মেয়াদ' বলা হয়; যেকোনো সময় নোটিশ বা জরিমানা ছাড়া তোলা যায় এমন আমানত স্থায়ী আমানত নয়।",
+      "question_en": "What is a fixed deposit?",
+      "answer_en": "A fixed deposit is a deposit in a financial institution with a specific maturity date or period to maturity, commonly called its 'term'; a deposit that can be withdrawn at any time without notice or penalty is an at-call deposit, not a time deposit.",
+      "source": "https://en.wikipedia.org/wiki/Time_deposit"
+    },
+    {
+      "id": "lif-050",
+      "topic": "ব্যাংক",
+      "question_bn": "বিশেষ নোটিশ আমানত (এসএনডি) কী?",
+      "answer_bn": "বিশেষ নোটিশ আমানত হলো এমন আমানত যেখানে টাকা তুলতে আগে থেকে নোটিশ দিতে হয়; এ ধরনের আমানত কার্যত স্থায়ী আমানত।",
+      "question_en": "What is a Special Notice Deposit (SND)?",
+      "answer_en": "A Special Notice Deposit is a deposit that requires notice of withdrawal to be given; such deposits are effectively time deposits.",
+      "source": "https://en.wikipedia.org/wiki/Time_deposit"
+    },
+    {
+      "id": "lif-051",
+      "topic": "ব্যাংক",
+      "question_bn": "মোবাইল ব্যাংকিং কী?",
+      "answer_bn": "মোবাইল ব্যাংকিং হলো মোবাইল অ্যাপ দিয়ে অ্যাকাউন্টের ব্যালান্স দেখা, ইলেকট্রনিকভাবে বিল দেওয়া, চেক জমা দেওয়া, এক ব্যক্তি থেকে আরেক ব্যক্তিকে টাকা পাঠানো ও অর্থ স্থানান্তর করা; বাংলাদেশে প্রথম মোবাইল ব্যাংকিং সেবা ২০১১ সালের ৩১ মার্চ ডাচ-বাংলা ব্যাংক চালু করে।",
+      "question_en": "What is mobile banking?",
+      "answer_en": "Mobile banking means using a mobile app to check account balances, pay bills electronically, deposit cheques remotely, make person-to-person payments and transfer funds; Dutch-Bangla Bank launched the first mobile banking service in Bangladesh on 31 March 2011.",
+      "source": "https://en.wikipedia.org/wiki/Mobile_banking"
+    },
+    {
+      "id": "lif-052",
+      "topic": "ব্যাংক",
+      "question_bn": "এজেন্ট ব্যাংকিং কী?",
+      "answer_bn": "এজেন্ট ব্যাংকিং হলো ব্যাংকের এজেন্টের মাধ্যমে গ্রাম বা দূরবর্তী এলাকায় ব্যাংক সেবা পৌঁছে দেওয়া।",
+      "question_en": "What is agent banking?",
+      "answer_en": "Agent banking means delivering banking services in villages and remote areas through agents of a bank.",
+      "source": "https://www.bb.org.bd//pub/special/sp2025-02.pdf"
+    },
+    {
+      "id": "lif-053",
+      "topic": "ব্যাংক",
+      "question_bn": "নো-ফ্রিল অ্যাকাউন্ট কী?",
+      "answer_bn": "নো-ফ্রিল অ্যাকাউন্ট হলো কম খরচে ও সহজ শর্তে খোলা যায় এমন ব্যাংক হিসাব, যা আর্থিক অন্তর্ভুক্তির জন্য তৈরি।",
+      "question_en": "What is a no-frills account?",
+      "answer_en": "A no-frills account is a bank account that can be opened cheaply and with simple conditions, created for financial inclusion.",
+      "source": "https://en.wikipedia.org/wiki/Financial_inclusion"
+    },
+    {
+      "id": "lif-054",
+      "topic": "ব্যাংক",
+      "question_bn": "ব্যাংক হিসাব খুলতে কী লাগে?",
+      "answer_bn": "ব্যাংক হিসাব খুলতে সাধারণত এনআইডি, ছবি, ঠিকানার প্রমাণ ও প্রাথমিক জমা লাগে; প্রতিটি ব্যাংকের নিয়ম কিছুটা ভিন্ন হতে পারে।",
+      "question_en": "What is needed to open a bank account?",
+      "answer_en": "Opening a bank account usually needs an NID, photographs, proof of address and an initial deposit; each bank's rules may differ slightly.",
+      "source": "https://studybd.org/how-to-open-bank-account-in-bangladesh/"
+    },
+    {
+      "id": "lif-055",
+      "topic": "টাকা",
+      "question_bn": "বাজেট কী?",
+      "answer_bn": "বাজেট হলো নির্দিষ্ট সময়ের জন্য হিসাব-পরিকল্পনা, যা সাধারণত আর্থিক হয়; ব্যক্তিগত বাজেট হলো ভবিষ্যৎ ব্যক্তিগত আয়কে খরচ, সঞ্চয় ও ঋণ পরিশোধে বণ্টনের আর্থিক পরিকল্পনা।",
+      "question_en": "What is a budget?",
+      "answer_en": "A budget is a calculation plan, usually but not always financial, for a defined period; a personal budget is a finance plan that allocates future personal income towards expenses, savings and debt repayment.",
+      "source": "https://en.wikipedia.org/wiki/Budget"
+    },
+    {
+      "id": "lif-056",
+      "topic": "টাকা",
+      "question_bn": "জরুরি তহবিল কী?",
+      "answer_bn": "জরুরি তহবিল হলো অপ্রত্যাশিত খরচ বা আর্থিক জরুরি অবস্থার জন্য আলাদা করে রাখা নগদ অর্থ, যেমন গাড়ি বা বাড়ি মেরামত, চিকিৎসা বিল বা আয় বন্ধ হয়ে যাওয়া।",
+      "question_en": "What is an emergency fund?",
+      "answer_en": "An emergency fund is a cash reserve set aside for unplanned expenses or financial emergencies, such as car repairs, home repairs, medical bills or a loss of income.",
+      "source": "https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/"
+    },
+    {
+      "id": "lif-057",
+      "topic": "টাকা",
+      "question_bn": "চক্রবৃদ্ধি সুদ কী?",
+      "answer_bn": "চক্রবৃদ্ধি সুদ হলো মূলধন ও আগে জমা হওয়া সুদের ওপর জমা হওয়া সুদ।",
+      "question_en": "What is compound interest?",
+      "answer_en": "Compound interest is interest accumulated from a principal sum and previously accumulated interest.",
+      "source": "https://en.wikipedia.org/wiki/Compound_interest"
+    },
+    {
+      "id": "lif-058",
+      "topic": "টাকা",
+      "question_bn": "ঋণ নেওয়ার আগে কী ভাবা উচিত?",
+      "answer_bn": "ঋণ নেওয়ার আগে ঋণ চুক্তি দেখে নিন: এতে সাধারণত ধার করা মূল টাকার পরিমাণ, ঋণদাতা যে সুদের হার নিচ্ছে এবং পরিশোধের তারিখ লেখা থাকে।",
+      "question_en": "What should you think about before taking a loan?",
+      "answer_en": "Before taking a loan, check the loan agreement: it normally specifies the principal amount borrowed, the interest rate the lender is charging, and the date of repayment.",
+      "source": "https://en.wikipedia.org/wiki/Loan"
+    },
+    {
+      "id": "lif-059",
+      "topic": "টাকা",
+      "question_bn": "খরচ কমানোর উপায় কী?",
+      "answer_bn": "খরচ কমাতে ব্যক্তিগত বাজেট বানান: ভবিষ্যৎ আয়কে খরচ, সঞ্চয় ও ঋণ পরিশোধে বণ্টনের আর্থিক পরিকল্পনা।",
+      "question_en": "How can spending be reduced?",
+      "answer_en": "To spend less, make a personal budget: a finance plan that allocates future personal income towards expenses, savings and debt repayment.",
+      "source": "https://en.wikipedia.org/wiki/Budget"
+    },
+    {
+      "id": "lif-060",
+      "topic": "রান্না",
+      "question_bn": "রান্নার আগে হাত ধোয়া কেন জরুরি?",
+      "answer_bn": "রান্নার আগে হাত ধুলে হাতের জীবাণু খাবারে যায় না; সাবান দিয়ে হাত ধোয়া সুস্থ থাকার অন্যতম সেরা উপায় এবং ডায়রিয়া সংক্রমণ প্রতিরোধ করতে পারে।",
+      "question_en": "Why wash hands before cooking?",
+      "answer_en": "Washing hands before cooking stops germs from reaching food; handwashing with soap is one of the best ways to stay healthy and can prevent diarrhoeal infections.",
+      "source": "https://www.cdc.gov/clean-hands/about/"
+    },
+    {
+      "id": "lif-061",
+      "topic": "রান্না",
+      "question_bn": "নিরাপদ পানি কীভাবে পাওয়া যায়?",
+      "answer_bn": "পানি ফুটিয়ে নিরাপদ করা যায় — পানি ফুটন্ত তাপমাত্রায় আনা জীবাণুমুক্ত করার সবচেয়ে পুরোনো ও কার্যকর পদ্ধতি, কারণ এতে অন্ত্রের রোগের বেশিরভাগ জীবাণু মারা যায় — অথবা ফিল্টার করে; অনিরাপদ পানি ডায়রিয়া রোগের কারণ হয়।",
+      "question_en": "How can water be made safe?",
+      "answer_en": "Water can be made safe by boiling it — bringing water to its boiling point is the oldest and most effective method of sterilising water, since it eliminates most microbes causing intestinal disease — or by filtration; unsafe water causes diarrhoeal disease.",
+      "source": "https://en.wikipedia.org/wiki/Water_purification"
+    },
+    {
+      "id": "lif-062",
+      "topic": "রান্না",
+      "question_bn": "কাঁচা ও রান্না খাবার আলাদা রাখা কেন দরকার?",
+      "answer_bn": "কাঁচা মাংস বা মাছের জীবাণু রান্না খাবারে লেগে যেতে পারে; তাই কাঁচা ও রান্না খাবার আলাদা পাত্রে ও আলাদা ছুরি-বোর্ডে রাখতে হয়।",
+      "question_en": "Why keep raw and cooked food separate?",
+      "answer_en": "Germs from raw meat or fish can spread to cooked food, so raw and cooked food must be kept in separate containers and cut with separate knives and boards.",
+      "source": "https://www.who.int/docs/librariesprovider2/default-document-library/5keys_en.pdf?sfvrsn=6bcc97c1_14"
+    },
+    {
+      "id": "lif-063",
+      "topic": "রান্না",
+      "question_bn": "খাবার ভালোভাবে রান্না করা কেন দরকার?",
+      "answer_bn": "খাবার ভালোভাবে রান্না করলে তাতে থাকা জীবাণু মরে যায়; আধা সেদ্ধ মাংস বা মাছ খাওয়া নিরাপদ নয়।",
+      "question_en": "Why cook food thoroughly?",
+      "answer_en": "Cooking food thoroughly kills the germs in it; half-cooked meat or fish is not safe to eat.",
+      "source": "https://www.who.int/docs/librariesprovider2/default-document-library/5keys_en.pdf?sfvrsn=6bcc97c1_14"
+    },
+    {
+      "id": "lif-064",
+      "topic": "রান্না",
+      "question_bn": "রান্না করা খাবার কীভাবে সংরক্ষণ করতে হয়?",
+      "answer_bn": "রান্না করা খাবার ঘরের তাপমাত্রায় ২ ঘণ্টার বেশি রাখবেন না; দ্রুত ফ্রিজে রাখুন, সম্ভব হলে ৫°সে.-এর নিচে, ফ্রিজে থাকলেও খাবার বেশি দিন সংরক্ষণ করবেন না, এবং বাসি খাবার ভালোভাবে গরম করে খান।",
+      "question_en": "How should cooked food be stored?",
+      "answer_en": "Do not leave cooked food at room temperature for more than 2 hours; refrigerate it promptly, preferably below 5°C, do not store food for too long even in the refrigerator, and reheat leftover food thoroughly before eating.",
+      "source": "https://www.who.int/docs/librariesprovider2/default-document-library/5keys_en.pdf?sfvrsn=6bcc97c1_14"
+    },
+    {
+      "id": "lif-065",
+      "topic": "রান্না",
+      "question_bn": "ভাত রান্নার সাধারণ নিয়ম কী?",
+      "answer_bn": "ভাত রান্নায় চাল ধুয়ে নিন যতক্ষণ না পানি পরিষ্কার হয়, প্রতি কাপ লম্বা দানার সাদা চালের জন্য প্রায় দেড় কাপ পানি দিন, ফুটিয়ে নিন, তারপর ঢাকনা না তুলে ১৫-১৮ মিনিট ঢেকে অল্প আঁচে রান্না করুন, ঢেকে ১০ মিনিট রেখে দিন এবং কাঁটাচামচ দিয়ে ঝুরঝুরে করুন।",
+      "question_en": "What is the general rule for cooking rice?",
+      "answer_en": "To cook rice, rinse it until the water runs clear, use about 1.5 cups of water per cup of long-grain white rice, bring it to a boil, then simmer covered for 15 to 18 minutes without lifting the lid, rest it covered for 10 minutes and fluff with a fork.",
+      "source": "https://usabite.com/how-to-cook-rice/"
+    },
+    {
+      "id": "lif-066",
+      "topic": "রান্না",
+      "question_bn": "সবজি ধোয়া কেন দরকার?",
+      "answer_bn": "ফল ও সবজি ধুয়ে নিন, বিশেষ করে কাঁচা খেলে, এবং নিরাপদ পানি ব্যবহার করুন; মাটি, পানি, প্রাণী ও মানুষের মধ্যে জীবাণু ব্যাপকভাবে থাকে, তাই ধোয়া জরুরি।",
+      "question_en": "Why wash vegetables?",
+      "answer_en": "Wash fruits and vegetables, especially if eaten raw, and use safe water; germs are widely found in soil, water, animals and people, so washing matters.",
+      "source": "https://www.who.int/docs/librariesprovider2/default-document-library/5keys_en.pdf?sfvrsn=6bcc97c1_14"
+    },
+    {
+      "id": "lif-067",
+      "topic": "লক্ষ্য",
+      "question_bn": "লক্ষ্য নির্ধারণ কীভাবে করতে হয়?",
+      "answer_bn": "লক্ষ্য নির্ধারণে সুনির্দিষ্ট, পরিমাপযোগ্য, অর্জনযোগ্য, প্রাসঙ্গিক ও সময়সীমাযুক্ত (SMART) লক্ষ্য লিখুন; যেমন '৩ মাসে ১০টি বই পড়ব'।",
+      "question_en": "How do you set a goal?",
+      "answer_en": "Set a goal that is specific, measurable, attainable, relevant and time-bound (SMART), such as 'I will read 10 books in 3 months'.",
+      "source": "https://en.wikipedia.org/wiki/SMART_criteria"
+    },
+    {
+      "id": "lif-068",
+      "topic": "লক্ষ্য",
+      "question_bn": "বড় লক্ষ্য কীভাবে অর্জন করা যায়?",
+      "answer_bn": "বড় লক্ষ্যকে ছোট ছোট অর্জনযোগ্য অংশে ভাগ করুন এবং অগ্রগতি যাচাই করতে প্রতিক্রিয়া নিন।",
+      "question_en": "How can a big goal be achieved?",
+      "answer_en": "Break a big goal into smaller, more achievable components and get feedback to monitor your progress.",
+      "source": "https://en.wikipedia.org/wiki/Goal_setting"
+    },
+    {
+      "id": "lif-069",
+      "topic": "ডিজিটাল নিরাপত্তা",
+      "question_bn": "শক্তিশালী পাসওয়ার্ড কেমন হয়?",
+      "answer_bn": "শক্তিশালী পাসওয়ার্ড লম্বা হয়, এতে বড়-ছোট অক্ষর, সংখ্যা ও চিহ্ন থাকে; একই পাসওয়ার্ড সব জায়গায় ব্যবহার করা উচিত নয়।",
+      "question_en": "What makes a strong password?",
+      "answer_en": "A strong password is long and mixes capital and small letters, numbers and symbols; the same password should not be used everywhere.",
+      "source": "https://en.wikipedia.org/wiki/Password_strength"
+    },
+    {
+      "id": "lif-070",
+      "topic": "ডিজিটাল নিরাপত্তা",
+      "question_bn": "ফিশিং কী?",
+      "answer_bn": "ফিশিং হলো ভুয়া ইমেইল বা বার্তা দিয়ে পাসওয়ার্ড বা টাকা হাতিয়ে নেওয়ার প্রতারণা; অচেনা লিংকে ক্লিক করবেন না ও ব্যক্তিগত তথ্য দেবেন না।",
+      "question_en": "What is phishing?",
+      "answer_en": "Phishing is fraud that uses fake emails or messages to steal passwords or money; do not click unknown links or share personal details.",
+      "source": "https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams"
+    },
+    {
+      "id": "lif-071",
+      "topic": "ডিজিটাল নিরাপত্তা",
+      "question_bn": "অনলাইনে ব্যক্তিগত তথ্য সুরক্ষিত রাখার উপায় কী?",
+      "answer_bn": "অনলাইনে এনআইডি নম্বর, পাসওয়ার্ড ও ব্যাংকের তথ্য অচেনা কারো সঙ্গে ভাগ করবেন না এবং সন্দেহজনক অ্যাপ ইনস্টল করবেন না।",
+      "question_en": "How do you keep personal information safe online?",
+      "answer_en": "Never share your NID number, passwords or bank details with strangers online, and do not install suspicious apps.",
+      "source": "https://bdglobaltimes.com/en/how-cyber-fraudsters-empty-bank-and-mobile-money-accounts/"
+    },
+    {
+      "id": "lif-072",
+      "topic": "দৈনন্দিন জীবন",
+      "question_bn": "ভোটার হওয়ার বয়স কত?",
+      "answer_bn": "বাংলাদেশে ভোটার হওয়ার জন্য বয়স ১৮ বছর বা তার বেশি হতে হয়।",
+      "question_en": "What is the voting age?",
+      "answer_en": "In Bangladesh you must be 18 years or older to become a voter.",
+      "source": "https://bdlaws.minlaw.gov.bd/act-367/part-details-205.html"
+    },
+    {
+      "id": "lif-073",
+      "topic": "দৈনন্দিন জীবন",
+      "question_bn": "ড্রাইভিং লাইসেন্স কী?",
+      "answer_bn": "ড্রাইভিং লাইসেন্স হলো গাড়ি চালানোর সরকারি অনুমতিপত্র; লাইসেন্স ছাড়া গাড়ি চালানো বেআইনি।",
+      "question_en": "What is a driving licence?",
+      "answer_en": "A driving licence is the official permit to drive a vehicle; driving without a licence is illegal.",
+      "source": "https://en.wikipedia.org/wiki/Driving_licence_in_Bangladesh"
+    },
+    {
+      "id": "lif-074",
+      "topic": "দৈনন্দিন জীবন",
+      "question_bn": "জরুরি নম্বর ৯৯৯ কী?",
+      "answer_bn": "৯৯৯ হলো বাংলাদেশের জাতীয় জরুরি সেবার নম্বর; পুলিশ, ফায়ার সার্ভিস ও অ্যাম্বুলেন্সের জন্য এই নম্বরে কল করা যায়।",
+      "question_en": "What is the emergency number 999?",
+      "answer_en": "999 is Bangladesh's national emergency service number; you can call it for police, fire service and ambulance.",
+      "source": "https://en.wikipedia.org/wiki/999_(emergency_telephone_number)"
+    },
+    {
+      "id": "lif-075",
+      "topic": "দৈনন্দিন জীবন",
+      "question_bn": "বিদ্যুৎ বিল কীভাবে কমানো যায়?",
+      "answer_bn": "বিদ্যুৎ বিল কমাতে এনার্জি সাশ্রয়ী বাল্ব ব্যবহার করুন: কমপ্যাক্ট ফ্লুরোসেন্ট বাতি সাধারণ বাতির চেয়ে দুই-তৃতীয়াংশ কম বিদ্যুৎ খরচ করে এবং ৬ থেকে ১০ গুণ বেশি দিন চলে।",
+      "question_en": "How can the electricity bill be reduced?",
+      "answer_en": "To reduce the electricity bill, use energy-saving bulbs: compact fluorescent lamps use two-thirds less energy and may last 6 to 10 times longer than incandescent light bulbs.",
+      "source": "https://en.wikipedia.org/wiki/Efficient_energy_use"
+    },
+    {
+      "id": "lif-076",
+      "topic": "পড়াশোনা",
+      "question_bn": "দলগত পড়াশোনার সুবিধা কী?",
+      "answer_bn": "দলগত পড়াশোনায় অন্যকে ধারণা ও তথ্য শেখালে নিজের আয়ত্ত ভালো হয় এবং অন্যদের পড়ার অভ্যাস দেখে নিজেও পড়ার দক্ষতা শেখা যায়।",
+      "question_en": "What is the benefit of group study?",
+      "answer_en": "In group study, teaching concepts and information to others helps you master them, and you can learn study skills and habits by watching how others study.",
+      "source": "https://en.wikipedia.org/wiki/Study_group"
+    },
+    {
+      "id": "lif-077",
+      "topic": "পড়াশোনা",
+      "question_bn": "পড়া মনে রাখার জন্য কীভাবে পুনরাবৃত্তি করতে হয়?",
+      "answer_bn": "ক্রমবর্ধমান বিরতিতে পুনরাবৃত্তি করুন এবং প্রতিবার নিজেকে পরীক্ষা করুন, যাতে পড়া দীর্ঘমেয়াদি স্মৃতিতে যায়।",
+      "question_en": "How should you revise to remember what you studied?",
+      "answer_en": "Revise at increasing intervals, testing yourself each time, so the material moves into long-term memory.",
+      "source": "https://en.wikipedia.org/wiki/Spaced_repetition"
+    },
+    {
+      "id": "lif-078",
+      "topic": "পড়াশোনা",
+      "question_bn": "পরীক্ষার হলে সময় ব্যবস্থাপনা কীভাবে করতে হয়?",
+      "answer_bn": "পরীক্ষার হলে প্রথমে সব প্রশ্ন দেখুন, সহজ প্রশ্ন আগে করুন এবং প্রতিটি প্রশ্নের জন্য সময় ভাগ করে নিন।",
+      "question_en": "How do you manage time in the exam hall?",
+      "answer_en": "In the exam hall, first look at all questions, answer the easy ones first, and divide time between questions.",
+      "source": "https://guides.lib.uoguelph.ca/c.php?g=697429&p=5156400"
+    },
+    {
+      "id": "lif-079",
+      "topic": "পড়াশোনা",
+      "question_bn": "দ্রুত পড়ার (স্পিড রিডিং) উপায় কী?",
+      "answer_bn": "দ্রুত পড়তে প্রথমে শিরোনাম ও মূল ধারণা দেখুন, অপ্রয়োজনীয় শব্দ এড়িয়ে মূল বক্তব্য খুঁজুন এবং নিয়মিত অনুশীলন করুন।",
+      "question_en": "How can you read faster?",
+      "answer_en": "To read faster, first look at headings and main ideas, skip unnecessary words to find the key message, and practise regularly.",
+      "source": "https://en.wikipedia.org/wiki/Speed_reading"
+    },
+    {
+      "id": "lif-080",
+      "topic": "পড়াশোনা",
+      "question_bn": "অনলাইন ক্লাসে মনোযোগ ধরে রাখার উপায় কী?",
+      "answer_bn": "অনলাইন ক্লাসে ক্যামেরা চালু রাখুন, নোট নিন, প্রশ্ন করুন এবং ক্লাস চলাকালীন অন্য ট্যাব বন্ধ রাখুন।",
+      "question_en": "How do you stay focused in online classes?",
+      "answer_en": "In online classes, keep the camera on, take notes, ask questions, and close other tabs during the class.",
+      "source": "https://www.bentofocus.com/guides/how-to-focus-during-online-classes"
+    },
+    {
+      "id": "lif-081",
+      "topic": "যোগাযোগ",
+      "question_bn": "উপস্থাপনা (প্রেজেন্টেশন) কীভাবে দিতে হয়?",
+      "answer_bn": "উপস্থাপনায় বক্তা থেকে শ্রোতাদের কাছে তথ্য পৌঁছে দিতে হয়; ভালো উপস্থাপনায় শ্রোতাদের সঙ্গে যোগাযোগ, উৎসাহ, চোখের যোগাযোগ, কণ্ঠস্বর ও শরীরী ভাষা দরকার, আর ভালো বিষয়বস্তুতে গঠন ও স্পষ্ট ভূমিকা ও উপসংহার দরকার।",
+      "question_en": "How do you give a presentation?",
+      "answer_en": "In a presentation, convey information from the speaker to the audience; good delivery needs interaction with the audience, enthusiasm, eye contact, vocal delivery and body language, and good content needs structure with a clear introduction and conclusion.",
+      "source": "https://en.wikipedia.org/wiki/Presentation"
+    },
+    {
+      "id": "lif-082",
+      "topic": "যোগাযোগ",
+      "question_bn": "আলোচনায় (নেগোসিয়েশন) কী মনে রাখতে হয়?",
+      "answer_bn": "আলোচনায় মতপার্থক্য মিটিয়ে এমন সমাধান খুঁজুন যা উভয় পক্ষের স্বার্থ পূরণ করে।",
+      "question_en": "What should you remember in a negotiation?",
+      "answer_en": "In a negotiation, work to resolve the points of difference and craft an outcome that satisfies the interests of both sides.",
+      "source": "https://en.wikipedia.org/wiki/Negotiation"
+    },
+    {
+      "id": "lif-083",
+      "topic": "যোগাযোগ",
+      "question_bn": "মতবিরোধ কীভাবে সামলাতে হয়?",
+      "answer_bn": "মতবিরোধে মানুষকে সমস্যা থেকে আলাদা করুন, অবস্থানের বদলে স্বার্থের দিকে মনোযোগ দিন এবং উভয়ের লাভ হয় এমন সমাধান খুঁজুন।",
+      "question_en": "How do you handle a disagreement?",
+      "answer_en": "In a disagreement, separate the people from the problem, focus on interests rather than positions, and find options for mutual gain.",
+      "source": "https://en.wikipedia.org/wiki/Conflict_resolution"
+    },
+    {
+      "id": "lif-084",
+      "topic": "যোগাযোগ",
+      "question_bn": "ভদ্রভাবে 'না' বলার উপায় কী?",
+      "answer_bn": "ভদ্রভাবে 'না' বলতে কারণ সংক্ষেপে বলুন, বিকল্প প্রস্তাব দিন এবং দৃঢ় কিন্তু নম্র থাকুন।",
+      "question_en": "How do you say 'no' politely?",
+      "answer_en": "To say no politely, give a short reason, offer an alternative, and stay firm but gentle.",
+      "source": "https://www.mirecc.va.gov/visn5/EBT/STAIR/Session-8-Effective-Ways-of-Saying-No-508.pdf"
+    },
+    {
+      "id": "lif-085",
+      "topic": "সিভি",
+      "question_bn": "কভার লেটার কী?",
+      "answer_bn": "কভার লেটার হলো সিভি বা জীবনবৃত্তান্তের সঙ্গে সংযুক্ত পরিচয়পত্র, যা চাকরির আবেদনের সময় পাঠানো হয়।",
+      "question_en": "What is a cover letter?",
+      "answer_en": "A cover letter is a letter of introduction attached to or accompanying a resume or curriculum vitae, sent when applying for employment.",
+      "source": "https://en.wikipedia.org/wiki/Cover_letter"
+    },
+    {
+      "id": "lif-086",
+      "topic": "সিভি",
+      "question_bn": "সিভিতে ছবি দেওয়া কি দরকার?",
+      "answer_bn": "সিভিতে ছবি সব জায়গায় বাধ্যতামূলক নয়: মধ্যপ্রাচ্য ও আফ্রিকার অনেক দেশে এবং এশিয়ার কিছু অংশে ছবির মতো ব্যক্তিগত তথ্য চাওয়া হয়, আর যুক্তরাজ্য, যুক্তরাষ্ট্র ও ইউরোপের কিছু দেশে তা গ্রহণযোগ্য নয়।",
+      "question_en": "Should you include a photo on a CV?",
+      "answer_en": "A photo on a CV is not required everywhere: many Middle East and African countries and some parts of Asia require personal data such as a photograph, while this is not accepted in the UK, the US and some European countries.",
+      "source": "https://en.wikipedia.org/wiki/R%C3%A9sum%C3%A9"
+    },
+    {
+      "id": "lif-087",
+      "topic": "সিভি",
+      "question_bn": "অভিজ্ঞতা না থাকলে সিভিতে কী লিখতে হয়?",
+      "answer_bn": "অভিজ্ঞতা না থাকলে শিক্ষা, প্রকল্প, স্বেচ্ছাসেবা ও দক্ষতার কথা লিখুন।",
+      "question_en": "What should you write on a CV with no experience?",
+      "answer_en": "With no experience, write about your education, projects, volunteering and skills.",
+      "source": "https://en.wikipedia.org/wiki/R%C3%A9sum%C3%A9"
+    },
+    {
+      "id": "lif-088",
+      "topic": "সাক্ষাৎকার",
+      "question_bn": "সাক্ষাৎকারে নিজের পরিচয় কীভাবে দিতে হয়?",
+      "answer_bn": "নিজের পরিচয় দিন বর্তমান–অতীত–ভবিষ্যৎ ধারায়: এখন কী করেন, আপনার পটভূমি এবং কেন এই চাকরি চান — এক থেকে দুই মিনিটের মধ্যে বলুন।",
+      "question_en": "How do you introduce yourself in an interview?",
+      "answer_en": "Introduce yourself using the present–past–future format: explain what you do now, your background, and why you want this job, keeping it to one or two minutes.",
+      "source": "https://www.indeed.com/career-advice/interviewing/introduce-yourself-in-interview"
+    },
+    {
+      "id": "lif-089",
+      "topic": "সাক্ষাৎকার",
+      "question_bn": "সাক্ষাৎকারে বেতন নিয়ে কীভাবে কথা বলতে হয়?",
+      "answer_bn": "বেতন নিয়ে কথা বলার আগে বাজারের সাধারণ বেতন জেনে নিন এবং নিজের দক্ষতা ও অভিজ্ঞতার ভিত্তিতে যুক্তিসংগত প্রত্যাশা জানান।",
+      "question_en": "How do you discuss salary in an interview?",
+      "answer_en": "Before discussing salary, learn the usual pay for the role and state a reasonable expectation based on your skills and experience.",
+      "source": "https://www.indeed.com/career-advice/interviewing/how-to-prepare-for-an-interview"
+    },
+    {
+      "id": "lif-090",
+      "topic": "দৈনন্দিন জীবন",
+      "question_bn": "সিম কার্ড কিনতে কী লাগে?",
+      "answer_bn": "সিম কার্ড কিনতে এনআইডি ও বায়োমেট্রিক যাচাই লাগে; একজনের নামে নির্দিষ্ট সংখ্যক সিম নিবন্ধন করা যায়।",
+      "question_en": "What is needed to buy a SIM card?",
+      "answer_en": "Buying a SIM card needs an NID and biometric verification; only a limited number of SIMs can be registered under one person.",
+      "source": "https://en.prothomalo.com/amp/story/bangladesh/q9047rr4z2"
+    },
+    {
+      "id": "lif-091",
+      "topic": "দৈনন্দিন জীবন",
+      "question_bn": "টিআইএন (TIN) কী?",
+      "answer_bn": "টিআইএন হলো করদাতা শনাক্তকরণ নম্বর; আয়কর দেওয়া ও কিছু সরকারি কাজে এটি দরকার হয়।",
+      "question_en": "What is a TIN?",
+      "answer_en": "A TIN is a Taxpayer Identification Number; it is needed for paying income tax and some official work.",
+      "source": "https://bdadvocacy.com/guides/tin-certificate-bangladesh/"
+    },
+    {
+      "id": "lif-092",
+      "topic": "দৈনন্দিন জীবন",
+      "question_bn": "জমির দলিল কী?",
+      "answer_bn": "জমির দলিল হলো স্বাক্ষরিত ও হস্তান্তরিত আইনি দলিল, বিশেষ করে সম্পত্তির মালিকানা বা আইনি অধিকার সংক্রান্ত।",
+      "question_en": "What is a land deed?",
+      "answer_en": "A land deed is a legal document that is signed and delivered, especially concerning the ownership of property or legal rights.",
+      "source": "https://en.wikipedia.org/wiki/Deed"
+    },
+    {
+      "id": "lif-093",
+      "topic": "দৈনন্দিন জীবন",
+      "question_bn": "ইউনিয়ন পরিষদ থেকে কী কী সনদ পাওয়া যায়?",
+      "answer_bn": "ইউনিয়ন পরিষদ থেকে জন্ম নিবন্ধন সনদ ও নাগরিক সনদ পাওয়া যায়।",
+      "question_en": "What certificates can you get from a Union Parishad?",
+      "answer_en": "From a Union Parishad you can get a birth registration certificate and a citizen certificate.",
+      "source": "https://bdnews24.com/bangladesh/02efd7cb8d6a"
+    },
+    {
+      "id": "lif-094",
+      "topic": "টাকা",
+      "question_bn": "সঞ্চয়ের অভ্যাস কীভাবে গড়ে তোলা যায়?",
+      "answer_bn": "সঞ্চয়ের অভ্যাস গড়তে বাজেট, সঞ্চয় ও খরচ নিয়ন্ত্রিতভাবে পরিচালনা করুন; আর্থিকভাবে শিক্ষিত শিক্ষার্থীদের নিয়মিত সঞ্চয়সহ সঞ্চয়ী হিসাব থাকার সম্ভাবনা বেশি।",
+      "question_en": "How do you build a saving habit?",
+      "answer_en": "To build a saving habit, manage your money to budget, save and spend in a controlled manner; financially educated students are more likely to have a savings account with regular savings.",
+      "source": "https://en.wikipedia.org/wiki/Personal_finance"
+    },
+    {
+      "id": "lif-095",
+      "topic": "টাকা",
+      "question_bn": "মোবাইল ব্যাংকিংয়ে নিরাপদ থাকার উপায় কী?",
+      "answer_bn": "মোবাইল ব্যাংকিংয়ে পিন, গোপন কোড ও নিরাপত্তা কোড সবসময় গোপন রাখুন; কখনো লিখে রাখবেন না বা কাউকে জানাবেন না—বিকাশ কর্তৃপক্ষ কখনো এগুলো চাইবে না। শুধু নিজের অ্যাকাউন্ট ব্যবহার করুন, আর ফোন হারিয়ে গেলে বিকাশ হেল্পলাইন ১৬২৪৭-এ এক্ষুনি কল করুন।",
+      "question_en": "How do you stay safe in mobile banking?",
+      "answer_en": "In mobile banking, keep your PIN, secret code and security code secret at all times and never write them down or share them with anyone; bKash authorities will never ask for them. Use only your own account, and if your phone is lost, call the bKash helpline 16247 at once.",
+      "source": "https://www.bkash.com/en/page/security-tips"
+    },
+    {
+      "id": "lif-096",
+      "topic": "টাকা",
+      "question_bn": "ধার (ঋণ) ও সঞ্চয়ের পার্থক্য কী?",
+      "answer_bn": "সঞ্চয় হলো নিজের টাকা জমিয়ে রাখা, আর ঋণ হলো অন্যের টাকা ধার নেওয়া যা সুদসহ ফেরত দিতে হয়; আগে থেকে জমিয়ে কিনলে শুধু জিনিসের দামই দিতে হয়, অতিরিক্ত সুদ লাগে না।",
+      "question_en": "What is the difference between saving and borrowing?",
+      "answer_en": "Saving is setting aside your own money, while borrowing is taking someone else's money that must be repaid with interest; when you save up in advance, you only pay the price of the item itself, with no additional interest costs.",
+      "source": "https://laen.ee/en/news/is-saving-for-a-purchase-always-smarter-than-borrowing"
+    },
+    {
+      "id": "lif-097",
+      "topic": "টাকা",
+      "question_bn": "ব্যাংক থেকে টাকা তোলার উপায় কী?",
+      "answer_bn": "ব্যাংক থেকে টাকা চেক, এটিএম কার্ড বা মোবাইল ব্যাংকিংয়ের মাধ্যমে তোলা যায়।",
+      "question_en": "How can money be withdrawn from a bank?",
+      "answer_en": "Money can be withdrawn from a bank by cheque, ATM card or mobile banking.",
+      "source": "https://www.sofi.com/learn/content/withdraw-money-from-bank-account/"
+    },
+    {
+      "id": "lif-098",
+      "topic": "রান্না",
+      "question_bn": "ডিম সেদ্ধ করতে কত সময় লাগে?",
+      "answer_bn": "ডিম সেদ্ধ করতে প্রায় ৭ মিনিটে প্রায় জমাট ডিম, ৮ মিনিটে নরমভাবে জমাট ডিম এবং ১০ মিনিটে ক্লাসিক শক্ত সেদ্ধ ডিম হয়।",
+      "question_en": "How long does it take to boil an egg?",
+      "answer_en": "Boiling an egg takes about 7 minutes for an almost-set egg, 8 minutes for a softly set egg, and 10 minutes for the classic hard-boiled egg.",
+      "source": "https://www.bbcgoodfood.com/howto/guide/how-boil-egg"
+    },
+    {
+      "id": "lif-099",
+      "topic": "রান্না",
+      "question_bn": "খাবারে লবণের পরিমাণ কেমন হওয়া উচিত?",
+      "answer_bn": "বিশ্ব স্বাস্থ্য সংস্থা প্রাপ্তবয়স্কদের জন্য দিনে ২,০০০ মিলিগ্রামের কম সোডিয়াম, অর্থাৎ ৫ গ্রামের কম লবণ খাওয়ার পরামর্শ দেয়; বেশি সোডিয়ামযুক্ত খাবার রক্তচাপ বাড়ায়।",
+      "question_en": "How much salt should be in food?",
+      "answer_en": "WHO recommends less than 2,000 mg of sodium a day for adults, equivalent to less than 5 g of salt a day; diets high in sodium raise blood pressure.",
+      "source": "https://www.who.int/news-room/fact-sheets/detail/salt-reduction"
+    },
+    {
+      "id": "lif-100",
+      "topic": "রান্না",
+      "question_bn": "ফ্রিজে খাবার কতদিন রাখা যায়?",
+      "answer_bn": "রান্না করা খাবার ঘরের তাপমাত্রায় ২ ঘণ্টার বেশি রাখবেন না; রান্না করা ও পচনশীল খাবার দ্রুত ফ্রিজে রাখুন, সম্ভব হলে ৫ ডিগ্রি সেলসিয়াসের নিচে, এবং ফ্রিজেও খাবার বেশি দিন সংরক্ষণ করবেন না।",
+      "question_en": "How long can food be kept in the fridge?",
+      "answer_en": "Do not leave cooked food at room temperature for more than 2 hours; refrigerate promptly all cooked and perishable food, preferably below 5°C, and do not store food too long even in the refrigerator.",
+      "source": "https://www.who.int/docs/librariesprovider2/default-document-library/5keys_en.pdf?sfvrsn=6bcc97c1_14"
+    },
+    {
+      "id": "lif-101",
+      "topic": "রান্না",
+      "question_bn": "মাছ-মাংস কেনার সময় কী দেখতে হয়?",
+      "answer_bn": "মাছ কেনার সময় দেখুন গন্ধ তাজা ও হালকা কি না, মাছের মতো তীব্র, টক বা অ্যামোনিয়ার গন্ধ নয়; আস্ত মাছের মাংস শক্ত হওয়া উচিত, চাপ দিলে ফিরে আসা উচিত, এবং চোখ পরিষ্কার ও উজ্জ্বল হওয়া উচিত। শুধু রং দেখে তাজা বোঝা যায় না।",
+      "question_en": "What should you check when buying fish or meat?",
+      "answer_en": "When buying fish, check that it smells fresh and mild, not fishy, sour or ammonia-like; whole fish should have firm flesh that springs back when pressed and clear, shiny eyes. Colour alone is not an indicator of freshness.",
+      "source": "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-fresh-and-frozen-seafood-safely"
+    },
+    {
+      "id": "lif-102",
+      "topic": "সময় ব্যবস্থাপনা",
+      "question_bn": "আইজেনহাওয়ার ম্যাট্রিক্স কী?",
+      "answer_bn": "আইজেনহাওয়ার ম্যাট্রিক্সে কাজ জরুরি ও গুরুত্ব অনুযায়ী চার ভাগে ভাগ করা হয়: প্রথমে করুন—গুরুত্বপূর্ণ কাজ যা একই দিনে করতে হবে; সময় ঠিক করুন—গুরুত্বপূর্ণ কিন্তু তত জরুরি নয়; অর্পণ করুন—জরুরি কিন্তু কম গুরুত্বপূর্ণ; করবেন না—জরুরিও নয়, গুরুত্বপূর্ণও নয়।",
+      "question_en": "What is the Eisenhower Matrix?",
+      "answer_en": "The Eisenhower Matrix prioritises tasks by urgency and importance into four quadrants: Do first — important tasks to be done the same day; Schedule — important but not so urgent tasks; Delegate — urgent but less important tasks; and Don't do — tasks that are neither urgent nor important.",
+      "source": "https://www.eisenhower.me/eisenhower-matrix/"
+    },
+    {
+      "id": "lif-103",
+      "topic": "সময় ব্যবস্থাপনা",
+      "question_bn": "সকালে ঘুম থেকে ওঠার ভালো অভ্যাস কী?",
+      "answer_bn": "সকালে নির্দিষ্ট সময়ে ওঠা, হালকা ব্যায়াম করা ও দিনের পরিকল্পনা দেখে নেওয়া ভালো অভ্যাস।",
+      "question_en": "What is a good morning routine?",
+      "answer_en": "A good morning routine is waking at a fixed time, doing light exercise, and reviewing the day's plan.",
+      "source": "https://wakesharp.app/blog/morning-routine-that-sticks"
+    },
+    {
+      "id": "lif-104",
+      "topic": "লক্ষ্য",
+      "question_bn": "অভ্যাস গড়তে কতদিন লাগে?",
+      "answer_bn": "গড়ে নতুন আচরণ স্বয়ংক্রিয় হতে ৬৬ দিন লাগে, ১৮ থেকে ২৫৪ দিনের মধ্যে; প্রতিদিন ছোট করে শুরু করা ও নিয়মিত করা সবচেয়ে গুরুত্বপূর্ণ।",
+      "question_en": "How long does it take to build a habit?",
+      "answer_en": "On average it takes 66 days for a new behaviour to become automatic, with a range of 18 to 254 days; starting small every day and staying regular matters most.",
+      "source": "https://en.wikipedia.org/wiki/Habit"
+    },
+    {
+      "id": "lif-105",
+      "topic": "লক্ষ্য",
+      "question_bn": "ব্যর্থতা থেকে কীভাবে শেখা যায়?",
+      "answer_bn": "ব্যর্থতা থেকে শিখতে কাজের ওপর প্রতিফলন করে শিখুন: কী ভুল হয়েছে, আপনার বিচার, অনুভূতি বা দক্ষতা কীভাবে বদলানো উচিত তা ভাবুন এবং আবার চেষ্টা করুন।",
+      "question_en": "How can you learn from failure?",
+      "answer_en": "To learn from failure, learn through reflection on doing: think about what went wrong, how your judgment, feeling or skills should change, and try again.",
+      "source": "https://en.wikipedia.org/wiki/Experiential_learning"
+    },
+    {
+      "id": "lif-106",
+      "topic": "ডিজিটাল নিরাপত্তা",
+      "question_bn": "পাবলিক ওয়াই-ফাই ব্যবহারে কী সতর্কতা দরকার?",
+      "answer_bn": "পাবলিক ওয়াই-ফাইয়ে শুধুমাত্র সেইসব ওয়েবসাইটে ব্যক্তিগত তথ্য পাঠান যেগুলো সম্পূর্ণ এনক্রিপ্টেড বলে আপনি জানেন, এবং পাবলিক হটস্পট নিরাপদ বলে ধরে নেবেন না — বেশিরভাগ হটস্পট আপনার পাঠানো তথ্য এনক্রিপ্ট করে না।",
+      "question_en": "What precautions are needed on public Wi-Fi?",
+      "answer_en": "On public Wi-Fi, send personal information only to websites you know are fully encrypted, and do not assume a public hotspot is secure — most hotspots do not encrypt what you send.",
+      "source": "https://www.govinfo.gov/content/pkg/GOVPUB-FT-PURL-gpo18584/pdf/GOVPUB-FT-PURL-gpo18584.pdf"
+    },
+    {
+      "id": "lif-107",
+      "topic": "ডিজিটাল নিরাপত্তা",
+      "question_bn": "মোবাইল হারিয়ে গেলে কী করতে হয়?",
+      "answer_bn": "মোবাইল হারিয়ে গেলে সিম বন্ধ করুন, ব্যাংক ও মোবাইল ব্যাংকিংয়ে জানান এবং থানায় জিডি করুন।",
+      "question_en": "What should you do if your mobile phone is lost?",
+      "answer_en": "If your phone is lost, block the SIM, inform your bank and mobile banking provider, and file a general diary (GD) at the police station.",
+      "source": "https://sitechai.com/blog/what-to-do-if-your-phone-is-lost-or-stolen-in-bangladesh-2026-guide"
+    },
+    {
+      "id": "lif-109",
+      "topic": "দৈনন্দিন জীবন",
+      "question_bn": "পানি সংরক্ষণের উপায় কী?",
+      "answer_bn": "পানি সংরক্ষণে দাড়ি কামানো বা দাঁত মাজার সময় কল বন্ধ রাখুন এবং লিক খুঁজে মেরামত করুন।",
+      "question_en": "How can water be saved?",
+      "answer_en": "Save water by turning off the tap while shaving or brushing teeth, and by identifying and fixing leaks.",
+      "source": "https://www.epa.gov/watersense/start-saving"
+    },
+    {
+      "id": "lif-110",
+      "topic": "দৈনন্দিন জীবন",
+      "question_bn": "বাড়ি পরিষ্কার রাখার নিয়ম কী?",
+      "answer_bn": "বাড়ি পরিষ্কার রাখতে প্রতিদিন অল্প সময় গুছিয়ে নিন—থালাবাসন ধুয়ে নিন, কাউন্টার মুছে নিন ও জিনিসপত্র যথাস্থানে রাখুন—আর সপ্তাহে একবার রান্নাঘর ও টয়লেট পরিষ্কার করুন এবং মেঝে ঝাড়ু-মোছা করুন।",
+      "question_en": "How do you keep a home clean?",
+      "answer_en": "Keep a home clean with a short daily tidy — wash the dishes, wipe the counters and put things back where they belong — plus a weekly clean of the kitchen and toilet and a weekly sweep and mop of the floors.",
+      "source": "https://www.pond.com/home/cleaning-routine"
+    },
+    {
+      "id": "lif-111",
+      "topic": "দৈনন্দিন জীবন",
+      "question_bn": "সাইকেল চালানোর উপকারিতা কী?",
+      "answer_bn": "সাইকেল চালানো ব্যায়াম হয়, খরচ কমে এবং পরিবেশের ক্ষতি হয় না।",
+      "question_en": "What are the benefits of cycling?",
+      "answer_en": "Cycling gives exercise, costs little, and does not harm the environment.",
+      "source": "https://en.wikipedia.org/wiki/Cycling"
+    },
+    {
+      "id": "lif-112",
+      "topic": "দৈনন্দিন জীবন",
+      "question_bn": "রাস্তা পার হওয়ার নিয়ম কী?",
+      "answer_bn": "রাস্তা পার হওয়ার সময় জেব্রা ক্রসিং ব্যবহার করুন, দুই দিকে তাকান এবং গাড়ি থামলে তবেই পার হন।",
+      "question_en": "What are the rules for crossing the road?",
+      "answer_en": "When crossing the road, use the zebra crossing, look both ways, and cross only when vehicles have stopped.",
+      "source": "https://www.hartlepool.gov.uk/public-transport/travel-safe-hartlepool/3"
+    },
+    {
+      "id": "lif-113",
+      "topic": "দৈনন্দিন জীবন",
+      "question_bn": "আগুন লাগলে কী করতে হয়?",
+      "answer_bn": "আগুন লাগলে দ্রুত বাইরে বেরিয়ে আসুন, ৯৯৯ নম্বরে কল করুন এবং লিফট ব্যবহার করবেন না।",
+      "question_en": "What should you do if there is a fire?",
+      "answer_en": "If there is a fire, get outside quickly, call 999, and do not use the lift.",
+      "source": "https://www.towerhamlets.gov.uk/lgnl/business/health_and_safety/fire_safety/fire_safety_at_home.aspx"
+    },
+    {
+      "id": "lif-114",
+      "topic": "শব্দার্থ",
+      "question_bn": "'Punctual' শব্দের অর্থ কী?",
+      "answer_bn": "'Punctual' অর্থ সময়নিষ্ঠ—সময়মতো উপস্থিত বা কাজ করা।",
+      "question_en": "What does the word 'punctual' mean?",
+      "answer_en": "'Punctual' means prompt and on time.",
+      "source": "https://en.wiktionary.org/wiki/punctual"
+    },
+    {
+      "id": "lif-115",
+      "topic": "শব্দার্থ",
+      "question_bn": "'Budget' শব্দের অর্থ কী?",
+      "answer_bn": "'Budget' অর্থ নির্দিষ্ট কাজ বা সময়ের জন্য নির্ধারিত অর্থের পরিমাণ; এটি ব্যয়ের তালিকাভুক্ত হিসাবও বোঝায়।",
+      "question_en": "What does the word 'budget' mean?",
+      "answer_en": "'Budget' means the amount of money earmarked for a particular activity or time-frame; it also means an itemised summary of intended spending.",
+      "source": "https://en.wiktionary.org/wiki/budget"
+    },
+    {
+      "id": "lif-116",
+      "topic": "সিভি",
+      "question_bn": "সিভিতে মিথ্যা তথ্য দেওয়া কেন খারাপ?",
+      "answer_bn": "সিভিতে মিথ্যা তথ্য দিলে যাচাইয়ে ধরা পড়লে চাকরি হারাতে পারেন; সবসময় সত্য ও যাচাইযোগ্য তথ্য দিন।",
+      "question_en": "Why is lying on a CV bad?",
+      "answer_en": "Lying on a CV can cost you the job if checks uncover it; always give true and verifiable information.",
+      "source": "https://www.indeed.com/career-advice/resumes-cover-letters/lying-on-resume"
+    },
+    {
+      "id": "lif-117",
+      "topic": "সিভি",
+      "question_bn": "সিভি প্রতিটি চাকরির জন্য আলাদা করা উচিত কেন?",
+      "answer_bn": "প্রতিটি চাকরির বিজ্ঞপ্তির চাহিদা ভিন্ন, তাই প্রতিটি বিজ্ঞপ্তি অনুযায়ী সিভি সাজান; না সাজিয়ে অনেক জায়গায় পাঠানো সিভি চাকরি পাওয়ার সম্ভাবনার ওপর নেতিবাচক প্রভাব ফেলেছিল।",
+      "question_en": "Why tailor a CV for each job?",
+      "answer_en": "Each job advertisement asks for different things, so tailor your CV to each advertisement; résumés that are mass-distributed without tailoring had a negative impact on the applicant's chances of securing employment.",
+      "source": "https://en.wikipedia.org/wiki/R%C3%A9sum%C3%A9"
+    },
+    {
+      "id": "lif-118",
+      "topic": "ইমেইল",
+      "question_bn": "ইমেইলে সংযুক্তি (অ্যাটাচমেন্ট) পাঠানোর সময় কী খেয়াল রাখতে হয়?",
+      "answer_bn": "আপনি যে সংযুক্তি দিচ্ছেন তা স্পষ্টভাবে উল্লেখ করুন এবং নিশ্চিত করুন যে সেগুলোর নাম যথাযথ ও ইমেইলের বিষয়বস্তুর সঙ্গে প্রাসঙ্গিক।",
+      "question_en": "What should you check when sending an email attachment?",
+      "answer_en": "Clearly mention any attachments you are including and make sure they are appropriately named and relevant to the email's content.",
+      "source": "https://www.millersville.edu/business/files/archived/lombardo-college-of-business-email-etiquette-guidelines.pdf"
+    },
+    {
+      "id": "lif-119",
+      "topic": "ইমেইল",
+      "question_bn": "ইমেইল কতদিনের মধ্যে উত্তর দেওয়া উচিত?",
+      "answer_bn": "পেশাদার ইমেইলের উত্তর সাধারণত ২৪-৪৮ ঘণ্টার মধ্যে দেওয়া ভালো অভ্যাস।",
+      "question_en": "How quickly should a professional email be answered?",
+      "answer_en": "It is good practice to reply to a professional email within 24-48 hours.",
+      "source": "https://www.millersville.edu/business/files/archived/lombardo-college-of-business-email-etiquette-guidelines.pdf"
+    },
+    {
+      "id": "lif-120",
+      "topic": "সময় ব্যবস্থাপনা",
+      "question_bn": "দুই মিনিটের নিয়ম কী?",
+      "answer_bn": "দুই মিনিটের নিয়ম হলো: যে কাজ দুই মিনিটে শেষ করা যায়, তা এখনই করে ফেলুন, তালিকায় ফেলে রাখবেন না।",
+      "question_en": "What is the two-minute rule?",
+      "answer_en": "The two-minute rule says: if a task takes less than two minutes, do it right now instead of putting it on a list.",
+      "source": "https://en.wikipedia.org/wiki/Getting_Things_Done"
+    },
+    {
+      "id": "lif-121",
+      "topic": "সময় ব্যবস্থাপনা",
+      "question_bn": "কাজের অগ্রাধিকার কীভাবে ঠিক করতে হয়?",
+      "answer_bn": "কাজের অগ্রাধিকার ঠিক করতে প্রতিটি কাজের জরুরি ও গুরুত্ব দেখুন; জরুরি ও গুরুত্বপূর্ণ কাজ আগে করুন।",
+      "question_en": "How do you set work priorities?",
+      "answer_en": "To set priorities, look at how urgent and how important each task is; do urgent and important tasks first.",
+      "source": "https://en.wikipedia.org/wiki/Time_management"
+    },
+    {
+      "id": "lif-122",
+      "topic": "জাতীয় পরিচয়পত্র",
+      "question_bn": "এনআইডি হারিয়ে গেলে কী করতে হয়?",
+      "answer_bn": "এনআইডি হারিয়ে গেলে থানায় জিডি করে নির্বাচন অফিসে ডুপ্লিকেট কার্ডের জন্য আবেদন করতে হয়।",
+      "question_en": "What should you do if you lose your NID card?",
+      "answer_en": "If you lose your NID card, file a general diary (GD) at the police station and apply for a duplicate card at the election office.",
+      "source": "https://bdmarketinsights.com/guides/smart-nid-card-application-correction-guide-bangladesh/"
+    },
+    {
+      "id": "lif-123",
+      "topic": "জাতীয় পরিচয়পত্র",
+      "question_bn": "এনআইডিতে ভুল থাকলে কী করতে হয়?",
+      "answer_bn": "এনআইডিতে ভুল থাকলে services.nidw.gov.bd-তে সংশোধনের আবেদন করে প্রয়োজনীয় কাগজপত্র জমা দিতে হয়।",
+      "question_en": "What should you do if there is a mistake on your NID?",
+      "answer_en": "If there is a mistake on your NID, apply for a correction on services.nidw.gov.bd and submit the supporting documents.",
+      "source": "https://bdmarketinsights.com/guides/smart-nid-card-application-correction-guide-bangladesh/"
+    },
+    {
+      "id": "lif-124",
+      "topic": "ব্যাংক",
+      "question_bn": "এটিএম কার্ড কী?",
+      "answer_bn": "এটিএম কার্ড হলো ব্যাংকের দেওয়া কার্ড, যা দিয়ে এটিএম বুথ থেকে টাকা তোলা ও ব্যালেন্স দেখা যায়।",
+      "question_en": "What is an ATM card?",
+      "answer_en": "An ATM card is a card from the bank that lets you withdraw money and check your balance at ATM booths.",
+      "source": "https://en.wikipedia.org/wiki/Automated_teller_machine"
+    },
+    {
+      "id": "lif-125",
+      "topic": "ব্যাংক",
+      "question_bn": "ব্যাংক হিসাবের পাসবই কী?",
+      "answer_bn": "পাসবই হলো ব্যাংক হিসাবের লেনদেনের রেকর্ড বই; এতে জমা ও তোলার হিসাব লেখা থাকে।",
+      "question_en": "What is a bank passbook?",
+      "answer_en": "A passbook is the record book of a bank account's transactions; it lists deposits and withdrawals.",
+      "source": "https://en.wikipedia.org/wiki/Passbook"
+    },
+    {
+      "id": "lif-126",
+      "topic": "দৈনন্দিন জীবন",
+      "question_bn": "পাসপোর্টের মেয়াদ কতদিন থাকে?",
+      "answer_bn": "বাংলাদেশের ই-পাসপোর্ট সাধারণত ৫ বা ১০ বছরের মেয়াদে দেওয়া হয়; মেয়াদ শেষ হলে পুরোনো বইটি বাতিল করে নতুন পাসপোর্ট দেওয়া হয় — একে রি-ইস্যু বলে।",
+      "question_en": "How long is a passport valid?",
+      "answer_en": "A Bangladeshi e-passport is usually issued for 5 or 10 years; when it expires, the old booklet is cancelled and a new passport is issued instead — this is called reissue.",
+      "source": "https://en.wikipedia.org/wiki/Bangladeshi_passport"
+    },
+    {
+      "id": "lif-127",
+      "topic": "দৈনন্দিন জীবন",
+      "question_bn": "ভোটার তালিকায় নাম তোলা কেন দরকার?",
+      "answer_bn": "ভোটার তালিকায় নাম থাকলে নির্বাচনে ভোট দেওয়া যায়: ১৮ বছর বা তার বেশি বয়সী সব বাংলাদেশিকে পরিচয়পত্র দেওয়া হয় এবং যোগ্য ভোটারদের কেন্দ্রীয় বায়োমেট্রিক ডাটাবেজে অন্তর্ভুক্ত করা হয়।",
+      "question_en": "Why enrol in the voter list?",
+      "answer_en": "Being on the voter list lets you vote in elections: all Bangladeshis who are 18 years of age or older are issued identity cards and included in a central biometric database of eligible voters.",
+      "source": "https://en.wikipedia.org/wiki/National_identity_card_%28Bangladesh%29"
+    }
+  ]
+}

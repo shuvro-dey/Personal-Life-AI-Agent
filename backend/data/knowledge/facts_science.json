@@ -1,0 +1,1369 @@
+{
+  "version": "1.0",
+  "date": "2026-12-06",
+  "domain": "science",
+  "language": "bn+en",
+  "counts": {
+    "total": 141
+  },
+  "sources": [
+    "https://bn.wikipedia.org/wiki/%E0%A6%86%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A7%87%E0%A6%AF%E0%A6%BC%E0%A6%97%E0%A6%BF%E0%A6%B0%E0%A6%BF",
+    "https://bn.wikipedia.org/wiki/%E0%A6%86%E0%A6%AC%E0%A6%B9%E0%A6%BE%E0%A6%93%E0%A6%AF%E0%A6%BC%E0%A6%BE",
+    "https://bn.wikipedia.org/wiki/%E0%A6%87%E0%A6%A8%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%B0%E0%A6%A8%E0%A7%87%E0%A6%9F",
+    "https://bn.wikipedia.org/wiki/%E0%A6%95%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%BF%E0%A6%89%E0%A6%9F%E0%A6%BE%E0%A6%B0",
+    "https://bn.wikipedia.org/wiki/%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%A8%E0%A6%B9%E0%A6%BE%E0%A6%89%E0%A6%9C_%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE",
+    "https://bn.wikipedia.org/wiki/%E0%A6%9A%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8D%E0%A6%B0%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%B9%E0%A6%A3",
+    "https://bn.wikipedia.org/wiki/%E0%A6%9A%E0%A6%BE%E0%A6%81%E0%A6%A6",
+    "https://bn.wikipedia.org/wiki/%E0%A6%9C%E0%A6%B2%E0%A6%AC%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A7%81_%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%A8",
+    "https://bn.wikipedia.org/wiki/%E0%A6%A4%E0%A6%A5%E0%A7%8D%E0%A6%AF",
+    "https://bn.wikipedia.org/wiki/%E0%A6%AA%E0%A7%83%E0%A6%A5%E0%A6%BF%E0%A6%AC%E0%A7%80%E0%A6%B0_%E0%A6%AC%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A7%81%E0%A6%AE%E0%A6%A3%E0%A7%8D%E0%A6%A1%E0%A6%B2",
+    "https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A7%83%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A6%BF",
+    "https://bn.wikipedia.org/wiki/%E0%A6%AE%E0%A6%B9%E0%A6%BE%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%AC",
+    "https://bn.wikipedia.org/wiki/%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%A8%E0%A6%BE_%E0%A6%96%E0%A6%BE%E0%A6%A4",
+    "https://bn.wikipedia.org/wiki/%E0%A6%B0%E0%A6%82%E0%A6%A7%E0%A6%A8%E0%A7%81",
+    "https://bn.wikipedia.org/wiki/%E0%A6%B8%E0%A7%82%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%B9%E0%A6%A3",
+    "https://electricalcontractorsandwiring.com/code/electrical-conductivity/",
+    "https://en.wikipedia.org/wiki/Atmosphere_of_Earth",
+    "https://en.wikipedia.org/wiki/Atmospheric_pressure",
+    "https://en.wikipedia.org/wiki/Atom",
+    "https://en.wikipedia.org/wiki/Bird_flight",
+    "https://en.wikipedia.org/wiki/Bit",
+    "https://en.wikipedia.org/wiki/Cell_(biology)",
+    "https://en.wikipedia.org/wiki/Central_processing_unit",
+    "https://en.wikipedia.org/wiki/Chemical_element",
+    "https://en.wikipedia.org/wiki/Electricity",
+    "https://en.wikipedia.org/wiki/Email",
+    "https://en.wikipedia.org/wiki/Evolution",
+    "https://en.wikipedia.org/wiki/Fish_gill",
+    "https://en.wikipedia.org/wiki/Flower",
+    "https://en.wikipedia.org/wiki/Germination",
+    "https://en.wikipedia.org/wiki/Gravity",
+    "https://en.wikipedia.org/wiki/Hearing_range",
+    "https://en.wikipedia.org/wiki/Heat_transfer",
+    "https://en.wikipedia.org/wiki/Human_skeleton",
+    "https://en.wikipedia.org/wiki/Ice",
+    "https://en.wikipedia.org/wiki/International_System_of_Units",
+    "https://en.wikipedia.org/wiki/Leaf",
+    "https://en.wikipedia.org/wiki/Leap_year",
+    "https://en.wikipedia.org/wiki/Light-year",
+    "https://en.wikipedia.org/wiki/Mammal",
+    "https://en.wikipedia.org/wiki/Metric_system",
+    "https://en.wikipedia.org/wiki/Molecule",
+    "https://en.wikipedia.org/wiki/PH",
+    "https://en.wikipedia.org/wiki/Periodic_table",
+    "https://en.wikipedia.org/wiki/Photosynthesis",
+    "https://en.wikipedia.org/wiki/Plastic_pollution",
+    "https://en.wikipedia.org/wiki/Pollination",
+    "https://en.wikipedia.org/wiki/Root",
+    "https://en.wikipedia.org/wiki/Rust",
+    "https://en.wikipedia.org/wiki/Seawater",
+    "https://en.wikipedia.org/wiki/Solar_System",
+    "https://en.wikipedia.org/wiki/Sound",
+    "https://en.wikipedia.org/wiki/Speed_of_light",
+    "https://en.wikipedia.org/wiki/State_of_matter",
+    "https://en.wikipedia.org/wiki/Twinkling",
+    "https://en.wikipedia.org/wiki/Voltage",
+    "https://en.wikipedia.org/wiki/Water",
+    "https://en.wikipedia.org/wiki/Water_cycle",
+    "https://live6.bmd.gov.bd/file/2016/08/17/pdf/7037.pdf",
+    "https://pubs.usgs.gov/gip/7000006/report.pdf",
+    "https://science.nasa.gov/earth/facts/",
+    "https://science.nasa.gov/jupiter/facts/",
+    "https://science.nasa.gov/mercury/facts/",
+    "https://science.nasa.gov/planetary-science/focus-areas/",
+    "https://www.thoughtco.com/balanced-chemical-equation-for-photosynthesis-608903",
+    "https://www.weather.gov/safety/lightning-science-overview",
+    "https://www.weather.gov/safety/lightning-tips",
+    "https://en.wikipedia.org/wiki/Stoma",
+    "https://en.wikipedia.org/wiki/Galaxy",
+    "https://en.wikipedia.org/wiki/Electricity_generation",
+    "https://en.wikipedia.org/wiki/Electrical_conductor",
+    "https://en.wikipedia.org/wiki/Static_electricity",
+    "https://en.wikipedia.org/wiki/Magnet",
+    "https://en.wikipedia.org/wiki/Temperature",
+    "https://en.wikipedia.org/wiki/Renewable_energy",
+    "https://en.wikipedia.org/wiki/Energy",
+    "https://en.wikipedia.org/wiki/Food_chain",
+    "https://en.wikipedia.org/wiki/Star",
+    "https://en.wikipedia.org/wiki/Compass",
+    "https://en.wikipedia.org/wiki/Cloud_storage",
+    "https://bn.wikipedia.org/wiki/%E0%A6%93%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%87-%E0%A6%AB%E0%A6%BE%E0%A6%87",
+    "https://bn.wikipedia.org/wiki/%E0%A6%95%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%BF%E0%A6%89%E0%A6%9F%E0%A6%BE%E0%A6%B0_%E0%A6%AD%E0%A6%BE%E0%A6%87%E0%A6%B0%E0%A6%BE%E0%A6%B8",
+    "https://bn.wikipedia.org/wiki/%E0%A6%AA%E0%A7%83%E0%A6%A5%E0%A6%BF%E0%A6%AC%E0%A7%80",
+    "https://en.wikipedia.org/wiki/Omnivore",
+    "https://en.wikipedia.org/wiki/Password",
+    "https://www.safetymanualosha.com/electrical-safety-working-safely-around-electricity/",
+    "https://www.weather.gov/safety/lightning"
+  ],
+  "entries": [
+    {
+      "id": "sci-001",
+      "topic": "সালোকসংশ্লেষণ",
+      "question_bn": "সালোকসংশ্লেষণ কী?",
+      "answer_bn": "সালোকসংশ্লেষণ হলো সেই প্রক্রিয়া যেখানে সবুজ উদ্ভিদ, শৈবাল ও কিছু ব্যাকটেরিয়া সূর্যের আলোর শক্তি ব্যবহার করে কার্বন ডাই-অক্সাইড ও পানি থেকে খাবার (গ্লুকোজ) তৈরি করে এবং অক্সিজেন ছাড়ে।",
+      "question_en": "What is photosynthesis?",
+      "answer_en": "Photosynthesis is the process by which green plants, algae and some bacteria use sunlight to make food (glucose) from carbon dioxide and water, releasing oxygen.",
+      "source": "https://en.wikipedia.org/wiki/Photosynthesis"
+    },
+    {
+      "id": "sci-002",
+      "topic": "সালোকসংশ্লেষণ",
+      "question_bn": "সালোকসংশ্লেষণের রাসায়নিক সমীকরণটি কী?",
+      "answer_bn": "সরলভাবে, ৬CO₂ + ৬H₂O + আলোর শক্তি → C₆H₁₂O₆ (গ্লুকোজ) + ৬O₂। অর্থাৎ কার্বন ডাই-অক্সাইড ও পানি থেকে গ্লুকোজ ও অক্সিজেন তৈরি হয়।",
+      "question_en": "What is the chemical equation of photosynthesis?",
+      "answer_en": "In simple form, 6CO2 + 6H2O + light energy → C6H12O6 (glucose) + 6O2. Carbon dioxide and water become glucose and oxygen.",
+      "source": "https://www.thoughtco.com/balanced-chemical-equation-for-photosynthesis-608903"
+    },
+    {
+      "id": "sci-003",
+      "topic": "সালোকসংশ্লেষণ",
+      "question_bn": "উদ্ভিদের কোন অংশে সালোকসংশ্লেষণ হয়?",
+      "answer_bn": "সালোকসংশ্লেষণ মূলত পাতার ক্লোরোপ্লাস্ট নামের অঙ্গাণুতে হয়, যেখানে ক্লোরোফিল নামের সবুজ রঞ্জক থাকে। একটি সাধারণ উদ্ভিদ কোষে প্রায় ১০ থেকে ১০০টি ক্লোরোপ্লাস্ট থাকে।",
+      "question_en": "In which part of a plant does photosynthesis happen?",
+      "answer_en": "Photosynthesis happens mainly in chloroplasts inside leaf cells, where the green pigment chlorophyll sits. A typical plant cell has about 10 to 100 chloroplasts.",
+      "source": "https://en.wikipedia.org/wiki/Photosynthesis"
+    },
+    {
+      "id": "sci-004",
+      "topic": "সালোকসংশ্লেষণ",
+      "question_bn": "গাছ সবুজ দেখায় কেন?",
+      "answer_bn": "ক্লোরোফিল লাল ও নীল আলো শোষণ করে, কিন্তু সবুজ আলো শোষণ না করে প্রতিফলিত করে; তাই গাছপালা আমাদের চোখে সবুজ দেখায়।",
+      "question_en": "Why do plants look green?",
+      "answer_en": "Chlorophyll absorbs red and blue light but reflects green light, so plants look green to our eyes.",
+      "source": "https://en.wikipedia.org/wiki/Photosynthesis"
+    },
+    {
+      "id": "sci-005",
+      "topic": "সালোকসংশ্লেষণ",
+      "question_bn": "সালোকসংশ্লেষণে অক্সিজেন কোথা থেকে আসে?",
+      "answer_bn": "অক্সিজেন আসে পানি থেকে। আলোক-নির্ভর বিক্রিয়ায় পানির অণু ভেঙে অক্সিজেন গ্যাস বের হয়, আর হাইড্রোজেন শক্তি তৈরিতে ব্যবহৃত হয়।",
+      "question_en": "Where does the oxygen in photosynthesis come from?",
+      "answer_en": "The oxygen comes from water. In the light-dependent reactions, water molecules are split, releasing oxygen gas, while the hydrogen is used to make energy carriers.",
+      "source": "https://en.wikipedia.org/wiki/Photosynthesis"
+    },
+    {
+      "id": "sci-006",
+      "topic": "সালোকসংশ্লেষণ",
+      "question_bn": "ক্যালভিন চক্র কী?",
+      "answer_bn": "ক্যালভিন চক্র হলো সালোকসংশ্লেষণের আলো-নিরপেক্ষ ধাপ, যেখানে বাতাসের কার্বন ডাই-অক্সাইড ধরা হয় এবং ATP ও NADPH-এর শক্তি দিয়ে গ্লুকোজের মতো শর্করা তৈরি করা হয়।",
+      "question_en": "What is the Calvin cycle?",
+      "answer_en": "The Calvin cycle is the light-independent stage of photosynthesis, in which carbon dioxide from the air is captured and, using energy from ATP and NADPH, turned into sugars like glucose.",
+      "source": "https://en.wikipedia.org/wiki/Photosynthesis"
+    },
+    {
+      "id": "sci-007",
+      "topic": "সালোকসংশ্লেষণ",
+      "question_bn": "সালোকসংশ্লেষণ কে আবিষ্কার করেন?",
+      "answer_bn": "১৭৭৯ সালে ইয়ান ইনগেনহাউস দেখান যে উদ্ভিদের শুধু মাটি ও পানি নয়, আলোও প্রয়োজন। তিনিই সালোকসংশ্লেষণ আবিষ্কারের কৃতিত্ব পান।",
+      "question_en": "Who discovered photosynthesis?",
+      "answer_en": "In 1779 Jan Ingenhousz showed that plants need light, not just soil and water. He is credited with discovering photosynthesis.",
+      "source": "https://en.wikipedia.org/wiki/Photosynthesis"
+    },
+    {
+      "id": "sci-008",
+      "topic": "সালোকসংশ্লেষণ",
+      "question_bn": "সালোকসংশ্লেষণ ও শ্বসন কীভাবে বিপরীত?",
+      "answer_bn": "সালোকসংশ্লেষণে কার্বন ডাই-অক্সাইড ও পানি থেকে শর্করা ও অক্সিজেন তৈরি হয়, আর শ্বসনে শর্করা ও অক্সিজেন ভেঙে কার্বন ডাই-অক্সাইড, পানি ও শক্তি তৈরি হয়।",
+      "question_en": "How are photosynthesis and respiration opposites?",
+      "answer_en": "Photosynthesis builds sugars and oxygen from carbon dioxide and water, while respiration breaks down sugars with oxygen to release carbon dioxide, water and energy.",
+      "source": "https://en.wikipedia.org/wiki/Photosynthesis"
+    },
+    {
+      "id": "sci-009",
+      "topic": "সালোকসংশ্লেষণ",
+      "question_bn": "পৃথিবীর বায়ুমণ্ডলে অক্সিজেনের উৎস কী?",
+      "answer_bn": "সালোকসংশ্লেষণকারী জীব পৃথিবীর বায়ুমণ্ডলের অক্সিজেন তৈরি ও ধরে রাখতে গুরুত্বপূর্ণ ভূমিকা রাখে; বছরে তারা প্রায় ১০০ থেকে ১১৫ বিলিয়ন টন কার্বন জৈবভরে রূপান্তর করে।",
+      "question_en": "What is the source of oxygen in Earth's atmosphere?",
+      "answer_en": "Photosynthetic organisms play a critical role in producing and maintaining the oxygen in Earth's atmosphere; each year they convert around 100 to 115 billion tons of carbon into biomass.",
+      "source": "https://en.wikipedia.org/wiki/Photosynthesis"
+    },
+    {
+      "id": "sci-010",
+      "topic": "সালোকসংশ্লেষণ",
+      "question_bn": "পাতার ছোট ছিদ্রগুলোকে কী বলে?",
+      "answer_bn": "পাতার ছোট ছিদ্রগুলোকে স্টোমাটা বলে। এগুলো দিয়ে কার্বন ডাই-অক্সাইড ভেতরে ঢোকে এবং অক্সিজেন ও জলীয় বাষ্প বের হয়।",
+      "question_en": "What are the tiny pores on leaves called?",
+      "answer_en": "The tiny pores on leaves are called stomata. Carbon dioxide enters through them, and oxygen and water vapour leave through them.",
+      "source": "https://en.wikipedia.org/wiki/Stoma"
+    },
+    {
+      "id": "sci-011",
+      "topic": "সৌরজগৎ",
+      "question_bn": "সৌরজগৎ কী?",
+      "answer_bn": "সৌরজগৎ হলো সূর্য ও তার মাধ্যাকর্ষণে বাঁধা সব বস্তুর সমষ্টি—আটটি গ্রহ, তাদের চাঁদ, বামন গ্রহ, গ্রহাণু ও ধূমকেতু।",
+      "question_en": "What is the Solar System?",
+      "answer_en": "The Solar System is the Sun and everything bound to it by gravity: eight planets, their moons, dwarf planets, asteroids and comets.",
+      "source": "https://en.wikipedia.org/wiki/Solar_System"
+    },
+    {
+      "id": "sci-012",
+      "topic": "সৌরজগৎ",
+      "question_bn": "সৌরজগতের আটটি গ্রহের নাম কী?",
+      "answer_bn": "সূর্য থেকে দূরত্বের ক্রমে আটটি গ্রহ হলো বুধ, শুক্র, পৃথিবী, মঙ্গল, বৃহস্পতি, শনি, ইউরেনাস ও নেপচুন।",
+      "question_en": "What are the eight planets of the Solar System?",
+      "answer_en": "In order from the Sun, the eight planets are Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune.",
+      "source": "https://en.wikipedia.org/wiki/Solar_System"
+    },
+    {
+      "id": "sci-013",
+      "topic": "সৌরজগৎ",
+      "question_bn": "সৌরজগৎ কত পুরনো?",
+      "answer_bn": "সৌরজগৎ প্রায় ৪৬০ কোটি (৪.৬ বিলিয়ন) বছর আগে গ্যাস ও ধূলিকণার এক বিশাল মেঘ ধসে পড়ে তৈরি হয়েছিল।",
+      "question_en": "How old is the Solar System?",
+      "answer_en": "The Solar System formed about 4.6 billion years ago, when a giant cloud of gas and dust collapsed.",
+      "source": "https://en.wikipedia.org/wiki/Solar_System"
+    },
+    {
+      "id": "sci-014",
+      "topic": "সৌরজগৎ",
+      "question_bn": "সূর্য সৌরজগতের কত ভাগ ভর ধারণ করে?",
+      "answer_bn": "সূর্য সৌরজগতের মোট ভরের ৯৯.৮ শতাংশের বেশি ধারণ করে; বাকি সব গ্রহ, চাঁদ ও অন্যান্য বস্তু মিলে এক শতাংশেরও কম।",
+      "question_en": "How much of the Solar System's mass is the Sun?",
+      "answer_en": "The Sun holds more than 99.8 percent of all the mass in the Solar System; all the planets, moons and other objects together make up less than one percent.",
+      "source": "https://en.wikipedia.org/wiki/Solar_System"
+    },
+    {
+      "id": "sci-015",
+      "topic": "সৌরজগৎ",
+      "question_bn": "সূর্যে শক্তি কীভাবে তৈরি হয়?",
+      "answer_bn": "সূর্যের কেন্দ্রে পারমাণবিক সংযোজন (নিউক্লিয়ার ফিউশন) প্রক্রিয়ায় হাইড্রোজেন হিলিয়ামে রূপান্তরিত হয় এবং এতে বিপুল শক্তি বের হয়।",
+      "question_en": "How is energy produced in the Sun?",
+      "answer_en": "In the Sun's core, nuclear fusion turns hydrogen into helium, releasing enormous amounts of energy.",
+      "source": "https://en.wikipedia.org/wiki/Solar_System"
+    },
+    {
+      "id": "sci-016",
+      "topic": "সৌরজগৎ",
+      "question_bn": "পার্থিব গ্রহ ও গ্যাসীয় দানব গ্রহ কী?",
+      "answer_bn": "বুধ, শুক্র, পৃথিবী ও মঙ্গল হলো ছোট, পাথুরে পার্থিব গ্রহ। বৃহস্পতি ও শনি গ্যাসীয় দানব, আর ইউরেনাস ও নেপচুন বরফ-দানব।",
+      "question_en": "What are terrestrial planets and gas giants?",
+      "answer_en": "Mercury, Venus, Earth and Mars are small, rocky terrestrial planets. Jupiter and Saturn are gas giants, while Uranus and Neptune are ice giants.",
+      "source": "https://en.wikipedia.org/wiki/Solar_System"
+    },
+    {
+      "id": "sci-017",
+      "topic": "সৌরজগৎ",
+      "question_bn": "বামন গ্রহ কয়টি ও কী কী?",
+      "answer_bn": "সৌরজগতে পাঁচটি স্বীকৃত বামন গ্রহ আছে: সেরেস, প্লুটো, হাউমিয়া, মাকেমাকে ও এরিস।",
+      "question_en": "How many dwarf planets are there and what are they?",
+      "answer_en": "There are five officially recognised dwarf planets in the Solar System: Ceres, Pluto, Haumea, Makemake and Eris.",
+      "source": "https://en.wikipedia.org/wiki/Solar_System"
+    },
+    {
+      "id": "sci-018",
+      "topic": "সৌরজগৎ",
+      "question_bn": "গ্রহাণুপুঞ্জ কোথায় আছে?",
+      "answer_bn": "গ্রহাণুপুঞ্জ মঙ্গল ও বৃহস্পতির কক্ষপথের মাঝখানে অবস্থিত, যেখানে হাজার হাজার পাথুরে বস্তু সূর্যকে প্রদক্ষিণ করে।",
+      "question_en": "Where is the asteroid belt?",
+      "answer_en": "The asteroid belt lies between the orbits of Mars and Jupiter, where thousands of rocky objects orbit the Sun.",
+      "source": "https://en.wikipedia.org/wiki/Solar_System"
+    },
+    {
+      "id": "sci-019",
+      "topic": "সৌরজগৎ",
+      "question_bn": "সবচেয়ে বড় গ্রহ কোনটি?",
+      "answer_bn": "বৃহস্পতি সৌরজগতের সবচেয়ে বড় গ্রহ; এটি একটি গ্যাসীয় দানব এবং এর অনেকগুলো চাঁদ আছে।",
+      "question_en": "Which is the largest planet?",
+      "answer_en": "Jupiter is the largest planet in the Solar System; it is a gas giant with many moons.",
+      "source": "https://science.nasa.gov/jupiter/facts/"
+    },
+    {
+      "id": "sci-020",
+      "topic": "সৌরজগৎ",
+      "question_bn": "সবচেয়ে ছোট গ্রহ কোনটি?",
+      "answer_bn": "বুধ সৌরজগতের সবচেয়ে ছোট গ্রহ এবং সূর্যের সবচেয়ে কাছের গ্রহ; এর কোনো বাস্তব বায়ুমণ্ডল নেই, কেবল একটি পাতলা এক্সোস্ফিয়ার আছে।",
+      "question_en": "Which is the smallest planet?",
+      "answer_en": "Mercury is the smallest planet in the Solar System and the closest to the Sun; it has no real atmosphere, only a thin exosphere.",
+      "source": "https://science.nasa.gov/mercury/facts/"
+    },
+    {
+      "id": "sci-021",
+      "topic": "সৌরজগৎ",
+      "question_bn": "শনি গ্রহের বলয় কী দিয়ে তৈরি?",
+      "answer_bn": "শনির বলয় বরফ ও পাথরের অসংখ্য ছোট ছোট টুকরো দিয়ে তৈরি, যা গ্রহটিকে প্রদক্ষিণ করে।",
+      "question_en": "What are Saturn's rings made of?",
+      "answer_en": "Saturn's rings are made of countless small pieces of ice and rock orbiting the planet.",
+      "source": "https://en.wikipedia.org/wiki/Solar_System"
+    },
+    {
+      "id": "sci-022",
+      "topic": "সৌরজগৎ",
+      "question_bn": "মঙ্গলকে লাল গ্রহ বলা হয় কেন?",
+      "answer_bn": "মঙ্গলের মাটিতে আয়রন অক্সাইড (মরিচা) থাকায় এর পৃষ্ঠ লালচে দেখায়, তাই একে লাল গ্রহ বলা হয়।",
+      "question_en": "Why is Mars called the Red Planet?",
+      "answer_en": "Mars looks reddish because its soil contains iron oxide (rust), which gives its surface a red colour.",
+      "source": "https://en.wikipedia.org/wiki/Solar_System"
+    },
+    {
+      "id": "sci-023",
+      "topic": "সৌরজগৎ",
+      "question_bn": "সৌরজগৎ কোন ছায়াপথে আছে?",
+      "answer_bn": "আমাদের সৌরজগৎ ছায়াপথ (মিল্কিওয়ে) ছায়াপথে অবস্থিত, ছায়াপথের কেন্দ্র থেকে প্রায় ২৭,০০০ আলোকবর্ষ দূরে।",
+      "question_en": "Which galaxy is the Solar System in?",
+      "answer_en": "Our Solar System lies in the Milky Way galaxy, about 27,000 light-years from the galactic centre.",
+      "source": "https://en.wikipedia.org/wiki/Solar_System"
+    },
+    {
+      "id": "sci-024",
+      "topic": "সৌরজগৎ",
+      "question_bn": "ধূমকেতু কী?",
+      "answer_bn": "ধূমকেতু হলো বরফ, ধূলিকণা ও পাথরে গঠিত বস্তু, যা সূর্যের কাছাকাছি এলে বরফ গলে বাষ্প হয়ে উজ্জ্বল লেজ তৈরি করে।",
+      "question_en": "What is a comet?",
+      "answer_en": "A comet is a body of ice, dust and rock that, when it comes near the Sun, warms up and releases gas and dust, forming a bright glowing tail.",
+      "source": "https://en.wikipedia.org/wiki/Solar_System"
+    },
+    {
+      "id": "sci-025",
+      "topic": "সৌরজগৎ",
+      "question_bn": "গ্রহগুলো সূর্যের চারদিকে কী আকৃতির পথে ঘোরে?",
+      "answer_bn": "প্রতিটি গ্রহ সূর্যের চারদিকে উপবৃত্তাকার (ডিম্বাকৃতি) কক্ষপথে ঘোরে, এবং প্রায় সব কক্ষপথ একই সমতলে থাকে।",
+      "question_en": "In what shape do planets orbit the Sun?",
+      "answer_en": "Each planet orbits the Sun in an elliptical (oval-shaped) path, and nearly all the orbits lie in almost the same flat plane.",
+      "source": "https://en.wikipedia.org/wiki/Solar_System"
+    },
+    {
+      "id": "sci-027",
+      "topic": "পৃথিবী",
+      "question_bn": "পৃথিবী সূর্যের চারদিকে একবার ঘুরতে কত সময় নেয়?",
+      "answer_bn": "পৃথিবী সূর্যের চারদিকে একবার ঘুরতে প্রায় ৩৬৫.২৫ দিন সময় নেয়; এজন্যই প্রতি চার বছরে একটি অধিবর্ষ (লিপ ইয়ার) হয়।",
+      "question_en": "How long does Earth take to orbit the Sun once?",
+      "answer_en": "Earth takes about 365.25 days to orbit the Sun once, which is why there is a leap year every four years.",
+      "source": "https://en.wikipedia.org/wiki/Leap_year"
+    },
+    {
+      "id": "sci-028",
+      "topic": "পৃথিবী",
+      "question_bn": "পৃথিবী নিজের অক্ষের চারদিকে ঘুরতে কত সময় নেয়?",
+      "answer_bn": "পৃথিবী নিজের অক্ষের চারদিকে একবার ঘুরতে প্রায় ২৪ ঘণ্টা সময় নেয়।",
+      "question_en": "How long does Earth take to spin once on its axis?",
+      "answer_en": "Earth takes about 24 hours to spin once on its axis.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%AA%E0%A7%83%E0%A6%A5%E0%A6%BF%E0%A6%AC%E0%A7%80"
+    },
+    {
+      "id": "sci-029",
+      "topic": "পৃথিবী",
+      "question_bn": "পৃথিবীকে নীলগ্রহ বলা হয় কেন?",
+      "answer_bn": "পৃথিবীর পৃষ্ঠের প্রায় ৭১ শতাংশ পানি দিয়ে ঢাকা, আর পৃথিবীকে নীলগ্রহও বলা হয়।",
+      "question_en": "Why is Earth called the Blue Planet?",
+      "answer_en": "About 71 percent of Earth's surface is covered by water, and Earth is also called the Blue Planet.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%AA%E0%A7%83%E0%A6%A5%E0%A6%BF%E0%A6%AC%E0%A7%80"
+    },
+    {
+      "id": "sci-030",
+      "topic": "পৃথিবী",
+      "question_bn": "পৃথিবীর বায়ুমণ্ডলে কোন গ্যাস সবচেয়ে বেশি?",
+      "answer_bn": "পৃথিবীর বায়ুমণ্ডলে প্রায় ৭৮ শতাংশ নাইট্রোজেন, প্রায় ২১ শতাংশ অক্সিজেন, প্রায় ০.৯৩ শতাংশ আর্গন এবং প্রায় ০.০৪ শতাংশ কার্বন ডাই-অক্সাইড আছে।",
+      "question_en": "Which gas is most abundant in Earth's atmosphere?",
+      "answer_en": "Earth's atmosphere is about 78 percent nitrogen, about 21 percent oxygen, about 0.93 percent argon and about 0.04 percent carbon dioxide.",
+      "source": "https://en.wikipedia.org/wiki/Atmosphere_of_Earth"
+    },
+    {
+      "id": "sci-031",
+      "topic": "পৃথিবী",
+      "question_bn": "বায়ুমণ্ডল কেন গুরুত্বপূর্ণ?",
+      "answer_bn": "বায়ুমণ্ডল পৃথিবীর মাধ্যাকর্ষণে ধরে থাকা গ্যাসের স্তর; এটি সূর্যের ক্ষতিকর অতিবেগুনি রশ্মি শোষণ করে এবং গ্রিনহাউজ প্রক্রিয়ায় তাপ ধরে রেখে তাপমাত্রা স্থিতিশীল রাখে।",
+      "question_en": "Why is the atmosphere important?",
+      "answer_en": "The atmosphere is a layer of gases held by Earth's gravity; it absorbs harmful ultraviolet rays from the Sun and traps heat through the greenhouse effect, keeping temperatures stable.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%AA%E0%A7%83%E0%A6%A5%E0%A6%BF%E0%A6%AC%E0%A7%80%E0%A6%B0_%E0%A6%AC%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A7%81%E0%A6%AE%E0%A6%A3%E0%A7%8D%E0%A6%A1%E0%A6%B2"
+    },
+    {
+      "id": "sci-032",
+      "topic": "চাঁদ",
+      "question_bn": "চাঁদ পৃথিবী থেকে কত দূরে?",
+      "answer_bn": "চাঁদ পৃথিবী থেকে গড়ে প্রায় ৩,৮৪,৪০০ কিলোমিটার দূরে; এই দূরত্বে পৃথিবীর আকারের ৩০টি গ্রহ এঁটে যেতে পারে।",
+      "question_en": "How far is the Moon from Earth?",
+      "answer_en": "The Moon is on average about 384,400 kilometres from Earth — 30 Earth-sized planets could fit in the gap between them.",
+      "source": "https://science.nasa.gov/earth/facts/"
+    },
+    {
+      "id": "sci-033",
+      "topic": "চাঁদ",
+      "question_bn": "চাঁদ পৃথিবীর চারদিকে ঘুরতে কত সময় নেয়?",
+      "answer_bn": "চাঁদের কক্ষপথকাল প্রায় ২৯.৫ দিন, আর এজন্যই পূর্ণিমা থেকে পরের পূর্ণিমা পর্যন্ত প্রায় এক মাস সময় লাগে।",
+      "question_en": "How long does the Moon take to orbit Earth?",
+      "answer_en": "The Moon takes about 29.5 days to orbit Earth, which is why there is about a month between one full moon and the next.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%9A%E0%A6%BE%E0%A6%81%E0%A6%A6"
+    },
+    {
+      "id": "sci-034",
+      "topic": "চাঁদ",
+      "question_bn": "আমরা চাঁদের সবসময় একই দিক দেখি কেন?",
+      "answer_bn": "চাঁদের ঘূর্ণনকাল ও কক্ষপথকাল দুটোই ২৯.৫ দিন বলে চাঁদ পৃথিবীর দিকে সবসময় একই মুখ রাখে; একে জোয়ার-বাঁধা (টাইডালি লকড) বলে।",
+      "question_en": "Why do we always see the same side of the Moon?",
+      "answer_en": "The Moon's rotation period and orbital period are both about 29.5 days, so it always keeps the same face toward Earth; this is called being tidally locked.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%9A%E0%A6%BE%E0%A6%81%E0%A6%A6"
+    },
+    {
+      "id": "sci-035",
+      "topic": "চাঁদ",
+      "question_bn": "চাঁদে জোয়ার-ভাটা কীভাবে হয়?",
+      "answer_bn": "চাঁদের মাধ্যাকর্ষণ শক্তি পৃথিবীর সমুদ্রের পানিকে টেনে ধরে, ফলে জোয়ার-ভাটা হয়।",
+      "question_en": "How does the Moon cause tides?",
+      "answer_en": "The Moon's gravity pulls on Earth's ocean water, creating high and low tides.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%9A%E0%A6%BE%E0%A6%81%E0%A6%A6"
+    },
+    {
+      "id": "sci-036",
+      "topic": "চাঁদ",
+      "question_bn": "চন্দ্রগ্রহণের সময় চাঁদ লাল দেখায় কেন?",
+      "answer_bn": "চন্দ্রগ্রহণের সময় পৃথিবীর বায়ুমণ্ডল সূর্যের আলোর লাল অংশ চাঁদের দিকে প্রতিসৃত করে, তাই চাঁদ লাল দেখায়।",
+      "question_en": "Why does the Moon look red during a lunar eclipse?",
+      "answer_en": "During a lunar eclipse, Earth's atmosphere bends the red part of sunlight toward the Moon, so the Moon looks red.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%9A%E0%A6%BE%E0%A6%81%E0%A6%A6"
+    },
+    {
+      "id": "sci-037",
+      "topic": "চাঁদ",
+      "question_bn": "চাঁদ কি নিজে আলো দেয়?",
+      "answer_bn": "না, চাঁদ নিজে আলো দেয় না; এটি সূর্যের আলো প্রতিফলিত করে, তাই আমরা একে উজ্জ্বল দেখি।",
+      "question_en": "Does the Moon produce its own light?",
+      "answer_en": "No, the Moon does not produce its own light; it reflects sunlight, which is why it appears bright to us.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%9A%E0%A6%BE%E0%A6%81%E0%A6%A6"
+    },
+    {
+      "id": "sci-039",
+      "topic": "মহাবিশ্ব",
+      "question_bn": "মহাবিশ্ব কত পুরনো?",
+      "answer_bn": "আধুনিক ভৌত বিশ্বতত্ত্ব অনুযায়ী মহাবিশ্বের উদ্ভব হয়েছিল প্রায় ১৩৮০ কোটি (১৩.৮ বিলিয়ন) বছর আগে মহাবিস্ফোরণ নামে পরিচিত এক ঘটনায়।",
+      "question_en": "How old is the universe?",
+      "answer_en": "According to modern cosmology, the universe began about 13.8 billion years ago in an event known as the Big Bang.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%AE%E0%A6%B9%E0%A6%BE%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%AC"
+    },
+    {
+      "id": "sci-040",
+      "topic": "মহাবিশ্ব",
+      "question_bn": "ছায়াপথ কী?",
+      "answer_bn": "ছায়াপথ হলো তারা, গ্যাস, ধূলিকণা ও অন্ধকার বস্তুর এক বিশাল সমষ্টি, যা মাধ্যাকর্ষণে একসঙ্গে বাঁধা থাকে; আমাদের ছায়াপথের নাম মিল্কিওয়ে।",
+      "question_en": "What is a galaxy?",
+      "answer_en": "A galaxy is a huge collection of stars, gas, dust and dark matter held together by gravity; our galaxy is called the Milky Way.",
+      "source": "https://en.wikipedia.org/wiki/Galaxy"
+    },
+    {
+      "id": "sci-041",
+      "topic": "মহাবিশ্ব",
+      "question_bn": "আলোকবর্ষ কী?",
+      "answer_bn": "আলোকবর্ষ হলো দূরত্বের একক—এক জুলিয়ান বছরে (৩৬৫.২৫ দিন) আলো শূন্য মাধ্যমে যত দূর যায়, তা প্রায় ৯.৪৬ ট্রিলিয়ন কিলোমিটার।",
+      "question_en": "What is a light-year?",
+      "answer_en": "A light-year is a unit of distance: the distance light travels in a vacuum in one Julian year (365.25 days), about 9.46 trillion kilometres.",
+      "source": "https://en.wikipedia.org/wiki/Light-year"
+    },
+    {
+      "id": "sci-042",
+      "topic": "বিদ্যুৎ",
+      "question_bn": "বিদ্যুৎ কী?",
+      "answer_bn": "বিদ্যুৎ হলো এক ধরনের শক্তি, যা পরিবাহী পদার্থের ভেতর দিয়ে আধানের (চার্জের) প্রবাহ। এটি বাতি, পাখা, কম্পিউটারসহ নানা যন্ত্র চালায়।",
+      "question_en": "What is electricity?",
+      "answer_en": "Electricity is a form of energy: the flow of electric charge through a conductor. It powers lights, fans, computers and many other devices.",
+      "source": "https://en.wikipedia.org/wiki/Electricity"
+    },
+    {
+      "id": "sci-043",
+      "topic": "বিদ্যুৎ",
+      "question_bn": "বিদ্যুৎ কীভাবে তৈরি হয়?",
+      "answer_bn": "বিদ্যুৎ সবচেয়ে বেশি তৈরি হয় বিদ্যুৎকেন্দ্রে জেনারেটর দিয়ে, যা চলে দহনে চালিত তাপ-ইঞ্জিনে অথবা প্রবাহিত পানি ও বাতাসের গতিশক্তিতে; অন্যান্য উৎসের মধ্যে আছে সৌরশক্তি। বিদ্যুৎকেন্দ্রের আগে বিদ্যুৎ তৈরির একমাত্র উপায় ছিল রাসায়নিক বিক্রিয়া বা ব্যাটারি সেল।",
+      "question_en": "How is electricity made?",
+      "answer_en": "Electricity is most often made in power stations by generators, driven by heat engines fuelled by combustion, or by the kinetic energy of flowing water and wind; other sources include solar power. Before power stations, the only way to make it was by chemical reactions or battery cells.",
+      "source": "https://en.wikipedia.org/wiki/Electricity_generation"
+    },
+    {
+      "id": "sci-044",
+      "topic": "বিদ্যুৎ",
+      "question_bn": "পরিবাহী ও অপরিবাহী কী?",
+      "answer_bn": "পরিবাহী হলো এমন পদার্থ যার ভেতর দিয়ে বিদ্যুৎপ্রবাহ সহজে চলতে পারে; ধাতুতে এই প্রবাহ বহন করে ইলেকট্রন, আর তামা ও অ্যালুমিনিয়াম সবচেয়ে বেশি ব্যবহৃত পরিবাহী। অপরিবাহী এর বিপরীত: এটি আধানের প্রবাহে বাধা দেয়।",
+      "question_en": "What are conductors and insulators?",
+      "answer_en": "A conductor is a material that readily allows electric current to flow through it; in metals the current is carried by electrons, and copper and aluminium are the most commonly used conductors. An insulator is the opposite of a conductor: it resists the flow of charge.",
+      "source": "https://en.wikipedia.org/wiki/Electrical_conductor"
+    },
+    {
+      "id": "sci-045",
+      "topic": "বিদ্যুৎ",
+      "question_bn": "বিদ্যুৎপ্রবাহ কী?",
+      "answer_bn": "বিদ্যুৎপ্রবাহ হলো পরিবাহীর ভেতর দিয়ে ইলেকট্রনের ধারাবাহিক চলাচল; এটি অ্যাম্পিয়ার এককে মাপা হয়।",
+      "question_en": "What is electric current?",
+      "answer_en": "Electric current is the steady flow of electrons through a conductor; it is measured in amperes.",
+      "source": "https://en.wikipedia.org/wiki/Electricity"
+    },
+    {
+      "id": "sci-046",
+      "topic": "বিদ্যুৎ",
+      "question_bn": "ভোল্টেজ কী?",
+      "answer_bn": "ভোল্টেজ হলো বৈদ্যুতিক চাপ, যা ইলেকট্রনকে পরিবাহীর ভেতর দিয়ে ঠেলে দেয়; এটি ভোল্ট এককে মাপা হয়। ছোট ব্যাটারিতে মাত্র কয়েক ভোল্ট থাকে, আর বাড়ির সকেটে থাকে প্রায় ২২০ ভোল্ট।",
+      "question_en": "What is voltage?",
+      "answer_en": "Voltage is the electrical pressure that pushes electrons through a conductor; it is measured in volts. A small battery has only a few volts, while a household socket has about 220 volts.",
+      "source": "https://en.wikipedia.org/wiki/Voltage"
+    },
+    {
+      "id": "sci-047",
+      "topic": "বিদ্যুৎ",
+      "question_bn": "বিদ্যুৎ কীভাবে বাড়িতে পৌঁছায়?",
+      "answer_bn": "বিদ্যুৎকেন্দ্রে তৈরি বিদ্যুৎ তারের মাধ্যমে বাড়িতে পৌঁছায়; বাতি আলো দেয়, হিটার তাপ দেয়, আর কারখানায় বিদ্যুৎ যন্ত্রপাতি ও কম্পিউটার চালায়।",
+      "question_en": "How does electricity reach our homes?",
+      "answer_en": "Electricity made in power stations travels through wires to our homes, where lamps give light, heaters give heat, and in factories it runs machines and computers.",
+      "source": "https://en.wikipedia.org/wiki/Electricity"
+    },
+    {
+      "id": "sci-048",
+      "topic": "বিদ্যুৎ",
+      "question_bn": "স্থির বিদ্যুৎ কী?",
+      "answer_bn": "স্থির বিদ্যুৎ হলো কোনো বস্তুর ভেতরে বা পৃষ্ঠে আধানের ভারসাম্যহীনতা; যেমন চুলে ঘষা বেলুন আধানযুক্ত হয়ে দেয়ালে লেগে থাকতে পারে।",
+      "question_en": "What is static electricity?",
+      "answer_en": "Static electricity is an imbalance of electric charges within or on the surface of a material; for example, a balloon rubbed against hair becomes charged and can cling to a wall.",
+      "source": "https://en.wikipedia.org/wiki/Static_electricity"
+    },
+    {
+      "id": "sci-049",
+      "topic": "বিদ্যুৎ",
+      "question_bn": "বজ্রপাত কী?",
+      "answer_bn": "বজ্রপাত হলো প্রকৃতিতে বিদ্যুতের সবচেয়ে দৃশ্যমান রূপ—মেঘের ভেতরে ও মেঘ ও ভূমির মধ্যে আধানের পার্থক্য থেকে সৃষ্ট বিশাল বৈদ্যুতিক স্ফুলিঙ্গ।",
+      "question_en": "What is lightning?",
+      "answer_en": "Lightning is the most visible form of electricity in nature: a huge electric spark caused by a difference in charge within clouds and between clouds and the ground.",
+      "source": "https://en.wikipedia.org/wiki/Electricity"
+    },
+    {
+      "id": "sci-050",
+      "topic": "চুম্বক",
+      "question_bn": "চুম্বক কীভাবে কাজ করে?",
+      "answer_bn": "চুম্বকের চারপাশে একটি চুম্বকক্ষেত্র থাকে, যা লোহা ও অন্যান্য চৌম্বক পদার্থকে টানে এবং অন্য চুম্বককে আকর্ষণ বা বিকর্ষণ করে; বিপরীত মেরু (উত্তর ও দক্ষিণ) পরস্পরকে আকর্ষণ করে।",
+      "question_en": "How does a magnet work?",
+      "answer_en": "A magnet has a magnetic field around it that pulls on iron and other ferromagnetic materials, and attracts or repels other magnets; opposite poles (north and south) attract each other.",
+      "source": "https://en.wikipedia.org/wiki/Magnet"
+    },
+    {
+      "id": "sci-051",
+      "topic": "চুম্বক",
+      "question_bn": "বিদ্যুৎ ও চুম্বকের সম্পর্ক কী?",
+      "answer_bn": "চলন্ত চুম্বক তারের ভেতর ইলেকট্রনকে ঠেলে বিদ্যুৎ তৈরি করে, আর বিদ্যুৎপ্রবাহ চুম্বকক্ষেত্র তৈরি করে; জেনারেটর এভাবেই গতিশক্তিকে বৈদ্যুতিক শক্তিতে রূপান্তর করে।",
+      "question_en": "What is the link between electricity and magnetism?",
+      "answer_en": "A moving magnet pushes electrons in a wire to create electricity, and an electric current creates a magnetic field; generators use this to turn kinetic energy into electrical energy.",
+      "source": "https://en.wikipedia.org/wiki/Electricity"
+    },
+    {
+      "id": "sci-052",
+      "topic": "পরমাণু",
+      "question_bn": "পরমাণু কী?",
+      "answer_bn": "পরমাণু হলো পদার্থের ক্ষুদ্রতম গাঠনিক একক; মহাবিশ্বের সবকিছু—তারা, গাছ, প্রাণী, বাতাস, পানি—পরমাণু দিয়ে তৈরি।",
+      "question_en": "What is an atom?",
+      "answer_en": "An atom is the smallest building block of matter; everything in the universe—stars, trees, animals, air and water—is made of atoms.",
+      "source": "https://en.wikipedia.org/wiki/Atom"
+    },
+    {
+      "id": "sci-053",
+      "topic": "পরমাণু",
+      "question_bn": "পরমাণুর গঠন কেমন?",
+      "answer_bn": "পরমাণুর কেন্দ্রে থাকে নিউক্লিয়াস, যাতে প্রোটন (ধনাত্মক) ও নিউট্রন (নিরপেক্ষ) থাকে; নিউক্লিয়াসের চারদিকে থাকে ইলেকট্রন (ঋণাত্মক)।",
+      "question_en": "What is the structure of an atom?",
+      "answer_en": "At the centre of an atom is the nucleus, containing protons (positive charge) and neutrons (no charge); electrons (negative charge) surround the nucleus.",
+      "source": "https://en.wikipedia.org/wiki/Atom"
+    },
+    {
+      "id": "sci-054",
+      "topic": "পরমাণু",
+      "question_bn": "মৌল কী?",
+      "answer_bn": "মৌল হলো এমন পদার্থ যার সব পরমাণুর প্রোটন সংখ্যা একই। প্রোটনের সংখ্যাই ঠিক করে কোনো পরমাণু কোন মৌলের—যেমন হাইড্রোজেনের ১টি প্রোটন, অক্সিজেনের ৮টি।",
+      "question_en": "What is an element?",
+      "answer_en": "An element is a substance whose atoms all have the same number of protons. The number of protons decides which element an atom is: hydrogen has 1 proton, oxygen has 8.",
+      "source": "https://en.wikipedia.org/wiki/Chemical_element"
+    },
+    {
+      "id": "sci-055",
+      "topic": "পরমাণু",
+      "question_bn": "পর্যায় সারণি কী?",
+      "answer_bn": "পর্যায় সারণি হলো সব মৌলের সাজানো তালিকা, যেখানে মৌলগুলোকে তাদের পারমাণবিক সংখ্যা (প্রোটনের সংখ্যা) ও ধর্ম অনুযায়ী সাজানো হয়েছে।",
+      "question_en": "What is the periodic table?",
+      "answer_en": "The periodic table is an organised list of all the elements, arranged by their atomic number (number of protons) and their properties.",
+      "source": "https://en.wikipedia.org/wiki/Periodic_table"
+    },
+    {
+      "id": "sci-056",
+      "topic": "পরমাণু",
+      "question_bn": "অণু কী?",
+      "answer_bn": "দুই বা ততোধিক পরমাণু একসঙ্গে যুক্ত হলে অণু তৈরি হয়। যেমন পানির অণুতে দুটি হাইড্রোজেন পরমাণু ও একটি অক্সিজেন পরমাণু থাকে (H₂O)।",
+      "question_en": "What is a molecule?",
+      "answer_en": "A molecule forms when two or more atoms join together. A water molecule, for example, has two hydrogen atoms and one oxygen atom (H2O).",
+      "source": "https://en.wikipedia.org/wiki/Molecule"
+    },
+    {
+      "id": "sci-057",
+      "topic": "পদার্থ",
+      "question_bn": "পদার্থের তিন অবস্থা কী কী?",
+      "answer_bn": "পদার্থের তিনটি সাধারণ অবস্থা হলো কঠিন, তরল ও গ্যাসীয়। তাপ দিলে কঠিন গলে তরল হয়, তরল ফুটে গ্যাস হয়; ঠান্ডা করলে উল্টোটি ঘটে।",
+      "question_en": "What are the three states of matter?",
+      "answer_en": "The three common states of matter are solid, liquid and gas. Heating melts a solid into a liquid and boils a liquid into a gas; cooling reverses this.",
+      "source": "https://en.wikipedia.org/wiki/State_of_matter"
+    },
+    {
+      "id": "sci-058",
+      "topic": "পানি",
+      "question_bn": "পানির রাসায়নিক সংকেত কী?",
+      "answer_bn": "পানির রাসায়নিক সংকেত H₂O—প্রতিটি পানির অণুতে দুটি হাইড্রোজেন পরমাণু ও একটি অক্সিজেন পরমাণু থাকে।",
+      "question_en": "What is the chemical formula of water?",
+      "answer_en": "The chemical formula of water is H2O: each water molecule has two hydrogen atoms and one oxygen atom.",
+      "source": "https://en.wikipedia.org/wiki/Water"
+    },
+    {
+      "id": "sci-059",
+      "topic": "পানি",
+      "question_bn": "পানি কত তাপমাত্রায় ফোটে ও জমে?",
+      "answer_bn": "সাধারণ বায়ুমণ্ডলীয় চাপে পানি ১০০ ডিগ্রি সেলসিয়াসে ফোটে এবং ০ ডিগ্রি সেলসিয়াসে বরফে জমে যায়।",
+      "question_en": "At what temperatures does water boil and freeze?",
+      "answer_en": "At normal atmospheric pressure, water boils at 100 degrees Celsius and freezes into ice at 0 degrees Celsius.",
+      "source": "https://en.wikipedia.org/wiki/Water"
+    },
+    {
+      "id": "sci-060",
+      "topic": "পানি",
+      "question_bn": "পানিচক্র কী?",
+      "answer_bn": "পানিচক্রে সূর্যের তাপে সমুদ্র, নদী ও মাটির পানি বাষ্প হয়ে ওপরে ওঠে, মেঘ তৈরি করে, বৃষ্টি হয়ে আবার ভূমিতে ফিরে আসে—এই চক্র চলতেই থাকে।",
+      "question_en": "What is the water cycle?",
+      "answer_en": "In the water cycle, heat from the Sun evaporates water from seas, rivers and soil; it rises, forms clouds, and falls back as rain, and the cycle repeats.",
+      "source": "https://en.wikipedia.org/wiki/Water_cycle"
+    },
+    {
+      "id": "sci-061",
+      "topic": "পানি",
+      "question_bn": "বরফ পানিতে ভাসে কেন?",
+      "answer_bn": "বরফ পানির চেয়ে হালকা, কারণ বরফের ঘনত্ব পানির চেয়ে কম; তাই বরফ পানির ওপর ভাসে।",
+      "question_en": "Why does ice float on water?",
+      "answer_en": "Ice is less dense than liquid water, so it floats on top of it.",
+      "source": "https://en.wikipedia.org/wiki/Ice"
+    },
+    {
+      "id": "sci-062",
+      "topic": "বাতাস",
+      "question_bn": "বাতাস কী দিয়ে তৈরি?",
+      "answer_bn": "বাতাস মূলত নাইট্রোজেন (প্রায় ৭৮ শতাংশ) ও অক্সিজেন (প্রায় ২১ শতাংশ) দিয়ে তৈরি, সঙ্গে সামান্য আর্গন, কার্বন ডাই-অক্সাইড ও জলীয় বাষ্প থাকে।",
+      "question_en": "What is air made of?",
+      "answer_en": "Air is mostly nitrogen (about 78 percent) and oxygen (about 21 percent), with small amounts of argon, carbon dioxide and water vapor.",
+      "source": "https://en.wikipedia.org/wiki/Atmosphere_of_Earth"
+    },
+    {
+      "id": "sci-063",
+      "topic": "বাতাস",
+      "question_bn": "বাতাসের চাপ কী?",
+      "answer_bn": "বাতাসের চাপ হলো বায়ুমণ্ডলের ওজনের কারণে ভূমির ওপর চাপ; উচ্চতায় উঠলে বাতাস পাতলা হয় ও চাপ কমে যায়।",
+      "question_en": "What is air pressure?",
+      "answer_en": "Air pressure is the force of the weight of the atmosphere pressing on the ground; as you go higher, the air gets thinner and the pressure falls.",
+      "source": "https://en.wikipedia.org/wiki/Atmospheric_pressure"
+    },
+    {
+      "id": "sci-064",
+      "topic": "আলো",
+      "question_bn": "আলো কী গতিতে চলে?",
+      "answer_bn": "শূন্য মাধ্যমে আলো প্রতি সেকেন্ডে ২,৯৯,৭৯২ কিলোমিটার বেগে চলে—মহাবিশ্বের সবচেয়ে দ্রুতগতিসম্পন্ন বস্তু।",
+      "question_en": "How fast does light travel?",
+      "answer_en": "Light travels at 299,792 kilometres per second in a vacuum, the fastest speed in the universe.",
+      "source": "https://en.wikipedia.org/wiki/Speed_of_light"
+    },
+    {
+      "id": "sci-065",
+      "topic": "আলো",
+      "question_bn": "রংধনু কীভাবে তৈরি হয়?",
+      "answer_bn": "বৃষ্টির ফোঁটায় সূর্যের আলো প্রতিসরিত ও প্রতিফলিত হয়ে সাতটি রঙে ভাগ হয়; তখন আকাশে রংধনু দেখা যায়।",
+      "question_en": "How is a rainbow formed?",
+      "answer_en": "Sunlight is refracted and reflected inside raindrops, splitting into seven colours, which we see as a rainbow in the sky.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%B0%E0%A6%82%E0%A6%A7%E0%A6%A8%E0%A7%81"
+    },
+    {
+      "id": "sci-066",
+      "topic": "শব্দ",
+      "question_bn": "শব্দ কীভাবে তৈরি হয়?",
+      "answer_bn": "কোনো বস্তু কম্পিত হলে বাতাসের মাধ্যমে শব্দতরঙ্গ ছড়িয়ে পড়ে এবং আমাদের কানে পৌঁছায়। শব্দ শূন্য মাধ্যমে চলতে পারে না, চলার জন্য মাধ্যম দরকার।",
+      "question_en": "How is sound produced?",
+      "answer_en": "When an object vibrates, sound waves travel through the air to our ears. Sound needs a medium to travel and cannot move through a vacuum.",
+      "source": "https://en.wikipedia.org/wiki/Sound"
+    },
+    {
+      "id": "sci-067",
+      "topic": "শব্দ",
+      "question_bn": "মানুষ কোন কম্পাঙ্কের শব্দ শুনতে পায়?",
+      "answer_bn": "মানুষ সাধারণত ২০ হার্টজ থেকে ২০,০০০ হার্টজ কম্পাঙ্কের শব্দ শুনতে পারে।",
+      "question_en": "What range of sound frequencies can humans hear?",
+      "answer_en": "Humans can generally hear sounds from about 20 hertz to 20,000 hertz.",
+      "source": "https://en.wikipedia.org/wiki/Hearing_range"
+    },
+    {
+      "id": "sci-068",
+      "topic": "তাপ",
+      "question_bn": "তাপ ও তাপমাত্রা কি এক?",
+      "answer_bn": "না, তাপ হলো শক্তি, যা গরম বস্তু থেকে ঠান্ডা বস্তুর দিকে প্রবাহিত হয়; আর তাপমাত্রা হলো কোনো বস্তু কতটা গরম বা ঠান্ডা তার পরিমাপ। তাপমাত্রা থার্মোমিটার দিয়ে মাপা হয়, সাধারণত সেলসিয়াস বা ফারেনহাইট স্কেলে।",
+      "question_en": "Are heat and temperature the same?",
+      "answer_en": "No. Heat is energy that flows from a warmer body to a colder one, while temperature is a measure of relative hotness or coldness. Temperature is measured with a thermometer, most commonly in Celsius or Fahrenheit.",
+      "source": "https://en.wikipedia.org/wiki/Temperature"
+    },
+    {
+      "id": "sci-069",
+      "topic": "তাপ",
+      "question_bn": "তাপ কীভাবে এক জায়গা থেকে আরেক জায়গায় যায়?",
+      "answer_bn": "তাপ তিনভাবে যায়: পরিবহন (ধাতব চামচ গরম হওয়া), পরিচলন (পানি বা বাতাসের চলাচল) ও বিকিরণ (সূর্যের আলো)।",
+      "question_en": "How does heat move from one place to another?",
+      "answer_en": "Heat moves in three ways: conduction (a metal spoon heating up), convection (moving water or air), and radiation (sunlight).",
+      "source": "https://en.wikipedia.org/wiki/Heat_transfer"
+    },
+    {
+      "id": "sci-070",
+      "topic": "শক্তি",
+      "question_bn": "শক্তির প্রধান উৎসগুলো কী?",
+      "answer_bn": "বিদ্যুৎ তৈরির প্রধান উৎসগুলো হলো তাপ-ইঞ্জিনে দহন (যেমন কয়লা ও গ্যাসচালিত বিদ্যুৎকেন্দ্র), প্রবাহিত পানি ও বাতাসের গতিশক্তি এবং সৌরশক্তি।",
+      "question_en": "What are the main sources of energy?",
+      "answer_en": "The main sources used to make electricity are combustion in heat engines, such as coal- and gas-fired power stations, the kinetic energy of flowing water and wind, and solar power.",
+      "source": "https://en.wikipedia.org/wiki/Electricity_generation"
+    },
+    {
+      "id": "sci-071",
+      "topic": "শক্তি",
+      "question_bn": "নবায়নযোগ্য শক্তি কী?",
+      "answer_bn": "নবায়নযোগ্য শক্তি হলো এমন শক্তি যা প্রাকৃতিকভাবে বারবার পাওয়া যায় ও শেষ হয় না—যেমন সৌরশক্তি, বায়ুশক্তি ও জলবিদ্যুৎ।",
+      "question_en": "What is renewable energy?",
+      "answer_en": "Renewable energy is energy that nature keeps replenishing and never runs out, such as solar power, wind power and hydropower.",
+      "source": "https://en.wikipedia.org/wiki/Renewable_energy"
+    },
+    {
+      "id": "sci-072",
+      "topic": "শক্তি",
+      "question_bn": "গতিশক্তি ও স্থিতিশক্তি কী?",
+      "answer_bn": "চলমান বস্তুর শক্তিকে গতিশক্তি বলে, আর কোনো বস্তুর মধ্যে জমে থাকা শক্তিকে স্থিতিশক্তি বলে—যেমন উঁচুতে রাখা বস্তুর অবস্থানের কারণে জমে থাকা শক্তি।",
+      "question_en": "What are kinetic and potential energy?",
+      "answer_en": "Kinetic energy is the energy of a moving object, while potential energy is energy stored by an object, for instance due to its position in a field, such as an object held up high.",
+      "source": "https://en.wikipedia.org/wiki/Energy"
+    },
+    {
+      "id": "sci-073",
+      "topic": "মাধ্যাকর্ষণ",
+      "question_bn": "মাধ্যাকর্ষণ কী?",
+      "answer_bn": "মাধ্যাকর্ষণ হলো এমন একটি বল যা ভরযুক্ত বস্তুগুলোকে পরস্পরের দিকে টানে; পৃথিবীর মাধ্যাকর্ষণই আমাদের মাটিতে ধরে রাখে ও চাঁদকে কক্ষপথে রাখে।",
+      "question_en": "What is gravity?",
+      "answer_en": "Gravity is the force that pulls objects with mass toward each other; Earth's gravity keeps us on the ground and holds the Moon in orbit.",
+      "source": "https://en.wikipedia.org/wiki/Gravity"
+    },
+    {
+      "id": "sci-074",
+      "topic": "মাধ্যাকর্ষণ",
+      "question_bn": "উপরে ছুড়ে দেওয়া বল নিচে পড়ে কেন?",
+      "answer_bn": "পৃথিবীর মাধ্যাকর্ষণ বলটিকে নিচের দিকে টানে, তাই উপরে ছোড়া যেকোনো বস্তু আবার মাটিতে ফিরে আসে।",
+      "question_en": "Why does a ball thrown up come back down?",
+      "answer_en": "Earth's gravity pulls the ball downward, so anything thrown up comes back to the ground.",
+      "source": "https://en.wikipedia.org/wiki/Gravity"
+    },
+    {
+      "id": "sci-075",
+      "topic": "পরিবেশ",
+      "question_bn": "গ্রিনহাউজ প্রভাব কী?",
+      "answer_bn": "বায়ুমণ্ডলের কিছু গ্যাস, যেমন কার্বন ডাই-অক্সাইড, সূর্যের তাপ ধরে রাখে; এতে পৃথিবী উষ্ণ থাকে, কিন্তু অতিরিক্ত গ্রিনহাউজ গ্যাস জলবায়ু পরিবর্তন ঘটায়।",
+      "question_en": "What is the greenhouse effect?",
+      "answer_en": "Some gases in the atmosphere, such as carbon dioxide, trap heat from the Sun; this keeps Earth warm, but too much greenhouse gas changes the climate.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%A8%E0%A6%B9%E0%A6%BE%E0%A6%89%E0%A6%9C_%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE"
+    },
+    {
+      "id": "sci-076",
+      "topic": "পরিবেশ",
+      "question_bn": "জলবায়ু পরিবর্তন কী?",
+      "answer_bn": "জলবায়ু পরিবর্তন হলো পৃথিবীর আবহাওয়ার দীর্ঘমেয়াদি পরিবর্তন, যা মূলত জীবাশ্ম জ্বালানি পোড়ানো থেকে নির্গত গ্রিনহাউজ গ্যাসের কারণে ঘটে।",
+      "question_en": "What is climate change?",
+      "answer_en": "Climate change is a long-term change in Earth's weather patterns, driven mainly by greenhouse gases released from burning fossil fuels.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%9C%E0%A6%B2%E0%A6%AC%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A7%81_%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%A8"
+    },
+    {
+      "id": "sci-077",
+      "topic": "পরিবেশ",
+      "question_bn": "অক্সিজেন ছাড়া আর কোন গ্যাস গাছ থেকে বের হয়?",
+      "answer_bn": "সালোকসংশ্লেষণের সময় গাছ অক্সিজেন ছাড়ে, আর শ্বসনের সময় গাছও অক্সিজেন নিয়ে কার্বন ডাই-অক্সাইড ছাড়ে।",
+      "question_en": "Which gas do plants release besides oxygen?",
+      "answer_en": "During photosynthesis plants release oxygen, and during respiration plants also take in oxygen and release carbon dioxide.",
+      "source": "https://en.wikipedia.org/wiki/Photosynthesis"
+    },
+    {
+      "id": "sci-078",
+      "topic": "কোষ",
+      "question_bn": "কোষ কী?",
+      "answer_bn": "মানবদেহ ট্রিলিয়ন ট্রিলিয়ন কোষ দিয়ে তৈরি এবং প্রায় ২০০ ধরনের কোষ আছে, যেমন পেশি কোষ ও স্নায়ু কোষ।",
+      "question_en": "What is a cell?",
+      "answer_en": "The human body is made of trillions of cells, with about 200 types, such as muscle cells and nerve cells.",
+      "source": "https://en.wikipedia.org/wiki/Cell_(biology)"
+    },
+    {
+      "id": "sci-079",
+      "topic": "কোষ",
+      "question_bn": "উদ্ভিদ কোষ ও প্রাণী কোষের পার্থক্য কী?",
+      "answer_bn": "উদ্ভিদ কোষে সেলুলোজ, হেমিসেলুলোজ ও পেকটিন দিয়ে তৈরি কোষপ্রাচীর এবং সালোকসংশ্লেষণের জন্য সূর্যের শক্তি ধারণকারী ক্লোরোপ্লাস্ট থাকে; প্রাণী কোষে কোষঝিল্লি ও সাধারণ অঙ্গাণু থাকে, আর সেন্ট্রোসোম থাকে যা কেবল প্রাণী কোষেই পাওয়া যায়।",
+      "question_en": "What is the difference between plant and animal cells?",
+      "answer_en": "Plant cells have cell walls made of cellulose, hemicelluloses and pectin, and chloroplasts that capture the sun's energy for photosynthesis; animal cells have a cell membrane and the shared organelles, and centrosomes that are unique to animal cells.",
+      "source": "https://en.wikipedia.org/wiki/Cell_(biology)"
+    },
+    {
+      "id": "sci-080",
+      "topic": "কম্পিউটার",
+      "question_bn": "কম্পিউটার কী?",
+      "answer_bn": "কম্পিউটার হলো এমন একটি যন্ত্র যা তথ্য গ্রহণ করে, নির্দেশ অনুযায়ী প্রক্রিয়া করে এবং ফলাফল দেয়; এর প্রধান অংশগুলো হলো সিপিইউ, মেমরি, ইনপুট ও আউটপুট যন্ত্র।",
+      "question_en": "What is a computer?",
+      "answer_en": "A computer is a machine that takes in information, processes it according to instructions, and gives results; its main parts are the CPU, memory, input and output devices.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%95%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%BF%E0%A6%89%E0%A6%9F%E0%A6%BE%E0%A6%B0"
+    },
+    {
+      "id": "sci-081",
+      "topic": "কম্পিউটার",
+      "question_bn": "সিপিইউ কী?",
+      "answer_bn": "সিপিইউ (সেন্ট্রাল প্রসেসিং ইউনিট) হলো কম্পিউটারের মস্তিষ্ক; এটি সব হিসাব ও নির্দেশ প্রক্রিয়া করে।",
+      "question_en": "What is a CPU?",
+      "answer_en": "The CPU (Central Processing Unit) is the brain of a computer; it carries out all calculations and instructions.",
+      "source": "https://en.wikipedia.org/wiki/Central_processing_unit"
+    },
+    {
+      "id": "sci-082",
+      "topic": "কম্পিউটার",
+      "question_bn": "হার্ডওয়্যার ও সফটওয়্যার কী?",
+      "answer_bn": "হার্ডওয়্যার হলো কম্পিউটারের স্পর্শযোগ্য যন্ত্রাংশ, যেমন কিবোর্ড, মনিটর ও মাউস; সফটওয়্যার হলো সেই প্রোগ্রাম ও নির্দেশ, যা হার্ডওয়্যারকে চালায়।",
+      "question_en": "What are hardware and software?",
+      "answer_en": "Hardware is the physical parts of a computer, such as the keyboard, monitor and mouse; software is the programs and instructions that make the hardware work.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%95%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%BF%E0%A6%89%E0%A6%9F%E0%A6%BE%E0%A6%B0"
+    },
+    {
+      "id": "sci-083",
+      "topic": "কম্পিউটার",
+      "question_bn": "ইন্টারনেট কী?",
+      "answer_bn": "ইন্টারনেট হলো সারা বিশ্বজুড়ে পরস্পরের সঙ্গে যুক্ত কম্পিউটার নেটওয়ার্কের সমষ্টি, যেখানে আইপি নামের প্রামাণ্য ব্যবস্থায় তথ্য আদান-প্রদান হয়।",
+      "question_en": "What is the Internet?",
+      "answer_en": "The Internet is a worldwide collection of interconnected computer networks that exchange data using the Internet Protocol (IP).",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%87%E0%A6%A8%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%B0%E0%A6%A8%E0%A7%87%E0%A6%9F"
+    },
+    {
+      "id": "sci-084",
+      "topic": "কম্পিউটার",
+      "question_bn": "ইন্টারনেট ও ওয়ার্ল্ড ওয়াইড ওয়েব কি এক?",
+      "answer_bn": "না, ইন্টারনেট হলো সংযুক্ত কম্পিউটারের বিশাল অবকাঠামো, আর ওয়ার্ল্ড ওয়াইড ওয়েব হলো সেই অবকাঠামোর ওপর চলা ওয়েবসাইট ও তথ্যের একটি সেবা।",
+      "question_en": "Are the Internet and the World Wide Web the same?",
+      "answer_en": "No, the Internet is the vast infrastructure of connected computers, while the World Wide Web is a service of websites and information that runs on that infrastructure.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%87%E0%A6%A8%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%B0%E0%A6%A8%E0%A7%87%E0%A6%9F"
+    },
+    {
+      "id": "sci-085",
+      "topic": "কম্পিউটার",
+      "question_bn": "বাইনারি সংখ্যা কী?",
+      "answer_bn": "কম্পিউটার ০ ও ১—এই দুটি অঙ্কের বাইনারি পদ্ধতিতে তথ্য সংরক্ষণ ও প্রক্রিয়া করে; ৮ বিট মিলে ১ বাইট হয়।",
+      "question_en": "What are binary numbers?",
+      "answer_en": "Computers store and process information in binary, using only the digits 0 and 1; 8 bits make 1 byte.",
+      "source": "https://en.wikipedia.org/wiki/Bit"
+    },
+    {
+      "id": "sci-086",
+      "topic": "কম্পিউটার",
+      "question_bn": "কম্পিউটার ভাইরাস কী?",
+      "answer_bn": "কম্পিউটার ভাইরাস হলো ক্ষতিকর সফটওয়্যার, যা নিজে নিজে ছড়িয়ে ফাইল নষ্ট করতে বা কম্পিউটার ধ্বংস করতে পারে; অ্যান্টিভাইরাস সফটওয়্যার এ থেকে রক্ষা করে।",
+      "question_en": "What is a computer virus?",
+      "answer_en": "A computer virus is harmful software that can spread by itself and damage files or destroy a computer; antivirus software protects against it.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%95%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%BF%E0%A6%89%E0%A6%9F%E0%A6%BE%E0%A6%B0_%E0%A6%AD%E0%A6%BE%E0%A6%87%E0%A6%B0%E0%A6%BE%E0%A6%B8"
+    },
+    {
+      "id": "sci-087",
+      "topic": "কম্পিউটার",
+      "question_bn": "ইমেইল কীভাবে কাজ করে?",
+      "answer_bn": "ইমেইল ইন্টারনেটের মাধ্যমে এক কম্পিউটার থেকে আরেক কম্পিউটারে বার্তা পাঠায়; প্রেরকের সার্ভার বার্তাটি গ্রহণকারীর সার্ভারে পৌঁছে দেয়।",
+      "question_en": "How does email work?",
+      "answer_en": "Email sends messages from one computer to another over the Internet; the sender's server delivers the message to the recipient's server.",
+      "source": "https://en.wikipedia.org/wiki/Email"
+    },
+    {
+      "id": "sci-088",
+      "topic": "কম্পিউটার",
+      "question_bn": "পাসওয়ার্ড শক্তিশালী রাখার উপায় কী?",
+      "answer_bn": "শক্তিশালী পাসওয়ার্ড লম্বা হয়, এতে বড়-ছোট অক্ষর, সংখ্যা ও চিহ্ন থাকে; একই পাসওয়ার্ড সব জায়গায় ব্যবহার করা উচিত নয়।",
+      "question_en": "How do you keep a password strong?",
+      "answer_en": "A strong password is long and mixes capital and small letters, numbers and symbols; you should not reuse the same password everywhere.",
+      "source": "https://en.wikipedia.org/wiki/Password"
+    },
+    {
+      "id": "sci-089",
+      "topic": "ঋতু",
+      "question_bn": "পৃথিবীতে ঋতু পরিবর্তন হয় কেন?",
+      "answer_bn": "পৃথিবীর অক্ষ ২৩.৪ ডিগ্রি হেলে থাকায় বছরের বিভিন্ন সময়ে সূর্যের আলো বিভিন্নভাবে পড়ে; এজন্যই ঋতু বদলায়।",
+      "question_en": "Why do seasons change on Earth?",
+      "answer_en": "Earth's axis is tilted 23.4 degrees, so sunlight falls differently at different times of the year; this tilt causes the yearly cycle of seasons.",
+      "source": "https://science.nasa.gov/earth/facts/"
+    },
+    {
+      "id": "sci-090",
+      "topic": "আগ্নেয়গিরি",
+      "question_bn": "আগ্নেয়গিরি কী?",
+      "answer_bn": "আগ্নেয়গিরি হলো পৃথিবীর ভূত্বকের এমন ফাটল বা পাহাড়, যেখান দিয়ে গলিত পাথর (লাভা), ছাই ও গ্যাস বেরিয়ে আসে।",
+      "question_en": "What is a volcano?",
+      "answer_en": "A volcano is a crack or mountain in Earth's crust through which molten rock (lava), ash and gases escape.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%86%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A7%87%E0%A6%AF%E0%A6%BC%E0%A6%97%E0%A6%BF%E0%A6%B0%E0%A6%BF"
+    },
+    {
+      "id": "sci-091",
+      "topic": "ভূমিকম্প",
+      "question_bn": "ভূমিকম্প কেন হয়?",
+      "answer_bn": "পৃথিবীর ভূত্বকের বিশাল প্লেটগুলো সবসময় নড়াচড়া করে; প্লেটগুলো একে অপরের সঙ্গে ঘষা খেলে ভূমিকম্প হয়।",
+      "question_en": "Why do earthquakes happen?",
+      "answer_en": "Earthquakes happen when Earth's huge crustal plates, which are constantly moving, grind past one another.",
+      "source": "https://science.nasa.gov/earth/facts/"
+    },
+    {
+      "id": "sci-092",
+      "topic": "উদ্ভিদ",
+      "question_bn": "উদ্ভিদের মূলের কাজ কী?",
+      "answer_bn": "মূল মাটি থেকে পানি ও খনিজ লবণ শোষণ করে এবং গাছকে মাটিতে দৃঢ়ভাবে ধরে রাখে।",
+      "question_en": "What is the job of a plant's roots?",
+      "answer_en": "Roots absorb water and minerals from the soil and hold the plant firmly in the ground.",
+      "source": "https://en.wikipedia.org/wiki/Root"
+    },
+    {
+      "id": "sci-093",
+      "topic": "উদ্ভিদ",
+      "question_bn": "উদ্ভিদের পাতার কাজ কী?",
+      "answer_bn": "পাতা সালোকসংশ্লেষণের মাধ্যমে খাবার তৈরি করে এবং স্টোমাটা দিয়ে গ্যাসের আদান-প্রদান করে।",
+      "question_en": "What is the job of a plant's leaves?",
+      "answer_en": "Leaves make food through photosynthesis and exchange gases through stomata.",
+      "source": "https://en.wikipedia.org/wiki/Leaf"
+    },
+    {
+      "id": "sci-094",
+      "topic": "উদ্ভিদ",
+      "question_bn": "বীজ থেকে গাছ কীভাবে হয়?",
+      "answer_bn": "বীজে পানি, বাতাস ও উপযুক্ত তাপ পেলে অঙ্কুরোদগম হয়—প্রথমে মূল, তারপর কাণ্ড ও পাতা বের হয়।",
+      "question_en": "How does a seed grow into a plant?",
+      "answer_en": "When a seed gets water, air and the right warmth, it germinates: first the root, then the stem and leaves emerge.",
+      "source": "https://en.wikipedia.org/wiki/Germination"
+    },
+    {
+      "id": "sci-095",
+      "topic": "উদ্ভিদ",
+      "question_bn": "ফুলের কাজ কী?",
+      "answer_bn": "ফুলের কাজ হলো প্রজনন—পরাগায়ণের মাধ্যমে ফুল থেকে ফল ও বীজ তৈরি হয়।",
+      "question_en": "What is the job of a flower?",
+      "answer_en": "A flower's job is reproduction: through pollination, flowers produce fruits and seeds.",
+      "source": "https://en.wikipedia.org/wiki/Flower"
+    },
+    {
+      "id": "sci-096",
+      "topic": "উদ্ভিদ",
+      "question_bn": "পরাগায়ণ কী?",
+      "answer_bn": "পরাগায়ণ হলো ফুলের পরাগরেণু পুংকেশর থেকে গর্ভকেশরে পৌঁছানো; মৌমাছি, প্রজাপতি ও বাতাস এতে সাহায্য করে।",
+      "question_en": "What is pollination?",
+      "answer_en": "Pollination is the transfer of pollen from the stamen to the pistil of a flower; bees, butterflies and wind help carry it.",
+      "source": "https://en.wikipedia.org/wiki/Pollination"
+    },
+    {
+      "id": "sci-097",
+      "topic": "প্রাণী",
+      "question_bn": "খাদ্যশৃঙ্খল কী?",
+      "answer_bn": "খাদ্যশৃঙ্খল হলো ধারাবাহিক সংযোগের একটি রৈখিক জাল, যা প্রায়ই ঘাস বা শৈবালের মতো উৎপাদক দিয়ে শুরু হয় এবং সাধারণত গ্রিজলি ভালুকের মতো শীর্ষ শিকারি দিয়ে শেষ হয়; শক্তি পুষ্টিস্তরের মধ্য দিয়ে যায়।",
+      "question_en": "What is a food chain?",
+      "answer_en": "A food chain is a linear network of links, often beginning with a producer such as grass or algae and typically ending at an apex predator such as a grizzly bear; energy moves through the trophic levels.",
+      "source": "https://en.wikipedia.org/wiki/Food_chain"
+    },
+    {
+      "id": "sci-098",
+      "topic": "প্রাণী",
+      "question_bn": "তৃণভোজী, মাংসাশী ও সর্বভুক কী?",
+      "answer_bn": "তৃণভোজী প্রাণী মূলত উদ্ভিদ খায়, মাংসাশী মূলত মাংস খায়, আর সর্বভুক উদ্ভিদ ও মাংস দুটোই খায়—যেমন মানুষ সর্বভুক।",
+      "question_en": "What are herbivores, carnivores and omnivores?",
+      "answer_en": "Herbivores eat mainly plants, carnivores eat mainly meat, and omnivores eat both plants and meat—humans are omnivores.",
+      "source": "https://en.wikipedia.org/wiki/Omnivore"
+    },
+    {
+      "id": "sci-099",
+      "topic": "প্রাণী",
+      "question_bn": "স্তন্যপায়ী প্রাণী কাকে বলে?",
+      "answer_bn": "স্তন্যপায়ী প্রাণীরা বাচ্চাকে দুধ খাওয়ায়, শরীরে লোম থাকে এবং উষ্ণ রক্তের হয়—যেমন মানুষ, গরু ও কুকুর।",
+      "question_en": "What is a mammal?",
+      "answer_en": "Mammals feed their babies with milk, have hair or fur, and are warm-blooded—for example, humans, cows and dogs.",
+      "source": "https://en.wikipedia.org/wiki/Mammal"
+    },
+    {
+      "id": "sci-100",
+      "topic": "প্রাণী",
+      "question_bn": "পাখি উড়তে পারে কেন?",
+      "answer_bn": "পাখির হালকা কঙ্কাল, শক্তিশালী উড়ন্ত পেশি ও পালকের বিশেষ আকৃতি বাতাসে ভর দিয়ে উড়তে সাহায্য করে।",
+      "question_en": "Why can birds fly?",
+      "answer_en": "Birds can fly thanks to their lightweight skeleton, powerful flight muscles and specially shaped feathers that push against the air.",
+      "source": "https://en.wikipedia.org/wiki/Bird_flight"
+    },
+    {
+      "id": "sci-101",
+      "topic": "প্রাণী",
+      "question_bn": "মাছ পানির নিচে শ্বাস নেয় কীভাবে?",
+      "answer_bn": "মাছ ফুলকার মাধ্যমে পানিতে দ্রবীভূত অক্সিজেন নেয়; পানি মুখ দিয়ে ঢুকে ফুলকা দিয়ে বের হয়।",
+      "question_en": "How do fish breathe underwater?",
+      "answer_en": "Fish take dissolved oxygen from water through their gills; water enters through the mouth and passes out over the gills.",
+      "source": "https://en.wikipedia.org/wiki/Fish_gill"
+    },
+    {
+      "id": "sci-102",
+      "topic": "বিবর্তন",
+      "question_bn": "বিবর্তন কী?",
+      "answer_bn": "বিবর্তন হলো প্রজন্মের পর প্রজন্ম ধরে জীবের ধীরে ধীরে পরিবর্তন; পরিবেশের সঙ্গে মানিয়ে নেওয়া বৈশিষ্ট্যগুলো টিকে যায়।",
+      "question_en": "What is evolution?",
+      "answer_en": "Evolution is the slow change of living things over generations; traits that suit the environment survive and spread.",
+      "source": "https://en.wikipedia.org/wiki/Evolution"
+    },
+    {
+      "id": "sci-103",
+      "topic": "পরিমাপ",
+      "question_bn": "দৈর্ঘ্য, ভর ও সময়ের মৌলিক একক কী?",
+      "answer_bn": "দৈর্ঘ্যের একক মিটার, ভরের একক কিলোগ্রাম এবং সময়ের একক সেকেন্ড—এগুলো আন্তর্জাতিক একক পদ্ধতির (SI) মৌলিক একক।",
+      "question_en": "What are the basic units of length, mass and time?",
+      "answer_en": "The basic SI units are the metre for length, the kilogram for mass and the second for time.",
+      "source": "https://en.wikipedia.org/wiki/International_System_of_Units"
+    },
+    {
+      "id": "sci-104",
+      "topic": "পরিমাপ",
+      "question_bn": "এক কিলোমিটারে কত মিটার?",
+      "answer_bn": "এক কিলোমিটার হলো এক হাজার মিটার (১ কিমি = ১০০০ মি) এবং এক মিলিলিটার হলো এক ঘন সেন্টিমিটার।",
+      "question_en": "How many metres are in a kilometre?",
+      "answer_en": "A kilometre is a thousand metres (1 km = 1000 m), and one millilitre is one cubic centimetre.",
+      "source": "https://en.wikipedia.org/wiki/Metric_system"
+    },
+    {
+      "id": "sci-105",
+      "topic": "ধাতু",
+      "question_bn": "লোহায় মরিচা ধরে কেন?",
+      "answer_bn": "লোহা বাতাসের অক্সিজেন ও পানির সঙ্গে বিক্রিয়া করে আয়রন অক্সাইড (মরিচা) তৈরি করে; রং বা অন্য আবরণ দিলে মরিচা কম ধরে।",
+      "question_en": "Why does iron rust?",
+      "answer_en": "Iron reacts with oxygen in the air and water to form iron oxide (rust); painting or coating it slows rusting.",
+      "source": "https://en.wikipedia.org/wiki/Rust"
+    },
+    {
+      "id": "sci-106",
+      "topic": "ধাতু",
+      "question_bn": "কোন ধাতু বিদ্যুৎ সবচেয়ে ভালো পরিবহন করে?",
+      "answer_bn": "রুপা বিদ্যুৎ সবচেয়ে ভালো পরিবহন করে, তারপর তামা ও অ্যালুমিনিয়াম; তাই বৈদ্যুতিক তারে সাধারণত তামা ব্যবহার করা হয়।",
+      "question_en": "Which metal conducts electricity best?",
+      "answer_en": "Silver conducts electricity best, followed by copper and aluminium; copper is commonly used for electric wires.",
+      "source": "https://electricalcontractorsandwiring.com/code/electrical-conductivity/"
+    },
+    {
+      "id": "sci-107",
+      "topic": "অম্ল-ক্ষার",
+      "question_bn": "অম্ল ও ক্ষার কী?",
+      "answer_bn": "অম্ল হলো এমন পদার্থ যার pH ৭-এর কম; ক্ষার হলো pH ৭-এর বেশি।",
+      "question_en": "What are acids and bases?",
+      "answer_en": "An acid is a substance with a pH below 7, and a base is a substance with a pH above 7.",
+      "source": "https://en.wikipedia.org/wiki/PH"
+    },
+    {
+      "id": "sci-108",
+      "topic": "অম্ল-ক্ষার",
+      "question_bn": "pH স্কেল কী?",
+      "answer_bn": "pH স্কেল ০ থেকে ১৪ পর্যন্ত হয়: ৭ নিরপেক্ষ, ৭-এর কম অম্লীয় এবং ৭-এর বেশি ক্ষারীয়।",
+      "question_en": "What is the pH scale?",
+      "answer_en": "The pH scale runs from 0 to 14: 7 is neutral, below 7 is acidic, and above 7 is alkaline.",
+      "source": "https://en.wikipedia.org/wiki/PH"
+    },
+    {
+      "id": "sci-109",
+      "topic": "সমুদ্র",
+      "question_bn": "সমুদ্রের পানি লবণাক্ত কেন?",
+      "answer_bn": "নদীর পানি পাথর থেকে লবণ বয়ে এনে সমুদ্রে জমা করে, আর বাষ্পীভবনে শুধু পানি ওপরে ওঠে, লবণ থেকে যায়—তাই সমুদ্রের পানি লবণাক্ত।",
+      "question_en": "Why is sea water salty?",
+      "answer_en": "Rivers carry salt dissolved from rocks into the sea, and evaporation lifts only water away, leaving the salt behind—so sea water is salty.",
+      "source": "https://en.wikipedia.org/wiki/Seawater"
+    },
+    {
+      "id": "sci-110",
+      "topic": "সমুদ্র",
+      "question_bn": "পৃথিবীর সবচেয়ে গভীর সমুদ্রখাত কোনটি?",
+      "answer_bn": "প্রশান্ত মহাসাগরের মারিয়ানা খাত পৃথিবীর সবচেয়ে গভীর সমুদ্রখাত, প্রায় ১০,৯৮৪ মিটার (প্রায় ১১ কিলোমিটার) গভীর।",
+      "question_en": "What is the deepest ocean trench on Earth?",
+      "answer_en": "The Mariana Trench in the Pacific Ocean is the deepest ocean trench on Earth, about 10,984 metres (about 11 kilometres) deep.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%A8%E0%A6%BE_%E0%A6%96%E0%A6%BE%E0%A6%A4"
+    },
+    {
+      "id": "sci-111",
+      "topic": "আবহাওয়া",
+      "question_bn": "আবহাওয়া ও জলবায়ুর পার্থক্য কী?",
+      "answer_bn": "আবহাওয়া হলো কোনো জায়গার স্বল্পমেয়াদি অবস্থা (আজ বৃষ্টি হচ্ছে), আর জলবায়ু হলো দীর্ঘ সময়ের গড় আবহাওয়া।",
+      "question_en": "What is the difference between weather and climate?",
+      "answer_en": "Weather is the short-term condition of a place (it is raining today), while climate is the average weather over a long time.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%86%E0%A6%AC%E0%A6%B9%E0%A6%BE%E0%A6%93%E0%A6%AF%E0%A6%BC%E0%A6%BE"
+    },
+    {
+      "id": "sci-112",
+      "topic": "আবহাওয়া",
+      "question_bn": "মেঘ কীভাবে তৈরি হয়?",
+      "answer_bn": "সূর্যের তাপে পানি বাষ্প হয়ে ওপরে উঠে ঠান্ডা বাতাসে ঘনীভূত হয়ে ছোট ছোট পানির ফোঁটায় পরিণত হয়; এগুলো মিলেই মেঘ।",
+      "question_en": "How do clouds form?",
+      "answer_en": "Heat from the Sun evaporates water; the vapour rises, cools and condenses into tiny water droplets, which together form clouds.",
+      "source": "https://en.wikipedia.org/wiki/Water_cycle"
+    },
+    {
+      "id": "sci-113",
+      "topic": "আবহাওয়া",
+      "question_bn": "বৃষ্টি কীভাবে হয়?",
+      "answer_bn": "মেঘের পানির ফোঁটাগুলো একসঙ্গে মিলে ভারী হলে মাধ্যাকর্ষণে নিচে পড়ে—এটাই বৃষ্টি।",
+      "question_en": "How does rain fall?",
+      "answer_en": "When water droplets in a cloud join together and grow heavy, gravity pulls them down as rain.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A7%83%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A6%BF"
+    },
+    {
+      "id": "sci-114",
+      "topic": "আবহাওয়া",
+      "question_bn": "বর্ষাকাল কখন হয়?",
+      "answer_bn": "বাংলাদেশে বর্ষাকাল সাধারণত জুন থেকে সেপ্টেম্বর পর্যন্ত থাকে, যখন দক্ষিণ-পশ্চিম মৌসুমি বায়ু প্রচুর বৃষ্টি আনে।",
+      "question_en": "When is the monsoon season?",
+      "answer_en": "In Bangladesh the monsoon usually runs from June to September, when the south-west monsoon winds bring heavy rain.",
+      "source": "https://live6.bmd.gov.bd/file/2016/08/17/pdf/7037.pdf"
+    },
+    {
+      "id": "sci-115",
+      "topic": "গ্রহণ",
+      "question_bn": "সূর্যগ্রহণ কী?",
+      "answer_bn": "চাঁদ যখন সূর্য ও পৃথিবীর মাঝখানে এসে সূর্যের আলো আটকে দেয়, তখন সূর্যগ্রহণ হয়।",
+      "question_en": "What is a solar eclipse?",
+      "answer_en": "A solar eclipse happens when the Moon comes between the Sun and Earth and blocks the Sun's light.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%B8%E0%A7%82%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%B9%E0%A6%A3"
+    },
+    {
+      "id": "sci-116",
+      "topic": "গ্রহণ",
+      "question_bn": "চন্দ্রগ্রহণ কী?",
+      "answer_bn": "পৃথিবী যখন সূর্য ও চাঁদের মাঝখানে এসে চাঁদের ওপর ছায়া ফেলে, তখন চন্দ্রগ্রহণ হয়।",
+      "question_en": "What is a lunar eclipse?",
+      "answer_en": "A lunar eclipse happens when Earth comes between the Sun and the Moon and casts its shadow on the Moon.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%9A%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8D%E0%A6%B0%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%B9%E0%A6%A3"
+    },
+    {
+      "id": "sci-117",
+      "topic": "তারা",
+      "question_bn": "তারা কী?",
+      "answer_bn": "তারা হলো মহাকাশে জ্বলন্ত গ্যাসের বিশাল গোলক, যা পারমাণবিক সংযোজনে আলো ও তাপ দেয়; সূর্যও একটি তারা।",
+      "question_en": "What is a star?",
+      "answer_en": "A star is a huge ball of glowing gas in space that gives off light and heat through nuclear fusion; the Sun is also a star.",
+      "source": "https://en.wikipedia.org/wiki/Star"
+    },
+    {
+      "id": "sci-118",
+      "topic": "তারা",
+      "question_bn": "রাতে তারা ঝিকমিক করে কেন?",
+      "answer_bn": "তারার আলো পৃথিবীর বায়ুমণ্ডলের বিভিন্ন স্তর দিয়ে আসার সময় বেঁকে যায়, তাই তারা ঝিকমিক করে মনে হয়।",
+      "question_en": "Why do stars twinkle at night?",
+      "answer_en": "Starlight bends as it passes through different layers of Earth's atmosphere, which makes stars appear to twinkle.",
+      "source": "https://en.wikipedia.org/wiki/Twinkling"
+    },
+    {
+      "id": "sci-119",
+      "topic": "চুম্বক",
+      "question_bn": "কম্পাস কীভাবে কাজ করে?",
+      "answer_bn": "কম্পাসের চুম্বকযুক্ত সুচ পৃথিবীর চুম্বকক্ষেত্রের সঙ্গে সারিবদ্ধ হয়, তাই এর এক প্রান্ত চৌম্বক উত্তরের দিকে নির্দেশ করে।",
+      "question_en": "How does a compass work?",
+      "answer_en": "A compass needle is magnetised and lines up with Earth's magnetic field, so one end points toward magnetic north.",
+      "source": "https://en.wikipedia.org/wiki/Compass"
+    },
+    {
+      "id": "sci-120",
+      "topic": "বিদ্যুৎ",
+      "question_bn": "বিদ্যুৎ ব্যবহারে নিরাপত্তার নিয়ম কী?",
+      "answer_bn": "ভেজা হাতে বৈদ্যুতিক সুইচ বা যন্ত্র ধরবেন না, ছেঁড়া তার ব্যবহার করবেন না, আর এক্সটেনশন কর্ড তার ধারণক্ষমতার বেশি ব্যবহার করবেন না।",
+      "question_en": "What are the safety rules for using electricity?",
+      "answer_en": "Never touch switches or appliances with wet hands, do not use damaged wires, and do not use extension cords beyond their rated capacity.",
+      "source": "https://www.safetymanualosha.com/electrical-safety-working-safely-around-electricity/"
+    },
+    {
+      "id": "sci-121",
+      "topic": "পরিবেশ",
+      "question_bn": "গাছ লাগানো কেন গুরুত্বপূর্ণ?",
+      "answer_bn": "গাছ সালোকসংশ্লেষণে কার্বন ডাই-অক্সাইড শোষণ করে অক্সিজেন দেয়।",
+      "question_en": "Why is planting trees important?",
+      "answer_en": "Trees absorb carbon dioxide and release oxygen through photosynthesis.",
+      "source": "https://en.wikipedia.org/wiki/Photosynthesis"
+    },
+    {
+      "id": "sci-122",
+      "topic": "পরিবেশ",
+      "question_bn": "প্লাস্টিক পরিবেশের জন্য ক্ষতিকর কেন?",
+      "answer_bn": "প্লাস্টিক সহজে পচে না; এটি মাটি ও পানিতে জমে থাকে এবং প্রাণীর ক্ষতি করে।",
+      "question_en": "Why is plastic harmful to the environment?",
+      "answer_en": "Plastic does not rot easily; it piles up in soil and water and harms animals.",
+      "source": "https://en.wikipedia.org/wiki/Plastic_pollution"
+    },
+    {
+      "id": "sci-123",
+      "topic": "কম্পিউটার",
+      "question_bn": "ডেটা ও তথ্যের পার্থক্য কী?",
+      "answer_bn": "ডেটা হলো কাঁচা সংখ্যা বা লেখা, আর তথ্য হলো সেই ডেটা যখন প্রক্রিয়াজাত করে অর্থবহ করা হয়।",
+      "question_en": "What is the difference between data and information?",
+      "answer_en": "Data is raw numbers or text, while information is data that has been processed to make it meaningful.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%A4%E0%A6%A5%E0%A7%8D%E0%A6%AF"
+    },
+    {
+      "id": "sci-124",
+      "topic": "কম্পিউটার",
+      "question_bn": "ওয়াই-ফাই কী?",
+      "answer_bn": "ওয়াই-ফাই হলো বেতার প্রযুক্তি, যা তার ছাড়াই যন্ত্রগুলোকে ইন্টারনেটের সঙ্গে যুক্ত করে।",
+      "question_en": "What is Wi-Fi?",
+      "answer_en": "Wi-Fi is a wireless technology that connects devices to the Internet, without cables.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%93%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%87-%E0%A6%AB%E0%A6%BE%E0%A6%87"
+    },
+    {
+      "id": "sci-125",
+      "topic": "কম্পিউটার",
+      "question_bn": "ক্লাউড স্টোরেজ কী?",
+      "answer_bn": "ক্লাউড স্টোরেজ হলো ডেটা সংরক্ষণের এমন একটি পদ্ধতি, যেখানে ডেটা দূরের সার্ভারে রাখা হয় এবং ইন্টারনেটের মাধ্যমে ব্যবহারকারীদের কাছে পৌঁছে দেওয়া হয়।",
+      "question_en": "What is cloud storage?",
+      "answer_en": "Cloud storage is a model of data storage in which data is stored remotely on servers and made accessible to users over the Internet.",
+      "source": "https://en.wikipedia.org/wiki/Cloud_storage"
+    },
+    {
+      "id": "sci-126",
+      "topic": "মানবদেহ",
+      "question_bn": "মানবদেহে কয়টি হাড় থাকে?",
+      "answer_bn": "প্রাপ্তবয়স্ক মানুষের কঙ্কালে ২০৬টি হাড় থাকে; শিশুরা প্রায় ২৭০টি হাড় নিয়ে জন্মায়, যার কিছু বড় হওয়ার সঙ্গে সঙ্গে জোড়া লেগে যায়।",
+      "question_en": "How many bones are in the human body?",
+      "answer_en": "An adult human skeleton has 206 bones; babies are born with about 270 bones, some of which fuse together as they grow.",
+      "source": "https://en.wikipedia.org/wiki/Human_skeleton"
+    },
+    {
+      "id": "sci-127",
+      "topic": "পৃথিবী",
+      "question_bn": "পৃথিবীর একমাত্র প্রাকৃতিক উপগ্রহ কোনটি?",
+      "answer_bn": "চাঁদ পৃথিবীর একমাত্র প্রাকৃতিক উপগ্রহ; এটি পৃথিবীর ব্যাসের প্রায় এক-চতুর্থাংশ এবং সৌরজগতে তার গ্রহের তুলনায় সবচেয়ে বড় উপগ্রহ।",
+      "question_en": "What is Earth's only natural satellite?",
+      "answer_en": "The Moon is Earth's only natural satellite; its diameter is about one-quarter of Earth's, making it the largest moon relative to its planet in the Solar System.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%9A%E0%A6%BE%E0%A6%81%E0%A6%A6"
+    },
+    {
+      "id": "sci-128",
+      "topic": "পৃথিবী",
+      "question_bn": "পৃথিবী সৌরজগতের কত নম্বর বড় গ্রহ?",
+      "answer_bn": "পৃথিবী সৌরজগতের পঞ্চম বৃহত্তম গ্রহ এবং সূর্যের সবচেয়ে কাছের চারটি পাথুরে গ্রহের মধ্যে সবচেয়ে বড়।",
+      "question_en": "Which is the largest planet Earth ranks in the Solar System?",
+      "answer_en": "Earth is the fifth largest planet in the Solar System and the biggest of the four rocky planets closest to the Sun.",
+      "source": "https://science.nasa.gov/earth/facts/"
+    },
+    {
+      "id": "sci-129",
+      "topic": "পৃথিবী",
+      "question_bn": "পৃথিবীতে তরল পানি আছে কেন?",
+      "answer_bn": "পৃথিবী সৌরজগতের একমাত্র গ্রহ যার পৃষ্ঠে তরল পানি আছে; তাপমাত্রা এমন যে পানি দীর্ঘ সময় তরল থাকে।",
+      "question_en": "Why does Earth have liquid water?",
+      "answer_en": "Earth is the only planet in the Solar System with liquid water on its surface; its temperature allows water to stay liquid for long periods.",
+      "source": "https://science.nasa.gov/earth/facts/"
+    },
+    {
+      "id": "sci-130",
+      "topic": "পৃথিবী",
+      "question_bn": "পৃথিবীর ব্যাস কত?",
+      "answer_bn": "পৃথিবীর বিষুবীয় ব্যাস ১২,৭৫৬ কিলোমিটার।",
+      "question_en": "What is Earth's diameter?",
+      "answer_en": "Earth's equatorial diameter is 12,756 kilometres.",
+      "source": "https://science.nasa.gov/earth/facts/"
+    },
+    {
+      "id": "sci-131",
+      "topic": "পৃথিবী",
+      "question_bn": "সূর্যের আলো পৃথিবীতে পৌঁছাতে কত সময় নেয়?",
+      "answer_bn": "সূর্যের আলো পৃথিবীতে পৌঁছাতে প্রায় আট মিনিট সময় নেয়।",
+      "question_en": "How long does sunlight take to reach Earth?",
+      "answer_en": "It takes about eight minutes for light from the Sun to reach Earth.",
+      "source": "https://science.nasa.gov/earth/facts/"
+    },
+    {
+      "id": "sci-132",
+      "topic": "পৃথিবী",
+      "question_bn": "পৃথিবীর অক্ষ কত ডিগ্রি হেলে আছে?",
+      "answer_bn": "পৃথিবীর ঘূর্ণন অক্ষ সূর্যের চারদিকের কক্ষপথের সমতলের সাপেক্ষে ২৩.৪ ডিগ্রি হেলে আছে; এই হেলানো অবস্থার কারণেই ঋতু পরিবর্তন হয়।",
+      "question_en": "How much is Earth's axis tilted?",
+      "answer_en": "Earth's axis of rotation is tilted 23.4 degrees relative to the plane of its orbit around the Sun; this tilt causes the seasons.",
+      "source": "https://science.nasa.gov/earth/facts/"
+    },
+    {
+      "id": "sci-133",
+      "topic": "চাঁদ",
+      "question_bn": "চাঁদ কত বড়?",
+      "answer_bn": "চাঁদের ব্যাসার্ধ ১,৭৩৮ কিলোমিটার; এটি সৌরজগতের পঞ্চম বৃহত্তম চাঁদ।",
+      "question_en": "How big is the Moon?",
+      "answer_en": "The Moon has a radius of 1,738 kilometres, making it the fifth largest moon in the Solar System.",
+      "source": "https://science.nasa.gov/earth/facts/"
+    },
+    {
+      "id": "sci-134",
+      "topic": "সৌরজগৎ",
+      "question_bn": "শুক্র গ্রহ সবচেয়ে গরম কেন?",
+      "answer_bn": "শুক্র সূর্য থেকে দ্বিতীয় গ্রহ এবং সৌরজগতের সবচেয়ে গরম গ্রহ।",
+      "question_en": "Why is Venus the hottest planet?",
+      "answer_en": "Venus is the second planet from the Sun and the hottest planet in the Solar System.",
+      "source": "https://science.nasa.gov/planetary-science/focus-areas/"
+    },
+    {
+      "id": "sci-135",
+      "topic": "সৌরজগৎ",
+      "question_bn": "পৃথিবী কি একমাত্র প্রাণের গ্রহ?",
+      "answer_bn": "পৃথিবী সূর্য থেকে তৃতীয় গ্রহ এবং একমাত্র পরিচিত স্থান যেখানে প্রাণ আছে।",
+      "question_en": "Is Earth the only planet with life?",
+      "answer_en": "Earth is the third planet from the Sun and the only place we know of that is inhabited by living things.",
+      "source": "https://science.nasa.gov/planetary-science/focus-areas/"
+    },
+    {
+      "id": "sci-136",
+      "topic": "সৌরজগৎ",
+      "question_bn": "নাসার মহাকাশযান কি সব গ্রহে গেছে?",
+      "answer_bn": "নাসার মিশন সৌরজগতের প্রতিটি গ্রহে, গ্রহাণু ও ধূমকেতুতে গেছে এবং পর্যবেক্ষণ, তথ্য—কখনো কখনো নমুনাও ফিরিয়ে এনেছে।",
+      "question_en": "Have NASA missions visited every planet?",
+      "answer_en": "NASA missions have visited every planet in our Solar System, as well as asteroids and comets, returning observations, data and sometimes samples.",
+      "source": "https://science.nasa.gov/planetary-science/focus-areas/"
+    },
+    {
+      "id": "sci-137",
+      "topic": "বজ্রপাত",
+      "question_bn": "বছরে যুক্তরাষ্ট্রে কতবার বজ্রপাত হয়?",
+      "answer_bn": "যুক্তরাষ্ট্রে বছরে প্রায় ২৫ মিলিয়ন বার বজ্রপাত হয়।",
+      "question_en": "How often does lightning strike the United States each year?",
+      "answer_en": "Lightning strikes the United States about 25 million times a year.",
+      "source": "https://www.weather.gov/safety/lightning"
+    },
+    {
+      "id": "sci-138",
+      "topic": "বজ্রপাত",
+      "question_bn": "বজ্রপাতের তাপমাত্রা কত?",
+      "answer_bn": "বজ্রপাত তার পথের বাতাসকে সূর্যের পৃষ্ঠের চেয়ে পাঁচ গুণ বেশি গরম করে তোলে—প্রায় ৫০,০০০ ডিগ্রি ফারেনহাইট।",
+      "question_en": "How hot is lightning?",
+      "answer_en": "Lightning can heat its path through the air to five times hotter than the surface of the Sun, about 50,000 degrees Fahrenheit.",
+      "source": "https://www.weather.gov/safety/lightning-science-overview"
+    },
+    {
+      "id": "sci-139",
+      "topic": "বজ্রপাত",
+      "question_bn": "বজ্রঝড়ের সময় কী সতর্কতা নিতে হয়?",
+      "answer_bn": "বজ্রধ্বনি শুনলেই বুঝবেন বজ্রপাত আঘাত করার মতো কাছে আছে; তখনই মজবুত ভবনের ভেতরে বা ধাতব ছাদওয়ালা বন্ধ গাড়িতে নিরাপদ আশ্রয় নিন এবং শেষ বজ্রধ্বনির পর অন্তত ৩০ মিনিট সেখানে থাকুন।",
+      "question_en": "What should you do during a thunderstorm?",
+      "answer_en": "If you hear thunder, lightning is close enough to strike you, so immediately move to safe shelter — a substantial building or an enclosed, metal-topped vehicle — and stay there at least 30 minutes after the last sound of thunder.",
+      "source": "https://www.weather.gov/safety/lightning-tips"
+    },
+    {
+      "id": "sci-140",
+      "topic": "ভূমিকম্প",
+      "question_bn": "ভূমিকম্প কী?",
+      "answer_bn": "ভূমিকম্প হলো পৃথিবীর হঠাৎ নড়াচড়া, যা দীর্ঘ সময় ধরে জমে থাকা চাপের হঠাৎ মুক্তির কারণে ঘটে।",
+      "question_en": "What is an earthquake?",
+      "answer_en": "An earthquake is a sudden movement of the Earth, caused by the abrupt release of strain that has accumulated over a long time.",
+      "source": "https://pubs.usgs.gov/gip/7000006/report.pdf"
+    },
+    {
+      "id": "sci-141",
+      "topic": "ভূমিকম্প",
+      "question_bn": "ভূমিকম্প বেশিরভাগ কোথায় হয়?",
+      "answer_bn": "বেশিরভাগ ভূমিকম্প টেকটনিক প্লেটগুলোর সীমানায় হয়, যেখানে প্লেটগুলো একে অপরের ওপর দিয়ে, নিচ দিয়ে বা পাশ দিয়ে সরে যায়।",
+      "question_en": "Where do most earthquakes occur?",
+      "answer_en": "Most earthquakes occur at the boundaries of the tectonic plates, where the plates slide over, under, and past each other.",
+      "source": "https://pubs.usgs.gov/gip/7000006/report.pdf"
+    },
+    {
+      "id": "sci-142",
+      "topic": "ভূমিকম্প",
+      "question_bn": "প্লেট সীমানার তিনটি ধরন কী কী?",
+      "answer_bn": "প্লেট সীমানার তিনটি ধরন হলো: ছড়িয়ে পড়া অঞ্চল (spreading zones), রূপান্তর ফল্ট (transform faults) ও অধোগমন অঞ্চল (subduction zones)।",
+      "question_en": "What are the three types of plate boundaries?",
+      "answer_en": "The three types of plate boundaries are spreading zones, transform faults, and subduction zones.",
+      "source": "https://pubs.usgs.gov/gip/7000006/report.pdf"
+    },
+    {
+      "id": "sci-143",
+      "topic": "ভূমিকম্প",
+      "question_bn": "রিখটার স্কেল কী মাপে?",
+      "answer_bn": "রিখটার স্কেলে ভূমিকম্পের মাত্রা হলো ভূকম্পীয় তরঙ্গের বিস্তারের পরিমাপ; মোমেন্ট ম্যাগনিটিউড হলো মুক্ত শক্তির পরিমাণের পরিমাপ।",
+      "question_en": "What does the Richter scale measure?",
+      "answer_en": "On the Richter scale, an earthquake's magnitude is a measure of the amplitude of the seismic waves; moment magnitude is a measure of the amount of energy released.",
+      "source": "https://pubs.usgs.gov/gip/7000006/report.pdf"
+    }
+  ]
+}

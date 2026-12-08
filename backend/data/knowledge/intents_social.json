@@ -1,0 +1,1198 @@
+{
+  "version": "1.0",
+  "date": "2026-12-06",
+  "domain": "feed, friends, groups, messages and posts",
+  "language": "bn+en",
+  "counts": {
+    "total": 148
+  },
+  "sources": [
+    "630-feature registry: hidden_files/features-part-A..G.json (his agent's own feature list)"
+  ],
+  "entries": [
+    {
+      "id": "social-001",
+      "feature_id": "276",
+      "feature": "Post to All Social Media at Once",
+      "section": "12. Social Media & Content",
+      "text_bn": "একটা পোস্ট সব সোশ্যাল মিডিয়ায় একসঙ্গে দিতে চাই",
+      "text_en": "I want to post one post on all social media at once"
+    },
+    {
+      "id": "social-002",
+      "feature_id": "276",
+      "feature": "Post to All Social Media at Once",
+      "section": "12. Social Media & Content",
+      "text_bn": "ফেসবুক আর ইনস্টাগ্রামে একই পোস্ট দাও",
+      "text_en": "Post the same post on Facebook and Instagram"
+    },
+    {
+      "id": "social-003",
+      "feature_id": "276",
+      "feature": "Post to All Social Media at Once",
+      "section": "12. Social Media & Content",
+      "text_bn": "এই ছবিটা সব জায়গায় শেয়ার করো",
+      "text_en": "Share this photo everywhere"
+    },
+    {
+      "id": "social-004",
+      "feature_id": "276",
+      "feature": "Post to All Social Media at Once",
+      "section": "12. Social Media & Content",
+      "text_bn": "একবার লিখে সব প্ল্যাটফর্মে পোস্ট করার ব্যবস্থা করো",
+      "text_en": "Arrange to write once and post on all platforms"
+    },
+    {
+      "id": "social-005",
+      "feature_id": "277",
+      "feature": "Reels & Short Video Ideas and Scripts",
+      "section": "12. Social Media & Content",
+      "text_bn": "রিলস বানানোর জন্য নতুন আইডিয়া দাও",
+      "text_en": "Give me new ideas to make Reels"
+    },
+    {
+      "id": "social-006",
+      "feature_id": "277",
+      "feature": "Reels & Short Video Ideas and Scripts",
+      "section": "12. Social Media & Content",
+      "text_bn": "ছোট ভিডিওর জন্য স্ক্রিপ্ট লিখে দাও",
+      "text_en": "Write a script for a short video"
+    },
+    {
+      "id": "social-007",
+      "feature_id": "277",
+      "feature": "Reels & Short Video Ideas and Scripts",
+      "section": "12. Social Media & Content",
+      "text_bn": "ফুটবল নিয়ে একটা রিলসের আইডিয়া বলো",
+      "text_en": "Tell me a Reels idea about football"
+    },
+    {
+      "id": "social-008",
+      "feature_id": "278",
+      "feature": "Comment Reply Drafting & Management",
+      "section": "12. Social Media & Content",
+      "text_bn": "এই কমেন্টের উত্তর লিখে দাও",
+      "text_en": "Write a reply to this comment"
+    },
+    {
+      "id": "social-009",
+      "feature_id": "278",
+      "feature": "Comment Reply Drafting & Management",
+      "section": "12. Social Media & Content",
+      "text_bn": "কমেন্টগুলোর উত্তর সাজিয়ে দাও",
+      "text_en": "Arrange replies to the comments"
+    },
+    {
+      "id": "social-010",
+      "feature_id": "278",
+      "feature": "Comment Reply Drafting & Management",
+      "section": "12. Social Media & Content",
+      "text_bn": "পোস্টে আসা কমেন্টগুলো দেখাও",
+      "text_en": "Show me the comments on the post"
+    },
+    {
+      "id": "social-011",
+      "feature_id": "279",
+      "feature": "Birthday & Greeting Posts for Friends",
+      "section": "12. Social Media & Content",
+      "text_bn": "বন্ধুর জন্মদিনের জন্য একটা শুভেচ্ছা পোস্ট লিখে দাও",
+      "text_en": "Write a birthday greeting post for my friend"
+    },
+    {
+      "id": "social-012",
+      "feature_id": "279",
+      "feature": "Birthday & Greeting Posts for Friends",
+      "section": "12. Social Media & Content",
+      "text_bn": "জন্মদিনের শুভেচ্ছা জানিয়ে পোস্ট বানাও",
+      "text_en": "Make a post wishing a happy birthday"
+    },
+    {
+      "id": "social-013",
+      "feature_id": "279",
+      "feature": "Birthday & Greeting Posts for Friends",
+      "section": "12. Social Media & Content",
+      "text_bn": "বন্ধুর জন্মদিনে ফেসবুকে কী পোস্ট করব?",
+      "text_en": "What should I post on Facebook for my friend's birthday?"
+    },
+    {
+      "id": "social-014",
+      "feature_id": "280",
+      "feature": "Group & Community Management",
+      "section": "12. Social Media & Content",
+      "text_bn": "আমার ফেসবুক গ্রুপটা পরিচালনা করতে সাহায্য করো",
+      "text_en": "Help me manage my Facebook group"
+    },
+    {
+      "id": "social-015",
+      "feature_id": "280",
+      "feature": "Group & Community Management",
+      "section": "12. Social Media & Content",
+      "text_bn": "গ্রুপে নতুন সদস্যদের স্বাগত জানানোর পোস্ট লিখে দাও",
+      "text_en": "Write a post welcoming new members to the group"
+    },
+    {
+      "id": "social-016",
+      "feature_id": "280",
+      "feature": "Group & Community Management",
+      "section": "12. Social Media & Content",
+      "text_bn": "গ্রুপের নিয়মগুলো সাজিয়ে দাও",
+      "text_en": "Arrange the group rules"
+    },
+    {
+      "id": "social-017",
+      "feature_id": "281",
+      "feature": "Inbox Message Draft Replies",
+      "section": "12. Social Media & Content",
+      "text_bn": "মেসেঞ্জারের মেসেজের উত্তর লিখে দাও",
+      "text_en": "Write a reply to the Messenger message"
+    },
+    {
+      "id": "social-018",
+      "feature_id": "281",
+      "feature": "Inbox Message Draft Replies",
+      "section": "12. Social Media & Content",
+      "text_bn": "ইনবক্সে আসা মেসেজের জবাব বানিয়ে দাও",
+      "text_en": "Make a reply to the message that came in the inbox"
+    },
+    {
+      "id": "social-019",
+      "feature_id": "281",
+      "feature": "Inbox Message Draft Replies",
+      "section": "12. Social Media & Content",
+      "text_bn": "বন্ধুর মেসেজের উত্তর কী লিখব?",
+      "text_en": "What should I write in reply to my friend's message?"
+    },
+    {
+      "id": "social-020",
+      "feature_id": "282",
+      "feature": "Content Calendar Builder",
+      "section": "12. Social Media & Content",
+      "text_bn": "এই মাসের কনটেন্ট ক্যালেন্ডার বানিয়ে দাও",
+      "text_en": "Make this month's content calendar"
+    },
+    {
+      "id": "social-021",
+      "feature_id": "282",
+      "feature": "Content Calendar Builder",
+      "section": "12. Social Media & Content",
+      "text_bn": "সপ্তাহে কী কী পোস্ট করব, পরিকল্পনা দাও",
+      "text_en": "Give me a plan of what to post each week"
+    },
+    {
+      "id": "social-022",
+      "feature_id": "282",
+      "feature": "Content Calendar Builder",
+      "section": "12. Social Media & Content",
+      "text_bn": "কনটেন্টের সময়সূচি সাজিয়ে দাও",
+      "text_en": "Arrange the content schedule"
+    },
+    {
+      "id": "social-023",
+      "feature_id": "283",
+      "feature": "Photo & Video Caption Writer",
+      "section": "12. Social Media & Content",
+      "text_bn": "ছবিটার জন্য আকর্ষণীয় ক্যাপশন লিখে দাও",
+      "text_en": "Write an attractive caption for the photo"
+    },
+    {
+      "id": "social-024",
+      "feature_id": "283",
+      "feature": "Photo & Video Caption Writer",
+      "section": "12. Social Media & Content",
+      "text_bn": "ভ্রমণের ছবির ক্যাপশন কী লিখব?",
+      "text_en": "What caption should I write for the travel photo?"
+    },
+    {
+      "id": "social-025",
+      "feature_id": "283",
+      "feature": "Photo & Video Caption Writer",
+      "section": "12. Social Media & Content",
+      "text_bn": "ইনস্টাগ্রামের ছবির জন্য ক্যাপশন দাও",
+      "text_en": "Give me a caption for the Instagram photo"
+    },
+    {
+      "id": "social-026",
+      "feature_id": "284",
+      "feature": "Follower Growth & Audience Insights",
+      "section": "12. Social Media & Content",
+      "text_bn": "আমার ফলোয়ার বাড়ানোর উপায় বলো",
+      "text_en": "Tell me how to grow my followers"
+    },
+    {
+      "id": "social-027",
+      "feature_id": "284",
+      "feature": "Follower Growth & Audience Insights",
+      "section": "12. Social Media & Content",
+      "text_bn": "আমার পেজের দর্শকদের সম্পর্কে জানাও",
+      "text_en": "Tell me about my page's audience"
+    },
+    {
+      "id": "social-028",
+      "feature_id": "284",
+      "feature": "Follower Growth & Audience Insights",
+      "section": "12. Social Media & Content",
+      "text_bn": "গত মাসে ফলোয়ার কত বেড়েছে?",
+      "text_en": "How much did my followers grow last month?"
+    },
+    {
+      "id": "social-029",
+      "feature_id": "285",
+      "feature": "Fake News & Rumour Checker",
+      "section": "12. Social Media & Content",
+      "text_bn": "এই খবরটা কি সত্যি? যাচাই করে দাও",
+      "text_en": "Is this news true? Verify it for me"
+    },
+    {
+      "id": "social-030",
+      "feature_id": "285",
+      "feature": "Fake News & Rumour Checker",
+      "section": "12. Social Media & Content",
+      "text_bn": "সোশ্যাল মিডিয়ায় ছড়ানো গুজবটা আসল কি না দেখো",
+      "text_en": "Check whether the rumour spreading on social media is true"
+    },
+    {
+      "id": "social-031",
+      "feature_id": "285",
+      "feature": "Fake News & Rumour Checker",
+      "section": "12. Social Media & Content",
+      "text_bn": "এই পোস্টের তথ্যটা বিশ্বাসযোগ্য কি না বলো",
+      "text_en": "Tell me whether the information in this post is trustworthy"
+    },
+    {
+      "id": "social-032",
+      "feature_id": "286",
+      "feature": "Live Video Planning & Announcement",
+      "section": "12. Social Media & Content",
+      "text_bn": "আজ রাতে লাইভে যাব, পরিকল্পনা করে দাও",
+      "text_en": "I will go live tonight, plan it for me"
+    },
+    {
+      "id": "social-033",
+      "feature_id": "286",
+      "feature": "Live Video Planning & Announcement",
+      "section": "12. Social Media & Content",
+      "text_bn": "লাইভের ঘোষণা পোস্ট লিখে দাও",
+      "text_en": "Write a live announcement post"
+    },
+    {
+      "id": "social-034",
+      "feature_id": "287",
+      "feature": "Social Media Usage Control",
+      "section": "12. Social Media & Content",
+      "text_bn": "সোশ্যাল মিডিয়ায় সময় কমাতে সাহায্য করো",
+      "text_en": "Help me spend less time on social media"
+    },
+    {
+      "id": "social-035",
+      "feature_id": "287",
+      "feature": "Social Media Usage Control",
+      "section": "12. Social Media & Content",
+      "text_bn": "ফেসবুকে কতক্ষণ কাটালাম, দেখাও",
+      "text_en": "Show me how long I spent on Facebook"
+    },
+    {
+      "id": "social-036",
+      "feature_id": "288",
+      "feature": "Business Page Management",
+      "section": "12. Social Media & Content",
+      "text_bn": "আমার ব্যবসার পেজটা পরিচালনা করো",
+      "text_en": "Manage my business page"
+    },
+    {
+      "id": "social-037",
+      "feature_id": "288",
+      "feature": "Business Page Management",
+      "section": "12. Social Media & Content",
+      "text_bn": "পেজে নতুন পণ্যের পোস্ট দাও",
+      "text_en": "Post the new product on the page"
+    },
+    {
+      "id": "social-038",
+      "feature_id": "288",
+      "feature": "Business Page Management",
+      "section": "12. Social Media & Content",
+      "text_bn": "ব্যবসার পেজের পরিসংখ্যান দেখাও",
+      "text_en": "Show me the business page statistics"
+    },
+    {
+      "id": "social-039",
+      "feature_id": "289",
+      "feature": "Meme & Fun Content Creator",
+      "section": "12. Social Media & Content",
+      "text_bn": "একটা মজার মিম বানিয়ে দাও",
+      "text_en": "Make a funny meme for me"
+    },
+    {
+      "id": "social-040",
+      "feature_id": "289",
+      "feature": "Meme & Fun Content Creator",
+      "section": "12. Social Media & Content",
+      "text_bn": "হাস্যকর একটা পোস্ট লিখে দাও",
+      "text_en": "Write a humorous post"
+    },
+    {
+      "id": "social-041",
+      "feature_id": "289",
+      "feature": "Meme & Fun Content Creator",
+      "section": "12. Social Media & Content",
+      "text_bn": "মিমের আইডিয়া দাও",
+      "text_en": "Give me meme ideas"
+    },
+    {
+      "id": "social-042",
+      "feature_id": "290",
+      "feature": "Story & Status Creator",
+      "section": "12. Social Media & Content",
+      "text_bn": "আজকের স্টোরির জন্য কিছু লিখে দাও",
+      "text_en": "Write something for today's story"
+    },
+    {
+      "id": "social-043",
+      "feature_id": "290",
+      "feature": "Story & Status Creator",
+      "section": "12. Social Media & Content",
+      "text_bn": "হোয়াটসঅ্যাপ স্ট্যাটাসের জন্য লাইন দাও",
+      "text_en": "Give me a line for my WhatsApp status"
+    },
+    {
+      "id": "social-044",
+      "feature_id": "290",
+      "feature": "Story & Status Creator",
+      "section": "12. Social Media & Content",
+      "text_bn": "সুন্দর একটা স্ট্যাটাস বানিয়ে দাও",
+      "text_en": "Make a beautiful status"
+    },
+    {
+      "id": "social-045",
+      "feature_id": "291",
+      "feature": "Online Event Promotion",
+      "section": "12. Social Media & Content",
+      "text_bn": "অনলাইন অনুষ্ঠানের প্রচারের পোস্ট লিখে দাও",
+      "text_en": "Write a promotional post for the online event"
+    },
+    {
+      "id": "social-046",
+      "feature_id": "291",
+      "feature": "Online Event Promotion",
+      "section": "12. Social Media & Content",
+      "text_bn": "আমাদের অনুষ্ঠানের কথা সবাইকে জানিয়ে দাও",
+      "text_en": "Let everyone know about our event"
+    },
+    {
+      "id": "social-047",
+      "feature_id": "292",
+      "feature": "Content Copyright & Source Check",
+      "section": "12. Social Media & Content",
+      "text_bn": "এই ছবিটা ব্যবহার করা যাবে কি?",
+      "text_en": "Can I use this photo?"
+    },
+    {
+      "id": "social-048",
+      "feature_id": "292",
+      "feature": "Content Copyright & Source Check",
+      "section": "12. Social Media & Content",
+      "text_bn": "কনটেন্টের উৎস যাচাই করে দাও",
+      "text_en": "Verify the source of the content"
+    },
+    {
+      "id": "social-049",
+      "feature_id": "294",
+      "feature": "Trending Topics & Hashtag Finder",
+      "section": "12. Social Media & Content",
+      "text_bn": "এখন কী ট্রেন্ডিং চলছে?",
+      "text_en": "What is trending now?"
+    },
+    {
+      "id": "social-050",
+      "feature_id": "294",
+      "feature": "Trending Topics & Hashtag Finder",
+      "section": "12. Social Media & Content",
+      "text_bn": "পোস্টের জন্য ভালো হ্যাশট্যাগ দাও",
+      "text_en": "Give me good hashtags for the post"
+    },
+    {
+      "id": "social-051",
+      "feature_id": "294",
+      "feature": "Trending Topics & Hashtag Finder",
+      "section": "12. Social Media & Content",
+      "text_bn": "ভাইরাল হ্যাশট্যাগগুলো খুঁজে দাও",
+      "text_en": "Find the viral hashtags"
+    },
+    {
+      "id": "social-052",
+      "feature_id": "295",
+      "feature": "Old Post Review & Cleanup",
+      "section": "12. Social Media & Content",
+      "text_bn": "পুরনো পোস্টগুলো দেখে অপ্রয়োজনীয়গুলো মুছে দাও",
+      "text_en": "Review the old posts and delete the unnecessary ones"
+    },
+    {
+      "id": "social-053",
+      "feature_id": "295",
+      "feature": "Old Post Review & Cleanup",
+      "section": "12. Social Media & Content",
+      "text_bn": "আমার পুরনো পোস্টগুলো পরিষ্কার করে দাও",
+      "text_en": "Clean up my old posts"
+    },
+    {
+      "id": "social-054",
+      "feature_id": "296",
+      "feature": "Collaboration Content Planner",
+      "section": "12. Social Media & Content",
+      "text_bn": "অন্য ক্রিয়েটরের সঙ্গে কোলাবের পরিকল্পনা বানাও",
+      "text_en": "Make a collaboration plan with another creator"
+    },
+    {
+      "id": "social-055",
+      "feature_id": "296",
+      "feature": "Collaboration Content Planner",
+      "section": "12. Social Media & Content",
+      "text_bn": "যৌথ ভিডিওর পরিকল্পনা সাজিয়ে দাও",
+      "text_en": "Arrange the plan for the joint video"
+    },
+    {
+      "id": "social-056",
+      "feature_id": "297",
+      "feature": "Blog Writing & Publishing",
+      "section": "12. Social Media & Content",
+      "text_bn": "ব্লগের জন্য একটা লেখা লিখে দাও",
+      "text_en": "Write an article for the blog"
+    },
+    {
+      "id": "social-057",
+      "feature_id": "297",
+      "feature": "Blog Writing & Publishing",
+      "section": "12. Social Media & Content",
+      "text_bn": "ব্লগ পোস্টটা প্রকাশের জন্য তৈরি করো",
+      "text_en": "Prepare the blog post for publishing"
+    },
+    {
+      "id": "social-058",
+      "feature_id": "298",
+      "feature": "Podcast Planning & Scripting",
+      "section": "12. Social Media & Content",
+      "text_bn": "পডকাস্টের নতুন পর্বের পরিকল্পনা করো",
+      "text_en": "Plan the new podcast episode"
+    },
+    {
+      "id": "social-059",
+      "feature_id": "298",
+      "feature": "Podcast Planning & Scripting",
+      "section": "12. Social Media & Content",
+      "text_bn": "পডকাস্টের জন্য কথা লিখে দাও",
+      "text_en": "Write the words for the podcast"
+    },
+    {
+      "id": "social-060",
+      "feature_id": "299",
+      "feature": "Online Reputation & Profile Management",
+      "section": "12. Social Media & Content",
+      "text_bn": "অনলাইনে আমার প্রোফাইলটা সুন্দর করে সাজিয়ে দাও",
+      "text_en": "Make my online profile look nice"
+    },
+    {
+      "id": "social-061",
+      "feature_id": "299",
+      "feature": "Online Reputation & Profile Management",
+      "section": "12. Social Media & Content",
+      "text_bn": "আমার সম্পর্কে অনলাইনে কী লেখা আছে, দেখাও",
+      "text_en": "Show me what is written about me online"
+    },
+    {
+      "id": "social-062",
+      "feature_id": "300",
+      "feature": "Social Media Earnings Tracker",
+      "section": "12. Social Media & Content",
+      "text_bn": "সোশ্যাল মিডিয়া থেকে কত আয় হলো?",
+      "text_en": "How much did I earn from social media?"
+    },
+    {
+      "id": "social-063",
+      "feature_id": "300",
+      "feature": "Social Media Earnings Tracker",
+      "section": "12. Social Media & Content",
+      "text_bn": "পেজের আয়ের হিসাব দেখাও",
+      "text_en": "Show me the page's income account"
+    },
+    {
+      "id": "social-064",
+      "feature_id": "4",
+      "feature": "WhatsApp Unread Message Summary",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "হোয়াটসঅ্যাপ গ্রুপে কী আলোচনা হলো, জানাও",
+      "text_en": "Tell me what was discussed in the WhatsApp group"
+    },
+    {
+      "id": "social-065",
+      "feature_id": "4",
+      "feature": "WhatsApp Unread Message Summary",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "না পড়া হোয়াটসঅ্যাপ মেসেজগুলো সংক্ষেপে বলো",
+      "text_en": "Summarise the unread WhatsApp messages briefly"
+    },
+    {
+      "id": "social-066",
+      "feature_id": "4",
+      "feature": "WhatsApp Unread Message Summary",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "বিশ্ববিদ্যালয়ের গ্রুপে কী নোটিশ এসেছে?",
+      "text_en": "What notice came in the university group?"
+    },
+    {
+      "id": "social-067",
+      "feature_id": "23",
+      "feature": "Unified Social Media DM Inbox",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "সব মেসেজ এক জায়গায় দেখতে চাই",
+      "text_en": "I want to see all messages in one place"
+    },
+    {
+      "id": "social-068",
+      "feature_id": "23",
+      "feature": "Unified Social Media DM Inbox",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "ফেসবুক আর হোয়াটসঅ্যাপের মেসেজ একসঙ্গে দেখাও",
+      "text_en": "Show me the Facebook and WhatsApp messages together"
+    },
+    {
+      "id": "social-069",
+      "feature_id": "457",
+      "feature": "Chat Summarising — WhatsApp & Messenger",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "হোয়াটসঅ্যাপ চ্যাটের সারাংশ দাও",
+      "text_en": "Give me a summary of the WhatsApp chat"
+    },
+    {
+      "id": "social-070",
+      "feature_id": "457",
+      "feature": "Chat Summarising — WhatsApp & Messenger",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "মেসেঞ্জারের লম্বা কথোপকথনটা সংক্ষেপে বলো",
+      "text_en": "Summarise the long Messenger conversation briefly"
+    },
+    {
+      "id": "social-071",
+      "feature_id": "457",
+      "feature": "Chat Summarising — WhatsApp & Messenger",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "গ্রুপ চ্যাটে কী সিদ্ধান্ত হলো?",
+      "text_en": "What was decided in the group chat?"
+    },
+    {
+      "id": "social-072",
+      "feature_id": "459",
+      "feature": "Call Summarising",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "ফোন কলে কী কথা হলো, সারাংশ দাও",
+      "text_en": "Summarise what was discussed in the phone call"
+    },
+    {
+      "id": "social-073",
+      "feature_id": "459",
+      "feature": "Call Summarising",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "কলের মূল বিষয়গুলো লিখে দাও",
+      "text_en": "Write down the main points of the call"
+    },
+    {
+      "id": "social-074",
+      "feature_id": "460",
+      "feature": "Draft Replies in Your Tone",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "বন্ধুর মেসেজের উত্তর আমার মতো করে লিখে দাও",
+      "text_en": "Write a reply to my friend's message in my own style"
+    },
+    {
+      "id": "social-075",
+      "feature_id": "460",
+      "feature": "Draft Replies in Your Tone",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "আমার ভাষায় উত্তরটা লিখো",
+      "text_en": "Write the reply in my own words"
+    },
+    {
+      "id": "social-076",
+      "feature_id": "301",
+      "feature": "Weekly Family Gathering Planner",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "এই সপ্তাহে পরিবারের সবাই মিলে কী করব, পরিকল্পনা দাও",
+      "text_en": "Give me a plan for what the whole family will do together this week"
+    },
+    {
+      "id": "social-077",
+      "feature_id": "301",
+      "feature": "Weekly Family Gathering Planner",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "পরিবারের জমায়েতের আয়োজন করো",
+      "text_en": "Organise the family gathering"
+    },
+    {
+      "id": "social-078",
+      "feature_id": "302",
+      "feature": "Parents Care & Check-in Reminders",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "প্রতিদিন বাবা-মায়ের খোঁজ নিতে মনে করিয়ে দাও",
+      "text_en": "Remind me to check on my parents every day"
+    },
+    {
+      "id": "social-079",
+      "feature_id": "302",
+      "feature": "Parents Care & Check-in Reminders",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "মায়ের সঙ্গে কথা বলার সময় মনে করিয়ে দিও",
+      "text_en": "Remind me when it is time to talk to my mother"
+    },
+    {
+      "id": "social-080",
+      "feature_id": "303",
+      "feature": "Partner Special Days Celebration Planner",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "বিবাহবার্ষিকী উদযাপনের পরিকল্পনা বানিয়ে দাও",
+      "text_en": "Make a plan to celebrate our wedding anniversary"
+    },
+    {
+      "id": "social-081",
+      "feature_id": "303",
+      "feature": "Partner Special Days Celebration Planner",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "সঙ্গীর বিশেষ দিনের আয়োজন করো",
+      "text_en": "Organise my partner's special day"
+    },
+    {
+      "id": "social-082",
+      "feature_id": "304",
+      "feature": "Friendship Keep-in-Touch Helper",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "অনেকদিন কথা হয়নি এমন বন্ধুদের সঙ্গে যোগাযোগ করতে সাহায্য করো",
+      "text_en": "Help me get in touch with friends I have not spoken to for a long time"
+    },
+    {
+      "id": "social-083",
+      "feature_id": "304",
+      "feature": "Friendship Keep-in-Touch Helper",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "পুরনো বন্ধুকে মেসেজ লিখে দাও",
+      "text_en": "Write a message to my old friend"
+    },
+    {
+      "id": "social-084",
+      "feature_id": "305",
+      "feature": "Conflict Resolution Message Helper",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "বন্ধুর সঙ্গে ভুল বোঝাবুঝি মেটাতে মেসেজ লিখে দাও",
+      "text_en": "Write a message to clear up the misunderstanding with my friend"
+    },
+    {
+      "id": "social-085",
+      "feature_id": "305",
+      "feature": "Conflict Resolution Message Helper",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "ঝগড়া মেটানোর জন্য সুন্দর একটা মেসেজ লিখো",
+      "text_en": "Write a nice message to settle the fight"
+    },
+    {
+      "id": "social-086",
+      "feature_id": "306",
+      "feature": "Wedding Planner & Guest Manager",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "বিয়ের অনুষ্ঠানের পরিকল্পনা বানিয়ে দাও",
+      "text_en": "Make a plan for the wedding ceremony"
+    },
+    {
+      "id": "social-087",
+      "feature_id": "306",
+      "feature": "Wedding Planner & Guest Manager",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "বিয়ের অতিথিদের তালিকা বানিয়ে দাও",
+      "text_en": "Make a list of the wedding guests"
+    },
+    {
+      "id": "social-088",
+      "feature_id": "307",
+      "feature": "Child Birthday Party Planner",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "বাচ্চার জন্মদিনের পার্টির পরিকল্পনা দাও",
+      "text_en": "Give me a plan for the child's birthday party"
+    },
+    {
+      "id": "social-089",
+      "feature_id": "307",
+      "feature": "Child Birthday Party Planner",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "জন্মদিনের পার্টির আয়োজন করো",
+      "text_en": "Organise the birthday party"
+    },
+    {
+      "id": "social-090",
+      "feature_id": "308",
+      "feature": "Relatives & Family Tree Organiser",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "আমার পারিবারিক বংশতালিকা বানিয়ে দাও",
+      "text_en": "Make my family tree"
+    },
+    {
+      "id": "social-091",
+      "feature_id": "308",
+      "feature": "Relatives & Family Tree Organiser",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "আত্মীয়দের তালিকা সাজিয়ে রাখো",
+      "text_en": "Keep the list of relatives arranged"
+    },
+    {
+      "id": "social-092",
+      "feature_id": "309",
+      "feature": "Meeting New People & Networking Helper",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "নতুন মানুষের সঙ্গে পরিচয়ের জন্য মেসেজ লিখে দাও",
+      "text_en": "Write a message to introduce myself to new people"
+    },
+    {
+      "id": "social-093",
+      "feature_id": "309",
+      "feature": "Meeting New People & Networking Helper",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "নেটওয়ার্কিংয়ের জন্য নিজের পরিচয় সুন্দর করে লিখো",
+      "text_en": "Write my introduction nicely for networking"
+    },
+    {
+      "id": "social-094",
+      "feature_id": "312",
+      "feature": "Neighbour Relationship Helper",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "প্রতিবেশীকে শুভেচ্ছা জানানোর মেসেজ লিখে দাও",
+      "text_en": "Write a greeting message for my neighbour"
+    },
+    {
+      "id": "social-095",
+      "feature_id": "312",
+      "feature": "Neighbour Relationship Helper",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "নতুন প্রতিবেশীর সঙ্গে পরিচিত হতে সাহায্য করো",
+      "text_en": "Help me get to know the new neighbour"
+    },
+    {
+      "id": "social-096",
+      "feature_id": "313",
+      "feature": "Love Notes & Letters Writer",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "প্রিয়জনের জন্য একটা সুন্দর চিঠি লিখে দাও",
+      "text_en": "Write a beautiful letter for my loved one"
+    },
+    {
+      "id": "social-097",
+      "feature_id": "313",
+      "feature": "Love Notes & Letters Writer",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "ভালোবাসার কথা লিখে একটা নোট বানাও",
+      "text_en": "Make a note writing words of love"
+    },
+    {
+      "id": "social-098",
+      "feature_id": "314",
+      "feature": "Family Traditions & Festival Celebrations",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "ঈদে পরিবারের সঙ্গে উদযাপনের পরিকল্পনা দাও",
+      "text_en": "Give me a plan to celebrate Eid with my family"
+    },
+    {
+      "id": "social-099",
+      "feature_id": "314",
+      "feature": "Family Traditions & Festival Celebrations",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "পারিবারিক ঐতিহ্য অনুযায়ী উৎসবের আয়োজন করো",
+      "text_en": "Organise the festival according to family tradition"
+    },
+    {
+      "id": "social-100",
+      "feature_id": "315",
+      "feature": "Friends Trip Planner",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "বন্ধুদের সঙ্গে ভ্রমণের পরিকল্পনা বানিয়ে দাও",
+      "text_en": "Make a travel plan with my friends"
+    },
+    {
+      "id": "social-101",
+      "feature_id": "315",
+      "feature": "Friends Trip Planner",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "বন্ধুদের সঙ্গে কোথায় ঘুরতে যাব, ঠিক করো",
+      "text_en": "Decide where to go on a trip with my friends"
+    },
+    {
+      "id": "social-102",
+      "feature_id": "316",
+      "feature": "Elderly Relative Companionship & Care",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "দাদুর সঙ্গে সময় কাটানোর পরিকল্পনা দাও",
+      "text_en": "Give me a plan to spend time with my grandfather"
+    },
+    {
+      "id": "social-103",
+      "feature_id": "316",
+      "feature": "Elderly Relative Companionship & Care",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "বয়স্ক আত্মীয়ের যত্নের তালিকা বানিয়ে দাও",
+      "text_en": "Make a care list for my elderly relative"
+    },
+    {
+      "id": "social-104",
+      "feature_id": "317",
+      "feature": "Social Event Conversation Guide",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "অনুষ্ঠানে কী কথা বলব, পরামর্শ দাও",
+      "text_en": "Suggest what to talk about at the event"
+    },
+    {
+      "id": "social-105",
+      "feature_id": "317",
+      "feature": "Social Event Conversation Guide",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "নতুন মানুষের সঙ্গে কথা শুরু করতে সাহায্য করো",
+      "text_en": "Help me start a conversation with new people"
+    },
+    {
+      "id": "social-106",
+      "feature_id": "318",
+      "feature": "Child Friends & Social Life Guide",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "বাচ্চার বন্ধুদের সঙ্গে মেলামেশার পরামর্শ দাও",
+      "text_en": "Advise me on my child's socialising with friends"
+    },
+    {
+      "id": "social-107",
+      "feature_id": "318",
+      "feature": "Child Friends & Social Life Guide",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "সন্তানকে বন্ধু বানাতে সাহায্য করো",
+      "text_en": "Help my child make friends"
+    },
+    {
+      "id": "social-108",
+      "feature_id": "320",
+      "feature": "Family Photo & Memory Album",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "পরিবারের পুরনো ছবিগুলো অ্যালবামে সাজাও",
+      "text_en": "Arrange the old family photos in an album"
+    },
+    {
+      "id": "social-109",
+      "feature_id": "320",
+      "feature": "Family Photo & Memory Album",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "স্মৃতির ছবিগুলো এক জায়গায় রাখো",
+      "text_en": "Keep the memory photos in one place"
+    },
+    {
+      "id": "social-110",
+      "feature_id": "321",
+      "feature": "Gift Ideas & Timing Helper",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "উপহারের আইডিয়া দাও",
+      "text_en": "Give me gift ideas"
+    },
+    {
+      "id": "social-111",
+      "feature_id": "321",
+      "feature": "Gift Ideas & Timing Helper",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "বাবার জন্য কী উপহার ভালো হবে?",
+      "text_en": "What gift would be good for my father?"
+    },
+    {
+      "id": "social-112",
+      "feature_id": "321",
+      "feature": "Gift Ideas & Timing Helper",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "উপহার কেনার সঠিক সময় কখন?",
+      "text_en": "When is the right time to buy a gift?"
+    },
+    {
+      "id": "social-113",
+      "feature_id": "322",
+      "feature": "Neutral Advice for Family Issues",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "পারিবারিক সমস্যার নিরপেক্ষ পরামর্শ দাও",
+      "text_en": "Give me neutral advice on the family problem"
+    },
+    {
+      "id": "social-114",
+      "feature_id": "322",
+      "feature": "Neutral Advice for Family Issues",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "পরিবারের ঝামেলা মেটাতে কী করব?",
+      "text_en": "What should I do to settle the family trouble?"
+    },
+    {
+      "id": "social-115",
+      "feature_id": "323",
+      "feature": "New Home & Neighbour Introduction",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "নতুন বাড়িতে প্রতিবেশীদের সঙ্গে পরিচিত হওয়ার ব্যবস্থা করো",
+      "text_en": "Arrange for me to meet the neighbours in the new house"
+    },
+    {
+      "id": "social-116",
+      "feature_id": "323",
+      "feature": "New Home & Neighbour Introduction",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "নতুন বাসায় ওঠার পর প্রতিবেশীকে শুভেচ্ছা জানাও",
+      "text_en": "Greet the neighbour after moving into the new house"
+    },
+    {
+      "id": "social-117",
+      "feature_id": "324",
+      "feature": "Child Talent Discovery & Encouragement",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "আমার সন্তানের প্রতিভা খুঁজে বের করতে সাহায্য করো",
+      "text_en": "Help me discover my child's talent"
+    },
+    {
+      "id": "social-118",
+      "feature_id": "324",
+      "feature": "Child Talent Discovery & Encouragement",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "বাচ্চার প্রতিভা বিকাশের পরামর্শ দাও",
+      "text_en": "Advise me on developing my child's talent"
+    },
+    {
+      "id": "social-119",
+      "feature_id": "325",
+      "feature": "Family Emergency Contact Plan",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "পরিবারের জরুরি যোগাযোগের পরিকল্পনা বানিয়ে দাও",
+      "text_en": "Make a family emergency contact plan"
+    },
+    {
+      "id": "social-120",
+      "feature_id": "325",
+      "feature": "Family Emergency Contact Plan",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "বিপদে কাকে ফোন করব, তালিকা দাও",
+      "text_en": "Give me a list of whom to phone in danger"
+    },
+    {
+      "id": "social-121",
+      "feature_id": "523",
+      "feature": "Study Group Coordinator (Named Group Only)",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "পড়ার গ্রুপের সমন্বয় করে দাও",
+      "text_en": "Coordinate the study group"
+    },
+    {
+      "id": "social-122",
+      "feature_id": "523",
+      "feature": "Study Group Coordinator (Named Group Only)",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "গ্রুপ স্টাডির সময়সূচি ঠিক করো",
+      "text_en": "Fix the group study schedule"
+    },
+    {
+      "id": "social-123",
+      "feature_id": "587",
+      "feature": "Peer Study Group Finder & Schedule",
+      "section": "21. Students — ছাত্রজীবন, টাকা ও সুস্থতা",
+      "text_bn": "সহপাঠীদের সঙ্গে পড়ার গ্রুপ বানিয়ে দাও",
+      "text_en": "Make a study group with my classmates"
+    },
+    {
+      "id": "social-124",
+      "feature_id": "587",
+      "feature": "Peer Study Group Finder & Schedule",
+      "section": "21. Students — ছাত্রজীবন, টাকা ও সুস্থতা",
+      "text_bn": "গ্রুপ স্টাডির সময় ঠিক করে দাও",
+      "text_en": "Fix the group study time"
+    },
+    {
+      "id": "social-125",
+      "feature_id": "593",
+      "feature": "Class Notes Sharing — Named Class Group Only",
+      "section": "21. Students — ছাত্রজীবন, টাকা ও সুস্থতা",
+      "text_bn": "ক্লাসের নোট গ্রুপে শেয়ার করো",
+      "text_en": "Share the class notes in the group"
+    },
+    {
+      "id": "social-126",
+      "feature_id": "593",
+      "feature": "Class Notes Sharing — Named Class Group Only",
+      "section": "21. Students — ছাত্রজীবন, টাকা ও সুস্থতা",
+      "text_bn": "নোটগুলো ক্লাস গ্রুপে পাঠিয়ে দাও",
+      "text_en": "Send the notes to the class group"
+    },
+    {
+      "id": "social-127",
+      "feature_id": "502",
+      "feature": "Class Routine Change Detector (Named Group Only)",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "ক্লাস রুটিনে কোনো পরিবর্তন এসেছে কি?",
+      "text_en": "Has there been any change in the class routine?"
+    },
+    {
+      "id": "social-128",
+      "feature_id": "502",
+      "feature": "Class Routine Change Detector (Named Group Only)",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "গ্রুপে রুটিন পরিবর্তনের নোটিশ এসেছে কি না দেখো",
+      "text_en": "Check whether a routine change notice came in the group"
+    },
+    {
+      "id": "social-129",
+      "feature_id": "480",
+      "feature": "Social Apps Connector",
+      "section": "20. Automation, Integrations & Control Center",
+      "text_bn": "ফেসবুক অ্যাকাউন্টটা যুক্ত করো",
+      "text_en": "Connect my Facebook account"
+    },
+    {
+      "id": "social-130",
+      "feature_id": "480",
+      "feature": "Social Apps Connector",
+      "section": "20. Automation, Integrations & Control Center",
+      "text_bn": "ইনস্টাগ্রাম আর ফেসবুক একসঙ্গে চালাতে চাই",
+      "text_en": "I want to use Instagram and Facebook together"
+    },
+    {
+      "id": "social-131",
+      "feature_id": "338",
+      "feature": "Cyberbullying Protection",
+      "section": "14. Personal Safety, Security & Privacy",
+      "text_bn": "অনলাইনে কেউ আমাকে হয়রানি করছে, কী করব?",
+      "text_en": "Someone is harassing me online, what should I do?"
+    },
+    {
+      "id": "social-132",
+      "feature_id": "338",
+      "feature": "Cyberbullying Protection",
+      "section": "14. Personal Safety, Security & Privacy",
+      "text_bn": "সাইবার বুলিং থেকে রক্ষা পাওয়ার উপায় বলো",
+      "text_en": "Tell me how to protect myself from cyberbullying"
+    },
+    {
+      "id": "social-133",
+      "feature_id": "348",
+      "feature": "Social Media Harassment Reporting",
+      "section": "14. Personal Safety, Security & Privacy",
+      "text_bn": "হয়রানিমূলক পোস্টটা রিপোর্ট করতে সাহায্য করো",
+      "text_en": "Help me report the harassing post"
+    },
+    {
+      "id": "social-134",
+      "feature_id": "348",
+      "feature": "Social Media Harassment Reporting",
+      "section": "14. Personal Safety, Security & Privacy",
+      "text_bn": "খারাপ কমেন্টের বিরুদ্ধে ব্যবস্থা নিতে বলো",
+      "text_en": "Tell me how to take action against the bad comment"
+    },
+    {
+      "id": "social-135",
+      "feature_id": "42",
+      "feature": "Group Free-Time Finder",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "বন্ধুদের সবার ফাঁকা সময় কখন, খুঁজে দাও",
+      "text_en": "Find when all my friends are free"
+    },
+    {
+      "id": "social-136",
+      "feature_id": "42",
+      "feature": "Group Free-Time Finder",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "গ্রুপ মিটিংয়ের জন্য সবার উপযুক্ত সময় বের করো",
+      "text_en": "Find a suitable time for everyone for the group meeting"
+    },
+    {
+      "id": "social-137",
+      "feature_id": "31",
+      "feature": "Family Shared Calendar",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "পরিবারের সবার ক্যালেন্ডার একসঙ্গে দেখাও",
+      "text_en": "Show me the whole family's calendars together"
+    },
+    {
+      "id": "social-138",
+      "feature_id": "31",
+      "feature": "Family Shared Calendar",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "পারিবারিক অনুষ্ঠানের তারিখ ক্যালেন্ডারে যোগ করো",
+      "text_en": "Add the family event date to the calendar"
+    },
+    {
+      "id": "social-139",
+      "feature_id": "58",
+      "feature": "Shared Task Delegation",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "এই কাজটা রহিমকে দিতে চাই",
+      "text_en": "I want to give this task to Rahim"
+    },
+    {
+      "id": "social-140",
+      "feature_id": "58",
+      "feature": "Shared Task Delegation",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "পরিবারের সদস্যদের মধ্যে কাজ ভাগ করে দাও",
+      "text_en": "Divide the work among the family members"
+    },
+    {
+      "id": "social-141",
+      "feature_id": "171",
+      "feature": "Group Trip Coordination",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "বন্ধুদের ট্রিপের সমন্বয় করে দাও",
+      "text_en": "Coordinate my friends' trip"
+    },
+    {
+      "id": "social-142",
+      "feature_id": "171",
+      "feature": "Group Trip Coordination",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "গ্রুপ ট্রিপের সব ব্যবস্থা সাজিয়ে দাও",
+      "text_en": "Arrange all the preparations for the group trip"
+    },
+    {
+      "id": "social-143",
+      "feature_id": "143",
+      "feature": "Office Group Lunch Order",
+      "section": "6. Food, Grocery & Kitchen",
+      "text_bn": "অফিসের সবার জন্য দুপুরের খাবারের অর্ডার দাও",
+      "text_en": "Order lunch for everyone in the office"
+    },
+    {
+      "id": "social-144",
+      "feature_id": "143",
+      "feature": "Office Group Lunch Order",
+      "section": "6. Food, Grocery & Kitchen",
+      "text_bn": "গ্রুপ লাঞ্চের মেনু ঠিক করে দাও",
+      "text_en": "Fix the menu for the group lunch"
+    },
+    {
+      "id": "social-145",
+      "feature_id": "540",
+      "feature": "Group Project Role Splitter and Tracker",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "গ্রুপ প্রজেক্টে সবার কাজ ভাগ করে দাও",
+      "text_en": "Divide the work among everyone in the group project"
+    },
+    {
+      "id": "social-146",
+      "feature_id": "540",
+      "feature": "Group Project Role Splitter and Tracker",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "প্রজেক্টে কে কী করবে, তালিকা বানিয়ে দাও",
+      "text_en": "Make a list of who will do what in the project"
+    },
+    {
+      "id": "social-147",
+      "feature_id": "594",
+      "feature": "Group Project Role & Contribution Tracker",
+      "section": "21. Students — ছাত্রজীবন, টাকা ও সুস্থতা",
+      "text_bn": "গ্রুপ প্রজেক্টে সবার অবদান ট্র্যাক করো",
+      "text_en": "Track everyone's contribution in the group project"
+    },
+    {
+      "id": "social-148",
+      "feature_id": "594",
+      "feature": "Group Project Role & Contribution Tracker",
+      "section": "21. Students — ছাত্রজীবন, টাকা ও সুস্থতা",
+      "text_bn": "কে কতটুকু কাজ করেছে, দেখাও",
+      "text_en": "Show me how much work each person has done"
+    }
+  ]
+}

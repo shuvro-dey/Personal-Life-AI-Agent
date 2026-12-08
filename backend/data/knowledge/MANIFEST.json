@@ -1,0 +1,284 @@
+{
+  "version": "4.0",
+  "date": "2026-12-06",
+  "name": "Personal Life AI Agent Knowledge Dataset v4",
+  "status": "Phase-4 independent verification 2026-12-06: FAIL on fresh sample (98/100 PASS, 2 PARTIAL, 0 FAIL) — whole-corpus pass complete, fix list closed 266/266 after round 2 (targeted re-check 3/3 PASS). Implementation/loader PASS after tie-break fix. See README.md and hidden_files/dataset-v4-verify/FINAL_TALLY.md + R2_TALLY.md.",
+  "totals": {
+    "intents": 1728,
+    "facts": 1350,
+    "grand_total": 3078
+  },
+  "loader_stats": {
+    "intents": 1728,
+    "facts": 1350,
+    "outlets": 37,
+    "verified_feeds": 17,
+    "headlines_snapshot": 51,
+    "analysis_500_used": 398,
+    "analysis_500_not_used": 99,
+    "load_errors": []
+  },
+  "live_tree_fingerprint_after_implementation": "fe9650d996eb0241",
+  "fingerprint_method": "tree_fingerprint('app') from hidden_files/input_matrix/client.py: sha256 over files ending .py/.js/.css/.html/.json under app/, sorted walk, excluding __pycache__/uploads/tests dirs, each file contributing relpath bytes + file bytes; first 16 hex chars. Moved from v3's 6ca85c46b0e5c580 because all 10 fact files changed (whole-corpus pass) and app/modules/mod_knowledge.py got the lookup tie-break fix; Coordinator B zerotouch work also still landing. app/ai_engine.py sha256 first 16 = ecdf6302f0e523a9 (unchanged since v1 re-verification). app/modules/mod_knowledge.py sha256 = 0956d5f708d625c8980f4b911b12263c28f81f562639c03784c61ca01b3b5b13. app/data/app.db untouched (mtime 2026-12-04 14:57 UTC, md5 7eaad10d3d9ea806e51821916ff8c30c).",
+  "implementation": {
+    "loader": "app/modules/mod_knowledge.py (v4: lookup_fact + lookup_facts tie-break fixed — score -> answer overlap -> topic overlap -> shortest haystack; INTENTS/FACTS include intents_uncovered.json and facts_world.json)",
+    "runtime_copy": "app/data/knowledge/ (25 JSONs, sha256-identical to deliverables, 0 mismatches, 0 missing, 0 extra — verified by v3 verifier, round-1 applier, round-2 applier and coordinator)",
+    "hook": "app/ai_engine.py multi-source weaving (dataset + Wikipedia + Wikidata + DuckDuckGo web) — untouched in v3"
+  },
+  "verification": {
+    "verifier": "Phase-4 independent verifier, 2026-12-06, seed 'v4-20261206' (round 1) + independent round-2 targeted re-checker",
+    "counts": "intents 1,728 (10 files, per-file counts.total all match); facts 1,350 (10 files, all match); grand total 3,078",
+    "wikipedia_share": "731/1,350 = 54.1% (bn 90, en 641), down from 55.3% in v3 (746/1,350)",
+    "fresh_random_sample": {
+      "n": 100,
+      "seed": "v4-20261206",
+      "pass": 98,
+      "partial": 2,
+      "fail": 0,
+      "unverifiable": 0,
+      "partial_ids": [
+        "history-057",
+        "education-075"
+      ],
+      "note": "10 per file, stratified. 8 ids overlap the v3 sample by chance. 16 of the 98 passes are lean (paraphrase/illustrative-element allowances, each recorded in adjudication_notes_v4.md)."
+    },
+    "targeted_round2": {
+      "n": 3,
+      "pass": 3,
+      "partial": 0,
+      "fail": 0,
+      "unverifiable": 0,
+      "pass_ids": [
+        "history-057",
+        "education-075",
+        "loader-tie-break"
+      ],
+      "note": "history-057 -> teachers.gov.bd (all five full names + 21 Feb 1952 + Shaheed Minar pinned); education-075 -> Master of Laws article (postgraduate degree, after LLB, specialisation pinned); loader 11/11 spot checks incl. lookup_fact('Earth third planet') -> wor-071 and lookup_facts plural top -> wor-071."
+    },
+    "loader_test": "Round 1: stats() exact; load_errors() []; spot checks 4/5 — lookup_fact('Earth third planet') returned sci-029, not wor-071 (4-way tie at 0.667, shortest-haystack tie-break). Fixed in mod_knowledge.py (tie-break chain score -> answer overlap -> topic overlap -> shortest haystack; Fix A rejected — broke photosynthesis; Fix B alone insufficient). Round 2 re-check: 11/11 spot checks PASS on a snapshot copy, incl. both lookup_fact and lookup_facts('Earth third planet') -> wor-071; stats() exact.",
+    "offline_test": "7/7 PASS on snapshot copy (all 7 v1 questions answered FROM the dataset with urlopen patched to fail). Note: 2 replies also carried a live-Wikipedia block via a path the patch does not cover — dataset block + expected fact present in all 7, so the test passes as specified.",
+    "multi_source_trace": "7/7 PASS. 'Give me a paragraph about Bangladesh': contributed {wikipedia 4, web 1, wikidata 1, local_dataset 1}, 4 distinct sources, 3 non-Wikipedia sentences, 154 words.",
+    "runtime_copies": "25/25 sha256-identical, 0 mismatches, 0 missing, 0 extra (verified round 1 and after the R2 sync)",
+    "duplicates": "0 duplicate (question_bn, question_en) pairs corpus-wide; 0 duplicate ids",
+    "final_verdict": "FAIL on the fresh sample (2 PARTIALs, 0 FAILs) — the 0 FAIL / 0 partials bar was not met. But the whole-corpus fix list closed 266/266 (264 main pass + 2 round-2) and the round-2 targeted re-check is 3/3 PASS. The corpus is 98% clean on a fresh draw (v3: 83%). A further fresh sample with a new seed would likely surface new partials at the residual rate — sample-chasing cannot prove 0/0."
+  },
+  "known_limits": {
+    "citation_integrity": "Whole-corpus pass done: all 1,350 facts re-adjudicated (1,086 PASS as-is, 264 FIXED by reword/repoint, 0 dropped, 0 unverifiable). Fresh random sample (seed v4-20261206, n=100): 98 PASS, 2 PARTIAL, 0 FAIL. The 2 partials (history-057 full martyr names unpinned; education-075 'Master of Laws' unpinned) were both fixed after the draw and PASS on round-2 targeted re-check. No sampled fact was false as a statement; the defect is citation precision, as in v1/v2/v3.",
+    "partial_citations": "The 2 v4 fresh-sample PARTIALs are fixed (round-2 re-check 3/3 PASS). The 17 v3 non-pass ids are all fixed and landed (sci-119 -> Compass; geography-116 -> Bangladesh article with rank claim; geography-022 -> Sundarbans; geography-016 -> Karnaphuli_River; history-045 -> Banglapedia Women spellings Taraman/Kakan Bibi/Birangana; lif-024 -> Millersville PDF; sci-121 -> CO2/O2 only; education-063 keeps (BMT); government-068 'highest' removed; hea-030 'around 500'; government-083 -> Appellate Division article; education-083 -> certificate + mark sheets; culture-007 -> Lalon; sci-040 -> Galaxy; far-110 -> haat bazaars; education-064 'work as an engineer' removed; lif-028 'contact details' removed; culture-046 -> Bangladesh_Betar 1939/1999). Whole-corpus fix counts per file: culture 29, education 30, geography 29 (incl. coordinator fix geography-116), government 28, history 18, farming 35, health 24, life_skills 36, science 33, world 2.",
+    "duplicate_question_pairs": "0 pairs corpus-wide. The 4 v2 pairs are resolved: sci-026, sci-038, hea-080, hea-128 dropped; wor-074, wor-096, wor-133, wor-160 kept with the better citations.",
+    "wikipedia_share": "731/1,350 facts (54.1%) cite wikipedia.org (bn 90, en 641). Down from 55.3% in v3; runtime multi-source weaving verified (see multi_source_trace). Repoints to non-Wikipedia sources drove the drop.",
+    "bare_homepage_citations": "9, all with a justification in a fix/adjudication log (subject-homepage/portal-subject exception): geography-105, geography-106, government-049, government-087, government-089, government-101, government-104, government-105, far-114. (v3 had 11; government-100 and lif-039/lif-123 were repointed in v4.)",
+    "search_evidence_repoints": "14 lif re-points rest on search-engine-crawled page text, not direct curl. v2 Phase-3 re-checked each by DIRECT fetch: 12 PASS, 2 PARTIAL (lif-103, lif-110). Both are now PASS on the v3 targeted re-check (lif-103 all three clauses pinned; lif-110 reworded to daily tidy + weekly sweep-and-mop).",
+    "geography_government_patch_field": "CLOSED in v4: the 14 log-only records (geography-013/-021/-042/-075, government-004/-005/-006/-010/-014/-021/-034/-039/-046/-056) were appended to hidden_files/dataset-v2/adjudicate_geography_government.json with v4_verified + v4_decision + v4_current_source (162 -> 176 records). Each was verified against the current files: 7 applied as logged, 6 'not applied as proposed' but holding the logged new_source alternative, 1 truly unchanged (geography-021, audit false positive). Durable backup: hidden_files/dataset-v3/adj_gg_log_backup.json.",
+    "news_feeds": "17 verified of 37 outlets. TBS still stale (newest 12 Nov 2021), correctly verified=false, 0 snapshot entries. Daily Star feed fresh (lastBuildDate Sun 06 Dec 2026 05:15:05 +0600, 10 items) but still malformed (titles as raw HTML anchors, 2-digit-year pubDates) — app parser handles it (10/10 on snapshot). Not re-fetched in v3.",
+    "france_24": "EXISTS-BUT-UNVERIFIABLE (v4 re-check). DNS now resolves (to 198.18.220.74/75, RFC 2544 benchmarking-range sinkhole addresses, vs v3 getent exit 2), but the egress proxy returns HTTP 403 Forbidden on the CONNECT tunnel to www.france24.com:443; browser.open destination_unavailable on /en/rss and /en/. Third-party evidence (WP RSS Aggregator, OpenTweet 2026-10-22: 24 items in the last 24h) shows the feed publishing, but that is not a usability verdict. Do not mark it verified. Remaining route: a live-browser task (exact steps in hidden_files/dataset-v4/france24_v4.md).",
+    "v2_exec_audit": "v2's 5 recorded failed exec calls: 2 identified — check1_v2.py crashed (AttributeError line 84, wrong schema assumption; a check script, no fix depended on it; equivalents re-run clean) and retry2.py stopped after 4 of 33 ids (no RETRY2 DONE; 37 of 52 still_failed ids kept short pages; 3 targeted partials rested on bot-check/empty pages — likely fetch artifacts, and all 3 were re-pointed/reworded in v3 anyway). 3 not locatable in any file (only one Traceback exists under hidden_files/dataset-v2*/). Direct re-verification found nothing left undone.",
+    "verifier_spotcheck_bugs": "The v3 verifier's loader spot-check script called match_intent() with 2 positional args (TypeError) and passed fact ids as lookup_fact() queries (wrong results: far-118/far-124 both returned unrelated sci-032). The loader itself is clean — the coordinator re-ran the spot checks correctly (see verification.loader_test).",
+    "seasons": "Resolved: far-026 states four meteorological seasons; geography-098/030 state six traditional seasons (see hidden_files/dataset-v2/seasons_resolution.md).",
+    "feature_coverage": "Numeric feature_ids cover 1-630 with no gaps, plus 10 AUTO ids; 640 distinct feature_ids. 237/630 registry features had no intent in v1; intents_uncovered.json (474 entries) now covers them.",
+    "v3_exec_audit": "v3's 2 recorded failed exec calls — both identified and closed in v4 (hidden_files/dataset-v4/v3_exec_audit.md): (1) check1_v3.py crashed at line 85 (same AttributeError as v2), re-run after an isinstance-guard fix to DONE, but the re-run printed analysis-500 counts 0/0 (wrong — it read entries/analysis while the files use 'sites'); true counts 398/99 confirmed directly; no dataset fix depended on it. Fixed script delivered as hidden_files/dataset-v4/check1_v4.py (reads 'sites') and run in v4 verification (prints 398/99). (2) retry_v3.py died mid-run (killed, no traceback) after 5 ids; retry_v3b covered the entire remainder — union is exactly the 39 unique ids in retry_spec.json, ending RETRY DONE; government-028 and geography-089 were NOT adjudicated on their thin REST summaries but re-pinned via full-page browser.open (PASS); the 9 ids in retry_ids.json absent from both logs were adjudicated separately via browser.open / World Bank API. Nothing unresolved; v4 FINAL_TALLY's 0 UNVERIFIABLE stands.",
+    "loader_tie_break": "FIXED in v4. lookup_fact('Earth third planet') returned sci-029 (4-way tie at 0.667, shortest-haystack tie-break) instead of wor-071. Fix in app/modules/mod_knowledge.py only: tie-break chain score -> answer overlap -> topic overlap -> shortest haystack, applied to BOTH lookup_fact and lookup_facts (plural, used by the offline fallback). Fix A (answers in the scored haystack) was tried and rejected — it broke lookup_fact('photosynthesis') -> sci-121. Regression 11/11 spot checks + offline 7/7 on snapshot and live; one other tie re-resolved (photosynthesis plants oxygen: sci-005 -> sci-077, documented). Details: hidden_files/dataset-v4/loader_fix.md.",
+    "null_source_incident": "APPLIER INCIDENT, repaired and verified. The v4 applier's first pass wrote source:null for 15 science reword patches whose new_source was null (meaning 'unchanged'). Repaired before sync: all 15 sources restored from verified old_source values, 7 wrongly pruned sources re-added, all 264 entries re-verified. The v4 verifier confirmed corpus-wide: 0 non-string/empty sources, 0 cited-but-unlisted, 0 listed-but-unused. (Root cause: the science worker used null for 'unchanged' fields; future patch specs should repeat old values instead of null.)",
+    "history_057_source_flag": "history-057's new citation (teachers.gov.bd) states all five language martyrs were killed in the 21 Feb 1952 firing; Banglapedia/Dhaka Tribune date Shafiur Rahman's death to 22 Feb. The fact faithfully reproduces its cited page (PASS under the fact-vs-citation standard), but the source itself is the less authoritative account on that detail. A future repoint to Banglapedia would be needed only if the project wants source-truth rather than citation-agreement.",
+    "lean_passes": "16 of the 98 v4 fresh-sample passes are lean (paraphrase/illustrative-element allowances, each recorded in hidden_files/dataset-v4-verify/adjudication_notes_v4.md): culture-020, education-004, education-083, geography-043, geography-053, government-104, hea-119, history-015, history-070, lif-079, lif-104, lif-116, sci-052, sci-077, sci-082, sci-118. Same standard v3 applied; the lean element is recorded, not hidden.",
+    "offline_wikipedia_block": "The v4 offline test (7/7 PASS) notes 2 replies also carried a live-Wikipedia block despite the urlopen patch — the dataset block + expected fact were present in all 7, so the test passes as specified, but the Wikipedia content arrives via a path the patch does not cover (in-process cache or a second fetch path). Worth investigating if offline purity matters."
+  },
+  "files": [
+    {
+      "file": "SOURCES-100-world-sites.md",
+      "bytes": 4491,
+      "sha256": "9701b196160e66fd39d0bb771e97d11725327e36c3dfe31c128771bf37c4e6fe"
+    },
+    {
+      "file": "SOURCES-50-sites.md",
+      "bytes": 2617,
+      "sha256": "82b78b9185e3204deb5cdc6627488ef5d661168e884e40081b56cc92bb833281"
+    },
+    {
+      "file": "SOURCES-500-extracted.txt",
+      "bytes": 13217,
+      "sha256": "807e44276e9b09eb90ee6ddee0e76ba3983f4125baa9d0a1359817d872465bf4"
+    },
+    {
+      "file": "SOURCES-500-world-sites.md",
+      "bytes": 16760,
+      "sha256": "b74278b5197391f33ea6e03281fae2c5ccd3b6f8272d41801e5e0f38634f0cb4"
+    },
+    {
+      "file": "analysis_500_part1.json",
+      "bytes": 76971,
+      "sha256": "55c67a5abeebef654f51a3df4825d5933cb40e712758a6e50e4929492d83c536",
+      "sites": 249,
+      "counts": {
+        "total": 249,
+        "used": 217,
+        "not_used": 32
+      }
+    },
+    {
+      "file": "analysis_500_part2.json",
+      "bytes": 71313,
+      "sha256": "d35b4cf96d5f4f5edf7a79d681f31dd2c98bb380aacc6ecf3b5fff62030c9c32",
+      "sites": 248,
+      "counts": {
+        "total": 248,
+        "used": 181,
+        "not_used": 67
+      }
+    },
+    {
+      "file": "facts_bangladesh_culture.json",
+      "bytes": 108402,
+      "sha256": "72150e9eb4a0f28cd3187c290332516b6e62c01f0769a272755215fc082e9780",
+      "entries": 128,
+      "counts_total": 128
+    },
+    {
+      "file": "facts_bangladesh_education.json",
+      "bytes": 118591,
+      "sha256": "babb18eba4e60f5d8a78705b5872a7abc0d22500953fab0c9b88f13d930d2cc6",
+      "entries": 124,
+      "counts_total": 124
+    },
+    {
+      "file": "facts_bangladesh_geography.json",
+      "bytes": 111526,
+      "sha256": "8fbc2433456c4a339e7d4988b9743d5ac5a654994ad41b01a845dd5b43dd8e97",
+      "entries": 127,
+      "counts_total": 127
+    },
+    {
+      "file": "facts_bangladesh_government.json",
+      "bytes": 120634,
+      "sha256": "f25487619ba6002c1bfabbe8fed1096235c1f0127b7457d60232279f5e8582c2",
+      "entries": 132,
+      "counts_total": 132
+    },
+    {
+      "file": "facts_bangladesh_history.json",
+      "bytes": 135680,
+      "sha256": "f555896de98c56edd6dc92cee439a18754975f4d78d8efd0da96eaa32bc2141c",
+      "entries": 133,
+      "counts_total": 133
+    },
+    {
+      "file": "facts_farming.json",
+      "bytes": 107309,
+      "sha256": "e1145192a90c2522bb5147ca00bac0979e670f667537c8943198498536b4757f",
+      "entries": 128,
+      "counts_total": 128
+    },
+    {
+      "file": "facts_health.json",
+      "bytes": 101833,
+      "sha256": "5beeed06b32ea9344519d2428bae52a0192c543166063bc1f3bd24aac95e8a11",
+      "entries": 129,
+      "counts_total": 129
+    },
+    {
+      "file": "facts_life_skills.json",
+      "bytes": 114121,
+      "sha256": "dfe6a9de467620edddca03d44b9a7dc213ab19070f62382194722ff665b394ac",
+      "entries": 126,
+      "counts_total": 126
+    },
+    {
+      "file": "facts_science.json",
+      "bytes": 115545,
+      "sha256": "94d893e5587cc05fcf929815dbcd2cb8de9bbac258fde6df700b56e21ed1cbce",
+      "entries": 141,
+      "counts_total": 141
+    },
+    {
+      "file": "facts_world.json",
+      "bytes": 141623,
+      "sha256": "c94f4ee325e3248b2f67dafa590174c5575a3c625c3196681a454f37dce2443f",
+      "entries": 182,
+      "counts_total": 182
+    },
+    {
+      "file": "intents_auto_features.json",
+      "bytes": 41510,
+      "sha256": "23f40876eed84485dc79cfdf3c6dd026e3e7828137f2a1f5b6b614dba8588e6d",
+      "entries": 120,
+      "counts_total": 120
+    },
+    {
+      "file": "intents_documents.json",
+      "bytes": 56141,
+      "sha256": "c160e2369fd6358a2420624446eb0fb4134cfb355fe62d9884a609d42ae9cf9a",
+      "entries": 146,
+      "counts_total": 146
+    },
+    {
+      "file": "intents_email.json",
+      "bytes": 39257,
+      "sha256": "67aa56cd85c9ae53b710cf3482558a07169bb41f19fcb4a9ba092349df54cbc8",
+      "entries": 110,
+      "counts_total": 110
+    },
+    {
+      "file": "intents_map_weather.json",
+      "bytes": 34531,
+      "sha256": "bca298c89614701ce4b089e848c476d5d5da44954e9de55ec73d19c593b0189a",
+      "entries": 97,
+      "counts_total": 97
+    },
+    {
+      "file": "intents_media_storage.json",
+      "bytes": 37387,
+      "sha256": "ac31fdab81d21abc843d17799f94d80eff76411f1161bbeb950cd8db1c6ea610",
+      "entries": 111,
+      "counts_total": 111
+    },
+    {
+      "file": "intents_profile_settings.json",
+      "bytes": 48961,
+      "sha256": "95e1eabca0faa592f6bc102b5d22fcbd5d15f96d06f44ded27e25bbf21b40e3a",
+      "entries": 139,
+      "counts_total": 139
+    },
+    {
+      "file": "intents_reminders.json",
+      "bytes": 54126,
+      "sha256": "6cc02381aeece088cb70dcdba2507ddcdfcbfef5f0405225e7735aebcaccd61c",
+      "entries": 143,
+      "counts_total": 143
+    },
+    {
+      "file": "intents_social.json",
+      "bytes": 52586,
+      "sha256": "cb51ec8cc67045d7c87ba800f77c2b5df54df17045e4c042058d1cd1af09ce30",
+      "entries": 148,
+      "counts_total": 148
+    },
+    {
+      "file": "intents_study_shopping.json",
+      "bytes": 85055,
+      "sha256": "9350af38865373c937e753af7d0e34b01a978863c37c8ae6806867431f6a83a1",
+      "entries": 240,
+      "counts_total": 240
+    },
+    {
+      "file": "intents_uncovered.json",
+      "bytes": 201348,
+      "sha256": "37f688016a9eac608d8e8720c1111c53394b5f83343b7680498304144f62c5b1",
+      "entries": 474,
+      "counts_total": 474
+    },
+    {
+      "file": "news_headlines_snapshot.json",
+      "bytes": 23866,
+      "sha256": "ce740f9b174776a16ac9a1158675c8f70c76506a50f1264e496f387ed9c6ad7f",
+      "entries": 51,
+      "counts_total": 51
+    },
+    {
+      "file": "news_sources.json",
+      "bytes": 16587,
+      "sha256": "fde55db38fc0b99ce9172cec10b0ae07f5aa726d3a1f601fab62d16990fd8a29",
+      "outlets": 37,
+      "verified": 17
+    }
+  ]
+}

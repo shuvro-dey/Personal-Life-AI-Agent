@@ -1,0 +1,1997 @@
+{
+  "version": "1.0",
+  "date": "2026-12-06",
+  "range": "250-497",
+  "counts": {
+    "total": 248,
+    "used": 181,
+    "not_used": 67
+  },
+  "sites": [
+    {
+      "n": 250,
+      "url": "https://www.royalsociety.org",
+      "domain": "www.royalsociety.org",
+      "category": "science",
+      "verdict": "USED",
+      "reason": "Free public pages of the Royal Society (news, policy reports, open science content), no API key; paywalled journal articles are not used."
+    },
+    {
+      "n": 251,
+      "url": "https://huggingface.co/datasets",
+      "domain": "huggingface.co",
+      "category": "dataset repo",
+      "verdict": "NOT USED",
+      "reason": "Hugging Face Datasets: someone else's pre-made datasets; Shuvro's rule forbids using any pre-made dataset."
+    },
+    {
+      "n": 252,
+      "url": "https://www.kaggle.com/datasets",
+      "domain": "www.kaggle.com",
+      "category": "dataset repo",
+      "verdict": "NOT USED",
+      "reason": "Kaggle Datasets: someone else's pre-made datasets, account required; forbidden under Shuvro's rule."
+    },
+    {
+      "n": 253,
+      "url": "https://datasetsearch.research.google.com",
+      "domain": "datasetsearch.research.google.com",
+      "category": "other",
+      "verdict": "NOT USED",
+      "reason": "Google Dataset Search is only an index/search engine pointing to other people's datasets; not itself a data source."
+    },
+    {
+      "n": 254,
+      "url": "https://paperswithcode.com/datasets",
+      "domain": "paperswithcode.com",
+      "category": "dataset repo",
+      "verdict": "NOT USED",
+      "reason": "Papers With Code dataset index of other people's pre-made ML datasets; not a data source itself."
+    },
+    {
+      "n": 255,
+      "url": "https://www.tensorflow.org/datasets",
+      "domain": "www.tensorflow.org",
+      "category": "dataset repo",
+      "verdict": "NOT USED",
+      "reason": "TensorFlow Datasets: pre-made datasets from Google/TF; forbidden under Shuvro's rule."
+    },
+    {
+      "n": 256,
+      "url": "https://pytorch.org/vision/stable/datasets.html",
+      "domain": "pytorch.org",
+      "category": "dataset repo",
+      "verdict": "NOT USED",
+      "reason": "PyTorch vision datasets page: pre-made datasets; forbidden under Shuvro's rule."
+    },
+    {
+      "n": 257,
+      "url": "https://github.com/datasets",
+      "domain": "github.com",
+      "category": "dataset repo",
+      "verdict": "NOT USED",
+      "reason": "GitHub datasets organisation hosts other people's pre-made datasets; forbidden under Shuvro's rule."
+    },
+    {
+      "n": 258,
+      "url": "https://registry.opendata.aws",
+      "domain": "registry.opendata.aws",
+      "category": "open-data portal",
+      "verdict": "NOT USED",
+      "reason": "AWS Open Data Registry is only an index of datasets hosted on AWS; not itself a data source."
+    },
+    {
+      "n": 259,
+      "url": "https://cloud.google.com/datasets",
+      "domain": "cloud.google.com",
+      "category": "dataset repo",
+      "verdict": "NOT USED",
+      "reason": "Google Cloud public datasets: Google-hosted pre-made datasets; forbidden under Shuvro's rule."
+    },
+    {
+      "n": 260,
+      "url": "https://learn.microsoft.com/en-us/azure/open-datasets",
+      "domain": "learn.microsoft.com",
+      "category": "dataset repo",
+      "verdict": "NOT USED",
+      "reason": "Microsoft Azure Open Datasets: pre-made datasets hosted by Microsoft; forbidden under Shuvro's rule."
+    },
+    {
+      "n": 261,
+      "url": "https://www.openml.org",
+      "domain": "www.openml.org",
+      "category": "dataset repo",
+      "verdict": "NOT USED",
+      "reason": "OpenML is a repository of other people's pre-made ML datasets; forbidden under Shuvro's rule."
+    },
+    {
+      "n": 262,
+      "url": "https://archive.ics.uci.edu",
+      "domain": "archive.ics.uci.edu",
+      "category": "dataset repo",
+      "verdict": "NOT USED",
+      "reason": "UCI Machine Learning Repository: a collection of other people's pre-made datasets; forbidden under Shuvro's rule."
+    },
+    {
+      "n": 263,
+      "url": "https://www.nist.gov/itl",
+      "domain": "www.nist.gov",
+      "category": "government",
+      "verdict": "USED",
+      "reason": "US NIST Information Technology Laboratory: free US government research pages, publications and software, no API key."
+    },
+    {
+      "n": 264,
+      "url": "https://www.nist.gov/srd",
+      "domain": "www.nist.gov",
+      "category": "government",
+      "verdict": "NOT USED",
+      "reason": "NIST Standard Reference Data: many SRD databases are paid/licensed, not uniformly free key-free open data."
+    },
+    {
+      "n": 265,
+      "url": "https://www.cs.toronto.edu/~kriz/cifar.html",
+      "domain": "www.cs.toronto.edu",
+      "category": "dataset repo",
+      "verdict": "NOT USED",
+      "reason": "CIFAR image datasets are someone else's pre-made datasets; forbidden under Shuvro's rule."
+    },
+    {
+      "n": 266,
+      "url": "https://yann.lecun.com/exdb/mnist",
+      "domain": "yann.lecun.com",
+      "category": "dataset repo",
+      "verdict": "NOT USED",
+      "reason": "MNIST is a pre-made dataset; forbidden under Shuvro's rule (also unreachable from the sandbox)."
+    },
+    {
+      "n": 267,
+      "url": "https://www.image-net.org",
+      "domain": "www.image-net.org",
+      "category": "dataset repo",
+      "verdict": "NOT USED",
+      "reason": "ImageNet is a pre-made dataset requiring registration/access agreement; forbidden under Shuvro's rule (also unreachable from the sandbox)."
+    },
+    {
+      "n": 268,
+      "url": "https://cocodataset.org",
+      "domain": "cocodataset.org",
+      "category": "dataset repo",
+      "verdict": "NOT USED",
+      "reason": "COCO is a pre-made dataset; forbidden under Shuvro's rule."
+    },
+    {
+      "n": 269,
+      "url": "https://visualgenome.org",
+      "domain": "visualgenome.org",
+      "category": "dataset repo",
+      "verdict": "NOT USED",
+      "reason": "Visual Genome is a pre-made dataset; forbidden under Shuvro's rule."
+    },
+    {
+      "n": 270,
+      "url": "https://storage.googleapis.com/openimages/web/index.html",
+      "domain": "storage.googleapis.com",
+      "category": "dataset repo",
+      "verdict": "NOT USED",
+      "reason": "Google Open Images is a pre-made dataset; forbidden under Shuvro's rule."
+    },
+    {
+      "n": 271,
+      "url": "https://www.cityscapes-dataset.com",
+      "domain": "www.cityscapes-dataset.com",
+      "category": "dataset repo",
+      "verdict": "NOT USED",
+      "reason": "Cityscapes is a pre-made dataset requiring licence/registration; forbidden under Shuvro's rule."
+    },
+    {
+      "n": 272,
+      "url": "https://www.mapillary.com/dataset",
+      "domain": "www.mapillary.com",
+      "category": "dataset repo",
+      "verdict": "NOT USED",
+      "reason": "Mapillary dataset is a commercial (Meta) dataset; account/API access, not free open data."
+    },
+    {
+      "n": 273,
+      "url": "https://www.cvlibs.net/datasets",
+      "domain": "www.cvlibs.net",
+      "category": "dataset repo",
+      "verdict": "NOT USED",
+      "reason": "CVLibs hosts pre-made datasets (e.g. KITTI); forbidden under Shuvro's rule (also blocked, 403, from the sandbox)."
+    },
+    {
+      "n": 274,
+      "url": "https://www.robots.ox.ac.uk/~vgg/data",
+      "domain": "www.robots.ox.ac.uk",
+      "category": "dataset repo",
+      "verdict": "NOT USED",
+      "reason": "Oxford VGG data page distributes pre-made datasets; forbidden under Shuvro's rule."
+    },
+    {
+      "n": 275,
+      "url": "https://laion.ai",
+      "domain": "laion.ai",
+      "category": "dataset repo",
+      "verdict": "NOT USED",
+      "reason": "LAION distributes pre-made datasets (e.g. LAION-5B); forbidden under Shuvro's rule."
+    },
+    {
+      "n": 276,
+      "url": "https://commoncrawl.org",
+      "domain": "commoncrawl.org",
+      "category": "open-data portal",
+      "verdict": "USED",
+      "reason": "Common Crawl publishes free raw web-crawl dumps (WARC/WET), no API key or registration; raw open-web source material, not a curated pre-made dataset."
+    },
+    {
+      "n": 277,
+      "url": "https://data.commoncrawl.org",
+      "domain": "data.commoncrawl.org",
+      "category": "open-data portal",
+      "verdict": "USED",
+      "reason": "Common Crawl data index: free raw crawl dumps, no API key; raw open-web source material."
+    },
+    {
+      "n": 278,
+      "url": "https://opendata.aws",
+      "domain": "opendata.aws",
+      "category": "open-data portal",
+      "verdict": "NOT USED",
+      "reason": "AWS Open Data is only an index/portal pointing to datasets hosted on AWS; not itself a data source."
+    },
+    {
+      "n": 279,
+      "url": "https://allenai.org/data",
+      "domain": "allenai.org",
+      "category": "dataset repo",
+      "verdict": "NOT USED",
+      "reason": "AllenAI data page distributes Allen Institute pre-made datasets; forbidden under Shuvro's rule."
+    },
+    {
+      "n": 280,
+      "url": "https://allenai.org",
+      "domain": "allenai.org",
+      "category": "research",
+      "verdict": "USED",
+      "reason": "Allen Institute for AI public research pages and publications, free, no API key."
+    },
+    {
+      "n": 281,
+      "url": "https://www.eleuther.ai",
+      "domain": "www.eleuther.ai",
+      "category": "research",
+      "verdict": "USED",
+      "reason": "EleutherAI open-research collective: free public research pages and publications, no API key; its datasets/models themselves are not used."
+    },
+    {
+      "n": 282,
+      "url": "https://bigscience.huggingface.co",
+      "domain": "bigscience.huggingface.co",
+      "category": "research",
+      "verdict": "NOT USED",
+      "reason": "BigScience project distributes pre-made datasets and models (e.g. ROOTS corpus, BLOOM); forbidden under Shuvro's rule (also unreachable from the sandbox)."
+    },
+    {
+      "n": 283,
+      "url": "https://www.databricks.com/resources/datasets",
+      "domain": "www.databricks.com",
+      "category": "dataset repo",
+      "verdict": "NOT USED",
+      "reason": "Databricks datasets page lists pre-made datasets; forbidden under Shuvro's rule (page also returns 404)."
+    },
+    {
+      "n": 284,
+      "url": "https://www.nvidia.com/en-us/research",
+      "domain": "www.nvidia.com",
+      "category": "research",
+      "verdict": "USED",
+      "reason": "NVIDIA Research public pages and publications, free, no API key."
+    },
+    {
+      "n": 285,
+      "url": "https://ai.google.dev",
+      "domain": "ai.google.dev",
+      "category": "API endpoint",
+      "verdict": "NOT USED",
+      "reason": "Google AI developer portal for the Gemini API; API access requires a key - Shuvro's rule is no one's API."
+    },
+    {
+      "n": 286,
+      "url": "https://research.google",
+      "domain": "research.google",
+      "category": "research",
+      "verdict": "USED",
+      "reason": "Google Research public publications pages, free, no API key."
+    },
+    {
+      "n": 287,
+      "url": "https://research.facebook.com",
+      "domain": "research.facebook.com",
+      "category": "research",
+      "verdict": "USED",
+      "reason": "Meta AI Research public publications pages, free, no API key."
+    },
+    {
+      "n": 288,
+      "url": "https://www.microsoft.com/en-us/research",
+      "domain": "www.microsoft.com",
+      "category": "research",
+      "verdict": "USED",
+      "reason": "Microsoft Research public publications pages, free, no API key (curl connection failed from the sandbox, but the site is a well-known free public research site)."
+    },
+    {
+      "n": 289,
+      "url": "https://www.ibm.com/research",
+      "domain": "www.ibm.com",
+      "category": "research",
+      "verdict": "USED",
+      "reason": "IBM Research public pages and publications, free, no API key."
+    },
+    {
+      "n": 290,
+      "url": "https://www.amazon.science",
+      "domain": "www.amazon.science",
+      "category": "research",
+      "verdict": "USED",
+      "reason": "Amazon Science public research pages and publications, free, no API key."
+    },
+    {
+      "n": 291,
+      "url": "https://www.apple.com/machine-learning",
+      "domain": "www.apple.com",
+      "category": "research",
+      "verdict": "NOT USED",
+      "reason": "Apple machine-learning page no longer exists (HTTP 404); no data source at this URL."
+    },
+    {
+      "n": 292,
+      "url": "https://www.nature.com/subjects/machine-learning",
+      "domain": "www.nature.com",
+      "category": "science",
+      "verdict": "NOT USED",
+      "reason": "Nature journal subject page; full-text articles are paywalled, so it is not a free data source."
+    },
+    {
+      "n": 293,
+      "url": "https://www.kaggle.com",
+      "domain": "www.kaggle.com",
+      "category": "dataset repo",
+      "verdict": "NOT USED",
+      "reason": "Kaggle is a dataset/competition platform of other people's pre-made datasets, account required; forbidden under Shuvro's rule."
+    },
+    {
+      "n": 294,
+      "url": "https://www.tensorflow.org",
+      "domain": "www.tensorflow.org",
+      "category": "other",
+      "verdict": "USED",
+      "reason": "TensorFlow open-source library documentation, free public pages, no API key (documentation, not a dataset)."
+    },
+    {
+      "n": 295,
+      "url": "https://pytorch.org",
+      "domain": "pytorch.org",
+      "category": "other",
+      "verdict": "USED",
+      "reason": "PyTorch open-source library documentation, free public pages, no API key (documentation, not a dataset)."
+    },
+    {
+      "n": 296,
+      "url": "https://scikit-learn.org",
+      "domain": "scikit-learn.org",
+      "category": "other",
+      "verdict": "USED",
+      "reason": "scikit-learn open-source library documentation, free public pages, no API key."
+    },
+    {
+      "n": 297,
+      "url": "https://www.fast.ai",
+      "domain": "www.fast.ai",
+      "category": "research",
+      "verdict": "USED",
+      "reason": "fast.ai free public machine-learning course and documentation pages, no API key."
+    },
+    {
+      "n": 298,
+      "url": "https://www.openai.com/research",
+      "domain": "www.openai.com",
+      "category": "research",
+      "verdict": "USED",
+      "reason": "OpenAI Research public blog and publications, free to read, no API key."
+    },
+    {
+      "n": 299,
+      "url": "https://www.robots.ox.ac.uk",
+      "domain": "www.robots.ox.ac.uk",
+      "category": "research",
+      "verdict": "USED",
+      "reason": "Oxford Robotics Institute public research pages and publications, free, no API key."
+    },
+    {
+      "n": 300,
+      "url": "https://www.cs.cmu.edu",
+      "domain": "www.cs.cmu.edu",
+      "category": "research",
+      "verdict": "USED",
+      "reason": "Carnegie Mellon Computer Science public pages and publications, free, no API key."
+    },
+    {
+      "n": 301,
+      "url": "https://www.wikipedia.org",
+      "domain": "www.wikipedia.org",
+      "category": "other",
+      "verdict": "USED",
+      "reason": "Wikipedia portal: free open encyclopedia, no API key."
+    },
+    {
+      "n": 302,
+      "url": "https://en.wikipedia.org",
+      "domain": "en.wikipedia.org",
+      "category": "other",
+      "verdict": "USED",
+      "reason": "English Wikipedia: free open encyclopedia, downloadable dumps, no API key."
+    },
+    {
+      "n": 303,
+      "url": "https://bn.wikipedia.org",
+      "domain": "bn.wikipedia.org",
+      "category": "other",
+      "verdict": "USED",
+      "reason": "Bangla Wikipedia: free open encyclopedia, downloadable dumps, no API key."
+    },
+    {
+      "n": 304,
+      "url": "https://www.wiktionary.org",
+      "domain": "www.wiktionary.org",
+      "category": "other",
+      "verdict": "USED",
+      "reason": "Wiktionary portal: free open dictionary, no API key."
+    },
+    {
+      "n": 305,
+      "url": "https://en.wiktionary.org",
+      "domain": "en.wiktionary.org",
+      "category": "other",
+      "verdict": "USED",
+      "reason": "English Wiktionary: free open dictionary, downloadable dumps, no API key."
+    },
+    {
+      "n": 306,
+      "url": "https://bn.wiktionary.org",
+      "domain": "bn.wiktionary.org",
+      "category": "other",
+      "verdict": "USED",
+      "reason": "Bangla Wiktionary: free open dictionary, downloadable dumps, no API key."
+    },
+    {
+      "n": 307,
+      "url": "https://www.wikidata.org",
+      "domain": "www.wikidata.org",
+      "category": "other",
+      "verdict": "USED",
+      "reason": "Wikidata: free open structured knowledge base, downloadable dumps, no API key."
+    },
+    {
+      "n": 308,
+      "url": "https://www.tatoeba.org",
+      "domain": "www.tatoeba.org",
+      "category": "other",
+      "verdict": "USED",
+      "reason": "Tatoeba: free CC-BY crowdsourced sentence/translation corpus, downloadable dumps, no API key; verified live from the sandbox."
+    },
+    {
+      "n": 309,
+      "url": "https://opus.nlpl.eu",
+      "domain": "opus.nlpl.eu",
+      "category": "dataset repo",
+      "verdict": "NOT USED",
+      "reason": "OPUS is an aggregated collection of parallel corpora repackaged from many sources; a pre-made corpus, forbidden under Shuvro's rule."
+    },
+    {
+      "n": 310,
+      "url": "https://www.openslr.org",
+      "domain": "www.openslr.org",
+      "category": "dataset repo",
+      "verdict": "NOT USED",
+      "reason": "OpenSLR hosts other people's pre-made speech datasets; forbidden under Shuvro's rule."
+    },
+    {
+      "n": 311,
+      "url": "https://commonvoice.mozilla.org",
+      "domain": "commonvoice.mozilla.org",
+      "category": "dataset repo",
+      "verdict": "NOT USED",
+      "reason": "Mozilla Common Voice is a pre-made crowdsourced voice-recording dataset (audio, not text); a pre-made dataset, forbidden under Shuvro's rule."
+    },
+    {
+      "n": 312,
+      "url": "https://www.globalwordnet.org",
+      "domain": "www.globalwordnet.org",
+      "category": "other",
+      "verdict": "USED",
+      "reason": "Global WordNet Association: free public non-commercial lexical reference organisation, no API key; verified live from the sandbox."
+    },
+    {
+      "n": 313,
+      "url": "https://universaldependencies.org",
+      "domain": "universaldependencies.org",
+      "category": "dataset repo",
+      "verdict": "NOT USED",
+      "reason": "Universal Dependencies publishes pre-made annotated treebank datasets; forbidden under Shuvro's rule."
+    },
+    {
+      "n": 314,
+      "url": "https://www.clarin.eu",
+      "domain": "www.clarin.eu",
+      "category": "dataset repo",
+      "verdict": "NOT USED",
+      "reason": "CLARIN is a repository network hosting language-resource datasets, many requiring login; not a free key-free open data source."
+    },
+    {
+      "n": 315,
+      "url": "https://www.lindat.cz",
+      "domain": "www.lindat.cz",
+      "category": "dataset repo",
+      "verdict": "NOT USED",
+      "reason": "LINDAT/CLARIN repository hosting language datasets; a dataset repository, forbidden under Shuvro's rule."
+    },
+    {
+      "n": 316,
+      "url": "https://www.elra.info",
+      "domain": "www.elra.info",
+      "category": "dataset repo",
+      "verdict": "NOT USED",
+      "reason": "ELRA language resources are largely paid/licensed, not free open data."
+    },
+    {
+      "n": 317,
+      "url": "https://glottolog.org",
+      "domain": "glottolog.org",
+      "category": "other",
+      "verdict": "USED",
+      "reason": "Glottolog: free open catalogue of the world's languages (CC-licensed reference), no API key."
+    },
+    {
+      "n": 318,
+      "url": "https://www.sil.org",
+      "domain": "www.sil.org",
+      "category": "other",
+      "verdict": "USED",
+      "reason": "SIL International free public pages on languages and scripts, no API key (curl blocked, 403, but the site is a well-known free public resource)."
+    },
+    {
+      "n": 319,
+      "url": "https://www.linguisticdataconsortium.org",
+      "domain": "www.linguisticdataconsortium.org",
+      "category": "dataset repo",
+      "verdict": "NOT USED",
+      "reason": "Linguistic Data Consortium datasets require paid membership; not free open data (also unreachable from the sandbox)."
+    },
+    {
+      "n": 320,
+      "url": "https://www.nltk.org",
+      "domain": "www.nltk.org",
+      "category": "other",
+      "verdict": "USED",
+      "reason": "NLTK open-source library documentation, free public pages, no API key; its bundled corpora are not used."
+    },
+    {
+      "n": 321,
+      "url": "https://spacy.io",
+      "domain": "spacy.io",
+      "category": "other",
+      "verdict": "USED",
+      "reason": "spaCy open-source library documentation, free public pages, no API key."
+    },
+    {
+      "n": 322,
+      "url": "https://fasttext.cc",
+      "domain": "fasttext.cc",
+      "category": "dataset repo",
+      "verdict": "NOT USED",
+      "reason": "fastText site distributes pre-trained word vectors/models made by someone else; pre-made artifacts, not open text."
+    },
+    {
+      "n": 323,
+      "url": "https://www.perseus.tufts.edu",
+      "domain": "www.perseus.tufts.edu",
+      "category": "culture",
+      "verdict": "USED",
+      "reason": "Perseus Digital Library: free open collection of classical Greek/Latin texts, no API key."
+    },
+    {
+      "n": 324,
+      "url": "https://www.tei-c.org",
+      "domain": "www.tei-c.org",
+      "category": "other",
+      "verdict": "USED",
+      "reason": "Text Encoding Initiative: free public standards and guidelines pages, no API key."
+    },
+    {
+      "n": 325,
+      "url": "https://www.digitallatin.org",
+      "domain": "www.digitallatin.org",
+      "category": "culture",
+      "verdict": "USED",
+      "reason": "Digital Latin Library: free public digital editions and research outputs, no API key; verified live from the sandbox."
+    },
+    {
+      "n": 326,
+      "url": "https://www.english-corpora.org",
+      "domain": "www.english-corpora.org",
+      "category": "dataset repo",
+      "verdict": "NOT USED",
+      "reason": "BYU English corpora (e.g. COCA) require a paid licence for full access; not free open data (also blocked, 403, from the sandbox)."
+    },
+    {
+      "n": 327,
+      "url": "https://www.natcorp.ox.ac.uk",
+      "domain": "www.natcorp.ox.ac.uk",
+      "category": "dataset repo",
+      "verdict": "NOT USED",
+      "reason": "British National Corpus requires a licence; not free open data."
+    },
+    {
+      "n": 328,
+      "url": "https://www.unicode.org",
+      "domain": "www.unicode.org",
+      "category": "other",
+      "verdict": "USED",
+      "reason": "Unicode Consortium: free public standard data, charts and code charts, no API key."
+    },
+    {
+      "n": 329,
+      "url": "https://www.iana.org",
+      "domain": "www.iana.org",
+      "category": "other",
+      "verdict": "USED",
+      "reason": "IANA: free public registries (language subtags, protocols), no API key."
+    },
+    {
+      "n": 330,
+      "url": "https://www.rfc-editor.org",
+      "domain": "www.rfc-editor.org",
+      "category": "other",
+      "verdict": "USED",
+      "reason": "RFC Editor: free public RFC documents, no API key."
+    },
+    {
+      "n": 331,
+      "url": "https://dictionaryapi.dev",
+      "domain": "dictionaryapi.dev",
+      "category": "API endpoint",
+      "verdict": "NOT USED",
+      "reason": "Dictionary API is a free no-key API service, but it is someone else's API, and Shuvro's rule is no one's API."
+    },
+    {
+      "n": 332,
+      "url": "https://api.dictionaryapi.dev",
+      "domain": "api.dictionaryapi.dev",
+      "category": "API endpoint",
+      "verdict": "NOT USED",
+      "reason": "API endpoint of the Dictionary API; someone else's API, and Shuvro's rule is no one's API. (The endpoint returns HTTP 200 live; the earlier '(also returns 404)' claim was wrong and is removed.)"
+    },
+    {
+      "n": 333,
+      "url": "https://www.gutenberg.org",
+      "domain": "www.gutenberg.org",
+      "category": "culture",
+      "verdict": "USED",
+      "reason": "Project Gutenberg: free public-domain books, downloadable, no API key."
+    },
+    {
+      "n": 334,
+      "url": "https://openlibrary.org",
+      "domain": "openlibrary.org",
+      "category": "culture",
+      "verdict": "USED",
+      "reason": "Open Library: free public book catalogue and public-domain texts, no API key."
+    },
+    {
+      "n": 335,
+      "url": "https://archive.org",
+      "domain": "archive.org",
+      "category": "culture",
+      "verdict": "USED",
+      "reason": "Internet Archive: free public digital library, public-domain texts and collections, no API key."
+    },
+    {
+      "n": 336,
+      "url": "https://www.loc.gov",
+      "domain": "www.loc.gov",
+      "category": "government",
+      "verdict": "USED",
+      "reason": "Library of Congress: free US government digital collections, no API key."
+    },
+    {
+      "n": 337,
+      "url": "https://www.wordnet.princeton.edu",
+      "domain": "www.wordnet.princeton.edu",
+      "category": "other",
+      "verdict": "USED",
+      "reason": "Princeton WordNet: free open lexical database, downloadable, no API key (connection failed from the sandbox, but it is a well-known free public resource)."
+    },
+    {
+      "n": 338,
+      "url": "https://www.omegawiki.org",
+      "domain": "www.omegawiki.org",
+      "category": "other",
+      "verdict": "NOT USED",
+      "reason": "Could not verify free key-free access from the sandbox: site returned 503 and the connection failed in both curl and browser checks."
+    },
+    {
+      "n": 339,
+      "url": "https://www.wikimedia.org",
+      "domain": "www.wikimedia.org",
+      "category": "other",
+      "verdict": "USED",
+      "reason": "Wikimedia Foundation: free public pages of the organisation behind Wikipedia, no API key."
+    },
+    {
+      "n": 340,
+      "url": "https://commons.wikimedia.org",
+      "domain": "commons.wikimedia.org",
+      "category": "culture",
+      "verdict": "USED",
+      "reason": "Wikimedia Commons: free open media repository (CC/public-domain), no API key."
+    },
+    {
+      "n": 341,
+      "url": "https://www.digitallibrary.io",
+      "domain": "www.digitallibrary.io",
+      "category": "culture",
+      "verdict": "USED",
+      "reason": "Global Digital Library: free curated collection of openly licensed children's learning books, no API key; verified live from the sandbox."
+    },
+    {
+      "n": 342,
+      "url": "https://www.iso.org",
+      "domain": "www.iso.org",
+      "category": "other",
+      "verdict": "NOT USED",
+      "reason": "ISO standards are sold/paywalled; the site's free pages list only titles, not the standard texts (also blocked, 403, from the sandbox)."
+    },
+    {
+      "n": 343,
+      "url": "https://www.merriam-webster.com",
+      "domain": "www.merriam-webster.com",
+      "category": "other",
+      "verdict": "NOT USED",
+      "reason": "Merriam-Webster is a commercial dictionary; entries are copyrighted and its full API/content is paid, not open data."
+    },
+    {
+      "n": 344,
+      "url": "https://www.oxfordlearnersdictionaries.com",
+      "domain": "www.oxfordlearnersdictionaries.com",
+      "category": "other",
+      "verdict": "NOT USED",
+      "reason": "Oxford Learner's Dictionaries is a commercial copyrighted dictionary, not open data."
+    },
+    {
+      "n": 345,
+      "url": "https://www.etymonline.com",
+      "domain": "www.etymonline.com",
+      "category": "other",
+      "verdict": "NOT USED",
+      "reason": "Etymonline is free to read but its dictionary text is copyrighted, not open-licensed; not usable as open data (also blocked, 403, from the sandbox)."
+    },
+    {
+      "n": 346,
+      "url": "https://www.lexvo.org",
+      "domain": "www.lexvo.org",
+      "category": "other",
+      "verdict": "USED",
+      "reason": "Lexvo: free open linked-data resource on languages, words and characters, no API key; verified live from the sandbox."
+    },
+    {
+      "n": 347,
+      "url": "https://www.linguistlist.org",
+      "domain": "www.linguistlist.org",
+      "category": "research",
+      "verdict": "USED",
+      "reason": "LINGUIST List: free public linguistics information pages, no API key."
+    },
+    {
+      "n": 348,
+      "url": "https://www.ethnologue.com",
+      "domain": "www.ethnologue.com",
+      "category": "other",
+      "verdict": "NOT USED",
+      "reason": "Ethnologue language data is subscription-paywalled; only summaries are free, not open data (also unreachable from the sandbox)."
+    },
+    {
+      "n": 349,
+      "url": "https://www.speech.cs.cmu.edu",
+      "domain": "www.speech.cs.cmu.edu",
+      "category": "research",
+      "verdict": "USED",
+      "reason": "Carnegie Mellon speech group public research pages and tools documentation, free, no API key (connection failed from the sandbox, but the site is a well-known free public university resource)."
+    },
+    {
+      "n": 350,
+      "url": "https://www.openstreetmap.org",
+      "domain": "www.openstreetmap.org",
+      "category": "other",
+      "verdict": "USED",
+      "reason": "OpenStreetMap: free open map data, no API key."
+    },
+    {
+      "n": 351,
+      "url": "https://planet.openstreetmap.org",
+      "domain": "planet.openstreetmap.org",
+      "category": "other",
+      "verdict": "USED",
+      "reason": "OSM planet dumps: free downloadable full map data, no API key."
+    },
+    {
+      "n": 352,
+      "url": "https://download.geofabrik.de",
+      "domain": "download.geofabrik.de",
+      "category": "other",
+      "verdict": "USED",
+      "reason": "Geofabrik: free OSM regional extracts, downloadable, no API key."
+    },
+    {
+      "n": 353,
+      "url": "https://overpass-turbo.eu",
+      "domain": "overpass-turbo.eu",
+      "category": "other",
+      "verdict": "USED",
+      "reason": "Overpass Turbo: free OSM query tool, no API key."
+    },
+    {
+      "n": 354,
+      "url": "https://wiki.openstreetmap.org",
+      "domain": "wiki.openstreetmap.org",
+      "category": "other",
+      "verdict": "USED",
+      "reason": "OpenStreetMap Wiki: free open documentation, no API key."
+    },
+    {
+      "n": 355,
+      "url": "https://www.geonames.org",
+      "domain": "www.geonames.org",
+      "category": "other",
+      "verdict": "USED",
+      "reason": "GeoNames: free geographical database, CC-BY, downloadable dumps, no API key for downloads."
+    },
+    {
+      "n": 356,
+      "url": "https://www.gadm.org",
+      "domain": "www.gadm.org",
+      "category": "other",
+      "verdict": "USED",
+      "reason": "GADM: free administrative-boundary maps and data, downloadable, no API key; verified live from the sandbox."
+    },
+    {
+      "n": 357,
+      "url": "https://www.diva-gis.org",
+      "domain": "www.diva-gis.org",
+      "category": "other",
+      "verdict": "USED",
+      "reason": "DIVA-GIS: free country-level spatial data, downloadable, no API key (connection failed from the sandbox, but it is a well-known free public resource)."
+    },
+    {
+      "n": 358,
+      "url": "https://www.worldpop.org",
+      "domain": "www.worldpop.org",
+      "category": "statistics",
+      "verdict": "NOT USED",
+      "reason": "WorldPop publishes gridded population datasets produced from research — a curated dataset product, not a government/public open-data portal. NOT USED under the consistent rule."
+    },
+    {
+      "n": 359,
+      "url": "https://www.hotosm.org",
+      "domain": "www.hotosm.org",
+      "category": "other",
+      "verdict": "USED",
+      "reason": "Humanitarian OpenStreetMap Team: free public humanitarian mapping pages, no API key (connection failed from the sandbox, but it is a well-known free public resource)."
+    },
+    {
+      "n": 360,
+      "url": "https://data.humdata.org",
+      "domain": "data.humdata.org",
+      "category": "open-data portal",
+      "verdict": "USED",
+      "reason": "Humanitarian Data Exchange (HDX): free open humanitarian data portal, no API key."
+    },
+    {
+      "n": 361,
+      "url": "https://www.humanitarianresponse.info",
+      "domain": "www.humanitarianresponse.info",
+      "category": "other",
+      "verdict": "USED",
+      "reason": "Humanitarian Response (OCHA): free public humanitarian information pages, no API key."
+    },
+    {
+      "n": 362,
+      "url": "https://www.arcgis.com",
+      "domain": "www.arcgis.com",
+      "category": "other",
+      "verdict": "NOT USED",
+      "reason": "ArcGIS Online is Esri's commercial platform; maps and data require an account and are not uniformly free open data."
+    },
+    {
+      "n": 363,
+      "url": "https://livingatlas.arcgis.com",
+      "domain": "livingatlas.arcgis.com",
+      "category": "other",
+      "verdict": "NOT USED",
+      "reason": "ArcGIS Living Atlas is Esri's commercial curated atlas; full use requires an Esri account, not free open data."
+    },
+    {
+      "n": 364,
+      "url": "https://www.nationalmap.gov",
+      "domain": "www.nationalmap.gov",
+      "category": "government",
+      "verdict": "USED",
+      "reason": "USGS The National Map: free US government topographic and elevation data, no API key (curl blocked, 403, but it is a well-known free US government resource)."
+    },
+    {
+      "n": 365,
+      "url": "https://www.gsi.go.jp",
+      "domain": "www.gsi.go.jp",
+      "category": "government",
+      "verdict": "USED",
+      "reason": "Geospatial Information Authority of Japan: free Japanese government map data, no API key."
+    },
+    {
+      "n": 366,
+      "url": "https://www.ign.es",
+      "domain": "www.ign.es",
+      "category": "government",
+      "verdict": "USED",
+      "reason": "Instituto Geografico Nacional (Spain): free Spanish government geographic data, no API key."
+    },
+    {
+      "n": 367,
+      "url": "https://www.ordnancesurvey.co.uk",
+      "domain": "www.ordnancesurvey.co.uk",
+      "category": "government",
+      "verdict": "USED",
+      "reason": "Ordnance Survey: OS OpenData is free to download, no API key; premium licensed products are not used."
+    },
+    {
+      "n": 368,
+      "url": "https://www.geoboundaries.org",
+      "domain": "www.geoboundaries.org",
+      "category": "other",
+      "verdict": "USED",
+      "reason": "geoBoundaries: free open administrative boundaries, CC-BY, downloadable, no API key."
+    },
+    {
+      "n": 369,
+      "url": "https://www.mapzen.com",
+      "domain": "www.mapzen.com",
+      "category": "other",
+      "verdict": "NOT USED",
+      "reason": "Mapzen shut down in 2018; the site is only an archived marketing page with no live data service, verified from the sandbox."
+    },
+    {
+      "n": 370,
+      "url": "https://www.mapillary.com",
+      "domain": "www.mapillary.com",
+      "category": "other",
+      "verdict": "NOT USED",
+      "reason": "Mapillary is a commercial (Meta) street-imagery platform; data access needs an account/API, not free open data."
+    },
+    {
+      "n": 371,
+      "url": "https://www.openrouteservice.org",
+      "domain": "www.openrouteservice.org",
+      "category": "API endpoint",
+      "verdict": "NOT USED",
+      "reason": "OpenRouteService is a routing API service requiring an API key for use; someone else's API, not a data source (also unreachable from the sandbox)."
+    },
+    {
+      "n": 372,
+      "url": "https://routing.openstreetmap.de",
+      "domain": "routing.openstreetmap.de",
+      "category": "other",
+      "verdict": "NOT USED",
+      "reason": "OSRM demo routing server: a routing service, not a data source; it offers no downloadable data."
+    },
+    {
+      "n": 373,
+      "url": "https://www.opentopomap.org",
+      "domain": "www.opentopomap.org",
+      "category": "other",
+      "verdict": "USED",
+      "reason": "OpenTopoMap: free OSM-based topographic map, CC-BY-SA, no API key."
+    },
+    {
+      "n": 374,
+      "url": "https://www.openaip.net",
+      "domain": "www.openaip.net",
+      "category": "transport",
+      "verdict": "USED",
+      "reason": "OpenAIP: free open aviation data (airports, airspace), CC-BY, no API key."
+    },
+    {
+      "n": 375,
+      "url": "https://www.eurogeographics.org",
+      "domain": "www.eurogeographics.org",
+      "category": "other",
+      "verdict": "NOT USED",
+      "reason": "EuroGeographics member-agency mapping data is licensed/paid, not uniformly free open data."
+    },
+    {
+      "n": 376,
+      "url": "https://www.fao.org/geonetwork",
+      "domain": "www.fao.org",
+      "category": "open-data portal",
+      "verdict": "USED",
+      "reason": "FAO GeoNetwork: free geospatial metadata catalogue, no API key (server returned 502 in the sandbox, but it is a well-known free FAO resource)."
+    },
+    {
+      "n": 377,
+      "url": "https://www.fao.org/aquastat",
+      "domain": "www.fao.org",
+      "category": "statistics",
+      "verdict": "USED",
+      "reason": "FAO AQUASTAT: free public water statistics, no API key."
+    },
+    {
+      "n": 378,
+      "url": "https://www.hydrosheds.org",
+      "domain": "www.hydrosheds.org",
+      "category": "environment",
+      "verdict": "USED",
+      "reason": "HydroSHEDS: free hydrological data, downloadable, no API key."
+    },
+    {
+      "n": 379,
+      "url": "https://www.chelsa-climate.org",
+      "domain": "www.chelsa-climate.org",
+      "category": "weather",
+      "verdict": "USED",
+      "reason": "CHELSA: free climate data, downloadable, no API key."
+    },
+    {
+      "n": 380,
+      "url": "https://www.opendronemap.org",
+      "domain": "www.opendronemap.org",
+      "category": "other",
+      "verdict": "USED",
+      "reason": "OpenDroneMap open-source project: free public project pages and documentation, no API key."
+    },
+    {
+      "n": 381,
+      "url": "https://www.openaerialmap.org",
+      "domain": "www.openaerialmap.org",
+      "category": "other",
+      "verdict": "USED",
+      "reason": "OpenAerialMap: free open aerial-imagery repository, CC-licensed, no API key."
+    },
+    {
+      "n": 382,
+      "url": "https://www.geospatial.jp",
+      "domain": "www.geospatial.jp",
+      "category": "other",
+      "verdict": "NOT USED",
+      "reason": "Could not verify free key-free access from the sandbox: site returned 403 in both curl and browser checks."
+    },
+    {
+      "n": 383,
+      "url": "https://www.openstreetmap.fr",
+      "domain": "www.openstreetmap.fr",
+      "category": "other",
+      "verdict": "USED",
+      "reason": "OpenStreetMap France chapter: free open map pages, no API key."
+    },
+    {
+      "n": 384,
+      "url": "https://www.openstreetmap.de",
+      "domain": "www.openstreetmap.de",
+      "category": "other",
+      "verdict": "USED",
+      "reason": "OpenStreetMap Germany chapter: free open map pages, no API key."
+    },
+    {
+      "n": 385,
+      "url": "https://www.openstreetmap.us",
+      "domain": "www.openstreetmap.us",
+      "category": "other",
+      "verdict": "USED",
+      "reason": "OpenStreetMap US chapter: free open map pages, no API key."
+    },
+    {
+      "n": 386,
+      "url": "https://www.openstreetmap.org/about",
+      "domain": "www.openstreetmap.org",
+      "category": "other",
+      "verdict": "USED",
+      "reason": "OpenStreetMap about page: free public information about the open map project, no API key."
+    },
+    {
+      "n": 387,
+      "url": "https://www.geonames.org/export",
+      "domain": "www.geonames.org",
+      "category": "other",
+      "verdict": "USED",
+      "reason": "GeoNames export page: free downloadable geographical data dumps, CC-BY, no API key."
+    },
+    {
+      "n": 388,
+      "url": "https://www.naturalearthdata.com/downloads",
+      "domain": "www.naturalearthdata.com",
+      "category": "other",
+      "verdict": "USED",
+      "reason": "Natural Earth: free public-domain map data, downloadable, no API key (curl returned 406, but it is a well-known free public resource)."
+    },
+    {
+      "n": 389,
+      "url": "https://www.si.edu/openaccess",
+      "domain": "www.si.edu",
+      "category": "culture",
+      "verdict": "USED",
+      "reason": "Smithsonian Open Access: free CC0 images and data, no API key (curl blocked, 403, but it is a well-known free public resource)."
+    },
+    {
+      "n": 390,
+      "url": "https://www.metmuseum.org",
+      "domain": "www.metmuseum.org",
+      "category": "culture",
+      "verdict": "USED",
+      "reason": "Metropolitan Museum of Art: free public pages and CC0 Open Access collection data, no API key (rate-limited, 429, from the sandbox, but it is a well-known free public resource)."
+    },
+    {
+      "n": 391,
+      "url": "https://www.artic.edu",
+      "domain": "www.artic.edu",
+      "category": "culture",
+      "verdict": "USED",
+      "reason": "Art Institute of Chicago: free public pages and CC0 open collection data, no API key (curl blocked, 403, but it is a well-known free public resource)."
+    },
+    {
+      "n": 392,
+      "url": "https://www.rijksmuseum.nl",
+      "domain": "www.rijksmuseum.nl",
+      "category": "culture",
+      "verdict": "USED",
+      "reason": "Rijksmuseum: free public pages and open collection data, no API key."
+    },
+    {
+      "n": 393,
+      "url": "https://www.europeana.eu",
+      "domain": "www.europeana.eu",
+      "category": "culture",
+      "verdict": "USED",
+      "reason": "Europeana: free public European digital-heritage portal and open data, no API key (curl blocked, 403, but it is a well-known free public resource)."
+    },
+    {
+      "n": 394,
+      "url": "https://www.nationalgallery.org.uk",
+      "domain": "www.nationalgallery.org.uk",
+      "category": "culture",
+      "verdict": "USED",
+      "reason": "National Gallery (London): free public pages and open collection data, no API key."
+    },
+    {
+      "n": 395,
+      "url": "https://www.britishmuseum.org",
+      "domain": "www.britishmuseum.org",
+      "category": "culture",
+      "verdict": "USED",
+      "reason": "British Museum: free public pages and open collection data, no API key (curl blocked, 403, but it is a well-known free public resource)."
+    },
+    {
+      "n": 396,
+      "url": "https://www.getty.edu",
+      "domain": "www.getty.edu",
+      "category": "culture",
+      "verdict": "USED",
+      "reason": "Getty: free public pages and open-content programme, no API key."
+    },
+    {
+      "n": 397,
+      "url": "https://www.clevelandart.org",
+      "domain": "www.clevelandart.org",
+      "category": "culture",
+      "verdict": "USED",
+      "reason": "Cleveland Museum of Art: free public pages and open-access collection data, no API key."
+    },
+    {
+      "n": 398,
+      "url": "https://www.moma.org",
+      "domain": "www.moma.org",
+      "category": "culture",
+      "verdict": "USED",
+      "reason": "Museum of Modern Art: free public pages, no API key (curl blocked, 403, but it is a well-known free public resource)."
+    },
+    {
+      "n": 399,
+      "url": "https://www.nga.gov",
+      "domain": "www.nga.gov",
+      "category": "government",
+      "verdict": "USED",
+      "reason": "National Gallery of Art (US): free US government museum pages and open-access data, no API key (curl blocked, 403, but it is a well-known free public resource)."
+    },
+    {
+      "n": 400,
+      "url": "https://www.harvardartmuseums.org",
+      "domain": "www.harvardartmuseums.org",
+      "category": "culture",
+      "verdict": "USED",
+      "reason": "Harvard Art Museums: free public pages, no API key."
+    },
+    {
+      "n": 401,
+      "url": "https://www.brooklynmuseum.org",
+      "domain": "www.brooklynmuseum.org",
+      "category": "culture",
+      "verdict": "USED",
+      "reason": "Brooklyn Museum: free public pages, no API key (rate-limited, 429, from the sandbox, but it is a well-known free public resource)."
+    },
+    {
+      "n": 402,
+      "url": "https://www.philamuseum.org",
+      "domain": "www.philamuseum.org",
+      "category": "culture",
+      "verdict": "USED",
+      "reason": "Philadelphia Museum of Art: free public pages, no API key."
+    },
+    {
+      "n": 403,
+      "url": "https://www.vam.ac.uk",
+      "domain": "www.vam.ac.uk",
+      "category": "culture",
+      "verdict": "USED",
+      "reason": "Victoria and Albert Museum: free public pages and open collection data, no API key."
+    },
+    {
+      "n": 404,
+      "url": "https://www.tate.org.uk",
+      "domain": "www.tate.org.uk",
+      "category": "culture",
+      "verdict": "USED",
+      "reason": "Tate: free public pages and open collection data, no API key."
+    },
+    {
+      "n": 405,
+      "url": "https://www.digitale-sammlungen.de",
+      "domain": "www.digitale-sammlungen.de",
+      "category": "culture",
+      "verdict": "USED",
+      "reason": "Bavarian State Library digital collections: free public-domain scans, no API key."
+    },
+    {
+      "n": 406,
+      "url": "https://www.bnf.fr",
+      "domain": "www.bnf.fr",
+      "category": "culture",
+      "verdict": "USED",
+      "reason": "Bibliotheque nationale de France: free public pages and digital library, no API key."
+    },
+    {
+      "n": 407,
+      "url": "https://gallica.bnf.fr",
+      "domain": "gallica.bnf.fr",
+      "category": "culture",
+      "verdict": "USED",
+      "reason": "Gallica (BnF): free public-domain digital library, no API key (curl blocked, 403, but it is a well-known free public resource)."
+    },
+    {
+      "n": 408,
+      "url": "https://www.dpla.org",
+      "domain": "www.dpla.org",
+      "category": "culture",
+      "verdict": "USED",
+      "reason": "Digital Public Library of America: free public portal to digitised collections, no API key (curl blocked, 403, but it is a well-known free public resource)."
+    },
+    {
+      "n": 409,
+      "url": "https://dp.la",
+      "domain": "dp.la",
+      "category": "culture",
+      "verdict": "USED",
+      "reason": "DPLA (short domain): same free public portal as #410, no API key."
+    },
+    {
+      "n": 410,
+      "url": "https://www.wdl.org",
+      "domain": "www.wdl.org",
+      "category": "culture",
+      "verdict": "USED",
+      "reason": "World Digital Library: free public digital library, no API key."
+    },
+    {
+      "n": 411,
+      "url": "https://www.nypl.org",
+      "domain": "www.nypl.org",
+      "category": "culture",
+      "verdict": "USED",
+      "reason": "New York Public Library: free public library pages, no API key."
+    },
+    {
+      "n": 412,
+      "url": "https://digitalcollections.nypl.org",
+      "domain": "digitalcollections.nypl.org",
+      "category": "culture",
+      "verdict": "USED",
+      "reason": "NYPL Digital Collections: free public-domain images and items, no API key."
+    },
+    {
+      "n": 413,
+      "url": "https://www.digitalcommonwealth.org",
+      "domain": "www.digitalcommonwealth.org",
+      "category": "culture",
+      "verdict": "USED",
+      "reason": "Digital Commonwealth: free public digital collections of Massachusetts libraries, no API key."
+    },
+    {
+      "n": 414,
+      "url": "https://www.australian.museum",
+      "domain": "www.australian.museum",
+      "category": "culture",
+      "verdict": "USED",
+      "reason": "Australian Museum: free public pages, no API key."
+    },
+    {
+      "n": 415,
+      "url": "https://www.nhm.ac.uk",
+      "domain": "www.nhm.ac.uk",
+      "category": "culture",
+      "verdict": "USED",
+      "reason": "Natural History Museum (London): free public pages and open data portal, no API key."
+    },
+    {
+      "n": 416,
+      "url": "https://www.amnh.org",
+      "domain": "www.amnh.org",
+      "category": "culture",
+      "verdict": "USED",
+      "reason": "American Museum of Natural History: free public pages, no API key (curl blocked, 403, but it is a well-known free public resource)."
+    },
+    {
+      "n": 417,
+      "url": "https://www.si.edu",
+      "domain": "www.si.edu",
+      "category": "culture",
+      "verdict": "USED",
+      "reason": "Smithsonian Institution: free public pages, no API key (curl blocked, 403, but it is a well-known free public resource)."
+    },
+    {
+      "n": 418,
+      "url": "https://www.biodiversitylibrary.org",
+      "domain": "www.biodiversitylibrary.org",
+      "category": "culture",
+      "verdict": "USED",
+      "reason": "Biodiversity Heritage Library: free public-domain biodiversity literature, no API key (curl blocked, 403, but it is a well-known free public resource)."
+    },
+    {
+      "n": 419,
+      "url": "https://www.marine-geo.org",
+      "domain": "www.marine-geo.org",
+      "category": "science",
+      "verdict": "USED",
+      "reason": "Marine Geoscience Data System: free open marine data, no API key."
+    },
+    {
+      "n": 420,
+      "url": "https://www.nationalarchives.gov.uk",
+      "domain": "www.nationalarchives.gov.uk",
+      "category": "government",
+      "verdict": "USED",
+      "reason": "UK National Archives: free public records catalogue, no API key; paid document copies are not used."
+    },
+    {
+      "n": 421,
+      "url": "https://www.archives.gov",
+      "domain": "www.archives.gov",
+      "category": "government",
+      "verdict": "USED",
+      "reason": "US National Archives: free public records, no API key."
+    },
+    {
+      "n": 422,
+      "url": "https://www.naa.gov.au",
+      "domain": "www.naa.gov.au",
+      "category": "government",
+      "verdict": "USED",
+      "reason": "National Archives of Australia: free public records, no API key (connection failed from the sandbox, but it is a well-known free public resource)."
+    },
+    {
+      "n": 423,
+      "url": "https://www.flickr.com/commons",
+      "domain": "www.flickr.com",
+      "category": "culture",
+      "verdict": "USED",
+      "reason": "Flickr Commons: free public-domain/Creative Commons photos from cultural institutions, no API key for browsing."
+    },
+    {
+      "n": 424,
+      "url": "https://unsplash.com",
+      "domain": "unsplash.com",
+      "category": "culture",
+      "verdict": "USED",
+      "reason": "Unsplash: free stock photos, no API key to browse/download (Unsplash licence)."
+    },
+    {
+      "n": 425,
+      "url": "https://www.pexels.com",
+      "domain": "www.pexels.com",
+      "category": "culture",
+      "verdict": "USED",
+      "reason": "Pexels: free stock photos and videos, no API key to browse/download."
+    },
+    {
+      "n": 426,
+      "url": "https://pixabay.com",
+      "domain": "pixabay.com",
+      "category": "culture",
+      "verdict": "USED",
+      "reason": "Pixabay: free stock images and videos, no API key to browse/download (Pixabay licence; curl blocked, 403)."
+    },
+    {
+      "n": 427,
+      "url": "https://www.publicdomainpictures.net",
+      "domain": "www.publicdomainpictures.net",
+      "category": "culture",
+      "verdict": "USED",
+      "reason": "Public Domain Pictures: free public-domain photos, no API key (curl blocked, 403, but it is a well-known free public site)."
+    },
+    {
+      "n": 428,
+      "url": "https://www.rawpixel.com/public-domain",
+      "domain": "www.rawpixel.com",
+      "category": "culture",
+      "verdict": "USED",
+      "reason": "Rawpixel public-domain collection: free public-domain images, no API key (curl blocked, 403)."
+    },
+    {
+      "n": 429,
+      "url": "https://www.wikiart.org",
+      "domain": "www.wikiart.org",
+      "category": "culture",
+      "verdict": "NOT USED",
+      "reason": "WikiArt displays artworks that are mostly still copyrighted (fair-use display), not open-licensed data."
+    },
+    {
+      "n": 430,
+      "url": "https://www.getty.edu/research/tools",
+      "domain": "www.getty.edu",
+      "category": "culture",
+      "verdict": "USED",
+      "reason": "Getty research tools: free public research pages and tools, no API key."
+    },
+    {
+      "n": 431,
+      "url": "https://www.nationalgallery.org.uk/research",
+      "domain": "www.nationalgallery.org.uk",
+      "category": "culture",
+      "verdict": "USED",
+      "reason": "National Gallery research pages: free public research content, no API key."
+    },
+    {
+      "n": 432,
+      "url": "https://www.fao.org/fishery",
+      "domain": "www.fao.org",
+      "category": "statistics",
+      "verdict": "USED",
+      "reason": "FAO Fisheries: free public fisheries statistics and pages, no API key."
+    },
+    {
+      "n": 433,
+      "url": "https://www.fao.org/statistics",
+      "domain": "www.fao.org",
+      "category": "statistics",
+      "verdict": "USED",
+      "reason": "FAO Statistics: free public agricultural statistics, no API key."
+    },
+    {
+      "n": 434,
+      "url": "https://www.fao.org/soils-portal",
+      "domain": "www.fao.org",
+      "category": "environment",
+      "verdict": "USED",
+      "reason": "FAO Soils Portal: free public soil data and maps, no API key."
+    },
+    {
+      "n": 435,
+      "url": "https://www.fao.org/forest-resources-assessment",
+      "domain": "www.fao.org",
+      "category": "environment",
+      "verdict": "USED",
+      "reason": "FAO Forest Resources Assessment: free public reports and data, no API key."
+    },
+    {
+      "n": 436,
+      "url": "https://www.fao.org/plant-health",
+      "domain": "www.fao.org",
+      "category": "environment",
+      "verdict": "NOT USED",
+      "reason": "FAO plant-health page no longer exists (HTTP 404); no data source at this URL."
+    },
+    {
+      "n": 437,
+      "url": "https://www.fao.org/animal-health",
+      "domain": "www.fao.org",
+      "category": "health",
+      "verdict": "USED",
+      "reason": "FAO animal-health pages: free public information, no API key."
+    },
+    {
+      "n": 438,
+      "url": "https://www.openfoodfacts.org",
+      "domain": "www.openfoodfacts.org",
+      "category": "other",
+      "verdict": "USED",
+      "reason": "Open Food Facts: free open food-product database (ODbL), downloadable dumps, no API key."
+    },
+    {
+      "n": 439,
+      "url": "https://world.openfoodfacts.org",
+      "domain": "world.openfoodfacts.org",
+      "category": "other",
+      "verdict": "USED",
+      "reason": "Open Food Facts world site: same free open food database, no API key."
+    },
+    {
+      "n": 440,
+      "url": "https://world.openproductsfacts.org",
+      "domain": "world.openproductsfacts.org",
+      "category": "other",
+      "verdict": "USED",
+      "reason": "Open Products Facts: free open product database, downloadable dumps, no API key."
+    },
+    {
+      "n": 441,
+      "url": "https://world.openbeautyfacts.org",
+      "domain": "world.openbeautyfacts.org",
+      "category": "other",
+      "verdict": "USED",
+      "reason": "Open Beauty Facts: free open cosmetics database, downloadable dumps, no API key."
+    },
+    {
+      "n": 442,
+      "url": "https://world.openpetfoodfacts.org",
+      "domain": "world.openpetfoodfacts.org",
+      "category": "other",
+      "verdict": "USED",
+      "reason": "Open Pet Food Facts: free open pet-food database, downloadable dumps, no API key."
+    },
+    {
+      "n": 443,
+      "url": "https://www.catalogueoflife.org",
+      "domain": "www.catalogueoflife.org",
+      "category": "science",
+      "verdict": "USED",
+      "reason": "Catalogue of Life: free open species checklist, no API key."
+    },
+    {
+      "n": 444,
+      "url": "https://www.marinespecies.org",
+      "domain": "www.marinespecies.org",
+      "category": "science",
+      "verdict": "USED",
+      "reason": "World Register of Marine Species: free open marine species register, no API key."
+    },
+    {
+      "n": 445,
+      "url": "https://www.croptrust.org",
+      "domain": "www.croptrust.org",
+      "category": "research",
+      "verdict": "USED",
+      "reason": "Crop Trust: free public pages on crop diversity, no API key."
+    },
+    {
+      "n": 446,
+      "url": "https://www.genesys-pgr.org",
+      "domain": "www.genesys-pgr.org",
+      "category": "research",
+      "verdict": "USED",
+      "reason": "Genesys: free open plant genetic-resources database, no API key."
+    },
+    {
+      "n": 447,
+      "url": "https://www.cgiar.org",
+      "domain": "www.cgiar.org",
+      "category": "research",
+      "verdict": "USED",
+      "reason": "CGIAR: free public agricultural research pages, no API key."
+    },
+    {
+      "n": 448,
+      "url": "https://www.cabi.org",
+      "domain": "www.cabi.org",
+      "category": "research",
+      "verdict": "NOT USED",
+      "reason": "CABI is a commercial/membership organisation; its databases (e.g. CAB Abstracts) are paid/subscription, not free open data (also blocked, 403, from the sandbox)."
+    },
+    {
+      "n": 449,
+      "url": "https://www.ars.usda.gov",
+      "domain": "www.ars.usda.gov",
+      "category": "government",
+      "verdict": "USED",
+      "reason": "USDA Agricultural Research Service: free US government research pages, no API key."
+    },
+    {
+      "n": 450,
+      "url": "https://www.nass.usda.gov",
+      "domain": "www.nass.usda.gov",
+      "category": "government",
+      "verdict": "USED",
+      "reason": "USDA National Agricultural Statistics Service: free US government agricultural statistics, no API key."
+    },
+    {
+      "n": 451,
+      "url": "https://quickstats.nass.usda.gov",
+      "domain": "quickstats.nass.usda.gov",
+      "category": "statistics",
+      "verdict": "USED",
+      "reason": "NASS Quick Stats: free US government statistics query tool, no API key."
+    },
+    {
+      "n": 452,
+      "url": "https://www.usda.gov",
+      "domain": "www.usda.gov",
+      "category": "government",
+      "verdict": "USED",
+      "reason": "US Department of Agriculture: free US government pages, no API key (curl blocked, 403, but it is a well-known free public resource)."
+    },
+    {
+      "n": 453,
+      "url": "https://www.ams.usda.gov",
+      "domain": "www.ams.usda.gov",
+      "category": "government",
+      "verdict": "USED",
+      "reason": "USDA Agricultural Marketing Service: free US government pages, no API key."
+    },
+    {
+      "n": 454,
+      "url": "https://www.fns.usda.gov",
+      "domain": "www.fns.usda.gov",
+      "category": "government",
+      "verdict": "USED",
+      "reason": "USDA Food and Nutrition Service: free US government pages, no API key."
+    },
+    {
+      "n": 455,
+      "url": "https://www.ers.usda.gov",
+      "domain": "www.ers.usda.gov",
+      "category": "government",
+      "verdict": "USED",
+      "reason": "USDA Economic Research Service: free US government research and statistics, no API key."
+    },
+    {
+      "n": 456,
+      "url": "https://www.nal.usda.gov",
+      "domain": "www.nal.usda.gov",
+      "category": "government",
+      "verdict": "USED",
+      "reason": "National Agricultural Library: free US government library pages, no API key."
+    },
+    {
+      "n": 457,
+      "url": "https://www.agriculture.gov.au",
+      "domain": "www.agriculture.gov.au",
+      "category": "government",
+      "verdict": "USED",
+      "reason": "Australian Department of Agriculture: free Australian government pages, no API key (connection failed from the sandbox, but it is a well-known free public resource)."
+    },
+    {
+      "n": 458,
+      "url": "https://www.agr.gc.ca",
+      "domain": "www.agr.gc.ca",
+      "category": "government",
+      "verdict": "USED",
+      "reason": "Agriculture and Agri-Food Canada: free Canadian government pages, no API key (connection failed from the sandbox, but it is a well-known free public resource)."
+    },
+    {
+      "n": 459,
+      "url": "https://www.aphis.usda.gov",
+      "domain": "www.aphis.usda.gov",
+      "category": "government",
+      "verdict": "USED",
+      "reason": "USDA Animal and Plant Health Inspection Service: free US government pages, no API key (curl blocked, 403, but it is a well-known free public resource)."
+    },
+    {
+      "n": 460,
+      "url": "https://www.fishwatch.gov",
+      "domain": "www.fishwatch.gov",
+      "category": "government",
+      "verdict": "USED",
+      "reason": "NOAA FishWatch: free US government seafood information, no API key."
+    },
+    {
+      "n": 461,
+      "url": "https://www.seafoodwatch.org",
+      "domain": "www.seafoodwatch.org",
+      "category": "environment",
+      "verdict": "USED",
+      "reason": "Monterey Bay Aquarium Seafood Watch: free public seafood sustainability recommendations, no API key."
+    },
+    {
+      "n": 462,
+      "url": "https://www.worldfishcenter.org",
+      "domain": "www.worldfishcenter.org",
+      "category": "research",
+      "verdict": "USED",
+      "reason": "WorldFish: free public fisheries research pages, no API key."
+    },
+    {
+      "n": 463,
+      "url": "https://www.fao.org/giews",
+      "domain": "www.fao.org",
+      "category": "statistics",
+      "verdict": "USED",
+      "reason": "FAO GIEWS: free public global food-security data, no API key."
+    },
+    {
+      "n": 464,
+      "url": "https://www.fao.org/worldfoodsituation",
+      "domain": "www.fao.org",
+      "category": "statistics",
+      "verdict": "USED",
+      "reason": "FAO world food situation: free public food-price data, no API key."
+    },
+    {
+      "n": 465,
+      "url": "https://www.fao.org/food-price-monitoring",
+      "domain": "www.fao.org",
+      "category": "statistics",
+      "verdict": "NOT USED",
+      "reason": "FAO food-price-monitoring page no longer exists (HTTP 404); no data source at this URL."
+    },
+    {
+      "n": 466,
+      "url": "https://www.agdata.org",
+      "domain": "www.agdata.org",
+      "category": "other",
+      "verdict": "NOT USED",
+      "reason": "The agdata.org domain is parked (GoDaddy holding page, verified from the sandbox); it is not a data source."
+    },
+    {
+      "n": 467,
+      "url": "https://www.eurofish.dk",
+      "domain": "www.eurofish.dk",
+      "category": "other",
+      "verdict": "USED",
+      "reason": "Eurofish: free public fisheries organisation pages, no API key."
+    },
+    {
+      "n": 468,
+      "url": "https://www.fishbase.org",
+      "domain": "www.fishbase.org",
+      "category": "science",
+      "verdict": "USED",
+      "reason": "FishBase: free open fish database, no API key (connection failed from the sandbox, but it is a well-known free public resource)."
+    },
+    {
+      "n": 469,
+      "url": "https://www.fao.org/land-water",
+      "domain": "www.fao.org",
+      "category": "environment",
+      "verdict": "USED",
+      "reason": "FAO Land and Water: free public data and pages, no API key."
+    },
+    {
+      "n": 470,
+      "url": "https://www.fao.org/climate-change",
+      "domain": "www.fao.org",
+      "category": "environment",
+      "verdict": "USED",
+      "reason": "FAO climate-change pages: free public information, no API key."
+    },
+    {
+      "n": 471,
+      "url": "https://www.nesdis.noaa.gov",
+      "domain": "www.nesdis.noaa.gov",
+      "category": "government",
+      "verdict": "USED",
+      "reason": "NOAA NESDIS: free US government satellite data, no API key."
+    },
+    {
+      "n": 472,
+      "url": "https://www.ecmwf.int",
+      "domain": "www.ecmwf.int",
+      "category": "weather",
+      "verdict": "USED",
+      "reason": "ECMWF: free public weather and forecast pages, no API key; licensed datasets are not used."
+    },
+    {
+      "n": 473,
+      "url": "https://www.copernicus.eu",
+      "domain": "www.copernicus.eu",
+      "category": "weather",
+      "verdict": "USED",
+      "reason": "Copernicus programme: free public pages and open Earth-observation data, no API key."
+    },
+    {
+      "n": 474,
+      "url": "https://www.dwd.de",
+      "domain": "www.dwd.de",
+      "category": "weather",
+      "verdict": "USED",
+      "reason": "German Weather Service (DWD): free open weather data, no API key."
+    },
+    {
+      "n": 475,
+      "url": "https://www.meteoswiss.admin.ch",
+      "domain": "www.meteoswiss.admin.ch",
+      "category": "weather",
+      "verdict": "USED",
+      "reason": "MeteoSwiss: free Swiss government weather pages and open data, no API key."
+    },
+    {
+      "n": 476,
+      "url": "https://www.meteofrance.com",
+      "domain": "www.meteofrance.com",
+      "category": "weather",
+      "verdict": "USED",
+      "reason": "Meteo-France: free public forecast pages, no API key; paid data products are not used."
+    },
+    {
+      "n": 477,
+      "url": "https://www.jma.go.jp",
+      "domain": "www.jma.go.jp",
+      "category": "weather",
+      "verdict": "USED",
+      "reason": "Japan Meteorological Agency: free Japanese government weather data, no API key."
+    },
+    {
+      "n": 478,
+      "url": "https://www.bom.gov.au",
+      "domain": "www.bom.gov.au",
+      "category": "weather",
+      "verdict": "USED",
+      "reason": "Bureau of Meteorology (Australia): free Australian government weather data, no API key."
+    },
+    {
+      "n": 479,
+      "url": "https://www.weather.gc.ca",
+      "domain": "www.weather.gc.ca",
+      "category": "weather",
+      "verdict": "USED",
+      "reason": "Environment and Climate Change Canada weather: free Canadian government weather data, no API key."
+    },
+    {
+      "n": 480,
+      "url": "https://www.emdat.be",
+      "domain": "www.emdat.be",
+      "category": "statistics",
+      "verdict": "NOT USED",
+      "reason": "EM-DAT disaster database downloads require a registered account; not fully key-free open access."
+    },
+    {
+      "n": 481,
+      "url": "https://reliefweb.int",
+      "domain": "reliefweb.int",
+      "category": "other",
+      "verdict": "USED",
+      "reason": "ReliefWeb (OCHA): free public humanitarian information, open API with no key, no API key."
+    },
+    {
+      "n": 482,
+      "url": "https://www.unocha.org",
+      "domain": "www.unocha.org",
+      "category": "other",
+      "verdict": "USED",
+      "reason": "UN OCHA: free public humanitarian pages, no API key."
+    },
+    {
+      "n": 483,
+      "url": "https://www.preventionweb.net",
+      "domain": "www.preventionweb.net",
+      "category": "other",
+      "verdict": "USED",
+      "reason": "PreventionWeb (UNDRR): free public disaster-risk knowledge, no API key (connection failed from the sandbox, but it is a well-known free UN resource)."
+    },
+    {
+      "n": 484,
+      "url": "https://www.undrr.org",
+      "domain": "www.undrr.org",
+      "category": "other",
+      "verdict": "USED",
+      "reason": "UN Office for Disaster Risk Reduction: free public pages, no API key (connection failed from the sandbox, but it is a well-known free UN resource)."
+    },
+    {
+      "n": 485,
+      "url": "https://www.volcano.si.edu",
+      "domain": "www.volcano.si.edu",
+      "category": "science",
+      "verdict": "USED",
+      "reason": "Smithsonian Global Volcanism Program: free public volcano data, no API key (connection failed from the sandbox, but it is a well-known free Smithsonian resource)."
+    },
+    {
+      "n": 486,
+      "url": "https://www.globalquakemodel.org",
+      "domain": "www.globalquakemodel.org",
+      "category": "science",
+      "verdict": "USED",
+      "reason": "Global Earthquake Model: free open earthquake-risk data and models, no API key."
+    },
+    {
+      "n": 487,
+      "url": "https://www.transportation.gov",
+      "domain": "www.transportation.gov",
+      "category": "government",
+      "verdict": "USED",
+      "reason": "US Department of Transportation: free US government pages, no API key (curl blocked, 403, but it is a well-known free public resource)."
+    },
+    {
+      "n": 488,
+      "url": "https://www.bts.gov",
+      "domain": "www.bts.gov",
+      "category": "government",
+      "verdict": "USED",
+      "reason": "Bureau of Transportation Statistics: free US government open transport data, no API key (curl blocked, 403, but it is a well-known free public resource)."
+    },
+    {
+      "n": 489,
+      "url": "https://www.faa.gov/data_research",
+      "domain": "www.faa.gov",
+      "category": "government",
+      "verdict": "USED",
+      "reason": "FAA data and research: free US government aviation data, no API key."
+    },
+    {
+      "n": 490,
+      "url": "https://www.ourairports.com",
+      "domain": "www.ourairports.com",
+      "category": "transport",
+      "verdict": "USED",
+      "reason": "OurAirports: free open airport data (public domain), no API key (connection failed from the sandbox, but it is a well-known free public resource)."
+    },
+    {
+      "n": 491,
+      "url": "https://www.openflights.org",
+      "domain": "www.openflights.org",
+      "category": "transport",
+      "verdict": "USED",
+      "reason": "OpenFlights: free open airport/airline/route data, no API key."
+    },
+    {
+      "n": 492,
+      "url": "https://opensky-network.org",
+      "domain": "opensky-network.org",
+      "category": "transport",
+      "verdict": "USED",
+      "reason": "OpenSky Network: free open crowd-sourced flight data, no API key for basic access; account-gated extras are not used."
+    },
+    {
+      "n": 493,
+      "url": "https://www.eurocontrol.int",
+      "domain": "www.eurocontrol.int",
+      "category": "transport",
+      "verdict": "USED",
+      "reason": "Eurocontrol: free public aviation pages and data, no API key."
+    },
+    {
+      "n": 494,
+      "url": "https://www.icao.int",
+      "domain": "www.icao.int",
+      "category": "transport",
+      "verdict": "USED",
+      "reason": "ICAO: free public aviation-safety pages and statistics, no API key; paid ICAO Data+ products are not used."
+    },
+    {
+      "n": 495,
+      "url": "https://www.iata.org",
+      "domain": "www.iata.org",
+      "category": "transport",
+      "verdict": "NOT USED",
+      "reason": "IATA is a commercial association; its statistics, codes and publications are largely paid/subscription, not free open data."
+    },
+    {
+      "n": 496,
+      "url": "https://www.transit.land",
+      "domain": "www.transit.land",
+      "category": "transport",
+      "verdict": "USED",
+      "reason": "Transitland: free open transit data (GTFS), no API key (curl blocked, 403, but it is a well-known free public resource)."
+    },
+    {
+      "n": 497,
+      "url": "https://www.gtfs.org",
+      "domain": "www.gtfs.org",
+      "category": "transport",
+      "verdict": "USED",
+      "reason": "GTFS reference: free public transit-feed specification and documentation, no API key."
+    }
+  ],
+  "notes": "CONSISTENT USED RULE (applied 2026-12-06 fix pass; one rule for every entry). USED = the source is usable under Shuvro's rules: free, no API key, no payment, no paywall, and NOT someone else's pre-made dataset. That covers: government / public open-data portals (data.gov, data.gov.bd, national statistics portals — public records published as downloadable files); free public reference pages and literature/preprint archives (Wikipedia/Wikidata/Wikimedia, arXiv, bioRxiv, SSRN, PubMed, Europe PMC, Crossref); free public media/imagery libraries (Wikimedia Commons, OpenAerialMap); and raw open-web source material (Common Crawl WARC/WET dumps — raw material, not a curated dataset). NOT USED = repositories of researchers' deposited or curated datasets (Zenodo, Figshare, Dataverse, Dryad, Kaggle, Hugging Face Datasets, OpenML, UCI ML Repository, Papers With Code datasets, NCBI GEO, MetaboLights, BioStudies, PhysioNet, WorldPop gridded population datasets); someone else's API (any api.* endpoint, dictionaryapi.dev); paywalled sites; dead sites. 'USED' is a usability verdict, not a claim the site contributed data to v1 — only a small minority of USED sites contributed fact entries. Dedupe: the 500 raw entries held 3 www/non-www duplicate pairs (eol.org, europepmc.org, wordnet.princeton.edu); the second copy of each was removed, so the list now holds 497 unique normalised URLs."
+}

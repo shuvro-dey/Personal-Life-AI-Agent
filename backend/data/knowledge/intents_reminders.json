@@ -1,0 +1,1158 @@
+{
+  "version": "1.0",
+  "date": "2026-12-06",
+  "domain": "reminders, deadlines and alarms",
+  "language": "bn+en",
+  "counts": {
+    "total": 143
+  },
+  "sources": [
+    "630-feature registry: hidden_files/features-part-A..G.json (his agent's own feature list)"
+  ],
+  "entries": [
+    {
+      "id": "reminders-001",
+      "feature_id": "55",
+      "feature": "Smart Reminders by Time, Place & Person",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "আমাকে কাল সকাল ৯টায় মনে করিয়ে দাও",
+      "text_en": "Remind me tomorrow at 9am"
+    },
+    {
+      "id": "reminders-002",
+      "feature_id": "55",
+      "feature": "Smart Reminders by Time, Place & Person",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "অফিসে পৌঁছালে বসকে মেইল করতে মনে করিয়ে দিও",
+      "text_en": "Remind me to email my boss when I reach the office"
+    },
+    {
+      "id": "reminders-003",
+      "feature_id": "55",
+      "feature": "Smart Reminders by Time, Place & Person",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "বিকেল ৪টায় ওষুধ খাওয়ার কথা মনে করিয়ে দাও",
+      "text_en": "Remind me to take my medicine at 4pm"
+    },
+    {
+      "id": "reminders-004",
+      "feature_id": "55",
+      "feature": "Smart Reminders by Time, Place & Person",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "মায়ের সঙ্গে কথা বলার কথা মনে করিয়ে দিও",
+      "text_en": "Remind me to call my mother"
+    },
+    {
+      "id": "reminders-005",
+      "feature_id": "55",
+      "feature": "Smart Reminders by Time, Place & Person",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "বাজারে গেলে দুধ কিনতে ভুলো না যেন",
+      "text_en": "When I go to the market, remind me to buy milk"
+    },
+    {
+      "id": "reminders-006",
+      "feature_id": "55",
+      "feature": "Smart Reminders by Time, Place & Person",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "আগামী শুক্রবার সকালে নামাজের পর বাবাকে ফোন করতে বলো",
+      "text_en": "Remind me to phone father after Friday morning prayers"
+    },
+    {
+      "id": "reminders-007",
+      "feature_id": "55",
+      "feature": "Smart Reminders by Time, Place & Person",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "রাত ১০টায় ঘুমাতে যাওয়ার আগে ফোন চার্জে দিতে মনে করিয়ে দাও",
+      "text_en": "Remind me to put my phone on charge before bed at 10pm"
+    },
+    {
+      "id": "reminders-008",
+      "feature_id": "55",
+      "feature": "Smart Reminders by Time, Place & Person",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "রহিমের সঙ্গে দেখা হলে টাকাটা চাইতে মনে করিয়ে দিও",
+      "text_en": "When I meet Rahim, remind me to ask him for the money"
+    },
+    {
+      "id": "reminders-009",
+      "feature_id": "35",
+      "feature": "Deadline Countdown & Milestones",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "অ্যাসাইনমেন্ট জমা দেওয়ার আর কত দিন বাকি আছে?",
+      "text_en": "How many days are left to submit the assignment?"
+    },
+    {
+      "id": "reminders-010",
+      "feature_id": "35",
+      "feature": "Deadline Countdown & Milestones",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "ভর্তি পরীক্ষার ডেডলাইন কবে, গুনে বলো তো",
+      "text_en": "When is the admission test deadline? Count it out for me"
+    },
+    {
+      "id": "reminders-011",
+      "feature_id": "35",
+      "feature": "Deadline Countdown & Milestones",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "প্রজেক্টের ডেডলাইন এগিয়ে আসছে, আমাকে সতর্ক করো",
+      "text_en": "The project deadline is coming up, warn me about it"
+    },
+    {
+      "id": "reminders-012",
+      "feature_id": "35",
+      "feature": "Deadline Countdown & Milestones",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "থিসিস জমার শেষ তারিখের আগে প্রতি সপ্তাহে মনে করিয়ে দিও",
+      "text_en": "Remind me every week before the thesis submission deadline"
+    },
+    {
+      "id": "reminders-013",
+      "feature_id": "35",
+      "feature": "Deadline Countdown & Milestones",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "আমার পরীক্ষার আর কত দিন বাকি, একটা কাউন্টডাউন দেখাও",
+      "text_en": "Show me a countdown of how many days are left before my exam"
+    },
+    {
+      "id": "reminders-014",
+      "feature_id": "35",
+      "feature": "Deadline Countdown & Milestones",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "বিল জমা দেওয়ার শেষ দিনটা ক্যালেন্ডারে চিহ্নিত করো",
+      "text_en": "Mark the last day to pay the bill on the calendar"
+    },
+    {
+      "id": "reminders-015",
+      "feature_id": "36",
+      "feature": "Birthday & Anniversary Reminder",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "আগামী সপ্তাহে কার কার জন্মদিন আছে জানাও",
+      "text_en": "Tell me whose birthdays are coming up next week"
+    },
+    {
+      "id": "reminders-016",
+      "feature_id": "36",
+      "feature": "Birthday & Anniversary Reminder",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "বন্ধুর জন্মদিনের আগের দিন আমাকে মনে করিয়ে দাও",
+      "text_en": "Remind me the day before my friend's birthday"
+    },
+    {
+      "id": "reminders-017",
+      "feature_id": "36",
+      "feature": "Birthday & Anniversary Reminder",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "মা-বাবার বিবাহবার্ষিকী কবে?",
+      "text_en": "When is my parents' wedding anniversary?"
+    },
+    {
+      "id": "reminders-018",
+      "feature_id": "36",
+      "feature": "Birthday & Anniversary Reminder",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "জন্মদিনের এক সপ্তাহ আগে উপহার কেনার কথা মনে করিয়ে দিও",
+      "text_en": "Remind me a week before the birthday to buy a gift"
+    },
+    {
+      "id": "reminders-019",
+      "feature_id": "36",
+      "feature": "Birthday & Anniversary Reminder",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "আমার ছোট ভাইয়ের জন্মদিনে সকালে একটা শুভেচ্ছা বার্তা পাঠাতে মনে করিয়ে দাও",
+      "text_en": "Remind me to send a birthday wish to my little brother in the morning"
+    },
+    {
+      "id": "reminders-020",
+      "feature_id": "36",
+      "feature": "Birthday & Anniversary Reminder",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "পরের মাসে কোনো বিশেষ দিন আছে কি?",
+      "text_en": "Are there any special days next month?"
+    },
+    {
+      "id": "reminders-021",
+      "feature_id": "51",
+      "feature": "Smart To-Do Capture",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "আমার আজকের কাজের তালিকা বানিয়ে দাও",
+      "text_en": "Make me a to-do list for today"
+    },
+    {
+      "id": "reminders-022",
+      "feature_id": "51",
+      "feature": "Smart To-Do Capture",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "একটা কাজ যোগ করো — বিকেলে বইটা লাইব্রেরিতে ফেরত দিতে হবে",
+      "text_en": "Add a task — I have to return the book to the library this afternoon"
+    },
+    {
+      "id": "reminders-023",
+      "feature_id": "51",
+      "feature": "Smart To-Do Capture",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "আমার অসমাপ্ত কাজগুলো দেখাও",
+      "text_en": "Show me my unfinished tasks"
+    },
+    {
+      "id": "reminders-024",
+      "feature_id": "51",
+      "feature": "Smart To-Do Capture",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "বাজার থেকে চাল আর ডাল কেনার কাজটা তালিকায় যোগ করো",
+      "text_en": "Add buying rice and lentils from the market to my list"
+    },
+    {
+      "id": "reminders-025",
+      "feature_id": "51",
+      "feature": "Smart To-Do Capture",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "আজকের সবচেয়ে জরুরি তিনটা কাজ কোনগুলো?",
+      "text_en": "What are my three most urgent tasks today?"
+    },
+    {
+      "id": "reminders-026",
+      "feature_id": "101",
+      "feature": "Medicine Reminder from Prescription",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "প্রেসক্রিপশন অনুযায়ী ওষুধ খাওয়ার সময় মনে করিয়ে দাও",
+      "text_en": "Remind me to take my medicine on time as per the prescription"
+    },
+    {
+      "id": "reminders-027",
+      "feature_id": "101",
+      "feature": "Medicine Reminder from Prescription",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "সকালে খালি পেটে ওষুধ খেতে ভুলো না যেন",
+      "text_en": "Don't let me forget to take my medicine on an empty stomach in the morning"
+    },
+    {
+      "id": "reminders-028",
+      "feature_id": "101",
+      "feature": "Medicine Reminder from Prescription",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "দুপুরের খাবারের পর ট্যাবলেটটা খাওয়ার কথা বলো",
+      "text_en": "Remind me to take the tablet after lunch"
+    },
+    {
+      "id": "reminders-029",
+      "feature_id": "101",
+      "feature": "Medicine Reminder from Prescription",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "ওষুধ শেষ হয়ে গেলে আগে থেকে জানিয়ে দিও",
+      "text_en": "Let me know in advance when my medicine is about to run out"
+    },
+    {
+      "id": "reminders-030",
+      "feature_id": "101",
+      "feature": "Medicine Reminder from Prescription",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "রাতে ঘুমানোর আগে ইনসুলিন নেওয়ার কথা মনে করিয়ে দাও",
+      "text_en": "Remind me to take my insulin before going to bed at night"
+    },
+    {
+      "id": "reminders-031",
+      "feature_id": "101",
+      "feature": "Medicine Reminder from Prescription",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "ডাক্তারের দেওয়া ওষুধের সময়সূচিটা সাজিয়ে দাও",
+      "text_en": "Arrange the medicine schedule the doctor gave me"
+    },
+    {
+      "id": "reminders-032",
+      "feature_id": "108",
+      "feature": "Water Intake Reminder",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "আমাকে নিয়মিত পানি খেতে মনে করিয়ে দাও",
+      "text_en": "Remind me to drink water regularly"
+    },
+    {
+      "id": "reminders-033",
+      "feature_id": "108",
+      "feature": "Water Intake Reminder",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "প্রতি ঘণ্টায় এক গ্লাস পানি খাওয়ার কথা বলো",
+      "text_en": "Remind me to drink a glass of water every hour"
+    },
+    {
+      "id": "reminders-034",
+      "feature_id": "108",
+      "feature": "Water Intake Reminder",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "আজ আমি কতটুকু পানি খেয়েছি?",
+      "text_en": "How much water have I drunk today?"
+    },
+    {
+      "id": "reminders-035",
+      "feature_id": "108",
+      "feature": "Water Intake Reminder",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "গরমের দিনে বেশি পানি খাওয়ার কথা মনে করিয়ে দিও",
+      "text_en": "Remind me to drink more water on hot days"
+    },
+    {
+      "id": "reminders-036",
+      "feature_id": "115",
+      "feature": "Eye Care & Checkup Reminder",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "চোখের চেকআপের তারিখ মনে করিয়ে দাও",
+      "text_en": "Remind me of my eye check-up date"
+    },
+    {
+      "id": "reminders-037",
+      "feature_id": "115",
+      "feature": "Eye Care & Checkup Reminder",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "প্রতি ২০ মিনিট পর চোখকে বিশ্রাম দিতে বলো",
+      "text_en": "Tell me to rest my eyes every 20 minutes"
+    },
+    {
+      "id": "reminders-038",
+      "feature_id": "115",
+      "feature": "Eye Care & Checkup Reminder",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "চশমার পাওয়ার চেক করার সময় হয়েছে কি?",
+      "text_en": "Is it time to get my glasses prescription checked?"
+    },
+    {
+      "id": "reminders-039",
+      "feature_id": "116",
+      "feature": "Dental Care Reminder",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "দাঁতের ডাক্তারের অ্যাপয়েন্টমেন্টের কথা মনে করিয়ে দাও",
+      "text_en": "Remind me about my dentist appointment"
+    },
+    {
+      "id": "reminders-040",
+      "feature_id": "116",
+      "feature": "Dental Care Reminder",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "ছয় মাস পর দাঁতের চেকআপের সময় জানিয়ে দিও",
+      "text_en": "Let me know when six months have passed for my dental check-up"
+    },
+    {
+      "id": "reminders-041",
+      "feature_id": "116",
+      "feature": "Dental Care Reminder",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "রাতে ঘুমানোর আগে দাঁত ব্রাশ করতে মনে করিয়ে দাও",
+      "text_en": "Remind me to brush my teeth before bed at night"
+    },
+    {
+      "id": "reminders-042",
+      "feature_id": "110",
+      "feature": "Vaccination Schedule Tracker",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "বাচ্চার পরের টিকার তারিখ কবে?",
+      "text_en": "When is the baby's next vaccination date?"
+    },
+    {
+      "id": "reminders-043",
+      "feature_id": "110",
+      "feature": "Vaccination Schedule Tracker",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "টিকার সময় হলে আগে থেকে মনে করিয়ে দিও",
+      "text_en": "Remind me in advance when vaccination time comes"
+    },
+    {
+      "id": "reminders-044",
+      "feature_id": "110",
+      "feature": "Vaccination Schedule Tracker",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "আমার কোন টিকা এখনো বাকি আছে?",
+      "text_en": "Which vaccinations do I still have left?"
+    },
+    {
+      "id": "reminders-045",
+      "feature_id": "110",
+      "feature": "Vaccination Schedule Tracker",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "ফ্লুর টিকা নেওয়ার সময় হয়েছে কি?",
+      "text_en": "Is it time to get the flu vaccine?"
+    },
+    {
+      "id": "reminders-046",
+      "feature_id": "269",
+      "feature": "Online Class & Live Session Reminder",
+      "section": "11. Learning & Education",
+      "text_bn": "অনলাইন ক্লাস শুরুর ১০ মিনিট আগে মনে করিয়ে দাও",
+      "text_en": "Remind me 10 minutes before the online class starts"
+    },
+    {
+      "id": "reminders-047",
+      "feature_id": "269",
+      "feature": "Online Class & Live Session Reminder",
+      "section": "11. Learning & Education",
+      "text_bn": "আজ বিকেলে লাইভ ক্লাস আছে, ভুলে যেও না",
+      "text_en": "There is a live class this afternoon, don't let me forget"
+    },
+    {
+      "id": "reminders-048",
+      "feature_id": "269",
+      "feature": "Online Class & Live Session Reminder",
+      "section": "11. Learning & Education",
+      "text_bn": "পরের ক্লাসটা কখন শুরু হবে?",
+      "text_en": "When does the next class start?"
+    },
+    {
+      "id": "reminders-049",
+      "feature_id": "269",
+      "feature": "Online Class & Live Session Reminder",
+      "section": "11. Learning & Education",
+      "text_bn": "পরীক্ষার আগের দিন রিভিশন ক্লাসের কথা মনে করিয়ে দিও",
+      "text_en": "Remind me about the revision class the day before the exam"
+    },
+    {
+      "id": "reminders-050",
+      "feature_id": "269",
+      "feature": "Online Class & Live Session Reminder",
+      "section": "11. Learning & Education",
+      "text_bn": "জুম ক্লাসের লিংকটা সময়মতো খুলে দিও",
+      "text_en": "Open the Zoom class link on time for me"
+    },
+    {
+      "id": "reminders-051",
+      "feature_id": "508",
+      "feature": "Pre-Exam Night Checklist and Sleep Plan",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "পরীক্ষার আগের রাতে কী কী প্রস্তুতি নিতে হবে, তালিকা দাও",
+      "text_en": "Give me a checklist of what to prepare the night before the exam"
+    },
+    {
+      "id": "reminders-052",
+      "feature_id": "508",
+      "feature": "Pre-Exam Night Checklist and Sleep Plan",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "পরীক্ষার আগের রাতে কখন ঘুমাতে যাব?",
+      "text_en": "What time should I go to sleep the night before the exam?"
+    },
+    {
+      "id": "reminders-053",
+      "feature_id": "508",
+      "feature": "Pre-Exam Night Checklist and Sleep Plan",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "পরীক্ষার দিন সকালে কী কী নিতে হবে মনে করিয়ে দাও",
+      "text_en": "Remind me what to take on the morning of the exam"
+    },
+    {
+      "id": "reminders-054",
+      "feature_id": "508",
+      "feature": "Pre-Exam Night Checklist and Sleep Plan",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "অ্যাডমিট কার্ড আর কলম গুছিয়ে রাখার কথা মনে করিয়ে দিও",
+      "text_en": "Remind me to keep my admit card and pen ready"
+    },
+    {
+      "id": "reminders-055",
+      "feature_id": "22",
+      "feature": "Document Expiry Alert from Email",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "আমার পাসপোর্টের মেয়াদ কবে শেষ হবে?",
+      "text_en": "When does my passport expire?"
+    },
+    {
+      "id": "reminders-056",
+      "feature_id": "22",
+      "feature": "Document Expiry Alert from Email",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "ড্রাইভিং লাইসেন্স নবায়নের সময় হলে জানিয়ে দিও",
+      "text_en": "Let me know when it is time to renew my driving licence"
+    },
+    {
+      "id": "reminders-057",
+      "feature_id": "22",
+      "feature": "Document Expiry Alert from Email",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "কোনো গুরুত্বপূর্ণ কাগজের মেয়াদ শেষ হতে যাচ্ছে কি?",
+      "text_en": "Is any important document about to expire?"
+    },
+    {
+      "id": "reminders-058",
+      "feature_id": "22",
+      "feature": "Document Expiry Alert from Email",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "জাতীয় পরিচয়পত্রের মেয়াদ নিয়ে সতর্ক করো",
+      "text_en": "Alert me about my national ID card expiry"
+    },
+    {
+      "id": "reminders-059",
+      "feature_id": "37",
+      "feature": "Doctor Appointment Draft",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "ডাক্তারের অ্যাপয়েন্টমেন্টের কথা মনে করিয়ে দাও",
+      "text_en": "Remind me about the doctor's appointment"
+    },
+    {
+      "id": "reminders-060",
+      "feature_id": "37",
+      "feature": "Doctor Appointment Draft",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "আগামীকাল সকালে ডাক্তার দেখাতে হবে, সকাল ৮টায় ডেকে দিও",
+      "text_en": "I have to see the doctor tomorrow morning, wake me at 8am"
+    },
+    {
+      "id": "reminders-061",
+      "feature_id": "37",
+      "feature": "Doctor Appointment Draft",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "ডাক্তারের কাছে যাওয়ার আগে রিপোর্টগুলো গুছিয়ে নিতে বলো",
+      "text_en": "Remind me to gather my reports before going to the doctor"
+    },
+    {
+      "id": "reminders-062",
+      "feature_id": "37",
+      "feature": "Doctor Appointment Draft",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "পরের চেকআপের তারিখটা জানিয়ে দাও",
+      "text_en": "Tell me the date of my next check-up"
+    },
+    {
+      "id": "reminders-063",
+      "feature_id": "159",
+      "feature": "Airport Check-in Reminder",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "ফ্লাইটের চেক-ইনের সময় মনে করিয়ে দাও",
+      "text_en": "Remind me when it is time to check in for my flight"
+    },
+    {
+      "id": "reminders-064",
+      "feature_id": "159",
+      "feature": "Airport Check-in Reminder",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "বিমানবন্দরে যাওয়ার সময় হয়ে গেছে কি?",
+      "text_en": "Is it time to leave for the airport?"
+    },
+    {
+      "id": "reminders-065",
+      "feature_id": "159",
+      "feature": "Airport Check-in Reminder",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "আগামীকালের ফ্লাইটের বোর্ডিং টাইম কখন?",
+      "text_en": "What is the boarding time for tomorrow's flight?"
+    },
+    {
+      "id": "reminders-066",
+      "feature_id": "159",
+      "feature": "Airport Check-in Reminder",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "পাসপোর্ট আর টিকিট সঙ্গে নিয়েছি কি না, যাওয়ার আগে মনে করিয়ে দিও",
+      "text_en": "Before I leave, remind me to check whether I have my passport and ticket"
+    },
+    {
+      "id": "reminders-067",
+      "feature_id": "165",
+      "feature": "Vehicle Service Reminder",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "গাড়ির সার্ভিসের সময় হলে জানিয়ে দিও",
+      "text_en": "Let me know when the car is due for service"
+    },
+    {
+      "id": "reminders-068",
+      "feature_id": "165",
+      "feature": "Vehicle Service Reminder",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "বাইকের ইঞ্জিন অয়েল বদলানোর সময় হয়েছে কি?",
+      "text_en": "Is it time to change the bike's engine oil?"
+    },
+    {
+      "id": "reminders-069",
+      "feature_id": "165",
+      "feature": "Vehicle Service Reminder",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "গাড়ির ফিটনেসের মেয়াদ কবে শেষ হচ্ছে?",
+      "text_en": "When does the car's fitness certificate expire?"
+    },
+    {
+      "id": "reminders-070",
+      "feature_id": "544",
+      "feature": "Library Book Finder and Return Reminder",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "লাইব্রেরির বই ফেরত দেওয়ার তারিখ মনে করিয়ে দাও",
+      "text_en": "Remind me of the library book return date"
+    },
+    {
+      "id": "reminders-071",
+      "feature_id": "544",
+      "feature": "Library Book Finder and Return Reminder",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "বইটা ফেরত দেওয়ার সময় হয়ে গেছে, সতর্ক করো",
+      "text_en": "It is time to return the book, alert me"
+    },
+    {
+      "id": "reminders-072",
+      "feature_id": "544",
+      "feature": "Library Book Finder and Return Reminder",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "লাইব্রেরিতে আমার নামে কোনো বই ইস্যু করা আছে?",
+      "text_en": "Is any book issued in my name at the library?"
+    },
+    {
+      "id": "reminders-073",
+      "feature_id": "544",
+      "feature": "Library Book Finder and Return Reminder",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "বই ফেরত দেওয়ার আগের দিন মনে করিয়ে দিও",
+      "text_en": "Remind me the day before the book is due back"
+    },
+    {
+      "id": "reminders-074",
+      "feature_id": "209",
+      "feature": "Appliance Maintenance Reminder",
+      "section": "9. Home & Smart Home",
+      "text_bn": "ফ্রিজের সার্ভিসের সময় মনে করিয়ে দাও",
+      "text_en": "Remind me when the fridge needs servicing"
+    },
+    {
+      "id": "reminders-075",
+      "feature_id": "209",
+      "feature": "Appliance Maintenance Reminder",
+      "section": "9. Home & Smart Home",
+      "text_bn": "এসির ফিল্টার পরিষ্কার করার সময় হয়েছে কি?",
+      "text_en": "Is it time to clean the AC filter?"
+    },
+    {
+      "id": "reminders-076",
+      "feature_id": "209",
+      "feature": "Appliance Maintenance Reminder",
+      "section": "9. Home & Smart Home",
+      "text_bn": "ওয়াশিং মেশিনের চেকআপের কথা মনে করিয়ে দিও",
+      "text_en": "Remind me about the washing machine check-up"
+    },
+    {
+      "id": "reminders-077",
+      "feature_id": "85",
+      "feature": "Tax Reminder & Document Checklist",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "আয়কর রিটার্ন জমা দেওয়ার শেষ তারিখ মনে করিয়ে দাও",
+      "text_en": "Remind me of the last date to file my income tax return"
+    },
+    {
+      "id": "reminders-078",
+      "feature_id": "85",
+      "feature": "Tax Reminder & Document Checklist",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "ট্যাক্সের কাগজপত্র গুছিয়ে রাখার কথা বলো",
+      "text_en": "Remind me to organise my tax documents"
+    },
+    {
+      "id": "reminders-079",
+      "feature_id": "85",
+      "feature": "Tax Reminder & Document Checklist",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "টিআইএন সার্টিফিকেট নবায়নের সময় হলে জানিও",
+      "text_en": "Let me know when it is time to renew the TIN certificate"
+    },
+    {
+      "id": "reminders-080",
+      "feature_id": "78",
+      "feature": "Bill Payment Reminder & Draft",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "বিদ্যুৎ বিল দেওয়ার শেষ তারিখ মনে করিয়ে দাও",
+      "text_en": "Remind me of the last date to pay the electricity bill"
+    },
+    {
+      "id": "reminders-081",
+      "feature_id": "78",
+      "feature": "Bill Payment Reminder & Draft",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "গ্যাস বিলের টাকা পরিশোধের কথা ভুলো না যেন",
+      "text_en": "Don't let me forget to pay the gas bill"
+    },
+    {
+      "id": "reminders-082",
+      "feature_id": "78",
+      "feature": "Bill Payment Reminder & Draft",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "এই মাসের কোন কোন বিল এখনো দেওয়া হয়নি?",
+      "text_en": "Which bills have I not paid yet this month?"
+    },
+    {
+      "id": "reminders-083",
+      "feature_id": "78",
+      "feature": "Bill Payment Reminder & Draft",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "ইন্টারনেট বিলের তারিখ এগিয়ে আসছে, মনে করিয়ে দিও",
+      "text_en": "The internet bill date is coming up, remind me"
+    },
+    {
+      "id": "reminders-084",
+      "feature_id": "78",
+      "feature": "Bill Payment Reminder & Draft",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "পানির বিল দেওয়ার আগে আমাকে সতর্ক করো",
+      "text_en": "Alert me before I have to pay the water bill"
+    },
+    {
+      "id": "reminders-085",
+      "feature_id": "67",
+      "feature": "Morning & Night Routine Builder",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "আমার সকালের রুটিনটা সাজিয়ে দাও",
+      "text_en": "Plan out my morning routine"
+    },
+    {
+      "id": "reminders-086",
+      "feature_id": "67",
+      "feature": "Morning & Night Routine Builder",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "রাতের রুটিন মনে করিয়ে দাও",
+      "text_en": "Remind me of my night routine"
+    },
+    {
+      "id": "reminders-087",
+      "feature_id": "67",
+      "feature": "Morning & Night Routine Builder",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "সকালে ঘুম থেকে ওঠার পর কী কী করব, তালিকা দাও",
+      "text_en": "Give me a list of what to do after waking up in the morning"
+    },
+    {
+      "id": "reminders-088",
+      "feature_id": "67",
+      "feature": "Morning & Night Routine Builder",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "ঘুমানোর আগে ফোন বন্ধ করার কথা মনে করিয়ে দিও",
+      "text_en": "Remind me to switch off my phone before sleeping"
+    },
+    {
+      "id": "reminders-089",
+      "feature_id": "46",
+      "feature": "Leave-Now Location Reminder",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "অফিসে যেতে কখন বের হতে হবে?",
+      "text_en": "When should I leave for the office?"
+    },
+    {
+      "id": "reminders-090",
+      "feature_id": "46",
+      "feature": "Leave-Now Location Reminder",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "ট্রাফিক দেখে বের হওয়ার সময় জানিয়ে দিও",
+      "text_en": "Check the traffic and tell me when to leave"
+    },
+    {
+      "id": "reminders-091",
+      "feature_id": "46",
+      "feature": "Leave-Now Location Reminder",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "ক্লাসে যেতে এখনই বের হওয়ার সময় হয়েছে কি?",
+      "text_en": "Is it time to leave for class right now?"
+    },
+    {
+      "id": "reminders-092",
+      "feature_id": "46",
+      "feature": "Leave-Now Location Reminder",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "মিটিংয়ে দেরি হবে, তাড়াতাড়ি বের হতে মনে করিয়ে দাও",
+      "text_en": "I will be late for the meeting, remind me to leave early"
+    },
+    {
+      "id": "reminders-093",
+      "feature_id": "158",
+      "feature": "Traffic & Departure Alert",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "রাস্তায় জ্যাম আছে কি না জানাও",
+      "text_en": "Tell me if there is traffic on the road"
+    },
+    {
+      "id": "reminders-094",
+      "feature_id": "158",
+      "feature": "Traffic & Departure Alert",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "ঢাকা থেকে চট্টগ্রাম যাওয়ার বাস ছাড়ার সময় মনে করিয়ে দাও",
+      "text_en": "Remind me of the bus departure time from Dhaka to Chattogram"
+    },
+    {
+      "id": "reminders-095",
+      "feature_id": "158",
+      "feature": "Traffic & Departure Alert",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "ট্রেন ছাড়ার আধা ঘণ্টা আগে সতর্ক করো",
+      "text_en": "Alert me half an hour before the train leaves"
+    },
+    {
+      "id": "reminders-096",
+      "feature_id": "158",
+      "feature": "Traffic & Departure Alert",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "বিমানবন্দরের রাস্তায় এখন কেমন জ্যাম?",
+      "text_en": "How bad is the traffic on the airport road right now?"
+    },
+    {
+      "id": "reminders-097",
+      "feature_id": "302",
+      "feature": "Parents Care & Check-in Reminders",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "প্রতি সন্ধ্যায় বাবা-মাকে ফোন করতে মনে করিয়ে দাও",
+      "text_en": "Remind me to phone my parents every evening"
+    },
+    {
+      "id": "reminders-098",
+      "feature_id": "302",
+      "feature": "Parents Care & Check-in Reminders",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "মায়ের ওষুধ খাওয়ার সময়টা আমাকে জানিও",
+      "text_en": "Let me know when it is time for my mother's medicine"
+    },
+    {
+      "id": "reminders-099",
+      "feature_id": "302",
+      "feature": "Parents Care & Check-in Reminders",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "বাবার চেকআপের তারিখ মনে করিয়ে দিও",
+      "text_en": "Remind me of my father's check-up date"
+    },
+    {
+      "id": "reminders-100",
+      "feature_id": "302",
+      "feature": "Parents Care & Check-in Reminders",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "বাবা-মায়ের খোঁজ নেওয়ার কথা ভুলে যেও না",
+      "text_en": "Don't let me forget to check in on my parents"
+    },
+    {
+      "id": "reminders-101",
+      "feature_id": "319",
+      "feature": "Marriage Daily Care Reminders",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "স্ত্রীর জন্মদিনের কথা আগেই মনে করিয়ে দিও",
+      "text_en": "Remind me of my wife's birthday in advance"
+    },
+    {
+      "id": "reminders-102",
+      "feature_id": "319",
+      "feature": "Marriage Daily Care Reminders",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "বিবাহবার্ষিকীর আগের সপ্তাহে জানিয়ে দিও",
+      "text_en": "Let me know a week before our wedding anniversary"
+    },
+    {
+      "id": "reminders-103",
+      "feature_id": "319",
+      "feature": "Marriage Daily Care Reminders",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "সঙ্গীর জন্য উপহার কেনার কথা মনে করিয়ে দাও",
+      "text_en": "Remind me to buy a gift for my partner"
+    },
+    {
+      "id": "reminders-104",
+      "feature_id": "8",
+      "feature": "Follow-up Nudge",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "স্যারকে পাঠানো মেইলের উত্তর এখনো আসেনি, মনে করিয়ে দাও",
+      "text_en": "The reply to the email I sent to sir has not come yet, remind me"
+    },
+    {
+      "id": "reminders-105",
+      "feature_id": "8",
+      "feature": "Follow-up Nudge",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "গত সপ্তাহে যে মেইলটা পাঠিয়েছিলাম, তার ফলো-আপের সময় হয়েছে কি?",
+      "text_en": "Is it time to follow up on the email I sent last week?"
+    },
+    {
+      "id": "reminders-106",
+      "feature_id": "8",
+      "feature": "Follow-up Nudge",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "ক্লায়েন্টের উত্তরের অপেক্ষায় আছি, দুদিন পর আবার মনে করিয়ে দিও",
+      "text_en": "I am waiting for the client's reply, remind me again in two days"
+    },
+    {
+      "id": "reminders-107",
+      "feature_id": "8",
+      "feature": "Follow-up Nudge",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "যাদেরকে এখনো উত্তর দিইনি, তাদের তালিকা দেখাও",
+      "text_en": "Show me the list of people I have not replied to yet"
+    },
+    {
+      "id": "reminders-108",
+      "feature_id": "13",
+      "feature": "Priority Sender Alert",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "স্যারের মেইল এলেই আমাকে সঙ্গে সঙ্গে জানিও",
+      "text_en": "Let me know immediately when an email arrives from sir"
+    },
+    {
+      "id": "reminders-109",
+      "feature_id": "13",
+      "feature": "Priority Sender Alert",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "বসের মেসেজ এলে সতর্ক করো",
+      "text_en": "Alert me when a message comes from my boss"
+    },
+    {
+      "id": "reminders-110",
+      "feature_id": "13",
+      "feature": "Priority Sender Alert",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "গুরুত্বপূর্ণ কারও মেইল এলে আলাদা করে জানিও",
+      "text_en": "Let me know separately when an important person's email arrives"
+    },
+    {
+      "id": "reminders-111",
+      "feature_id": "48",
+      "feature": "Sleep Schedule Planner",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "রাত ১১টায় ঘুমাতে যাওয়ার কথা মনে করিয়ে দাও",
+      "text_en": "Remind me to go to sleep at 11pm"
+    },
+    {
+      "id": "reminders-112",
+      "feature_id": "48",
+      "feature": "Sleep Schedule Planner",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "সকাল ৬টায় ঘুম থেকে ডেকে দিও",
+      "text_en": "Wake me up at 6am"
+    },
+    {
+      "id": "reminders-113",
+      "feature_id": "48",
+      "feature": "Sleep Schedule Planner",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "আমার ঘুমের সময়সূচিটা ঠিক করে দাও",
+      "text_en": "Fix my sleep schedule for me"
+    },
+    {
+      "id": "reminders-114",
+      "feature_id": "48",
+      "feature": "Sleep Schedule Planner",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "পরীক্ষার আগে ভালো ঘুমের পরিকল্পনা দাও",
+      "text_en": "Give me a good sleep plan before the exam"
+    },
+    {
+      "id": "reminders-115",
+      "feature_id": "218",
+      "feature": "Load-Shedding Schedule Alert",
+      "section": "9. Home & Smart Home",
+      "text_bn": "আজ বিদ্যুৎ কখন যাবে জানাও",
+      "text_en": "Tell me when the power will go off today"
+    },
+    {
+      "id": "reminders-116",
+      "feature_id": "218",
+      "feature": "Load-Shedding Schedule Alert",
+      "section": "9. Home & Smart Home",
+      "text_bn": "লোডশেডিংয়ের আগে ফোন চার্জ দেওয়ার কথা মনে করিয়ে দিও",
+      "text_en": "Remind me to charge my phone before the load-shedding"
+    },
+    {
+      "id": "reminders-117",
+      "feature_id": "218",
+      "feature": "Load-Shedding Schedule Alert",
+      "section": "9. Home & Smart Home",
+      "text_bn": "বিদ্যুৎ আসার সময় হলে জানিয়ে দিও",
+      "text_en": "Let me know when the power is about to come back"
+    },
+    {
+      "id": "reminders-118",
+      "feature_id": "218",
+      "feature": "Load-Shedding Schedule Alert",
+      "section": "9. Home & Smart Home",
+      "text_bn": "কাল লোডশেডিংয়ের সময়সূচি কেমন হবে?",
+      "text_en": "What will the load-shedding schedule be like tomorrow?"
+    },
+    {
+      "id": "reminders-119",
+      "feature_id": "155",
+      "feature": "Passport Expiry & Renewal",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "পাসপোর্ট নবায়নের সময় হলে মনে করিয়ে দাও",
+      "text_en": "Remind me when it is time to renew my passport"
+    },
+    {
+      "id": "reminders-120",
+      "feature_id": "155",
+      "feature": "Passport Expiry & Renewal",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "পাসপোর্টের মেয়াদ আর কত দিন আছে?",
+      "text_en": "How many days are left on my passport?"
+    },
+    {
+      "id": "reminders-121",
+      "feature_id": "155",
+      "feature": "Passport Expiry & Renewal",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "পাসপোর্টের মেয়াদ শেষ হওয়ার তিন মাস আগে জানিও",
+      "text_en": "Let me know three months before my passport expires"
+    },
+    {
+      "id": "reminders-122",
+      "feature_id": "166",
+      "feature": "Driving Licence Renewal",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "ড্রাইভিং লাইসেন্স নবায়নের তারিখ মনে করিয়ে দাও",
+      "text_en": "Remind me of the driving licence renewal date"
+    },
+    {
+      "id": "reminders-123",
+      "feature_id": "166",
+      "feature": "Driving Licence Renewal",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "লাইসেন্সের মেয়াদ কবে শেষ হবে?",
+      "text_en": "When does my licence expire?"
+    },
+    {
+      "id": "reminders-124",
+      "feature_id": "166",
+      "feature": "Driving Licence Renewal",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "লাইসেন্স নবায়নের কাগজপত্র গোছাতে মনে করিয়ে দিও",
+      "text_en": "Remind me to prepare the documents for licence renewal"
+    },
+    {
+      "id": "reminders-125",
+      "feature_id": "92",
+      "feature": "Subscription Manager",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "কোন সাবস্ক্রিপশনের মেয়াদ শেষ হতে যাচ্ছে?",
+      "text_en": "Which subscription is about to expire?"
+    },
+    {
+      "id": "reminders-126",
+      "feature_id": "92",
+      "feature": "Subscription Manager",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "নেটফ্লিক্সের বিলের তারিখ মনে করিয়ে দাও",
+      "text_en": "Remind me of the Netflix bill date"
+    },
+    {
+      "id": "reminders-127",
+      "feature_id": "92",
+      "feature": "Subscription Manager",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "অপ্রয়োজনীয় সাবস্ক্রিপশন বাতিলের কথা মনে করিয়ে দিও",
+      "text_en": "Remind me to cancel the subscriptions I do not need"
+    },
+    {
+      "id": "reminders-128",
+      "feature_id": "59",
+      "feature": "Pomodoro Focus Timer",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "২৫ মিনিটের ফোকাস টাইমার চালু করো",
+      "text_en": "Start a 25-minute focus timer"
+    },
+    {
+      "id": "reminders-129",
+      "feature_id": "59",
+      "feature": "Pomodoro Focus Timer",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "পড়ার সময় প্রতি ২৫ মিনিট পর বিরতি নিতে মনে করিয়ে দাও",
+      "text_en": "Remind me to take a break every 25 minutes while studying"
+    },
+    {
+      "id": "reminders-130",
+      "feature_id": "59",
+      "feature": "Pomodoro Focus Timer",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "এক ঘণ্টা পড়ার পর আমাকে বিশ্রাম নিতে বলো",
+      "text_en": "Tell me to take a rest after studying for an hour"
+    },
+    {
+      "id": "reminders-131",
+      "feature_id": "59",
+      "feature": "Pomodoro Focus Timer",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "টাইমার শেষ হলে জানিয়ে দিও",
+      "text_en": "Let me know when the timer ends"
+    },
+    {
+      "id": "reminders-132",
+      "feature_id": "606",
+      "feature": "Elderly Person Living Alone Daily Voice Check-in",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "প্রতিদিন সকালে দাদির খোঁজ নিতে মনে করিয়ে দাও",
+      "text_en": "Remind me to check on my grandmother every morning"
+    },
+    {
+      "id": "reminders-133",
+      "feature_id": "606",
+      "feature": "Elderly Person Living Alone Daily Voice Check-in",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "একা থাকা বাবার সঙ্গে কথা বলার কথা ভুলো না যেন",
+      "text_en": "Don't let me forget to talk to my father who lives alone"
+    },
+    {
+      "id": "reminders-134",
+      "feature_id": "606",
+      "feature": "Elderly Person Living Alone Daily Voice Check-in",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "নানুর ওষুধের সময় মনে করিয়ে দিও",
+      "text_en": "Remind me about my grandmother's medicine time"
+    },
+    {
+      "id": "reminders-135",
+      "feature_id": "590",
+      "feature": "Attendance Tracker & Low-Attendance Warning",
+      "section": "21. Students — ছাত্রজীবন, টাকা ও সুস্থতা",
+      "text_bn": "আমার উপস্থিতি কমে গেলে সতর্ক করো",
+      "text_en": "Alert me when my attendance drops"
+    },
+    {
+      "id": "reminders-136",
+      "feature_id": "590",
+      "feature": "Attendance Tracker & Low-Attendance Warning",
+      "section": "21. Students — ছাত্রজীবন, টাকা ও সুস্থতা",
+      "text_bn": "এই সপ্তাহে কয়টা ক্লাস মিস করেছি?",
+      "text_en": "How many classes did I miss this week?"
+    },
+    {
+      "id": "reminders-137",
+      "feature_id": "590",
+      "feature": "Attendance Tracker & Low-Attendance Warning",
+      "section": "21. Students — ছাত্রজীবন, টাকা ও সুস্থতা",
+      "text_bn": "উপস্থিতি ৭৫ শতাংশের নিচে গেলে জানিয়ে দিও",
+      "text_en": "Let me know if my attendance goes below 75 percent"
+    },
+    {
+      "id": "reminders-138",
+      "feature_id": "44",
+      "feature": "Work-Life Balance Alert",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "অতিরিক্ত কাজ করলে আমাকে সতর্ক করো",
+      "text_en": "Alert me when I am overworking"
+    },
+    {
+      "id": "reminders-139",
+      "feature_id": "44",
+      "feature": "Work-Life Balance Alert",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "সন্ধ্যার পর অফিসের কাজ বন্ধ করতে মনে করিয়ে দাও",
+      "text_en": "Remind me to stop office work after the evening"
+    },
+    {
+      "id": "reminders-140",
+      "feature_id": "44",
+      "feature": "Work-Life Balance Alert",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "টানা অনেকক্ষণ কাজ করলে বিরতি নিতে বলো",
+      "text_en": "Tell me to take a break when I have been working non-stop for a long time"
+    },
+    {
+      "id": "reminders-141",
+      "feature_id": "43",
+      "feature": "Ramadan & Festival Planner",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "সেহরির সময় মনে করিয়ে দাও",
+      "text_en": "Remind me of the sehri time"
+    },
+    {
+      "id": "reminders-142",
+      "feature_id": "43",
+      "feature": "Ramadan & Festival Planner",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "ইফতারের আধা ঘণ্টা আগে জানিয়ে দিও",
+      "text_en": "Let me know half an hour before iftar"
+    },
+    {
+      "id": "reminders-143",
+      "feature_id": "43",
+      "feature": "Ramadan & Festival Planner",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "ঈদের আর কত দিন বাকি?",
+      "text_en": "How many days are left until Eid?"
+    }
+  ]
+}

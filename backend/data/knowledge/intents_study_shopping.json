@@ -1,0 +1,1934 @@
+{
+  "version": "1.0",
+  "date": "2026-12-06",
+  "domain": "study plans, quizzes, notes, shopping lists, bills and expenses",
+  "language": "bn+en",
+  "counts": {
+    "total": 240
+  },
+  "sources": [
+    "630-feature registry: hidden_files/features-part-A..G.json (his agent's own feature list)"
+  ],
+  "entries": [
+    {
+      "id": "study-shopping-001",
+      "feature_id": "251",
+      "feature": "Personal Study Plan Builder",
+      "section": "11. Learning & Education",
+      "text_bn": "আমার জন্য একটা পড়ার পরিকল্পনা বানিয়ে দাও",
+      "text_en": "Make a study plan for me"
+    },
+    {
+      "id": "study-shopping-002",
+      "feature_id": "251",
+      "feature": "Personal Study Plan Builder",
+      "section": "11. Learning & Education",
+      "text_bn": "পরীক্ষার আগে ৩০ দিনের পড়ার রুটিন সাজিয়ে দাও",
+      "text_en": "Arrange a 30-day study routine before the exam"
+    },
+    {
+      "id": "study-shopping-003",
+      "feature_id": "251",
+      "feature": "Personal Study Plan Builder",
+      "section": "11. Learning & Education",
+      "text_bn": "আমার দুর্বল বিষয়গুলো মাথায় রেখে পড়ার পরিকল্পনা করো",
+      "text_en": "Make a study plan keeping my weak subjects in mind"
+    },
+    {
+      "id": "study-shopping-004",
+      "feature_id": "61",
+      "feature": "Study Schedule & Revision Plan",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "এই সপ্তাহের পড়ার সময়সূচি বানিয়ে দাও",
+      "text_en": "Make this week's study schedule"
+    },
+    {
+      "id": "study-shopping-005",
+      "feature_id": "61",
+      "feature": "Study Schedule & Revision Plan",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "রিভিশনের জন্য একটা পরিকল্পনা দাও",
+      "text_en": "Give me a plan for revision"
+    },
+    {
+      "id": "study-shopping-006",
+      "feature_id": "61",
+      "feature": "Study Schedule & Revision Plan",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "প্রতিদিন কত ঘণ্টা পড়ব, হিসাব করে দাও",
+      "text_en": "Work out how many hours I should study each day"
+    },
+    {
+      "id": "study-shopping-007",
+      "feature_id": "38",
+      "feature": "Class & Exam Timetable",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "আমার ক্লাসের সময়সূচিটা দেখাও",
+      "text_en": "Show me my class timetable"
+    },
+    {
+      "id": "study-shopping-008",
+      "feature_id": "38",
+      "feature": "Class & Exam Timetable",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "পরীক্ষার রুটিনটা সাজিয়ে দাও",
+      "text_en": "Arrange the exam routine"
+    },
+    {
+      "id": "study-shopping-009",
+      "feature_id": "38",
+      "feature": "Class & Exam Timetable",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "আগামীকাল কোন কোন ক্লাস আছে?",
+      "text_en": "Which classes do I have tomorrow?"
+    },
+    {
+      "id": "study-shopping-010",
+      "feature_id": "252",
+      "feature": "Homework & Assignment Tracker",
+      "section": "11. Learning & Education",
+      "text_bn": "আজকের হোমওয়ার্কগুলো কী কী?",
+      "text_en": "What is today's homework?"
+    },
+    {
+      "id": "study-shopping-011",
+      "feature_id": "252",
+      "feature": "Homework & Assignment Tracker",
+      "section": "11. Learning & Education",
+      "text_bn": "কোন হোমওয়ার্ক এখনো শেষ হয়নি, দেখাও",
+      "text_en": "Show me which homework is not finished yet"
+    },
+    {
+      "id": "study-shopping-012",
+      "feature_id": "252",
+      "feature": "Homework & Assignment Tracker",
+      "section": "11. Learning & Education",
+      "text_bn": "হোমওয়ার্ক জমা দেওয়ার তারিখগুলো মনে করিয়ে দাও",
+      "text_en": "Remind me of the homework submission dates"
+    },
+    {
+      "id": "study-shopping-013",
+      "feature_id": "253",
+      "feature": "Flashcards from Notes",
+      "section": "11. Learning & Education",
+      "text_bn": "আমার নোট থেকে ফ্ল্যাশকার্ড বানিয়ে দাও",
+      "text_en": "Make flashcards from my notes"
+    },
+    {
+      "id": "study-shopping-014",
+      "feature_id": "253",
+      "feature": "Flashcards from Notes",
+      "section": "11. Learning & Education",
+      "text_bn": "পরীক্ষার জন্য গুরুত্বপূর্ণ প্রশ্নের কার্ড তৈরি করো",
+      "text_en": "Create cards of important questions for the exam"
+    },
+    {
+      "id": "study-shopping-015",
+      "feature_id": "253",
+      "feature": "Flashcards from Notes",
+      "section": "11. Learning & Education",
+      "text_bn": "এই অধ্যায়ের মূল পয়েন্টগুলো কার্ড আকারে দাও",
+      "text_en": "Give me the main points of this chapter as cards"
+    },
+    {
+      "id": "study-shopping-016",
+      "feature_id": "254",
+      "feature": "Mock Tests & Self-Assessment",
+      "section": "11. Learning & Education",
+      "text_bn": "আমার জন্য একটা মক টেস্ট বানিয়ে দাও",
+      "text_en": "Make a mock test for me"
+    },
+    {
+      "id": "study-shopping-017",
+      "feature_id": "254",
+      "feature": "Mock Tests & Self-Assessment",
+      "section": "11. Learning & Education",
+      "text_bn": "নিজেকে যাচাই করার জন্য কিছু প্রশ্ন দাও",
+      "text_en": "Give me some questions to test myself"
+    },
+    {
+      "id": "study-shopping-018",
+      "feature_id": "254",
+      "feature": "Mock Tests & Self-Assessment",
+      "section": "11. Learning & Education",
+      "text_bn": "গণিতের একটা মডেল টেস্ট নাও",
+      "text_en": "Take a model test in maths for me"
+    },
+    {
+      "id": "study-shopping-019",
+      "feature_id": "255",
+      "feature": "Daily Language Learning Practice",
+      "section": "11. Learning & Education",
+      "text_bn": "আজ ইংরেজি শেখার অনুশীলন দাও",
+      "text_en": "Give me today's English learning practice"
+    },
+    {
+      "id": "study-shopping-020",
+      "feature_id": "255",
+      "feature": "Daily Language Learning Practice",
+      "section": "11. Learning & Education",
+      "text_bn": "প্রতিদিন নতুন পাঁচটা ইংরেজি শব্দ শেখাও",
+      "text_en": "Teach me five new English words every day"
+    },
+    {
+      "id": "study-shopping-021",
+      "feature_id": "255",
+      "feature": "Daily Language Learning Practice",
+      "section": "11. Learning & Education",
+      "text_bn": "ইংরেজি বলার অনুশীলন করতে সাহায্য করো",
+      "text_en": "Help me practise speaking English"
+    },
+    {
+      "id": "study-shopping-022",
+      "feature_id": "256",
+      "feature": "Book Summaries & Key Points",
+      "section": "11. Learning & Education",
+      "text_bn": "এই বইটার সারাংশ লিখে দাও",
+      "text_en": "Write a summary of this book"
+    },
+    {
+      "id": "study-shopping-023",
+      "feature_id": "256",
+      "feature": "Book Summaries & Key Points",
+      "section": "11. Learning & Education",
+      "text_bn": "বইয়ের গুরুত্বপূর্ণ পয়েন্টগুলো বের করে দাও",
+      "text_en": "Pull out the important points of the book"
+    },
+    {
+      "id": "study-shopping-024",
+      "feature_id": "257",
+      "feature": "Online Course Finder & Comparison",
+      "section": "11. Learning & Education",
+      "text_bn": "ভালো একটা অনলাইন কোর্স খুঁজে দাও",
+      "text_en": "Find me a good online course"
+    },
+    {
+      "id": "study-shopping-025",
+      "feature_id": "257",
+      "feature": "Online Course Finder & Comparison",
+      "section": "11. Learning & Education",
+      "text_bn": "পাইথন শেখার সেরা কোর্স কোনটা?",
+      "text_en": "Which is the best course to learn Python?"
+    },
+    {
+      "id": "study-shopping-026",
+      "feature_id": "257",
+      "feature": "Online Course Finder & Comparison",
+      "section": "11. Learning & Education",
+      "text_bn": "দুটো কোর্সের মধ্যে তুলনা করে দাও",
+      "text_en": "Compare the two courses for me"
+    },
+    {
+      "id": "study-shopping-027",
+      "feature_id": "259",
+      "feature": "Child Study Monitoring for Parents",
+      "section": "11. Learning & Education",
+      "text_bn": "আমার সন্তানের পড়াশোনার অগ্রগতি দেখাও",
+      "text_en": "Show me my child's study progress"
+    },
+    {
+      "id": "study-shopping-028",
+      "feature_id": "259",
+      "feature": "Child Study Monitoring for Parents",
+      "section": "11. Learning & Education",
+      "text_bn": "ছেলের পরীক্ষার ফল কেমন হয়েছে?",
+      "text_en": "How did my son do in the exam?"
+    },
+    {
+      "id": "study-shopping-029",
+      "feature_id": "259",
+      "feature": "Child Study Monitoring for Parents",
+      "section": "11. Learning & Education",
+      "text_bn": "মেয়ের পড়ার রুটিনটা সাজিয়ে দাও",
+      "text_en": "Arrange my daughter's study routine"
+    },
+    {
+      "id": "study-shopping-030",
+      "feature_id": "260",
+      "feature": "Skill Learning Roadmap",
+      "section": "11. Learning & Education",
+      "text_bn": "ওয়েব ডেভেলপমেন্ট শেখার রোডম্যাপ দাও",
+      "text_en": "Give me a roadmap to learn web development"
+    },
+    {
+      "id": "study-shopping-031",
+      "feature_id": "260",
+      "feature": "Skill Learning Roadmap",
+      "section": "11. Learning & Education",
+      "text_bn": "নতুন দক্ষতা শেখার পরিকল্পনা বানিয়ে দাও",
+      "text_en": "Make a plan to learn a new skill"
+    },
+    {
+      "id": "study-shopping-032",
+      "feature_id": "260",
+      "feature": "Skill Learning Roadmap",
+      "section": "11. Learning & Education",
+      "text_bn": "গ্রাফিক ডিজাইন শিখতে কোথা থেকে শুরু করব?",
+      "text_en": "Where should I start to learn graphic design?"
+    },
+    {
+      "id": "study-shopping-033",
+      "feature_id": "262",
+      "feature": "Last-Minute Revision Planner",
+      "section": "11. Learning & Education",
+      "text_bn": "পরীক্ষার আগের দিনের রিভিশন পরিকল্পনা দাও",
+      "text_en": "Give me a revision plan for the day before the exam"
+    },
+    {
+      "id": "study-shopping-034",
+      "feature_id": "262",
+      "feature": "Last-Minute Revision Planner",
+      "section": "11. Learning & Education",
+      "text_bn": "শেষ মুহূর্তে কী কী পড়ব, তালিকা করে দাও",
+      "text_en": "List what I should study at the last minute"
+    },
+    {
+      "id": "study-shopping-035",
+      "feature_id": "262",
+      "feature": "Last-Minute Revision Planner",
+      "section": "11. Learning & Education",
+      "text_bn": "এক রাতে পুরো সিলেবাস রিভিশন করার পরিকল্পনা বানাও",
+      "text_en": "Make a plan to revise the whole syllabus in one night"
+    },
+    {
+      "id": "study-shopping-036",
+      "feature_id": "263",
+      "feature": "Spelling & Grammar Checker",
+      "section": "11. Learning & Education",
+      "text_bn": "আমার লেখার বানান ভুলগুলো ঠিক করে দাও",
+      "text_en": "Fix the spelling mistakes in my writing"
+    },
+    {
+      "id": "study-shopping-037",
+      "feature_id": "263",
+      "feature": "Spelling & Grammar Checker",
+      "section": "11. Learning & Education",
+      "text_bn": "এই অনুচ্ছেদের ব্যাকরণ ঠিক আছে কি না দেখো",
+      "text_en": "Check whether the grammar of this paragraph is correct"
+    },
+    {
+      "id": "study-shopping-038",
+      "feature_id": "264",
+      "feature": "Step-by-Step Math Problem Solver",
+      "section": "11. Learning & Education",
+      "text_bn": "এই অঙ্কটা ধাপে ধাপে সমাধান করে দাও",
+      "text_en": "Solve this maths problem step by step"
+    },
+    {
+      "id": "study-shopping-039",
+      "feature_id": "264",
+      "feature": "Step-by-Step Math Problem Solver",
+      "section": "11. Learning & Education",
+      "text_bn": "গণিতের এই সমস্যাটা বুঝিয়ে দাও",
+      "text_en": "Explain this maths problem to me"
+    },
+    {
+      "id": "study-shopping-040",
+      "feature_id": "264",
+      "feature": "Step-by-Step Math Problem Solver",
+      "section": "11. Learning & Education",
+      "text_bn": "বীজগণিতের অঙ্কটা কীভাবে করব?",
+      "text_en": "How do I do this algebra problem?"
+    },
+    {
+      "id": "study-shopping-041",
+      "feature_id": "265",
+      "feature": "Job & Admission Exam Preparation",
+      "section": "11. Learning & Education",
+      "text_bn": "ভর্তি পরীক্ষার প্রস্তুতি পরিকল্পনা দাও",
+      "text_en": "Give me a preparation plan for the admission test"
+    },
+    {
+      "id": "study-shopping-042",
+      "feature_id": "265",
+      "feature": "Job & Admission Exam Preparation",
+      "section": "11. Learning & Education",
+      "text_bn": "বিসিএস পরীক্ষার জন্য কী কী পড়ব?",
+      "text_en": "What should I study for the BCS exam?"
+    },
+    {
+      "id": "study-shopping-043",
+      "feature_id": "265",
+      "feature": "Job & Admission Exam Preparation",
+      "section": "11. Learning & Education",
+      "text_bn": "চাকরির পরীক্ষার প্রস্তুতি শুরু করতে সাহায্য করো",
+      "text_en": "Help me start preparing for the job exam"
+    },
+    {
+      "id": "study-shopping-044",
+      "feature_id": "271",
+      "feature": "Study Habit & Focus Tracker",
+      "section": "11. Learning & Education",
+      "text_bn": "আমার পড়ার অভ্যাসটা ট্র্যাক করো",
+      "text_en": "Track my study habits"
+    },
+    {
+      "id": "study-shopping-045",
+      "feature_id": "271",
+      "feature": "Study Habit & Focus Tracker",
+      "section": "11. Learning & Education",
+      "text_bn": "আজ কত ঘণ্টা পড়েছি?",
+      "text_en": "How many hours did I study today?"
+    },
+    {
+      "id": "study-shopping-046",
+      "feature_id": "271",
+      "feature": "Study Habit & Focus Tracker",
+      "section": "11. Learning & Education",
+      "text_bn": "পড়ায় মনোযোগ ধরে রাখতে সাহায্য করো",
+      "text_en": "Help me stay focused on my studies"
+    },
+    {
+      "id": "study-shopping-047",
+      "feature_id": "272",
+      "feature": "Topic Video Lecture Finder",
+      "section": "11. Learning & Education",
+      "text_bn": "এই বিষয়ে ভালো ভিডিও লেকচার খুঁজে দাও",
+      "text_en": "Find a good video lecture on this topic"
+    },
+    {
+      "id": "study-shopping-048",
+      "feature_id": "272",
+      "feature": "Topic Video Lecture Finder",
+      "section": "11. Learning & Education",
+      "text_bn": "পদার্থবিজ্ঞানের এই অধ্যায়ের ভিডিও দেখাও",
+      "text_en": "Show me a video on this physics chapter"
+    },
+    {
+      "id": "study-shopping-049",
+      "feature_id": "273",
+      "feature": "Quiz & Competition Preparation",
+      "section": "11. Learning & Education",
+      "text_bn": "কুইজের জন্য প্রশ্ন বানিয়ে দাও",
+      "text_en": "Make questions for the quiz"
+    },
+    {
+      "id": "study-shopping-050",
+      "feature_id": "273",
+      "feature": "Quiz & Competition Preparation",
+      "section": "11. Learning & Education",
+      "text_bn": "প্রতিযোগিতার প্রস্তুতির জন্য অনুশীলন দাও",
+      "text_en": "Give me practice for the competition preparation"
+    },
+    {
+      "id": "study-shopping-051",
+      "feature_id": "273",
+      "feature": "Quiz & Competition Preparation",
+      "section": "11. Learning & Education",
+      "text_bn": "আমাকে কুইজ খেলতে সাহায্য করো",
+      "text_en": "Help me play the quiz"
+    },
+    {
+      "id": "study-shopping-052",
+      "feature_id": "274",
+      "feature": "New Technology Learning & Updates",
+      "section": "11. Learning & Education",
+      "text_bn": "নতুন প্রযুক্তি সম্পর্কে শেখাও",
+      "text_en": "Teach me about new technology"
+    },
+    {
+      "id": "study-shopping-053",
+      "feature_id": "274",
+      "feature": "New Technology Learning & Updates",
+      "section": "11. Learning & Education",
+      "text_bn": "এআই নিয়ে নতুন কী হচ্ছে, জানাও",
+      "text_en": "Tell me what is new in AI"
+    },
+    {
+      "id": "study-shopping-054",
+      "feature_id": "274",
+      "feature": "New Technology Learning & Updates",
+      "section": "11. Learning & Education",
+      "text_bn": "প্রযুক্তির নতুন খবরগুলো দাও",
+      "text_en": "Give me the latest technology news"
+    },
+    {
+      "id": "study-shopping-055",
+      "feature_id": "275",
+      "feature": "Education Cost & Scholarship Finder",
+      "section": "11. Learning & Education",
+      "text_bn": "আমার জন্য স্কলারশিপ খুঁজে দাও",
+      "text_en": "Find scholarships for me"
+    },
+    {
+      "id": "study-shopping-056",
+      "feature_id": "275",
+      "feature": "Education Cost & Scholarship Finder",
+      "section": "11. Learning & Education",
+      "text_bn": "বিদেশে পড়ার খরচ কেমন হবে?",
+      "text_en": "How much will it cost to study abroad?"
+    },
+    {
+      "id": "study-shopping-057",
+      "feature_id": "275",
+      "feature": "Education Cost & Scholarship Finder",
+      "section": "11. Learning & Education",
+      "text_bn": "ভালো একটা বৃত্তির খোঁজ দাও",
+      "text_en": "Find me a good scholarship"
+    },
+    {
+      "id": "study-shopping-058",
+      "feature_id": "501",
+      "feature": "Syllabus Chapter Progress Tracker",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "সিলেবাসের কোন কোন অধ্যায় শেষ হয়েছে, দেখাও",
+      "text_en": "Show me which syllabus chapters are finished"
+    },
+    {
+      "id": "study-shopping-059",
+      "feature_id": "501",
+      "feature": "Syllabus Chapter Progress Tracker",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "আমার অধ্যায়ভিত্তিক অগ্রগতি দেখাও",
+      "text_en": "Show me my chapter-wise progress"
+    },
+    {
+      "id": "study-shopping-060",
+      "feature_id": "501",
+      "feature": "Syllabus Chapter Progress Tracker",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "কোন অধ্যায় এখনো বাকি আছে?",
+      "text_en": "Which chapters are still left?"
+    },
+    {
+      "id": "study-shopping-061",
+      "feature_id": "503",
+      "feature": "Chapter-wise Spaced Revision Cycle",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "অধ্যায়ভিত্তিক রিভিশনের চক্র বানিয়ে দাও",
+      "text_en": "Make a chapter-wise revision cycle"
+    },
+    {
+      "id": "study-shopping-062",
+      "feature_id": "503",
+      "feature": "Chapter-wise Spaced Revision Cycle",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "কোন অধ্যায় কবে রিভিশন করব, সাজিয়ে দাও",
+      "text_en": "Arrange which chapter I will revise on which day"
+    },
+    {
+      "id": "study-shopping-063",
+      "feature_id": "504",
+      "feature": "MCQ Practice from Your Own Notes",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "আমার নোট থেকে এমসিকিউ প্রশ্ন বানিয়ে দাও",
+      "text_en": "Make MCQ questions from my notes"
+    },
+    {
+      "id": "study-shopping-064",
+      "feature_id": "504",
+      "feature": "MCQ Practice from Your Own Notes",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "এই অধ্যায় থেকে ২০টা এমসিকিউ দাও",
+      "text_en": "Give me 20 MCQs from this chapter"
+    },
+    {
+      "id": "study-shopping-065",
+      "feature_id": "504",
+      "feature": "MCQ Practice from Your Own Notes",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "এমসিকিউ অনুশীলন করতে চাই",
+      "text_en": "I want to practise MCQs"
+    },
+    {
+      "id": "study-shopping-066",
+      "feature_id": "505",
+      "feature": "Board Question Pattern Analysis",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "বোর্ড পরীক্ষায় কোন ধরনের প্রশ্ন বেশি আসে?",
+      "text_en": "What kind of questions come most in the board exam?"
+    },
+    {
+      "id": "study-shopping-067",
+      "feature_id": "505",
+      "feature": "Board Question Pattern Analysis",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "গত বছরের বোর্ড প্রশ্ন বিশ্লেষণ করে দাও",
+      "text_en": "Analyse last year's board questions for me"
+    },
+    {
+      "id": "study-shopping-068",
+      "feature_id": "505",
+      "feature": "Board Question Pattern Analysis",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "কোন অধ্যায় থেকে বেশি নম্বর আসে?",
+      "text_en": "Which chapter carries the most marks?"
+    },
+    {
+      "id": "study-shopping-069",
+      "feature_id": "506",
+      "feature": "Exam Time-Management Trainer",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "পরীক্ষার হলে সময় কীভাবে ব্যবহার করব, শেখাও",
+      "text_en": "Teach me how to manage time in the exam hall"
+    },
+    {
+      "id": "study-shopping-070",
+      "feature_id": "506",
+      "feature": "Exam Time-Management Trainer",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "তিন ঘণ্টার পরীক্ষায় সময় ভাগ করে দাও",
+      "text_en": "Divide the time for a three-hour exam"
+    },
+    {
+      "id": "study-shopping-071",
+      "feature_id": "507",
+      "feature": "Weak Chapter Detector from Test Results",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "আমার দুর্বল অধ্যায় কোনগুলো, বের করে দাও",
+      "text_en": "Find out which chapters are my weak ones"
+    },
+    {
+      "id": "study-shopping-072",
+      "feature_id": "507",
+      "feature": "Weak Chapter Detector from Test Results",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "পরীক্ষার ফল দেখে দুর্বল বিষয়গুলো চিহ্নিত করো",
+      "text_en": "Identify the weak subjects from my exam results"
+    },
+    {
+      "id": "study-shopping-073",
+      "feature_id": "509",
+      "feature": "Viva and Oral Exam Practice Partner",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "ভাইভার জন্য অনুশীলন করাও",
+      "text_en": "Practise me for the viva"
+    },
+    {
+      "id": "study-shopping-074",
+      "feature_id": "509",
+      "feature": "Viva and Oral Exam Practice Partner",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "মৌখিক পরীক্ষার প্রশ্ন করে আমাকে প্রস্তুত করো",
+      "text_en": "Ask me oral exam questions and prepare me"
+    },
+    {
+      "id": "study-shopping-075",
+      "feature_id": "510",
+      "feature": "Practical Exam Preparation (Experiment Steps)",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "প্র্যাকটিক্যাল পরীক্ষার জন্য পরীক্ষণের ধাপগুলো লিখে দাও",
+      "text_en": "Write the steps of the experiment for the practical exam"
+    },
+    {
+      "id": "study-shopping-076",
+      "feature_id": "510",
+      "feature": "Practical Exam Preparation (Experiment Steps)",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "ল্যাব পরীক্ষার প্রস্তুতি নিতে সাহায্য করো",
+      "text_en": "Help me prepare for the lab exam"
+    },
+    {
+      "id": "study-shopping-077",
+      "feature_id": "511",
+      "feature": "Answer Script Presentation Coach",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "উত্তরপত্র সুন্দর করে লেখার কৌশল শেখাও",
+      "text_en": "Teach me the techniques for writing a beautiful answer script"
+    },
+    {
+      "id": "study-shopping-078",
+      "feature_id": "511",
+      "feature": "Answer Script Presentation Coach",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "পরীক্ষায় ভালো নম্বর পেতে উত্তর কীভাবে লিখব?",
+      "text_en": "How should I write answers to get good marks in the exam?"
+    },
+    {
+      "id": "study-shopping-079",
+      "feature_id": "512",
+      "feature": "Maths Formula Sheet and Mistake Log",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "গণিতের সূত্রের তালিকা বানিয়ে দাও",
+      "text_en": "Make a list of maths formulas"
+    },
+    {
+      "id": "study-shopping-080",
+      "feature_id": "512",
+      "feature": "Maths Formula Sheet and Mistake Log",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "আমার ভুলগুলোর রেকর্ড রাখো",
+      "text_en": "Keep a record of my mistakes"
+    },
+    {
+      "id": "study-shopping-081",
+      "feature_id": "512",
+      "feature": "Maths Formula Sheet and Mistake Log",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "সূত্রগুলো এক জায়গায় সাজিয়ে দাও",
+      "text_en": "Arrange the formulas in one place"
+    },
+    {
+      "id": "study-shopping-082",
+      "feature_id": "513",
+      "feature": "Science Diagram Practice with Labels",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "বিজ্ঞানের চিত্র আঁকার অনুশীলন করাও",
+      "text_en": "Make me practise drawing science diagrams"
+    },
+    {
+      "id": "study-shopping-083",
+      "feature_id": "513",
+      "feature": "Science Diagram Practice with Labels",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "এই চিত্রটার লেবেলগুলো শেখাও",
+      "text_en": "Teach me the labels of this diagram"
+    },
+    {
+      "id": "study-shopping-084",
+      "feature_id": "514",
+      "feature": "English Freehand Writing Coach",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "ইংরেজিতে ফ্রিহ্যান্ড লেখার অনুশীলন করাও",
+      "text_en": "Make me practise freehand writing in English"
+    },
+    {
+      "id": "study-shopping-085",
+      "feature_id": "514",
+      "feature": "English Freehand Writing Coach",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "ইংরেজি রচনা লেখার দক্ষতা বাড়াতে সাহায্য করো",
+      "text_en": "Help me improve my English essay writing skills"
+    },
+    {
+      "id": "study-shopping-086",
+      "feature_id": "516",
+      "feature": "Memorisation Coach for Formulas and Texts",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "সূত্রগুলো মনে রাখার কৌশল শেখাও",
+      "text_en": "Teach me techniques to remember formulas"
+    },
+    {
+      "id": "study-shopping-087",
+      "feature_id": "516",
+      "feature": "Memorisation Coach for Formulas and Texts",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "এই পাঠটা মুখস্থ করতে সাহায্য করো",
+      "text_en": "Help me memorise this lesson"
+    },
+    {
+      "id": "study-shopping-088",
+      "feature_id": "517",
+      "feature": "Class Note Gap Finder",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "আমার নোটে কী কী বাদ পড়েছে, খুঁজে দাও",
+      "text_en": "Find what is missing in my notes"
+    },
+    {
+      "id": "study-shopping-089",
+      "feature_id": "517",
+      "feature": "Class Note Gap Finder",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "ক্লাস নোটের ফাঁকগুলো চিহ্নিত করো",
+      "text_en": "Identify the gaps in my class notes"
+    },
+    {
+      "id": "study-shopping-090",
+      "feature_id": "519",
+      "feature": "Missed Class Catch-up Plan",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "মিস করা ক্লাসের পড়া ধরার পরিকল্পনা দাও",
+      "text_en": "Give me a plan to catch up on the missed class"
+    },
+    {
+      "id": "study-shopping-091",
+      "feature_id": "519",
+      "feature": "Missed Class Catch-up Plan",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "গত সপ্তাহের ক্লাস মিস করেছি, কীভাবে পড়া শেষ করব?",
+      "text_en": "I missed last week's class, how do I finish the lessons?"
+    },
+    {
+      "id": "study-shopping-092",
+      "feature_id": "520",
+      "feature": "Admission Circular Tracker",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "নতুন ভর্তি বিজ্ঞপ্তি এসেছে কি?",
+      "text_en": "Has any new admission circular come out?"
+    },
+    {
+      "id": "study-shopping-093",
+      "feature_id": "520",
+      "feature": "Admission Circular Tracker",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "ঢাকা বিশ্ববিদ্যালয়ের ভর্তি বিজ্ঞপ্তির খবর দাও",
+      "text_en": "Give me the news of Dhaka University's admission circular"
+    },
+    {
+      "id": "study-shopping-094",
+      "feature_id": "520",
+      "feature": "Admission Circular Tracker",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "ভর্তির আবেদনের শেষ তারিখ কবে?",
+      "text_en": "When is the last date to apply for admission?"
+    },
+    {
+      "id": "study-shopping-095",
+      "feature_id": "521",
+      "feature": "Stipend and Scholarship Result Tracker",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "বৃত্তির ফলাফল বেরিয়েছে কি?",
+      "text_en": "Has the scholarship result come out?"
+    },
+    {
+      "id": "study-shopping-096",
+      "feature_id": "521",
+      "feature": "Stipend and Scholarship Result Tracker",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "আমার উপবৃত্তির অবস্থা দেখাও",
+      "text_en": "Show me the status of my stipend"
+    },
+    {
+      "id": "study-shopping-097",
+      "feature_id": "522",
+      "feature": "BCS Previous Year Question Analysis",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "বিসিএসের আগের বছরের প্রশ্ন বিশ্লেষণ করে দাও",
+      "text_en": "Analyse the BCS previous years' questions for me"
+    },
+    {
+      "id": "study-shopping-098",
+      "feature_id": "522",
+      "feature": "BCS Previous Year Question Analysis",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "বিসিএসে কোন বিষয় থেকে বেশি প্রশ্ন আসে?",
+      "text_en": "Which subject has the most questions in the BCS?"
+    },
+    {
+      "id": "study-shopping-099",
+      "feature_id": "524",
+      "feature": "Exam Centre Travel Plan",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "পরীক্ষা কেন্দ্রে যাওয়ার পরিকল্পনা বানিয়ে দাও",
+      "text_en": "Make a plan to go to the exam centre"
+    },
+    {
+      "id": "study-shopping-100",
+      "feature_id": "524",
+      "feature": "Exam Centre Travel Plan",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "পরীক্ষার কেন্দ্রে কখন রওনা দেব?",
+      "text_en": "When should I leave for the exam centre?"
+    },
+    {
+      "id": "study-shopping-101",
+      "feature_id": "525",
+      "feature": "Result Analysis and GPA Improvement Plan",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "আমার ফলাফল বিশ্লেষণ করে দাও",
+      "text_en": "Analyse my results for me"
+    },
+    {
+      "id": "study-shopping-102",
+      "feature_id": "525",
+      "feature": "Result Analysis and GPA Improvement Plan",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "জিপিএ বাড়ানোর পরিকল্পনা বানিয়ে দাও",
+      "text_en": "Make a plan to improve my GPA"
+    },
+    {
+      "id": "study-shopping-103",
+      "feature_id": "525",
+      "feature": "Result Analysis and GPA Improvement Plan",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "কোন বিষয়ে নম্বর কম পেয়েছি, দেখাও",
+      "text_en": "Show me in which subject I got low marks"
+    },
+    {
+      "id": "study-shopping-104",
+      "feature_id": "542",
+      "feature": "Improvement Exam Planner",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "ইমপ্রুভমেন্ট পরীক্ষার পরিকল্পনা দাও",
+      "text_en": "Give me a plan for the improvement exam"
+    },
+    {
+      "id": "study-shopping-105",
+      "feature_id": "542",
+      "feature": "Improvement Exam Planner",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "কোন বিষয়ে ইমপ্রুভমেন্ট দেব, সিদ্ধান্ত নিতে সাহায্য করো",
+      "text_en": "Help me decide which subject to take the improvement exam in"
+    },
+    {
+      "id": "study-shopping-106",
+      "feature_id": "586",
+      "feature": "Exam Stress & Anxiety Plan",
+      "section": "21. Students — ছাত্রজীবন, টাকা ও সুস্থতা",
+      "text_bn": "পরীক্ষার চাপ কমানোর উপায় বলো",
+      "text_en": "Tell me ways to reduce exam stress"
+    },
+    {
+      "id": "study-shopping-107",
+      "feature_id": "586",
+      "feature": "Exam Stress & Anxiety Plan",
+      "section": "21. Students — ছাত্রজীবন, টাকা ও সুস্থতা",
+      "text_bn": "পরীক্ষা নিয়ে ভয় লাগছে, কী করব?",
+      "text_en": "I am scared about the exam, what should I do?"
+    },
+    {
+      "id": "study-shopping-108",
+      "feature_id": "587",
+      "feature": "Peer Study Group Finder & Schedule",
+      "section": "21. Students — ছাত্রজীবন, টাকা ও সুস্থতা",
+      "text_bn": "আমার জন্য একটা পড়ার গ্রুপ খুঁজে দাও",
+      "text_en": "Find a study group for me"
+    },
+    {
+      "id": "study-shopping-109",
+      "feature_id": "587",
+      "feature": "Peer Study Group Finder & Schedule",
+      "section": "21. Students — ছাত্রজীবন, টাকা ও সুস্থতা",
+      "text_bn": "বন্ধুদের সঙ্গে গ্রুপ স্টাডির সময় ঠিক করে দাও",
+      "text_en": "Fix a group study time with my friends"
+    },
+    {
+      "id": "study-shopping-110",
+      "feature_id": "591",
+      "feature": "Result Analysis — Weak & Strong Subjects",
+      "section": "21. Students — ছাত্রজীবন, টাকা ও সুস্থতা",
+      "text_bn": "কোন বিষয়ে আমি শক্তিশালী আর কোনটায় দুর্বল, বিশ্লেষণ করে দাও",
+      "text_en": "Analyse which subjects I am strong in and which I am weak in"
+    },
+    {
+      "id": "study-shopping-111",
+      "feature_id": "591",
+      "feature": "Result Analysis — Weak & Strong Subjects",
+      "section": "21. Students — ছাত্রজীবন, টাকা ও সুস্থতা",
+      "text_bn": "ফলাফল দেখে আমার শক্তিশালী বিষয়গুলো বলো",
+      "text_en": "Tell me my strong subjects from the results"
+    },
+    {
+      "id": "study-shopping-112",
+      "feature_id": "592",
+      "feature": "Weak Subject Recovery Plan",
+      "section": "21. Students — ছাত্রজীবন, টাকা ও সুস্থতা",
+      "text_bn": "দুর্বল বিষয়ে ভালো করার পরিকল্পনা দাও",
+      "text_en": "Give me a plan to do well in my weak subjects"
+    },
+    {
+      "id": "study-shopping-113",
+      "feature_id": "592",
+      "feature": "Weak Subject Recovery Plan",
+      "section": "21. Students — ছাত্রজীবন, টাকা ও সুস্থতা",
+      "text_bn": "গণিতে দুর্বলতা কাটানোর উপায় বলো",
+      "text_en": "Tell me how to overcome my weakness in maths"
+    },
+    {
+      "id": "study-shopping-114",
+      "feature_id": "598",
+      "feature": "Student Time Management — Class, Tuition, Study, Rest",
+      "section": "21. Students — ছাত্রজীবন, টাকা ও সুস্থতা",
+      "text_bn": "ক্লাস, টিউশন আর পড়ার সময় কীভাবে ভাগ করব?",
+      "text_en": "How do I divide my time between class, tuition and study?"
+    },
+    {
+      "id": "study-shopping-115",
+      "feature_id": "598",
+      "feature": "Student Time Management — Class, Tuition, Study, Rest",
+      "section": "21. Students — ছাত্রজীবন, টাকা ও সুস্থতা",
+      "text_bn": "আমার দিনের সময়সূচি সাজিয়ে দাও",
+      "text_en": "Arrange my daily schedule"
+    },
+    {
+      "id": "study-shopping-116",
+      "feature_id": "600",
+      "feature": "Student Goal — Semester Goal & Graduation Countdown",
+      "section": "21. Students — ছাত্রজীবন, টাকা ও সুস্থতা",
+      "text_bn": "এই সেমিস্টারের লক্ষ্য ঠিক করতে সাহায্য করো",
+      "text_en": "Help me set this semester's goal"
+    },
+    {
+      "id": "study-shopping-117",
+      "feature_id": "600",
+      "feature": "Student Goal — Semester Goal & Graduation Countdown",
+      "section": "21. Students — ছাত্রজীবন, টাকা ও সুস্থতা",
+      "text_bn": "স্নাতক শেষ হতে আর কত দিন বাকি?",
+      "text_en": "How many days are left until graduation?"
+    },
+    {
+      "id": "study-shopping-118",
+      "feature_id": "75",
+      "feature": "Reading List & Learning Plan",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "আমার পড়ার তালিকাটা সাজিয়ে দাও",
+      "text_en": "Arrange my reading list"
+    },
+    {
+      "id": "study-shopping-119",
+      "feature_id": "75",
+      "feature": "Reading List & Learning Plan",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "কোন বইগুলো আগে পড়ব, পরিকল্পনা দাও",
+      "text_en": "Give me a plan of which books to read first"
+    },
+    {
+      "id": "study-shopping-120",
+      "feature_id": "53",
+      "feature": "Grocery List Auto-Builder",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "বাজারের তালিকা বানিয়ে দাও",
+      "text_en": "Make a shopping list for the market"
+    },
+    {
+      "id": "study-shopping-121",
+      "feature_id": "53",
+      "feature": "Grocery List Auto-Builder",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "এই সপ্তাহের বাজারের তালিকা তৈরি করো",
+      "text_en": "Create this week's market shopping list"
+    },
+    {
+      "id": "study-shopping-122",
+      "feature_id": "53",
+      "feature": "Grocery List Auto-Builder",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "তালিকায় চাল, ডাল আর তেল যোগ করো",
+      "text_en": "Add rice, lentils and oil to the list"
+    },
+    {
+      "id": "study-shopping-123",
+      "feature_id": "129",
+      "feature": "Grocery List from Recipes",
+      "section": "6. Food, Grocery & Kitchen",
+      "text_bn": "এই রেসিপির জন্য কী কী লাগবে, তালিকা দাও",
+      "text_en": "Give me a list of what I need for this recipe"
+    },
+    {
+      "id": "study-shopping-124",
+      "feature_id": "129",
+      "feature": "Grocery List from Recipes",
+      "section": "6. Food, Grocery & Kitchen",
+      "text_bn": "রান্নার উপকরণের তালিকা বানিয়ে দাও",
+      "text_en": "Make a list of the cooking ingredients"
+    },
+    {
+      "id": "study-shopping-125",
+      "feature_id": "130",
+      "feature": "Grocery Order Draft",
+      "section": "6. Food, Grocery & Kitchen",
+      "text_bn": "বাজারের অর্ডারটা তৈরি করে দাও",
+      "text_en": "Prepare the market order"
+    },
+    {
+      "id": "study-shopping-126",
+      "feature_id": "130",
+      "feature": "Grocery Order Draft",
+      "section": "6. Food, Grocery & Kitchen",
+      "text_bn": "অনলাইনে বাজার করার অর্ডার সাজিয়ে দাও",
+      "text_en": "Arrange the online grocery order"
+    },
+    {
+      "id": "study-shopping-127",
+      "feature_id": "131",
+      "feature": "Grocery Price Comparison",
+      "section": "6. Food, Grocery & Kitchen",
+      "text_bn": "কোন বাজারে চালের দাম কম?",
+      "text_en": "In which market is rice cheaper?"
+    },
+    {
+      "id": "study-shopping-128",
+      "feature_id": "131",
+      "feature": "Grocery Price Comparison",
+      "section": "6. Food, Grocery & Kitchen",
+      "text_bn": "ডালের দাম কোথায় কম, তুলনা করে দাও",
+      "text_en": "Compare where lentils are cheaper"
+    },
+    {
+      "id": "study-shopping-129",
+      "feature_id": "147",
+      "feature": "Recipe Video to Shopping List",
+      "section": "6. Food, Grocery & Kitchen",
+      "text_bn": "এই রেসিপি ভিডিও দেখে বাজারের তালিকা বানিয়ে দাও",
+      "text_en": "Watch this recipe video and make a shopping list"
+    },
+    {
+      "id": "study-shopping-130",
+      "feature_id": "147",
+      "feature": "Recipe Video to Shopping List",
+      "section": "6. Food, Grocery & Kitchen",
+      "text_bn": "ভিডিওর রান্নার জন্য কী কী কিনতে হবে, বলো",
+      "text_en": "Tell me what to buy for the cooking in the video"
+    },
+    {
+      "id": "study-shopping-131",
+      "feature_id": "76",
+      "feature": "Automatic Expense Tracker",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "আমার খরচগুলো ট্র্যাক করো",
+      "text_en": "Track my expenses"
+    },
+    {
+      "id": "study-shopping-132",
+      "feature_id": "76",
+      "feature": "Automatic Expense Tracker",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "আজ কত টাকা খরচ করেছি?",
+      "text_en": "How much money did I spend today?"
+    },
+    {
+      "id": "study-shopping-133",
+      "feature_id": "76",
+      "feature": "Automatic Expense Tracker",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "এই মাসের খরচের হিসাব দেখাও",
+      "text_en": "Show me this month's expense account"
+    },
+    {
+      "id": "study-shopping-134",
+      "feature_id": "77",
+      "feature": "Monthly Budget Planner",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "এই মাসের বাজেট বানিয়ে দাও",
+      "text_en": "Make this month's budget"
+    },
+    {
+      "id": "study-shopping-135",
+      "feature_id": "77",
+      "feature": "Monthly Budget Planner",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "মাসে কত টাকা খরচ করব, পরিকল্পনা দাও",
+      "text_en": "Give me a plan of how much to spend in a month"
+    },
+    {
+      "id": "study-shopping-136",
+      "feature_id": "77",
+      "feature": "Monthly Budget Planner",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "আমার আয় অনুযায়ী বাজেট সাজিয়ে দাও",
+      "text_en": "Arrange a budget according to my income"
+    },
+    {
+      "id": "study-shopping-137",
+      "feature_id": "78",
+      "feature": "Bill Payment Reminder & Draft",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "বিদ্যুৎ বিল দেওয়ার শেষ তারিখ কবে?",
+      "text_en": "When is the last date to pay the electricity bill?"
+    },
+    {
+      "id": "study-shopping-138",
+      "feature_id": "78",
+      "feature": "Bill Payment Reminder & Draft",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "এই মাসের বিলগুলোর তালিকা দাও",
+      "text_en": "Give me a list of this month's bills"
+    },
+    {
+      "id": "study-shopping-139",
+      "feature_id": "79",
+      "feature": "Savings Goal Tracker",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "আমার সঞ্চয়ের লক্ষ্য কতটুকু পূরণ হয়েছে?",
+      "text_en": "How much of my savings goal is fulfilled?"
+    },
+    {
+      "id": "study-shopping-140",
+      "feature_id": "79",
+      "feature": "Savings Goal Tracker",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "নতুন ফোন কেনার জন্য কত টাকা জমাতে হবে?",
+      "text_en": "How much do I need to save to buy a new phone?"
+    },
+    {
+      "id": "study-shopping-141",
+      "feature_id": "80",
+      "feature": "Loan & EMI Tracker",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "ঋণের কিস্তি কবে দিতে হবে?",
+      "text_en": "When do I have to pay the loan instalment?"
+    },
+    {
+      "id": "study-shopping-142",
+      "feature_id": "80",
+      "feature": "Loan & EMI Tracker",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "ইএমআইয়ের হিসাব দেখাও",
+      "text_en": "Show me the EMI account"
+    },
+    {
+      "id": "study-shopping-143",
+      "feature_id": "80",
+      "feature": "Loan & EMI Tracker",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "ঋণ শোধ করতে আর কত বাকি?",
+      "text_en": "How much is left to repay the loan?"
+    },
+    {
+      "id": "study-shopping-144",
+      "feature_id": "81",
+      "feature": "Card Bill & Transaction Monitor",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "ক্রেডিট কার্ডের বিল কত এসেছে?",
+      "text_en": "How much is the credit card bill?"
+    },
+    {
+      "id": "study-shopping-145",
+      "feature_id": "81",
+      "feature": "Card Bill & Transaction Monitor",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "কার্ডে অস্বাভাবিক কোনো লেনদেন হয়েছে কি?",
+      "text_en": "Has there been any unusual transaction on the card?"
+    },
+    {
+      "id": "study-shopping-146",
+      "feature_id": "82",
+      "feature": "Shopping Expense & Order Tracking",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "অনলাইন অর্ডারটা কোথায় আছে, জানাও",
+      "text_en": "Tell me where my online order is"
+    },
+    {
+      "id": "study-shopping-147",
+      "feature_id": "82",
+      "feature": "Shopping Expense & Order Tracking",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "আমার কেনাকাটার খরচের হিসাব দেখাও",
+      "text_en": "Show me my shopping expense account"
+    },
+    {
+      "id": "study-shopping-148",
+      "feature_id": "82",
+      "feature": "Shopping Expense & Order Tracking",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "দারাজের অর্ডারটা কবে আসবে?",
+      "text_en": "When will the Daraz order arrive?"
+    },
+    {
+      "id": "study-shopping-149",
+      "feature_id": "83",
+      "feature": "Lend & Borrow Tracker",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "আমি কাকে কত টাকা ধার দিয়েছি, দেখাও",
+      "text_en": "Show me whom I lent how much money"
+    },
+    {
+      "id": "study-shopping-150",
+      "feature_id": "83",
+      "feature": "Lend & Borrow Tracker",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "রহিমের কাছ থেকে টাকাটা ফেরত চাওয়ার কথা মনে করিয়ে দাও",
+      "text_en": "Remind me to ask Rahim for the money back"
+    },
+    {
+      "id": "study-shopping-151",
+      "feature_id": "83",
+      "feature": "Lend & Borrow Tracker",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "ধার দেওয়া টাকার হিসাব রাখো",
+      "text_en": "Keep a record of the money I lent"
+    },
+    {
+      "id": "study-shopping-152",
+      "feature_id": "84",
+      "feature": "Salary Tracker",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "এই মাসের বেতন এসেছে কি?",
+      "text_en": "Has this month's salary come?"
+    },
+    {
+      "id": "study-shopping-153",
+      "feature_id": "84",
+      "feature": "Salary Tracker",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "বেতনের হিসাব দেখাও",
+      "text_en": "Show me the salary account"
+    },
+    {
+      "id": "study-shopping-154",
+      "feature_id": "86",
+      "feature": "Investment Tracker (DPS/Sanchayapatra)",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "আমার ডিপিএসের অবস্থা কেমন?",
+      "text_en": "How is my DPS doing?"
+    },
+    {
+      "id": "study-shopping-155",
+      "feature_id": "86",
+      "feature": "Investment Tracker (DPS/Sanchayapatra)",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "সঞ্চয়পত্রের মুনাফা কত?",
+      "text_en": "How much is the profit on my savings certificate?"
+    },
+    {
+      "id": "study-shopping-156",
+      "feature_id": "87",
+      "feature": "Remittance Tracker",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "বিদেশ থেকে পাঠানো টাকা এসেছে কি?",
+      "text_en": "Has the money sent from abroad arrived?"
+    },
+    {
+      "id": "study-shopping-157",
+      "feature_id": "87",
+      "feature": "Remittance Tracker",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "রেমিট্যান্সের অবস্থা জানাও",
+      "text_en": "Tell me the remittance status"
+    },
+    {
+      "id": "study-shopping-158",
+      "feature_id": "89",
+      "feature": "Split Expenses with Friends",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "বন্ধুদের সঙ্গে খরচ ভাগ করে দাও",
+      "text_en": "Split the expenses with my friends"
+    },
+    {
+      "id": "study-shopping-159",
+      "feature_id": "89",
+      "feature": "Split Expenses with Friends",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "গতকালের খাবারের বিলটা ভাগ করে দাও",
+      "text_en": "Split yesterday's food bill"
+    },
+    {
+      "id": "study-shopping-160",
+      "feature_id": "89",
+      "feature": "Split Expenses with Friends",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "ট্রিপের খরচ সবার মধ্যে ভাগ করো",
+      "text_en": "Divide the trip expenses among everyone"
+    },
+    {
+      "id": "study-shopping-161",
+      "feature_id": "90",
+      "feature": "Market Expense Log",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "আজ বাজারে কত খরচ হলো, লিখে রাখো",
+      "text_en": "Note down how much I spent at the market today"
+    },
+    {
+      "id": "study-shopping-162",
+      "feature_id": "90",
+      "feature": "Market Expense Log",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "বাজারের খরচের হিসাব দেখাও",
+      "text_en": "Show me the market expense account"
+    },
+    {
+      "id": "study-shopping-163",
+      "feature_id": "91",
+      "feature": "Insurance Policy Tracker",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "আমার বীমার পলিসির অবস্থা দেখাও",
+      "text_en": "Show me the status of my insurance policy"
+    },
+    {
+      "id": "study-shopping-164",
+      "feature_id": "91",
+      "feature": "Insurance Policy Tracker",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "বীমার কিস্তির তারিখ কবে?",
+      "text_en": "When is the insurance premium date?"
+    },
+    {
+      "id": "study-shopping-165",
+      "feature_id": "92",
+      "feature": "Subscription Manager",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "আমার সব সাবস্ক্রিপশনের তালিকা দেখাও",
+      "text_en": "Show me the list of all my subscriptions"
+    },
+    {
+      "id": "study-shopping-166",
+      "feature_id": "92",
+      "feature": "Subscription Manager",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "কোন সাবস্ক্রিপশনটা আর দরকার নেই, বাতিল করতে বলো",
+      "text_en": "Tell me which subscription I no longer need so I can cancel it"
+    },
+    {
+      "id": "study-shopping-167",
+      "feature_id": "93",
+      "feature": "Emergency Fund Planner",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "জরুরি তহবিলের পরিকল্পনা দাও",
+      "text_en": "Give me a plan for an emergency fund"
+    },
+    {
+      "id": "study-shopping-168",
+      "feature_id": "93",
+      "feature": "Emergency Fund Planner",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "বিপদের জন্য কত টাকা জমিয়ে রাখব?",
+      "text_en": "How much money should I save for emergencies?"
+    },
+    {
+      "id": "study-shopping-169",
+      "feature_id": "94",
+      "feature": "Offer & Discount Comparator",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "কোথায় ভালো অফার আছে, খুঁজে দাও",
+      "text_en": "Find where there are good offers"
+    },
+    {
+      "id": "study-shopping-170",
+      "feature_id": "94",
+      "feature": "Offer & Discount Comparator",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "এই জিনিসটা কোথায় সস্তায় পাব?",
+      "text_en": "Where can I get this item cheaply?"
+    },
+    {
+      "id": "study-shopping-171",
+      "feature_id": "94",
+      "feature": "Offer & Discount Comparator",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "দুটো দোকানের দামের তুলনা করে দাও",
+      "text_en": "Compare the prices of the two shops"
+    },
+    {
+      "id": "study-shopping-172",
+      "feature_id": "95",
+      "feature": "Receipt Scan & Storage",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "রসিদটা স্ক্যান করে সংরক্ষণ করো",
+      "text_en": "Scan the receipt and save it"
+    },
+    {
+      "id": "study-shopping-173",
+      "feature_id": "95",
+      "feature": "Receipt Scan & Storage",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "এই রসিদের টাকার অঙ্কটা বের করো",
+      "text_en": "Find out the amount on this receipt"
+    },
+    {
+      "id": "study-shopping-174",
+      "feature_id": "96",
+      "feature": "Family Monthly Budget",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "পরিবারের মাসিক বাজেট বানিয়ে দাও",
+      "text_en": "Make the family's monthly budget"
+    },
+    {
+      "id": "study-shopping-175",
+      "feature_id": "96",
+      "feature": "Family Monthly Budget",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "পরিবারের খরচের হিসাব দেখাও",
+      "text_en": "Show me the family's expense account"
+    },
+    {
+      "id": "study-shopping-176",
+      "feature_id": "97",
+      "feature": "Suspicious Transaction Alert",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "অ্যাকাউন্টে সন্দেহজনক লেনদেন হয়েছে কি?",
+      "text_en": "Has there been any suspicious transaction in my account?"
+    },
+    {
+      "id": "study-shopping-177",
+      "feature_id": "97",
+      "feature": "Suspicious Transaction Alert",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "অচেনা লেনদেন হলে আমাকে জানিও",
+      "text_en": "Let me know if there is an unfamiliar transaction"
+    },
+    {
+      "id": "study-shopping-178",
+      "feature_id": "98",
+      "feature": "Event Budget Planner",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "বিয়ের অনুষ্ঠানের বাজেট বানিয়ে দাও",
+      "text_en": "Make a budget for the wedding event"
+    },
+    {
+      "id": "study-shopping-179",
+      "feature_id": "98",
+      "feature": "Event Budget Planner",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "জন্মদিনের পার্টির খরচের পরিকল্পনা দাও",
+      "text_en": "Give me a cost plan for the birthday party"
+    },
+    {
+      "id": "study-shopping-180",
+      "feature_id": "99",
+      "feature": "Education Expense Tracker",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "পড়াশোনার খরচের হিসাব দেখাও",
+      "text_en": "Show me the education expense account"
+    },
+    {
+      "id": "study-shopping-181",
+      "feature_id": "99",
+      "feature": "Education Expense Tracker",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "এই সেমিস্টারে কত খরচ হয়েছে?",
+      "text_en": "How much was spent this semester?"
+    },
+    {
+      "id": "study-shopping-182",
+      "feature_id": "100",
+      "feature": "Monthly Finance Report",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "এই মাসের আর্থিক রিপোর্ট দাও",
+      "text_en": "Give me this month's financial report"
+    },
+    {
+      "id": "study-shopping-183",
+      "feature_id": "100",
+      "feature": "Monthly Finance Report",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "আয়-ব্যয়ের সারাংশ দেখাও",
+      "text_en": "Show me the income and expense summary"
+    },
+    {
+      "id": "study-shopping-184",
+      "feature_id": "176",
+      "feature": "Daraz Price Tracking",
+      "section": "8. Shopping & E-commerce",
+      "text_bn": "দারাজে এই পণ্যের দাম কত?",
+      "text_en": "What is the price of this product on Daraz?"
+    },
+    {
+      "id": "study-shopping-185",
+      "feature_id": "176",
+      "feature": "Daraz Price Tracking",
+      "section": "8. Shopping & E-commerce",
+      "text_bn": "দারাজে দাম কমলে আমাকে জানিও",
+      "text_en": "Let me know when the price drops on Daraz"
+    },
+    {
+      "id": "study-shopping-186",
+      "feature_id": "176",
+      "feature": "Daraz Price Tracking",
+      "section": "8. Shopping & E-commerce",
+      "text_bn": "দারাজের সেরা অফারগুলো দেখাও",
+      "text_en": "Show me the best offers on Daraz"
+    },
+    {
+      "id": "study-shopping-187",
+      "feature_id": "177",
+      "feature": "Wishlist Deal Alert",
+      "section": "8. Shopping & E-commerce",
+      "text_bn": "আমার পছন্দের জিনিসের দাম কমলে জানিও",
+      "text_en": "Let me know when the price of my favourite item drops"
+    },
+    {
+      "id": "study-shopping-188",
+      "feature_id": "177",
+      "feature": "Wishlist Deal Alert",
+      "section": "8. Shopping & E-commerce",
+      "text_bn": "উইশলিস্টের জিনিসগুলোর দাম দেখাও",
+      "text_en": "Show me the prices of my wishlist items"
+    },
+    {
+      "id": "study-shopping-189",
+      "feature_id": "178",
+      "feature": "Fashion Size Recommendation",
+      "section": "8. Shopping & E-commerce",
+      "text_bn": "আমার জন্য সঠিক সাইজের জামা কোনটা?",
+      "text_en": "Which is the right size of shirt for me?"
+    },
+    {
+      "id": "study-shopping-190",
+      "feature_id": "178",
+      "feature": "Fashion Size Recommendation",
+      "section": "8. Shopping & E-commerce",
+      "text_bn": "এই জামাটার সাইজ আমার মানাবে কি?",
+      "text_en": "Will this shirt's size fit me?"
+    },
+    {
+      "id": "study-shopping-191",
+      "feature_id": "179",
+      "feature": "Electronics Spec Comparison",
+      "section": "8. Shopping & E-commerce",
+      "text_bn": "দুটো ফোনের স্পেসিফিকেশন তুলনা করে দাও",
+      "text_en": "Compare the specifications of the two phones"
+    },
+    {
+      "id": "study-shopping-192",
+      "feature_id": "179",
+      "feature": "Electronics Spec Comparison",
+      "section": "8. Shopping & E-commerce",
+      "text_bn": "কোন ল্যাপটপটা ভালো হবে?",
+      "text_en": "Which laptop would be better?"
+    },
+    {
+      "id": "study-shopping-193",
+      "feature_id": "180",
+      "feature": "Return and Refund Assistant",
+      "section": "8. Shopping & E-commerce",
+      "text_bn": "পণ্যটা ফেরত দেওয়ার ব্যবস্থা করো",
+      "text_en": "Arrange to return the product"
+    },
+    {
+      "id": "study-shopping-194",
+      "feature_id": "180",
+      "feature": "Return and Refund Assistant",
+      "section": "8. Shopping & E-commerce",
+      "text_bn": "রিফান্ড পেতে কী করতে হবে?",
+      "text_en": "What do I have to do to get a refund?"
+    },
+    {
+      "id": "study-shopping-195",
+      "feature_id": "181",
+      "feature": "Gift Finder",
+      "section": "8. Shopping & E-commerce",
+      "text_bn": "মায়ের জন্মদিনের জন্য ভালো উপহার খুঁজে দাও",
+      "text_en": "Find a good gift for my mother's birthday"
+    },
+    {
+      "id": "study-shopping-196",
+      "feature_id": "181",
+      "feature": "Gift Finder",
+      "section": "8. Shopping & E-commerce",
+      "text_bn": "বন্ধুর জন্য উপহারের পরামর্শ দাও",
+      "text_en": "Suggest a gift for my friend"
+    },
+    {
+      "id": "study-shopping-197",
+      "feature_id": "183",
+      "feature": "Online Medicine Order",
+      "section": "8. Shopping & E-commerce",
+      "text_bn": "অনলাইনে ওষুধ অর্ডার করতে সাহায্য করো",
+      "text_en": "Help me order medicine online"
+    },
+    {
+      "id": "study-shopping-198",
+      "feature_id": "183",
+      "feature": "Online Medicine Order",
+      "section": "8. Shopping & E-commerce",
+      "text_bn": "এই ওষুধটা কোথায় পাব?",
+      "text_en": "Where can I get this medicine?"
+    },
+    {
+      "id": "study-shopping-199",
+      "feature_id": "186",
+      "feature": "Second-hand Marketplace Check",
+      "section": "8. Shopping & E-commerce",
+      "text_bn": "পুরনো ল্যাপটপ কেনার আগে যাচাই করে দাও",
+      "text_en": "Check a second-hand laptop before I buy it"
+    },
+    {
+      "id": "study-shopping-200",
+      "feature_id": "186",
+      "feature": "Second-hand Marketplace Check",
+      "section": "8. Shopping & E-commerce",
+      "text_bn": "ব্যবহৃত ফোনের দাম কেমন হওয়া উচিত?",
+      "text_en": "What should be the price of a used phone?"
+    },
+    {
+      "id": "study-shopping-201",
+      "feature_id": "187",
+      "feature": "Coupon and Voucher Auto-Find",
+      "section": "8. Shopping & E-commerce",
+      "text_bn": "এই কেনাকাটার জন্য কুপন খুঁজে দাও",
+      "text_en": "Find a coupon for this purchase"
+    },
+    {
+      "id": "study-shopping-202",
+      "feature_id": "187",
+      "feature": "Coupon and Voucher Auto-Find",
+      "section": "8. Shopping & E-commerce",
+      "text_bn": "কোনো ছাড়ের ভাউচার আছে কি?",
+      "text_en": "Is there any discount voucher?"
+    },
+    {
+      "id": "study-shopping-203",
+      "feature_id": "188",
+      "feature": "EMI and Installment Comparison",
+      "section": "8. Shopping & E-commerce",
+      "text_bn": "কিস্তিতে কিনলে কোনটা সস্তা হবে?",
+      "text_en": "Which would be cheaper if I buy on instalments?"
+    },
+    {
+      "id": "study-shopping-204",
+      "feature_id": "188",
+      "feature": "EMI and Installment Comparison",
+      "section": "8. Shopping & E-commerce",
+      "text_bn": "ফোনটা ইএমআইতে কেনার হিসাব দেখাও",
+      "text_en": "Show me the calculation for buying the phone on EMI"
+    },
+    {
+      "id": "study-shopping-205",
+      "feature_id": "189",
+      "feature": "Unified Order Tracking",
+      "section": "8. Shopping & E-commerce",
+      "text_bn": "আমার সব অর্ডারের অবস্থা দেখাও",
+      "text_en": "Show me the status of all my orders"
+    },
+    {
+      "id": "study-shopping-206",
+      "feature_id": "189",
+      "feature": "Unified Order Tracking",
+      "section": "8. Shopping & E-commerce",
+      "text_bn": "অর্ডারটা কবে ডেলিভারি হবে?",
+      "text_en": "When will the order be delivered?"
+    },
+    {
+      "id": "study-shopping-207",
+      "feature_id": "190",
+      "feature": "Fake Review Detection",
+      "section": "8. Shopping & E-commerce",
+      "text_bn": "এই রিভিউগুলো কি আসল? যাচাই করো",
+      "text_en": "Are these reviews genuine? Check them"
+    },
+    {
+      "id": "study-shopping-208",
+      "feature_id": "190",
+      "feature": "Fake Review Detection",
+      "section": "8. Shopping & E-commerce",
+      "text_bn": "পণ্যটার রিভিউ বিশ্বাসযোগ্য কি না বলো",
+      "text_en": "Tell me whether the product's reviews are trustworthy"
+    },
+    {
+      "id": "study-shopping-209",
+      "feature_id": "193",
+      "feature": "Seasonal Sale Calendar",
+      "section": "8. Shopping & E-commerce",
+      "text_bn": "কবে বড় ছাড়ের মেলা হবে?",
+      "text_en": "When will the big sale be?"
+    },
+    {
+      "id": "study-shopping-210",
+      "feature_id": "193",
+      "feature": "Seasonal Sale Calendar",
+      "section": "8. Shopping & E-commerce",
+      "text_bn": "ঈদের ছাড়ের খবর দাও",
+      "text_en": "Give me the news of the Eid sale"
+    },
+    {
+      "id": "study-shopping-211",
+      "feature_id": "194",
+      "feature": "Product Authenticity Check",
+      "section": "8. Shopping & E-commerce",
+      "text_bn": "এই পণ্যটা আসল কি না যাচাই করে দাও",
+      "text_en": "Verify whether this product is genuine"
+    },
+    {
+      "id": "study-shopping-212",
+      "feature_id": "194",
+      "feature": "Product Authenticity Check",
+      "section": "8. Shopping & E-commerce",
+      "text_bn": "নকল পণ্য চেনার উপায় বলো",
+      "text_en": "Tell me how to spot a fake product"
+    },
+    {
+      "id": "study-shopping-213",
+      "feature_id": "197",
+      "feature": "Shopping Budget and Impulse Control",
+      "section": "8. Shopping & E-commerce",
+      "text_bn": "আমার কেনাকাটার বাজেট বানিয়ে দাও",
+      "text_en": "Make a shopping budget for me"
+    },
+    {
+      "id": "study-shopping-214",
+      "feature_id": "197",
+      "feature": "Shopping Budget and Impulse Control",
+      "section": "8. Shopping & E-commerce",
+      "text_bn": "অপ্রয়োজনীয় কেনাকাটা কমাতে সাহায্য করো",
+      "text_en": "Help me cut down on unnecessary shopping"
+    },
+    {
+      "id": "study-shopping-215",
+      "feature_id": "198",
+      "feature": "International Shopping and Customs",
+      "section": "8. Shopping & E-commerce",
+      "text_bn": "বিদেশ থেকে কেনাকাটা করলে কাস্টমস কত লাগবে?",
+      "text_en": "How much customs will I pay if I shop from abroad?"
+    },
+    {
+      "id": "study-shopping-216",
+      "feature_id": "198",
+      "feature": "International Shopping and Customs",
+      "section": "8. Shopping & E-commerce",
+      "text_bn": "আন্তর্জাতিক শিপিংয়ের খরচ কেমন?",
+      "text_en": "How much does international shipping cost?"
+    },
+    {
+      "id": "study-shopping-217",
+      "feature_id": "199",
+      "feature": "Local Bazar Price Check",
+      "section": "8. Shopping & E-commerce",
+      "text_bn": "আজ বাজারে সবজির দাম কেমন?",
+      "text_en": "How are vegetable prices in the market today?"
+    },
+    {
+      "id": "study-shopping-218",
+      "feature_id": "199",
+      "feature": "Local Bazar Price Check",
+      "section": "8. Shopping & E-commerce",
+      "text_bn": "মাছের দাম কোথায় কম?",
+      "text_en": "Where is fish cheaper?"
+    },
+    {
+      "id": "study-shopping-219",
+      "feature_id": "200",
+      "feature": "Repair vs Replace Decision",
+      "section": "8. Shopping & E-commerce",
+      "text_bn": "ফোনটা মেরামত করব নাকি নতুন কিনব?",
+      "text_en": "Should I repair the phone or buy a new one?"
+    },
+    {
+      "id": "study-shopping-220",
+      "feature_id": "200",
+      "feature": "Repair vs Replace Decision",
+      "section": "8. Shopping & E-commerce",
+      "text_bn": "পুরনো ফ্রিজ মেরামত করা লাভজনক হবে কি?",
+      "text_en": "Would repairing the old fridge be worth it?"
+    },
+    {
+      "id": "study-shopping-221",
+      "feature_id": "550",
+      "feature": "Student Budget and Mess Expense Splitter",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "মেসের খরচ সবার মধ্যে ভাগ করে দাও",
+      "text_en": "Split the mess expenses among everyone"
+    },
+    {
+      "id": "study-shopping-222",
+      "feature_id": "550",
+      "feature": "Student Budget and Mess Expense Splitter",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "ছাত্র হিসেবে মাসিক বাজেট বানিয়ে দাও",
+      "text_en": "Make a monthly budget for me as a student"
+    },
+    {
+      "id": "study-shopping-223",
+      "feature_id": "577",
+      "feature": "Mess Bill Split & Bazar Rotation",
+      "section": "21. Students — ছাত্রজীবন, টাকা ও সুস্থতা",
+      "text_bn": "মেসের বিল ভাগ করে দাও",
+      "text_en": "Split the mess bill"
+    },
+    {
+      "id": "study-shopping-224",
+      "feature_id": "577",
+      "feature": "Mess Bill Split & Bazar Rotation",
+      "section": "21. Students — ছাত্রজীবন, টাকা ও সুস্থতা",
+      "text_bn": "বাজারের পালা কার, হিসাব রাখো",
+      "text_en": "Keep track of whose turn it is to do the market shopping"
+    },
+    {
+      "id": "study-shopping-225",
+      "feature_id": "579",
+      "feature": "Student Monthly Budget — Pocket Money, Mess, Transport",
+      "section": "21. Students — ছাত্রজীবন, টাকা ও সুস্থতা",
+      "text_bn": "হাতখরচ আর মেসের খরচ মিলিয়ে বাজেট বানিয়ে দাও",
+      "text_en": "Make a budget combining pocket money and mess expenses"
+    },
+    {
+      "id": "study-shopping-226",
+      "feature_id": "579",
+      "feature": "Student Monthly Budget — Pocket Money, Mess, Transport",
+      "section": "21. Students — ছাত্রজীবন, টাকা ও সুস্থতা",
+      "text_bn": "এই মাসে পকেট মানি কত খরচ করেছি?",
+      "text_en": "How much pocket money did I spend this month?"
+    },
+    {
+      "id": "study-shopping-227",
+      "feature_id": "580",
+      "feature": "Tuition Income Tracker",
+      "section": "21. Students — ছাত্রজীবন, টাকা ও সুস্থতা",
+      "text_bn": "টিউশনির আয়ের হিসাব রাখো",
+      "text_en": "Keep a record of my tuition income"
+    },
+    {
+      "id": "study-shopping-228",
+      "feature_id": "580",
+      "feature": "Tuition Income Tracker",
+      "section": "21. Students — ছাত্রজীবন, টাকা ও সুস্থতা",
+      "text_bn": "এই মাসে টিউশনি থেকে কত আয় হলো?",
+      "text_en": "How much did I earn from tuition this month?"
+    },
+    {
+      "id": "study-shopping-229",
+      "feature_id": "583",
+      "feature": "Student Discount Finder",
+      "section": "21. Students — ছাত্রজীবন, টাকা ও সুস্থতা",
+      "text_bn": "ছাত্রদের জন্য ছাড় খুঁজে দাও",
+      "text_en": "Find discounts for students"
+    },
+    {
+      "id": "study-shopping-230",
+      "feature_id": "583",
+      "feature": "Student Discount Finder",
+      "section": "21. Students — ছাত্রজীবন, টাকা ও সুস্থতা",
+      "text_bn": "স্টুডেন্ট ডিসকাউন্ট কোথায় পাব?",
+      "text_en": "Where can I get a student discount?"
+    },
+    {
+      "id": "study-shopping-231",
+      "feature_id": "584",
+      "feature": "Second-Hand Book & Notes Buy-Sell",
+      "section": "21. Students — ছাত্রজীবন, টাকা ও সুস্থতা",
+      "text_bn": "পুরনো বই বিক্রি করতে চাই",
+      "text_en": "I want to sell my old books"
+    },
+    {
+      "id": "study-shopping-232",
+      "feature_id": "584",
+      "feature": "Second-Hand Book & Notes Buy-Sell",
+      "section": "21. Students — ছাত্রজীবন, টাকা ও সুস্থতা",
+      "text_bn": "সেকেন্ড হ্যান্ড বই কোথায় পাব?",
+      "text_en": "Where can I get second-hand books?"
+    },
+    {
+      "id": "study-shopping-233",
+      "feature_id": "410",
+      "feature": "Shop & Business Daily Accounting",
+      "section": "17. Career, Job & Business",
+      "text_bn": "দোকানের দৈনিক হিসাব রাখো",
+      "text_en": "Keep the shop's daily accounts"
+    },
+    {
+      "id": "study-shopping-234",
+      "feature_id": "410",
+      "feature": "Shop & Business Daily Accounting",
+      "section": "17. Career, Job & Business",
+      "text_bn": "আজ দোকানে কত বিক্রি হয়েছে?",
+      "text_en": "How much was sold in the shop today?"
+    },
+    {
+      "id": "study-shopping-235",
+      "feature_id": "411",
+      "feature": "Stock & Inventory Management",
+      "section": "17. Career, Job & Business",
+      "text_bn": "দোকানের স্টকের হিসাব দেখাও",
+      "text_en": "Show me the shop's stock account"
+    },
+    {
+      "id": "study-shopping-236",
+      "feature_id": "411",
+      "feature": "Stock & Inventory Management",
+      "section": "17. Career, Job & Business",
+      "text_bn": "কোন পণ্যের স্টক শেষ হতে যাচ্ছে?",
+      "text_en": "Which product's stock is about to run out?"
+    },
+    {
+      "id": "study-shopping-237",
+      "feature_id": "418",
+      "feature": "Gig Work Income Tracking",
+      "section": "17. Career, Job & Business",
+      "text_bn": "ফ্রিল্যান্স কাজের আয়ের হিসাব রাখো",
+      "text_en": "Keep a record of my freelance work income"
+    },
+    {
+      "id": "study-shopping-238",
+      "feature_id": "418",
+      "feature": "Gig Work Income Tracking",
+      "section": "17. Career, Job & Business",
+      "text_bn": "এই মাসে গিগ কাজ থেকে কত আয় হলো?",
+      "text_en": "How much did I earn from gig work this month?"
+    },
+    {
+      "id": "study-shopping-239",
+      "feature_id": "422",
+      "feature": "Business Expense & Profit Report",
+      "section": "17. Career, Job & Business",
+      "text_bn": "ব্যবসার লাভ-ক্ষতির রিপোর্ট দাও",
+      "text_en": "Give me the business profit and loss report"
+    },
+    {
+      "id": "study-shopping-240",
+      "feature_id": "422",
+      "feature": "Business Expense & Profit Report",
+      "section": "17. Career, Job & Business",
+      "text_bn": "এই মাসে ব্যবসায় কত খরচ হয়েছে?",
+      "text_en": "How much was spent on the business this month?"
+    }
+  ]
+}

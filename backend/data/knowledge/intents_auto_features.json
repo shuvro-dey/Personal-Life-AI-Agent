@@ -1,0 +1,974 @@
+{
+  "version": "1.0",
+  "date": "2026-12-06",
+  "domain": "the 9 auto features",
+  "language": "bn+en",
+  "counts": {
+    "total": 120
+  },
+  "sources": [
+    "630-feature registry: hidden_files/features-part-A..G.json (his agent's own feature list)"
+  ],
+  "entries": [
+    {
+      "id": "auto-features-001",
+      "feature_id": "AUTO-morning-briefing",
+      "feature": "morning briefing",
+      "section": "Auto Features (new)",
+      "text_bn": "সকালে ঘুম থেকে উঠে আজকের দিনের সারাংশ দাও",
+      "text_en": "When I wake up in the morning, give me a summary of the day"
+    },
+    {
+      "id": "auto-features-002",
+      "feature_id": "AUTO-morning-briefing",
+      "feature": "morning briefing",
+      "section": "Auto Features (new)",
+      "text_bn": "প্রতিদিন সকালে আমার ব্রিফিং দিও",
+      "text_en": "Give me my briefing every morning"
+    },
+    {
+      "id": "auto-features-003",
+      "feature_id": "AUTO-morning-briefing",
+      "feature": "morning briefing",
+      "section": "Auto Features (new)",
+      "text_bn": "আজকের দিনে কী কী আছে, সকালে জানিয়ে দিও",
+      "text_en": "Let me know in the morning what I have today"
+    },
+    {
+      "id": "auto-features-004",
+      "feature_id": "AUTO-morning-briefing",
+      "feature": "morning briefing",
+      "section": "Auto Features (new)",
+      "text_bn": "সকালের ব্রিফিংয়ে আবহাওয়া আর কাজগুলো বলো",
+      "text_en": "In the morning briefing, tell me the weather and my tasks"
+    },
+    {
+      "id": "auto-features-005",
+      "feature_id": "AUTO-morning-briefing",
+      "feature": "morning briefing",
+      "section": "Auto Features (new)",
+      "text_bn": "ঘুম থেকে উঠলেই আজকের পরিকল্পনা শুনিয়ে দাও",
+      "text_en": "As soon as I wake up, tell me today's plan"
+    },
+    {
+      "id": "auto-features-006",
+      "feature_id": "AUTO-morning-briefing",
+      "feature": "morning briefing",
+      "section": "Auto Features (new)",
+      "text_bn": "প্রতিদিন সকাল ৭টায় দিনের খবর দিও",
+      "text_en": "Give me the day's news every morning at 7am"
+    },
+    {
+      "id": "auto-features-007",
+      "feature_id": "AUTO-morning-briefing",
+      "feature": "morning briefing",
+      "section": "Auto Features (new)",
+      "text_bn": "আজকের মিটিং আর ক্লাসের কথা সকালে মনে করিয়ে দাও",
+      "text_en": "Remind me in the morning about today's meetings and classes"
+    },
+    {
+      "id": "auto-features-008",
+      "feature_id": "AUTO-morning-briefing",
+      "feature": "morning briefing",
+      "section": "Auto Features (new)",
+      "text_bn": "সকালের সারাংশটা সংক্ষেপে দাও",
+      "text_en": "Give me the morning summary briefly"
+    },
+    {
+      "id": "auto-features-009",
+      "feature_id": "AUTO-morning-briefing",
+      "feature": "morning briefing",
+      "section": "Auto Features (new)",
+      "text_bn": "দিনের শুরুতে কী কী করতে হবে, জানিয়ে দিও",
+      "text_en": "Let me know at the start of the day what I have to do"
+    },
+    {
+      "id": "auto-features-010",
+      "feature_id": "AUTO-morning-briefing",
+      "feature": "morning briefing",
+      "section": "Auto Features (new)",
+      "text_bn": "সকালে উঠে আজকের গুরুত্বপূর্ণ কাজগুলো শোনাও",
+      "text_en": "When I get up in the morning, tell me today's important tasks"
+    },
+    {
+      "id": "auto-features-011",
+      "feature_id": "AUTO-morning-briefing",
+      "feature": "morning briefing",
+      "section": "Auto Features (new)",
+      "text_bn": "আমার সকালের ব্রিফিং চালু করে দাও",
+      "text_en": "Turn on my morning briefing"
+    },
+    {
+      "id": "auto-features-012",
+      "feature_id": "AUTO-morning-briefing",
+      "feature": "morning briefing",
+      "section": "Auto Features (new)",
+      "text_bn": "প্রতিদিন সকালে আবহাওয়া আর ট্রাফিকের খবর দিও",
+      "text_en": "Give me the weather and traffic news every morning"
+    },
+    {
+      "id": "auto-features-013",
+      "feature_id": "AUTO-deadline-watcher",
+      "feature": "deadline watcher",
+      "section": "Auto Features (new)",
+      "text_bn": "ডেডলাইন এগিয়ে এলে নিজে থেকে জানিয়ে দিও",
+      "text_en": "Let me know on your own when a deadline approaches"
+    },
+    {
+      "id": "auto-features-014",
+      "feature_id": "AUTO-deadline-watcher",
+      "feature": "deadline watcher",
+      "section": "Auto Features (new)",
+      "text_bn": "আমার সব ডেডলাইনের দিকে নজর রেখো",
+      "text_en": "Keep an eye on all my deadlines"
+    },
+    {
+      "id": "auto-features-015",
+      "feature_id": "AUTO-deadline-watcher",
+      "feature": "deadline watcher",
+      "section": "Auto Features (new)",
+      "text_bn": "অ্যাসাইনমেন্টের ডেডলাইন কাছে এলে সতর্ক করো",
+      "text_en": "Warn me when the assignment deadline gets close"
+    },
+    {
+      "id": "auto-features-016",
+      "feature_id": "AUTO-deadline-watcher",
+      "feature": "deadline watcher",
+      "section": "Auto Features (new)",
+      "text_bn": "ডেডলাইন পার হয়ে গেলে জানিয়ে দিও",
+      "text_en": "Let me know if a deadline passes"
+    },
+    {
+      "id": "auto-features-017",
+      "feature_id": "AUTO-deadline-watcher",
+      "feature": "deadline watcher",
+      "section": "Auto Features (new)",
+      "text_bn": "কোনো ডেডলাইন মিস হতে যাচ্ছে কি?",
+      "text_en": "Is any deadline about to be missed?"
+    },
+    {
+      "id": "auto-features-018",
+      "feature_id": "AUTO-deadline-watcher",
+      "feature": "deadline watcher",
+      "section": "Auto Features (new)",
+      "text_bn": "পরীক্ষার ডেডলাইনগুলো নিজে থেকে খেয়াল রেখো",
+      "text_en": "Keep track of the exam deadlines on your own"
+    },
+    {
+      "id": "auto-features-019",
+      "feature_id": "AUTO-deadline-watcher",
+      "feature": "deadline watcher",
+      "section": "Auto Features (new)",
+      "text_bn": "তিন দিন বাকি থাকতেই ডেডলাইনের কথা জানিও",
+      "text_en": "Let me know about the deadline when three days are left"
+    },
+    {
+      "id": "auto-features-020",
+      "feature_id": "AUTO-deadline-watcher",
+      "feature": "deadline watcher",
+      "section": "Auto Features (new)",
+      "text_bn": "আবেদনের শেষ তারিখ এগিয়ে এলে সতর্ক করো",
+      "text_en": "Alert me when the application last date approaches"
+    },
+    {
+      "id": "auto-features-021",
+      "feature_id": "AUTO-deadline-watcher",
+      "feature": "deadline watcher",
+      "section": "Auto Features (new)",
+      "text_bn": "ডেডলাইনগুলো দেখে আমাকে আগেই সতর্ক করো",
+      "text_en": "Look at the deadlines and warn me in advance"
+    },
+    {
+      "id": "auto-features-022",
+      "feature_id": "AUTO-deadline-watcher",
+      "feature": "deadline watcher",
+      "section": "Auto Features (new)",
+      "text_bn": "জমা দেওয়ার তারিখ কাছে এলেই মনে করিয়ে দিও",
+      "text_en": "Remind me as soon as the submission date gets close"
+    },
+    {
+      "id": "auto-features-023",
+      "feature_id": "AUTO-deadline-watcher",
+      "feature": "deadline watcher",
+      "section": "Auto Features (new)",
+      "text_bn": "আমার ডেডলাইনগুলো পর্যবেক্ষণ করো",
+      "text_en": "Watch over my deadlines"
+    },
+    {
+      "id": "auto-features-024",
+      "feature_id": "AUTO-deadline-watcher",
+      "feature": "deadline watcher",
+      "section": "Auto Features (new)",
+      "text_bn": "সময় শেষ হওয়ার আগেই ডেডলাইনের কথা বলো",
+      "text_en": "Tell me about the deadline before time runs out"
+    },
+    {
+      "id": "auto-features-025",
+      "feature_id": "AUTO-auto-study-plan",
+      "feature": "auto study plan",
+      "section": "Auto Features (new)",
+      "text_bn": "আমার পড়ার পরিকল্পনা নিজে থেকে বানিয়ে দাও",
+      "text_en": "Make my study plan on your own"
+    },
+    {
+      "id": "auto-features-026",
+      "feature_id": "AUTO-auto-study-plan",
+      "feature": "auto study plan",
+      "section": "Auto Features (new)",
+      "text_bn": "পরীক্ষার তারিখ দেখে পড়ার রুটিন বানিয়ে দাও",
+      "text_en": "Make a study routine by looking at the exam date"
+    },
+    {
+      "id": "auto-features-027",
+      "feature_id": "AUTO-auto-study-plan",
+      "feature": "auto study plan",
+      "section": "Auto Features (new)",
+      "text_bn": "আমার দুর্বল বিষয় দেখে পড়ার পরিকল্পনা সাজিয়ে দাও",
+      "text_en": "Arrange a study plan by looking at my weak subjects"
+    },
+    {
+      "id": "auto-features-028",
+      "feature_id": "AUTO-auto-study-plan",
+      "feature": "auto study plan",
+      "section": "Auto Features (new)",
+      "text_bn": "প্রতিদিন কী পড়ব, নিজে থেকে ঠিক করে দাও",
+      "text_en": "Decide on your own what I will study each day"
+    },
+    {
+      "id": "auto-features-029",
+      "feature_id": "AUTO-auto-study-plan",
+      "feature": "auto study plan",
+      "section": "Auto Features (new)",
+      "text_bn": "সিলেবাস অনুযায়ী পড়ার পরিকল্পনা বানাও",
+      "text_en": "Make a study plan according to the syllabus"
+    },
+    {
+      "id": "auto-features-030",
+      "feature_id": "AUTO-auto-study-plan",
+      "feature": "auto study plan",
+      "section": "Auto Features (new)",
+      "text_bn": "পরীক্ষার আগে পড়ার সময়সূচি নিজে থেকে সাজিয়ে দাও",
+      "text_en": "Arrange the study schedule on your own before the exam"
+    },
+    {
+      "id": "auto-features-031",
+      "feature_id": "AUTO-auto-study-plan",
+      "feature": "auto study plan",
+      "section": "Auto Features (new)",
+      "text_bn": "আমার অগ্রগতি দেখে পড়ার পরিকল্পনা বদলে দাও",
+      "text_en": "Change my study plan by looking at my progress"
+    },
+    {
+      "id": "auto-features-032",
+      "feature_id": "AUTO-auto-study-plan",
+      "feature": "auto study plan",
+      "section": "Auto Features (new)",
+      "text_bn": "কোন অধ্যায় কবে পড়ব, নিজে ঠিক করো",
+      "text_en": "Decide on your own which chapter I will study on which day"
+    },
+    {
+      "id": "auto-features-033",
+      "feature_id": "AUTO-auto-study-plan",
+      "feature": "auto study plan",
+      "section": "Auto Features (new)",
+      "text_bn": "পড়ার রুটিনটা স্বয়ংক্রিয়ভাবে বানিয়ে দাও",
+      "text_en": "Make the study routine automatically"
+    },
+    {
+      "id": "auto-features-034",
+      "feature_id": "AUTO-auto-study-plan",
+      "feature": "auto study plan",
+      "section": "Auto Features (new)",
+      "text_bn": "আমার ফাঁকা সময় দেখে পড়ার পরিকল্পনা করো",
+      "text_en": "Make a study plan by looking at my free time"
+    },
+    {
+      "id": "auto-features-035",
+      "feature_id": "AUTO-auto-study-plan",
+      "feature": "auto study plan",
+      "section": "Auto Features (new)",
+      "text_bn": "রিভিশনের পরিকল্পনা নিজে থেকে সাজিয়ে দাও",
+      "text_en": "Arrange the revision plan on your own"
+    },
+    {
+      "id": "auto-features-036",
+      "feature_id": "AUTO-auto-study-plan",
+      "feature": "auto study plan",
+      "section": "Auto Features (new)",
+      "text_bn": "পরীক্ষার প্রস্তুতির পরিকল্পনা বানিয়ে দাও",
+      "text_en": "Make a plan for exam preparation"
+    },
+    {
+      "id": "auto-features-037",
+      "feature_id": "AUTO-bill-tracker",
+      "feature": "bill tracker",
+      "section": "Auto Features (new)",
+      "text_bn": "আমার বিলগুলো নিজে থেকে খেয়াল রেখো",
+      "text_en": "Keep track of my bills on your own"
+    },
+    {
+      "id": "auto-features-038",
+      "feature_id": "AUTO-bill-tracker",
+      "feature": "bill tracker",
+      "section": "Auto Features (new)",
+      "text_bn": "বিলের তারিখ এলে নিজে থেকে জানিয়ে দিও",
+      "text_en": "Let me know on your own when a bill date comes"
+    },
+    {
+      "id": "auto-features-039",
+      "feature_id": "AUTO-bill-tracker",
+      "feature": "bill tracker",
+      "section": "Auto Features (new)",
+      "text_bn": "বিদ্যুৎ বিলের দিকে নজর রেখো",
+      "text_en": "Keep an eye on the electricity bill"
+    },
+    {
+      "id": "auto-features-040",
+      "feature_id": "AUTO-bill-tracker",
+      "feature": "bill tracker",
+      "section": "Auto Features (new)",
+      "text_bn": "কোন বিল এখনো বাকি আছে, দেখাও",
+      "text_en": "Show me which bills are still pending"
+    },
+    {
+      "id": "auto-features-041",
+      "feature_id": "AUTO-bill-tracker",
+      "feature": "bill tracker",
+      "section": "Auto Features (new)",
+      "text_bn": "বিল দেওয়ার সময় হলে আগে থেকে সতর্ক করো",
+      "text_en": "Warn me in advance when it is time to pay a bill"
+    },
+    {
+      "id": "auto-features-042",
+      "feature_id": "AUTO-bill-tracker",
+      "feature": "bill tracker",
+      "section": "Auto Features (new)",
+      "text_bn": "গ্যাস বিলের তারিখটা ট্র্যাক করো",
+      "text_en": "Track the gas bill date"
+    },
+    {
+      "id": "auto-features-043",
+      "feature_id": "AUTO-bill-tracker",
+      "feature": "bill tracker",
+      "section": "Auto Features (new)",
+      "text_bn": "প্রতি মাসের বিলগুলো নিজে থেকে হিসাব রেখো",
+      "text_en": "Keep a record of every month's bills on your own"
+    },
+    {
+      "id": "auto-features-044",
+      "feature_id": "AUTO-bill-tracker",
+      "feature": "bill tracker",
+      "section": "Auto Features (new)",
+      "text_bn": "ইন্টারনেট বিলের শেষ তারিখ কাছে এলে জানিও",
+      "text_en": "Let me know when the internet bill last date gets close"
+    },
+    {
+      "id": "auto-features-045",
+      "feature_id": "AUTO-bill-tracker",
+      "feature": "bill tracker",
+      "section": "Auto Features (new)",
+      "text_bn": "বিলের টাকা কত হয়েছে, দেখাও",
+      "text_en": "Show me how much the bill amount is"
+    },
+    {
+      "id": "auto-features-046",
+      "feature_id": "AUTO-bill-tracker",
+      "feature": "bill tracker",
+      "section": "Auto Features (new)",
+      "text_bn": "অপরিশোধিত বিলগুলোর তালিকা দাও",
+      "text_en": "Give me a list of the unpaid bills"
+    },
+    {
+      "id": "auto-features-047",
+      "feature_id": "AUTO-bill-tracker",
+      "feature": "bill tracker",
+      "section": "Auto Features (new)",
+      "text_bn": "বিলের সময়সূচি দেখে আমাকে সতর্ক করো",
+      "text_en": "Look at the bill schedule and alert me"
+    },
+    {
+      "id": "auto-features-048",
+      "feature_id": "AUTO-bill-tracker",
+      "feature": "bill tracker",
+      "section": "Auto Features (new)",
+      "text_bn": "নতুন বিল এলে আমাকে জানিয়ে দিও",
+      "text_en": "Let me know when a new bill arrives"
+    },
+    {
+      "id": "auto-features-049",
+      "feature_id": "AUTO-auto-expense-log",
+      "feature": "auto expense log",
+      "section": "Auto Features (new)",
+      "text_bn": "আমার খরচগুলো নিজে থেকে লিখে রেখো",
+      "text_en": "Write down my expenses on your own"
+    },
+    {
+      "id": "auto-features-050",
+      "feature_id": "AUTO-auto-expense-log",
+      "feature": "auto expense log",
+      "section": "Auto Features (new)",
+      "text_bn": "প্রতিদিনের খরচের হিসাব নিজে থেকে রাখো",
+      "text_en": "Keep a record of the daily expenses on your own"
+    },
+    {
+      "id": "auto-features-051",
+      "feature_id": "AUTO-auto-expense-log",
+      "feature": "auto expense log",
+      "section": "Auto Features (new)",
+      "text_bn": "মেসেজ থেকে খরচের তথ্য নিয়ে হিসাব রাখো",
+      "text_en": "Keep a record of expenses by taking the information from messages"
+    },
+    {
+      "id": "auto-features-052",
+      "feature_id": "AUTO-auto-expense-log",
+      "feature": "auto expense log",
+      "section": "Auto Features (new)",
+      "text_bn": "আজ কত খরচ হলো, হিসাব করে দাও",
+      "text_en": "Work out how much was spent today"
+    },
+    {
+      "id": "auto-features-053",
+      "feature_id": "AUTO-auto-expense-log",
+      "feature": "auto expense log",
+      "section": "Auto Features (new)",
+      "text_bn": "খরচের লগটা দেখাও",
+      "text_en": "Show me the expense log"
+    },
+    {
+      "id": "auto-features-054",
+      "feature_id": "AUTO-auto-expense-log",
+      "feature": "auto expense log",
+      "section": "Auto Features (new)",
+      "text_bn": "বিকাশে খরচের হিসাব নিজে থেকে রাখো",
+      "text_en": "Keep a record of bKash expenses on your own"
+    },
+    {
+      "id": "auto-features-055",
+      "feature_id": "AUTO-auto-expense-log",
+      "feature": "auto expense log",
+      "section": "Auto Features (new)",
+      "text_bn": "এই সপ্তাহে কত খরচ হয়েছে, বলো",
+      "text_en": "Tell me how much was spent this week"
+    },
+    {
+      "id": "auto-features-056",
+      "feature_id": "AUTO-auto-expense-log",
+      "feature": "auto expense log",
+      "section": "Auto Features (new)",
+      "text_bn": "খরচ বেশি হয়ে গেলে আমাকে জানিও",
+      "text_en": "Let me know when expenses get too high"
+    },
+    {
+      "id": "auto-features-057",
+      "feature_id": "AUTO-auto-expense-log",
+      "feature": "auto expense log",
+      "section": "Auto Features (new)",
+      "text_bn": "বাজারের খরচগুলো স্বয়ংক্রিয়ভাবে লিখে রাখো",
+      "text_en": "Write down the market expenses automatically"
+    },
+    {
+      "id": "auto-features-058",
+      "feature_id": "AUTO-auto-expense-log",
+      "feature": "auto expense log",
+      "section": "Auto Features (new)",
+      "text_bn": "আমার খরচের ধরনগুলো আলাদা করে দেখাও",
+      "text_en": "Show my expense types separately"
+    },
+    {
+      "id": "auto-features-059",
+      "feature_id": "AUTO-auto-expense-log",
+      "feature": "auto expense log",
+      "section": "Auto Features (new)",
+      "text_bn": "প্রতিদিনের খরচের সারাংশ দাও",
+      "text_en": "Give me a summary of the daily expenses"
+    },
+    {
+      "id": "auto-features-060",
+      "feature_id": "AUTO-auto-expense-log",
+      "feature": "auto expense log",
+      "section": "Auto Features (new)",
+      "text_bn": "খরচের হিসাবটা স্বয়ংক্রিয়ভাবে সাজিয়ে দাও",
+      "text_en": "Arrange the expense account automatically"
+    },
+    {
+      "id": "auto-features-061",
+      "feature_id": "AUTO-inbox-auto-organize",
+      "feature": "inbox auto-organize",
+      "section": "Auto Features (new)",
+      "text_bn": "আমার ইনবক্সটা নিজে থেকে গুছিয়ে রেখো",
+      "text_en": "Keep my inbox organised on your own"
+    },
+    {
+      "id": "auto-features-062",
+      "feature_id": "AUTO-inbox-auto-organize",
+      "feature": "inbox auto-organize",
+      "section": "Auto Features (new)",
+      "text_bn": "নতুন মেইল এলে নিজে থেকে সাজিয়ে দিও",
+      "text_en": "Sort new emails on your own when they arrive"
+    },
+    {
+      "id": "auto-features-063",
+      "feature_id": "AUTO-inbox-auto-organize",
+      "feature": "inbox auto-organize",
+      "section": "Auto Features (new)",
+      "text_bn": "জরুরি মেইলগুলো আলাদা করে রাখো",
+      "text_en": "Keep the urgent emails separate"
+    },
+    {
+      "id": "auto-features-064",
+      "feature_id": "AUTO-inbox-auto-organize",
+      "feature": "inbox auto-organize",
+      "section": "Auto Features (new)",
+      "text_bn": "ইনবক্সের মেইলগুলো ফোল্ডারে ভাগ করে দাও",
+      "text_en": "Divide the inbox emails into folders"
+    },
+    {
+      "id": "auto-features-065",
+      "feature_id": "AUTO-inbox-auto-organize",
+      "feature": "inbox auto-organize",
+      "section": "Auto Features (new)",
+      "text_bn": "স্প্যাম মেইলগুলো নিজে থেকে সরিয়ে দাও",
+      "text_en": "Remove the spam emails on your own"
+    },
+    {
+      "id": "auto-features-066",
+      "feature_id": "AUTO-inbox-auto-organize",
+      "feature": "inbox auto-organize",
+      "section": "Auto Features (new)",
+      "text_bn": "বিলের মেইলগুলো এক ফোল্ডারে রাখো",
+      "text_en": "Keep the bill emails in one folder"
+    },
+    {
+      "id": "auto-features-067",
+      "feature_id": "AUTO-inbox-auto-organize",
+      "feature": "inbox auto-organize",
+      "section": "Auto Features (new)",
+      "text_bn": "ইনবক্স পরিষ্কার রাখার ব্যবস্থা করো",
+      "text_en": "Arrange to keep the inbox clean"
+    },
+    {
+      "id": "auto-features-068",
+      "feature_id": "AUTO-inbox-auto-organize",
+      "feature": "inbox auto-organize",
+      "section": "Auto Features (new)",
+      "text_bn": "নিউজলেটারগুলো আলাদা ফোল্ডারে সাজাও",
+      "text_en": "Arrange the newsletters in a separate folder"
+    },
+    {
+      "id": "auto-features-069",
+      "feature_id": "AUTO-inbox-auto-organize",
+      "feature": "inbox auto-organize",
+      "section": "Auto Features (new)",
+      "text_bn": "মেইলগুলো গুরুত্ব অনুযায়ী সাজিয়ে দাও",
+      "text_en": "Sort the emails by importance"
+    },
+    {
+      "id": "auto-features-070",
+      "feature_id": "AUTO-inbox-auto-organize",
+      "feature": "inbox auto-organize",
+      "section": "Auto Features (new)",
+      "text_bn": "অপঠিত মেইলগুলো গুছিয়ে দেখাও",
+      "text_en": "Show the unread emails in an organised way"
+    },
+    {
+      "id": "auto-features-071",
+      "feature_id": "AUTO-inbox-auto-organize",
+      "feature": "inbox auto-organize",
+      "section": "Auto Features (new)",
+      "text_bn": "ইনবক্সের জঞ্জাল নিজে থেকে পরিষ্কার করো",
+      "text_en": "Clean up the inbox clutter on your own"
+    },
+    {
+      "id": "auto-features-072",
+      "feature_id": "AUTO-inbox-auto-organize",
+      "feature": "inbox auto-organize",
+      "section": "Auto Features (new)",
+      "text_bn": "স্যারের মেইলগুলো আলাদা করে রাখো",
+      "text_en": "Keep sir's emails separate"
+    },
+    {
+      "id": "auto-features-073",
+      "feature_id": "AUTO-opportunity-watcher",
+      "feature": "opportunity watcher",
+      "section": "Auto Features (new)",
+      "text_bn": "নতুন স্কলারশিপের খবর পেলেই জানিও",
+      "text_en": "Let me know as soon as there is news of a new scholarship"
+    },
+    {
+      "id": "auto-features-074",
+      "feature_id": "AUTO-opportunity-watcher",
+      "feature": "opportunity watcher",
+      "section": "Auto Features (new)",
+      "text_bn": "চাকরির নতুন বিজ্ঞপ্তি এলে আমাকে জানিয়ে দিও",
+      "text_en": "Let me know when a new job circular comes out"
+    },
+    {
+      "id": "auto-features-075",
+      "feature_id": "AUTO-opportunity-watcher",
+      "feature": "opportunity watcher",
+      "section": "Auto Features (new)",
+      "text_bn": "ভর্তির সুযোগের খবর রাখো",
+      "text_en": "Keep track of admission opportunities"
+    },
+    {
+      "id": "auto-features-076",
+      "feature_id": "AUTO-opportunity-watcher",
+      "feature": "opportunity watcher",
+      "section": "Auto Features (new)",
+      "text_bn": "আমার জন্য ভালো সুযোগ খুঁজে বের করো",
+      "text_en": "Find good opportunities for me"
+    },
+    {
+      "id": "auto-features-077",
+      "feature_id": "AUTO-opportunity-watcher",
+      "feature": "opportunity watcher",
+      "section": "Auto Features (new)",
+      "text_bn": "নতুন বৃত্তির বিজ্ঞপ্তি এলে সতর্ক করো",
+      "text_en": "Alert me when a new scholarship circular comes out"
+    },
+    {
+      "id": "auto-features-078",
+      "feature_id": "AUTO-opportunity-watcher",
+      "feature": "opportunity watcher",
+      "section": "Auto Features (new)",
+      "text_bn": "বিদেশে পড়ার সুযোগের খবর দাও",
+      "text_en": "Give me news of opportunities to study abroad"
+    },
+    {
+      "id": "auto-features-079",
+      "feature_id": "AUTO-opportunity-watcher",
+      "feature": "opportunity watcher",
+      "section": "Auto Features (new)",
+      "text_bn": "ইন্টার্নশিপের সুযোগ পেলেই জানিও",
+      "text_en": "Let me know as soon as there is an internship opportunity"
+    },
+    {
+      "id": "auto-features-080",
+      "feature_id": "AUTO-opportunity-watcher",
+      "feature": "opportunity watcher",
+      "section": "Auto Features (new)",
+      "text_bn": "সরকারি চাকরির বিজ্ঞপ্তির দিকে নজর রেখো",
+      "text_en": "Keep an eye on government job circulars"
+    },
+    {
+      "id": "auto-features-081",
+      "feature_id": "AUTO-opportunity-watcher",
+      "feature": "opportunity watcher",
+      "section": "Auto Features (new)",
+      "text_bn": "ফ্রিল্যান্স কাজের সুযোগ খুঁজে দাও",
+      "text_en": "Find freelance work opportunities for me"
+    },
+    {
+      "id": "auto-features-082",
+      "feature_id": "AUTO-opportunity-watcher",
+      "feature": "opportunity watcher",
+      "section": "Auto Features (new)",
+      "text_bn": "প্রতিযোগিতার খবর পেলেই জানিয়ে দিও",
+      "text_en": "Let me know as soon as there is news of a competition"
+    },
+    {
+      "id": "auto-features-083",
+      "feature_id": "AUTO-opportunity-watcher",
+      "feature": "opportunity watcher",
+      "section": "Auto Features (new)",
+      "text_bn": "আমার যোগ্যতা অনুযায়ী সুযোগগুলো বের করো",
+      "text_en": "Find opportunities that match my qualifications"
+    },
+    {
+      "id": "auto-features-084",
+      "feature_id": "AUTO-opportunity-watcher",
+      "feature": "opportunity watcher",
+      "section": "Auto Features (new)",
+      "text_bn": "নতুন সুযোগের খবর নিয়মিত দিও",
+      "text_en": "Give me news of new opportunities regularly"
+    },
+    {
+      "id": "auto-features-085",
+      "feature_id": "AUTO-weather-alerts",
+      "feature": "weather alerts",
+      "section": "Auto Features (new)",
+      "text_bn": "আবহাওয়া খারাপ হলে আগে থেকে জানিয়ে দিও",
+      "text_en": "Let me know in advance when the weather turns bad"
+    },
+    {
+      "id": "auto-features-086",
+      "feature_id": "AUTO-weather-alerts",
+      "feature": "weather alerts",
+      "section": "Auto Features (new)",
+      "text_bn": "বৃষ্টি আসার আগে আমাকে সতর্ক করো",
+      "text_en": "Warn me before the rain comes"
+    },
+    {
+      "id": "auto-features-087",
+      "feature_id": "AUTO-weather-alerts",
+      "feature": "weather alerts",
+      "section": "Auto Features (new)",
+      "text_bn": "ঝড়ের সতর্কতা এলে সঙ্গে সঙ্গে জানিও",
+      "text_en": "Let me know immediately when a storm warning comes"
+    },
+    {
+      "id": "auto-features-088",
+      "feature_id": "AUTO-weather-alerts",
+      "feature": "weather alerts",
+      "section": "Auto Features (new)",
+      "text_bn": "আগামীকালের আবহাওয়ার সতর্কতা দাও",
+      "text_en": "Give me tomorrow's weather alert"
+    },
+    {
+      "id": "auto-features-089",
+      "feature_id": "AUTO-weather-alerts",
+      "feature": "weather alerts",
+      "section": "Auto Features (new)",
+      "text_bn": "তাপপ্রবাহের সতর্কতা দিলে জানিয়ে দিও",
+      "text_en": "Let me know if a heatwave warning is issued"
+    },
+    {
+      "id": "auto-features-090",
+      "feature_id": "AUTO-weather-alerts",
+      "feature": "weather alerts",
+      "section": "Auto Features (new)",
+      "text_bn": "বাইরে যাওয়ার আগে আবহাওয়ার সতর্কতা দেখে নাও",
+      "text_en": "Check the weather alert before I go out"
+    },
+    {
+      "id": "auto-features-091",
+      "feature_id": "AUTO-weather-alerts",
+      "feature": "weather alerts",
+      "section": "Auto Features (new)",
+      "text_bn": "বন্যার সতর্কতা এলে আমাকে জানিও",
+      "text_en": "Let me know when a flood warning comes"
+    },
+    {
+      "id": "auto-features-092",
+      "feature_id": "AUTO-weather-alerts",
+      "feature": "weather alerts",
+      "section": "Auto Features (new)",
+      "text_bn": "আবহাওয়ার পরিবর্তন হলে সতর্ক করো",
+      "text_en": "Alert me when the weather changes"
+    },
+    {
+      "id": "auto-features-093",
+      "feature_id": "AUTO-weather-alerts",
+      "feature": "weather alerts",
+      "section": "Auto Features (new)",
+      "text_bn": "ঘূর্ণিঝড়ের খবর পেলেই জানিয়ে দিও",
+      "text_en": "Let me know as soon as there is news of a cyclone"
+    },
+    {
+      "id": "auto-features-094",
+      "feature_id": "AUTO-weather-alerts",
+      "feature": "weather alerts",
+      "section": "Auto Features (new)",
+      "text_bn": "শীতের সতর্কতা দিলে জানিও",
+      "text_en": "Let me know if a cold warning is issued"
+    },
+    {
+      "id": "auto-features-095",
+      "feature_id": "AUTO-weather-alerts",
+      "feature": "weather alerts",
+      "section": "Auto Features (new)",
+      "text_bn": "বজ্রপাতের সতর্কতা এলে সতর্ক করো",
+      "text_en": "Warn me when a lightning warning comes"
+    },
+    {
+      "id": "auto-features-096",
+      "feature_id": "AUTO-weather-alerts",
+      "feature": "weather alerts",
+      "section": "Auto Features (new)",
+      "text_bn": "আজকের আবহাওয়ার সতর্কতাগুলো দেখাও",
+      "text_en": "Show me today's weather alerts"
+    },
+    {
+      "id": "auto-features-097",
+      "feature_id": "AUTO-news-digest",
+      "feature": "news digest",
+      "section": "Auto Features (new)",
+      "text_bn": "আজকের খবরের সারাংশ দাও",
+      "text_en": "Give me a summary of today's news"
+    },
+    {
+      "id": "auto-features-098",
+      "feature_id": "AUTO-news-digest",
+      "feature": "news digest",
+      "section": "Auto Features (new)",
+      "text_bn": "প্রতিদিন সকালে খবরের ডাইজেস্ট দিও",
+      "text_en": "Give me the news digest every morning"
+    },
+    {
+      "id": "auto-features-099",
+      "feature_id": "AUTO-news-digest",
+      "feature": "news digest",
+      "section": "Auto Features (new)",
+      "text_bn": "গুরুত্বপূর্ণ খবরগুলো সংক্ষেপে বলো",
+      "text_en": "Tell me the important news briefly"
+    },
+    {
+      "id": "auto-features-100",
+      "feature_id": "AUTO-news-digest",
+      "feature": "news digest",
+      "section": "Auto Features (new)",
+      "text_bn": "আজ দেশে কী ঘটেছে, সারাংশ দাও",
+      "text_en": "Summarise what happened in the country today"
+    },
+    {
+      "id": "auto-features-101",
+      "feature_id": "AUTO-news-digest",
+      "feature": "news digest",
+      "section": "Auto Features (new)",
+      "text_bn": "খেলার খবরের সারাংশ দাও",
+      "text_en": "Give me a summary of the sports news"
+    },
+    {
+      "id": "auto-features-102",
+      "feature_id": "AUTO-news-digest",
+      "feature": "news digest",
+      "section": "Auto Features (new)",
+      "text_bn": "আজকের শীর্ষ খবরগুলো দেখাও",
+      "text_en": "Show me today's top news"
+    },
+    {
+      "id": "auto-features-103",
+      "feature_id": "AUTO-news-digest",
+      "feature": "news digest",
+      "section": "Auto Features (new)",
+      "text_bn": "বাংলাদেশের খবরের ডাইজেস্ট চাই",
+      "text_en": "I want a digest of Bangladesh news"
+    },
+    {
+      "id": "auto-features-104",
+      "feature_id": "AUTO-news-digest",
+      "feature": "news digest",
+      "section": "Auto Features (new)",
+      "text_bn": "প্রযুক্তির খবরের সারাংশ দাও",
+      "text_en": "Give me a summary of the technology news"
+    },
+    {
+      "id": "auto-features-105",
+      "feature_id": "AUTO-news-digest",
+      "feature": "news digest",
+      "section": "Auto Features (new)",
+      "text_bn": "সন্ধ্যায় দিনের খবরের সারাংশ দিও",
+      "text_en": "Give me a summary of the day's news in the evening"
+    },
+    {
+      "id": "auto-features-106",
+      "feature_id": "AUTO-news-digest",
+      "feature": "news digest",
+      "section": "Auto Features (new)",
+      "text_bn": "আন্তর্জাতিক খবরের সংক্ষিপ্ত বিবরণ দাও",
+      "text_en": "Give me a brief account of the international news"
+    },
+    {
+      "id": "auto-features-107",
+      "feature_id": "AUTO-news-digest",
+      "feature": "news digest",
+      "section": "Auto Features (new)",
+      "text_bn": "শিক্ষা সংক্রান্ত খবরের সারাংশ দাও",
+      "text_en": "Give me a summary of the education news"
+    },
+    {
+      "id": "auto-features-108",
+      "feature_id": "AUTO-news-digest",
+      "feature": "news digest",
+      "section": "Auto Features (new)",
+      "text_bn": "আজকের সব খবর একসঙ্গে সংক্ষেপে বলো",
+      "text_en": "Tell me all of today's news together briefly"
+    },
+    {
+      "id": "auto-features-109",
+      "feature_id": "AUTO-birthday-reminders",
+      "feature": "birthday reminders",
+      "section": "Auto Features (new)",
+      "text_bn": "কারও জন্মদিন এলে আগে থেকে জানিয়ে দিও",
+      "text_en": "Let me know in advance when someone's birthday comes"
+    },
+    {
+      "id": "auto-features-110",
+      "feature_id": "AUTO-birthday-reminders",
+      "feature": "birthday reminders",
+      "section": "Auto Features (new)",
+      "text_bn": "জন্মদিনের কথা নিজে থেকে মনে করিয়ে দাও",
+      "text_en": "Remind me of birthdays on your own"
+    },
+    {
+      "id": "auto-features-111",
+      "feature_id": "AUTO-birthday-reminders",
+      "feature": "birthday reminders",
+      "section": "Auto Features (new)",
+      "text_bn": "বন্ধুদের জন্মদিনের দিকে নজর রেখো",
+      "text_en": "Keep an eye on my friends' birthdays"
+    },
+    {
+      "id": "auto-features-112",
+      "feature_id": "AUTO-birthday-reminders",
+      "feature": "birthday reminders",
+      "section": "Auto Features (new)",
+      "text_bn": "আগামী মাসে কার জন্মদিন আছে, জানাও",
+      "text_en": "Tell me whose birthday is next month"
+    },
+    {
+      "id": "auto-features-113",
+      "feature_id": "AUTO-birthday-reminders",
+      "feature": "birthday reminders",
+      "section": "Auto Features (new)",
+      "text_bn": "জন্মদিনের এক সপ্তাহ আগে জানিয়ে দিও",
+      "text_en": "Let me know a week before a birthday"
+    },
+    {
+      "id": "auto-features-114",
+      "feature_id": "AUTO-birthday-reminders",
+      "feature": "birthday reminders",
+      "section": "Auto Features (new)",
+      "text_bn": "পরিবারের সবার জন্মদিন মনে করিয়ে দাও",
+      "text_en": "Remind me of the whole family's birthdays"
+    },
+    {
+      "id": "auto-features-115",
+      "feature_id": "AUTO-birthday-reminders",
+      "feature": "birthday reminders",
+      "section": "Auto Features (new)",
+      "text_bn": "জন্মদিনের দিন সকালে শুভেচ্ছা পাঠাতে মনে করিয়ে দিও",
+      "text_en": "Remind me in the morning on the birthday to send greetings"
+    },
+    {
+      "id": "auto-features-116",
+      "feature_id": "AUTO-birthday-reminders",
+      "feature": "birthday reminders",
+      "section": "Auto Features (new)",
+      "text_bn": "বিবাহবার্ষিকীর কথাও মনে করিয়ে দিও",
+      "text_en": "Remind me of wedding anniversaries too"
+    },
+    {
+      "id": "auto-features-117",
+      "feature_id": "AUTO-birthday-reminders",
+      "feature": "birthday reminders",
+      "section": "Auto Features (new)",
+      "text_bn": "বিশেষ দিনগুলো নিজে থেকে খেয়াল রেখো",
+      "text_en": "Keep track of the special days on your own"
+    },
+    {
+      "id": "auto-features-118",
+      "feature_id": "AUTO-birthday-reminders",
+      "feature": "birthday reminders",
+      "section": "Auto Features (new)",
+      "text_bn": "জন্মদিনের তালিকাটা দেখাও",
+      "text_en": "Show me the birthday list"
+    },
+    {
+      "id": "auto-features-119",
+      "feature_id": "AUTO-birthday-reminders",
+      "feature": "birthday reminders",
+      "section": "Auto Features (new)",
+      "text_bn": "কার জন্মদিন কবে, সবসময় জানিয়ে দিও",
+      "text_en": "Always let me know whose birthday is when"
+    },
+    {
+      "id": "auto-features-120",
+      "feature_id": "AUTO-birthday-reminders",
+      "feature": "birthday reminders",
+      "section": "Auto Features (new)",
+      "text_bn": "জন্মদিন ভুলে যাওয়া থেকে বাঁচাও",
+      "text_en": "Save me from forgetting birthdays"
+    }
+  ]
+}

@@ -1,0 +1,1283 @@
+{
+  "version": "1.0",
+  "date": "2026-12-06",
+  "domain": "Bangladesh government",
+  "language": "bn+en",
+  "counts": {
+    "total": 132
+  },
+  "sources": [
+    "http://bangladeshembassy.nl/birth-registration/",
+    "https://bangladesh.gov.bd",
+    "https://bdlaws.minlaw.gov.bd/act-367/part-details-202.html",
+    "https://bdlaws.minlaw.gov.bd/act-367/part-details-205.html",
+    "https://bdlaws.minlaw.gov.bd/act-367/part-details-208.html",
+    "https://en.banglapedia.org/index.php/Bangladesh_Bank",
+    "https://en.banglapedia.org/index.php/Constitution",
+    "https://en.banglapedia.org/index.php/National_Board_of_Revenue",
+    "https://en.banglapedia.org/index.php/Shalish",
+    "https://en.banglapedia.org/index.php/Transport",
+    "https://en.banglapedia.org/index.php?title=Anti-Corruption_Commission",
+    "https://en.banglapedia.org/index.php?title=Bangabhaban",
+    "https://en.banglapedia.org/index.php?title=Bangladesh_Bank",
+    "https://en.banglapedia.org/index.php?title=Bangladesh_Public_Service_Commission",
+    "https://en.banglapedia.org/index.php?title=Biman_Bangladesh_Airlines_Limited",
+    "https://en.banglapedia.org/index.php?title=Cabinet_Division",
+    "https://en.banglapedia.org/index.php?title=Chief_Justice",
+    "https://en.banglapedia.org/index.php?title=Comptroller_and_Auditor-General",
+    "https://en.banglapedia.org/index.php?title=Deputy_Commissioner",
+    "https://en.banglapedia.org/index.php?title=Divisional_Commissioner",
+    "https://en.banglapedia.org/index.php?title=Jatiya_Sangsad",
+    "https://en.banglapedia.org/index.php?title=National_Board_of_Revenue",
+    "https://en.banglapedia.org/index.php?title=Ombudsman",
+    "https://en.banglapedia.org/index.php?title=Prime_Minister",
+    "https://en.banglapedia.org/index.php?title=Shalish",
+    "https://en.wikipedia.org/wiki/1977_Bangladeshi_presidential_confidence_referendum",
+    "https://en.wikipedia.org/wiki/Attorney_General_of_Bangladesh",
+    "https://en.wikipedia.org/wiki/Awami_League",
+    "https://en.wikipedia.org/wiki/Bangladesh",
+    "https://en.wikipedia.org/wiki/Bangladesh_Armed_Forces",
+    "https://en.wikipedia.org/wiki/Bangladesh_Election_Commission",
+    "https://en.wikipedia.org/wiki/Bangladesh_Police",
+    "https://en.wikipedia.org/wiki/Bangladesh_Road_Transport_Authority",
+    "https://en.wikipedia.org/wiki/Bangladesh_Secretariat",
+    "https://en.wikipedia.org/wiki/Bangladesh_Telecommunication_Regulatory_Commission",
+    "https://en.wikipedia.org/wiki/Bangladeshi_passport",
+    "https://en.wikipedia.org/wiki/Bangladeshi_taka",
+    "https://en.wikipedia.org/wiki/Biman_Bangladesh_Airlines",
+    "https://en.wikipedia.org/wiki/Border_Guard_Bangladesh",
+    "https://en.wikipedia.org/wiki/Cabinet_of_Bangladesh",
+    "https://en.wikipedia.org/wiki/Constitution_of_Bangladesh",
+    "https://en.wikipedia.org/wiki/Directorate_General_of_Health_Services_%28Bangladesh%29",
+    "https://en.wikipedia.org/wiki/District_councils_of_Bangladesh",
+    "https://en.wikipedia.org/wiki/Elections_in_Bangladesh",
+    "https://en.wikipedia.org/wiki/Government_of_Bangladesh",
+    "https://en.wikipedia.org/wiki/Jamaat-e-Islami_Bangladesh",
+    "https://en.wikipedia.org/wiki/Jatiya_Party_(Ershad)",
+    "https://en.wikipedia.org/wiki/Jatiya_Sangsad",
+    "https://en.wikipedia.org/wiki/Jatiya_Sangsad_Bhaban",
+    "https://en.wikipedia.org/wiki/List_of_city_corporations_in_Bangladesh",
+    "https://en.wikipedia.org/wiki/Ministry_of_Health_and_Family_Welfare_(Bangladesh)",
+    "https://en.wikipedia.org/wiki/Municipalities_of_Bangladesh",
+    "https://en.wikipedia.org/wiki/Rapid_Action_Battalion",
+    "https://en.wikipedia.org/wiki/Speaker_of_the_Jatiya_Sangsad",
+    "https://en.wikipedia.org/wiki/Tax_treaty",
+    "https://en.wikipedia.org/wiki/Taxation_in_Bangladesh",
+    "https://en.wikipedia.org/wiki/Union_council_(Bangladesh)",
+    "https://en.wikipedia.org/wiki/Upazila",
+    "https://en.wikipedia.org/wiki/Upazila_Parishad",
+    "https://land.gov.bd",
+    "https://secure.incometax.gov.bd/",
+    "https://thefinancialexpress.com.bd/views/views/how-to-build-e-nid-with-existing-ids-in-bangladesh-1632321580",
+    "https://www.achallan.gov.bd/",
+    "https://www.bb.org.bd/monetaryactivity/mps/mps_q2fy27.pdf",
+    "https://www.tbsnews.net/bangladesh/8th-natl-voters-day-today-1374831",
+    "https://www.tbsnews.net/bangladesh/government-offices-return-9am-5pm-schedule-1-dec-1618996",
+    "https://www.tbsnews.net/bangladesh/govt-prioritise-12-sectors-upcoming-budget-1416786",
+    "https://www.tbsnews.net/economy/corporates/btrc-warns-against-unlicensed-walkie-talkie-use-1472661",
+    "https://www.tbsnews.net/features/panorama/evolution-bangladeshi-currency-notes-and-what-it-says-about-our-past-322393",
+    "https://www.thedailystar.net/historical/city/news/country-enters-e-passport-era-1857979",
+    "https://www.thedailystar.net/life-living/lifehacks/news/confused-about-voting-heres-step-step-guide-4102776",
+    "https://www.thedailystar.net/news/bangladesh/national-election-2024/news/the-dos-and-donts-campaigning-3497666",
+    "https://www.thedailystar.net/news/bangladesh/news/postal-vote-bd-app-launched-enfranchise-bangladeshi-expat-voters-4038046",
+    "https://www.upension.gov.bd/",
+    "https://www.worldbank.org/en/country/bangladesh/overview",
+    "https://www.thedailystar.net/news-detail-148533",
+    "https://en.wikipedia.org/wiki/Ministry_of_Home_Affairs_(Bangladesh)",
+    "https://en.wikipedia.org/wiki/Ministry_of_Foreign_Affairs_(Bangladesh)",
+    "https://teachers.gov.bd/blog/details/764677",
+    "https://en.wikipedia.org/wiki/Appellate_Division,_Supreme_Court_of_Bangladesh",
+    "https://en.prothomalo.com/amp/story/business/local/fr963kt9lm",
+    "https://en.wikipedia.org/wiki/1973_Bangladeshi_general_election"
+  ],
+  "entries": [
+    {
+      "id": "government-001",
+      "topic": "সরকার ব্যবস্থা",
+      "question_bn": "বাংলাদেশের সরকার ব্যবস্থা কেমন?",
+      "answer_bn": "বাংলাদেশ একটি এককেন্দ্রিক সংসদীয় প্রজাতন্ত্র। সংবিধান অনুযায়ী রাষ্ট্রের ক্ষমতা জনগণের এবং সরকার সংসদীয় ব্যবস্থায় পরিচালিত হয়।",
+      "question_en": "What is Bangladesh's system of government?",
+      "answer_en": "Bangladesh is a unitary parliamentary republic. Under the Constitution all power belongs to the people, and the government works through a parliamentary system.",
+      "source": "https://en.wikipedia.org/wiki/Government_of_Bangladesh"
+    },
+    {
+      "id": "government-002",
+      "topic": "সংবিধান",
+      "question_bn": "বাংলাদেশের সংবিধান কী?",
+      "answer_bn": "বাংলাদেশের সংবিধান দেশের সর্বোচ্চ আইন। এটি ১৯৭২ সালের ৪ নভেম্বর গৃহীত হয় এবং ১৬ ডিসেম্বর ১৯৭২ থেকে কার্যকর হয়। সংবিধানের সঙ্গে সাংঘর্ষিক কোনো আইন বাতিল বলে গণ্য হয়।",
+      "question_en": "What is the Constitution of Bangladesh?",
+      "answer_en": "The Constitution of Bangladesh is the supreme law of the country. It was adopted on 4 November 1972 and came into force on 16 December 1972. Any law inconsistent with it is void.",
+      "source": "https://en.wikipedia.org/wiki/Constitution_of_Bangladesh"
+    },
+    {
+      "id": "government-003",
+      "topic": "তিন বিভাগ",
+      "question_bn": "রাষ্ট্রের তিনটি বিভাগ কী কী?",
+      "answer_bn": "রাষ্ট্রের তিনটি বিভাগ হলো নির্বাহী বিভাগ, আইন বিভাগ ও বিচার বিভাগ। নির্বাহী বিভাগ আইন বাস্তবায়ন করে, সংসদ আইন প্রণয়ন করে এবং আদালত আইনের ব্যাখ্যা দেয়।",
+      "question_en": "What are the three branches of the state?",
+      "answer_en": "The three branches of the state are the executive, the legislature and the judiciary. The executive implements laws, Parliament makes laws, and the courts interpret them.",
+      "source": "https://en.wikipedia.org/wiki/Government_of_Bangladesh"
+    },
+    {
+      "id": "government-004",
+      "topic": "জাতীয় সংসদ",
+      "question_bn": "জাতীয় সংসদ কী?",
+      "answer_bn": "জাতীয় সংসদ বাংলাদেশের আইনসভা। এতে ৩৫০টি আসন আছে: ৩০০টি সরাসরি নির্বাচিত আসন এবং নারীদের জন্য সংরক্ষিত ৫০টি আসন।",
+      "question_en": "What is the Jatiya Sangsad?",
+      "answer_en": "The Jatiya Sangsad is the Parliament of Bangladesh. It has 350 seats: 300 directly elected seats and 50 seats reserved for women.",
+      "source": "https://en.wikipedia.org/wiki/Jatiya_Sangsad"
+    },
+    {
+      "id": "government-005",
+      "topic": "সংসদের মেয়াদ",
+      "question_bn": "জাতীয় সংসদের মেয়াদ কত?",
+      "answer_bn": "জাতীয় সংসদের মেয়াদ পাঁচ বছর। সংসদ সদস্যরা সরাসরি জনগণের ভোটে নির্বাচিত হন।",
+      "question_en": "How long is the term of Parliament?",
+      "answer_en": "The term of the Jatiya Sangsad is five years. Members of Parliament are directly elected by the people.",
+      "source": "https://en.banglapedia.org/index.php?title=Jatiya_Sangsad"
+    },
+    {
+      "id": "government-006",
+      "topic": "স্পিকার",
+      "question_bn": "সংসদের স্পিকার কী করেন?",
+      "answer_bn": "স্পিকার জাতীয় সংসদের সভাপতিত্ব করেন এবং সংসদের কার্যপ্রণালি পরিচালনা করেন। সংসদ সদস্যদের মধ্য থেকে স্পিকার নির্বাচিত হন।",
+      "question_en": "What does the Speaker of Parliament do?",
+      "answer_en": "The Speaker presides over the Jatiya Sangsad and conducts its proceedings. The Speaker is elected from among the members of Parliament.",
+      "source": "https://en.wikipedia.org/wiki/Speaker_of_the_Jatiya_Sangsad"
+    },
+    {
+      "id": "government-007",
+      "topic": "রাষ্ট্রপতি",
+      "question_bn": "বাংলাদেশের রাষ্ট্রপতি কীভাবে নির্বাচিত হন?",
+      "answer_bn": "বাংলাদেশের রাষ্ট্রপতি জাতীয় সংসদের সদস্যদের ভোটে পাঁচ বছরের জন্য নির্বাচিত হন। রাষ্ট্রপতি রাষ্ট্রের প্রধান এবং সশস্ত্র বাহিনীর সর্বাধিনায়ক।",
+      "question_en": "How is the President of Bangladesh elected?",
+      "answer_en": "The President of Bangladesh is elected by the members of the Jatiya Sangsad for a five-year term. The President is the head of state and Commander-in-Chief of the Armed Forces.",
+      "source": "https://en.wikipedia.org/wiki/Government_of_Bangladesh"
+    },
+    {
+      "id": "government-008",
+      "topic": "রাষ্ট্রপতির ক্ষমতা",
+      "question_bn": "রাষ্ট্রপতির প্রধান ক্ষমতা কী?",
+      "answer_bn": "রাষ্ট্রপতি প্রধানমন্ত্রী ও প্রধান বিচারপতি নিয়োগ দেন এবং ক্ষমা প্রদানের ক্ষমতা রাখেন। বেশিরভাগ কাজ তিনি প্রধানমন্ত্রীর পরামর্শে করেন।",
+      "question_en": "What are the President's main powers?",
+      "answer_en": "The President appoints the Prime Minister and the Chief Justice and has the power to grant pardons. Most presidential functions are exercised on the advice of the Prime Minister.",
+      "source": "https://en.wikipedia.org/wiki/Government_of_Bangladesh"
+    },
+    {
+      "id": "government-009",
+      "topic": "বঙ্গভবন",
+      "question_bn": "বঙ্গভবন কী?",
+      "answer_bn": "বঙ্গভবন ঢাকায় অবস্থিত রাষ্ট্রপতির সরকারি বাসভবন ও কার্যালয়।",
+      "question_en": "What is Bangabhaban?",
+      "answer_en": "Bangabhaban in Dhaka is the official residence and office of the President of Bangladesh.",
+      "source": "https://en.banglapedia.org/index.php?title=Bangabhaban"
+    },
+    {
+      "id": "government-010",
+      "topic": "প্রধানমন্ত্রী",
+      "question_bn": "প্রধানমন্ত্রী কে হন?",
+      "answer_bn": "সংসদে সংখ্যাগরিষ্ঠ সদস্যদের সমর্থন পাওয়া সংসদ সদস্যকে রাষ্ট্রপতি প্রধানমন্ত্রী হিসেবে নিয়োগ দেন। প্রধানমন্ত্রী সরকারের প্রধান এবং নির্বাহী ক্ষমতার মূল অধিকারী।",
+      "question_en": "Who becomes the Prime Minister?",
+      "answer_en": "The President appoints as Prime Minister the member of Parliament who commands the support of the majority of members. The Prime Minister is the head of government and the principal holder of executive power.",
+      "source": "https://en.banglapedia.org/index.php?title=Prime_Minister"
+    },
+    {
+      "id": "government-011",
+      "topic": "মন্ত্রিসভা",
+      "question_bn": "মন্ত্রিসভা কী?",
+      "answer_bn": "মন্ত্রিসভা প্রধানমন্ত্রীর নেতৃত্বে গঠিত সরকারের প্রধান সিদ্ধান্ত গ্রহণকারী সংস্থা। মন্ত্রিসভা সংসদের কাছে যৌথভাবে দায়বদ্ধ থাকে।",
+      "question_en": "What is the Cabinet?",
+      "answer_en": "The Cabinet is the government's principal decision-making body, headed by the Prime Minister. It is collectively responsible to Parliament.",
+      "source": "https://en.wikipedia.org/wiki/Government_of_Bangladesh"
+    },
+    {
+      "id": "government-012",
+      "topic": "মন্ত্রী নিয়োগ",
+      "question_bn": "মন্ত্রী কীভাবে নিয়োগ পান?",
+      "answer_bn": "মন্ত্রীদের রাষ্ট্রপতি প্রধানমন্ত্রীর পরামর্শে নিয়োগ দেন। সংবিধান অনুযায়ী কমপক্ষে দশ ভাগের নয় ভাগ মন্ত্রীকে সংসদ সদস্যদের মধ্য থেকে নিতে হয়।",
+      "question_en": "How are ministers appointed?",
+      "answer_en": "Ministers are appointed by the President on the advice of the Prime Minister. Under the Constitution at least nine-tenths of ministers must be appointed from among members of Parliament.",
+      "source": "https://en.wikipedia.org/wiki/Government_of_Bangladesh"
+    },
+    {
+      "id": "government-013",
+      "topic": "মন্ত্রণালয়",
+      "question_bn": "বাংলাদেশে কয়টি মন্ত্রণালয় আছে?",
+      "answer_bn": "বাংলাদেশে ৫৭টি মন্ত্রণালয় ও বিভাগ রয়েছে বলে জাতীয় তথ্য বাতায়নে উল্লেখ আছে। প্রতিটি মন্ত্রণালয়ের রাজনৈতিক প্রধান একজন মন্ত্রী এবং প্রশাসনিক প্রধান একজন সচিব।",
+      "question_en": "How many ministries are there in Bangladesh?",
+      "answer_en": "According to the National Information Portal, Bangladesh has 57 ministries and divisions. Each ministry is led politically by a Minister and administered by a Secretary.",
+      "source": "https://en.wikipedia.org/wiki/Government_of_Bangladesh"
+    },
+    {
+      "id": "government-014",
+      "topic": "মন্ত্রিপরিষদ বিভাগ",
+      "question_bn": "মন্ত্রিপরিষদ বিভাগ কী করে?",
+      "answer_bn": "মন্ত্রিপরিষদ বিভাগ মন্ত্রণালয়গুলোর কাজের সমন্বয় করে এবং প্রধানমন্ত্রীকে নির্বাহী দায়িত্ব পালনে সহায়তা করে।",
+      "question_en": "What does the Cabinet Division do?",
+      "answer_en": "The Cabinet Division coordinates the work of ministries and assists the Prime Minister in the exercise of executive functions.",
+      "source": "https://en.banglapedia.org/index.php?title=Cabinet_Division"
+    },
+    {
+      "id": "government-015",
+      "topic": "অর্থ মন্ত্রণালয়",
+      "question_bn": "অর্থ মন্ত্রণালয় কী করে?",
+      "answer_bn": "অর্থ মন্ত্রণালয় জাতীয় বাজেট প্রণয়ন, রাজস্ব আদায় ও অর্থনৈতিক নীতি পরিচালনা করে। এর অধীনে অর্থ বিভাগ, অভ্যন্তরীণ সম্পদ বিভাগ ও আর্থিক প্রতিষ্ঠান বিভাগ রয়েছে।",
+      "question_en": "What does the Ministry of Finance do?",
+      "answer_en": "The Ministry of Finance prepares the national budget, collects revenue and manages economic policy. It includes the Finance Division, the Internal Resources Division and the Financial Institutions Division.",
+      "source": "https://en.wikipedia.org/wiki/Government_of_Bangladesh"
+    },
+    {
+      "id": "government-016",
+      "topic": "শিক্ষা মন্ত্রণালয়",
+      "question_bn": "শিক্ষা মন্ত্রণালয় কী করে?",
+      "answer_bn": "শিক্ষা মন্ত্রণালয় মাধ্যমিক ও উচ্চশিক্ষা পরিচালনা করে। প্রাথমিক শিক্ষার দায়িত্ব প্রাথমিক ও গণশিক্ষা মন্ত্রণালয়ের।",
+      "question_en": "What does the Ministry of Education do?",
+      "answer_en": "The Ministry of Education manages secondary and higher education. Primary education is the responsibility of the Ministry of Primary and Mass Education.",
+      "source": "https://en.wikipedia.org/wiki/Government_of_Bangladesh"
+    },
+    {
+      "id": "government-017",
+      "topic": "স্বরাষ্ট্র মন্ত্রণালয়",
+      "question_bn": "স্বরাষ্ট্র মন্ত্রণালয় কী করে?",
+      "answer_bn": "স্বরাষ্ট্র মন্ত্রণালয় অভ্যন্তরীণ নিরাপত্তা, আইন প্রয়োগ ও দেশীয় নীতির দায়িত্বে থাকে। এটি বাংলাদেশ পুলিশ, বর্ডার গার্ডস বাংলাদেশ ও অন্যান্য আইনশৃঙ্খলা ও আধাসামরিক সংস্থার তদারকি করে।",
+      "question_en": "What does the Ministry of Home Affairs do?",
+      "answer_en": "The Ministry of Home Affairs is responsible for internal security, law enforcement and domestic policy. It oversees the Bangladesh Police, the Border Guards Bangladesh and other law enforcement and paramilitary agencies.",
+      "source": "https://en.wikipedia.org/wiki/Ministry_of_Home_Affairs_(Bangladesh)"
+    },
+    {
+      "id": "government-018",
+      "topic": "পররাষ্ট্র মন্ত্রণালয়",
+      "question_bn": "পররাষ্ট্র মন্ত্রণালয় কী করে?",
+      "answer_bn": "পররাষ্ট্র মন্ত্রণালয় বাংলাদেশের পররাষ্ট্রনীতি প্রণয়ন ও বাস্তবায়নের দায়িত্বে থাকে। এটি কূটনৈতিক মিশন, আন্তর্জাতিক সম্পর্ক, কনস্যুলার সেবা ও বহুপক্ষীয় সহযোগিতার তদারকি করে।",
+      "question_en": "What does the Ministry of Foreign Affairs do?",
+      "answer_en": "The Ministry of Foreign Affairs is responsible for formulating and implementing Bangladesh's foreign policy. It oversees diplomatic missions, international relations, consular services and multilateral cooperation.",
+      "source": "https://en.wikipedia.org/wiki/Ministry_of_Foreign_Affairs_(Bangladesh)"
+    },
+    {
+      "id": "government-019",
+      "topic": "স্বাস্থ্য মন্ত্রণালয়",
+      "question_bn": "স্বাস্থ্য মন্ত্রণালয় কী করে?",
+      "answer_bn": "স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রণালয় স্বাস্থ্যসেবা, চিকিৎসা শিক্ষা ও পরিবার পরিকল্পনার দায়িত্বে থাকে।",
+      "question_en": "What does the Ministry of Health do?",
+      "answer_en": "The Ministry of Health and Family Welfare is responsible for health services, medical education and family planning.",
+      "source": "https://en.wikipedia.org/wiki/Ministry_of_Health_and_Family_Welfare_(Bangladesh)"
+    },
+    {
+      "id": "government-020",
+      "topic": "সুপ্রিম কোর্ট",
+      "question_bn": "বাংলাদেশের সর্বোচ্চ আদালত কোনটি?",
+      "answer_bn": "বাংলাদেশের সর্বোচ্চ আদালত সুপ্রিম কোর্ট। এর দুটি বিভাগ আছে: আপিল বিভাগ ও হাইকোর্ট বিভাগ।",
+      "question_en": "What is the highest court in Bangladesh?",
+      "answer_en": "The highest court in Bangladesh is the Supreme Court. It has two divisions: the Appellate Division and the High Court Division.",
+      "source": "https://en.wikipedia.org/wiki/Government_of_Bangladesh"
+    },
+    {
+      "id": "government-021",
+      "topic": "প্রধান বিচারপতি",
+      "question_bn": "প্রধান বিচারপতি কে নিয়োগ দেন?",
+      "answer_bn": "প্রধান বিচারপতিকে রাষ্ট্রপতি নিয়োগ দেন। প্রধান বিচারপতি সুপ্রিম কোর্টের প্রধান এবং বিচার বিভাগের সর্বোচ্চ কর্মকর্তা।",
+      "question_en": "Who appoints the Chief Justice?",
+      "answer_en": "The Chief Justice is appointed by the President. The Chief Justice heads the Supreme Court and is the highest officer of the judiciary.",
+      "source": "https://en.banglapedia.org/index.php?title=Chief_Justice"
+    },
+    {
+      "id": "government-022",
+      "topic": "নির্বাচন কমিশন",
+      "question_bn": "নির্বাচন কমিশন কী করে?",
+      "answer_bn": "নির্বাচন কমিশন রাষ্ট্রপতি ও সংসদ নির্বাচন পরিচালনা করে। এটি একটি স্বাধীন সাংবিধানিক সংস্থা।",
+      "question_en": "What does the Election Commission do?",
+      "answer_en": "The Election Commission conducts elections to the office of President and to Parliament. It is an independent constitutional body.",
+      "source": "https://bdlaws.minlaw.gov.bd/act-367/part-details-205.html"
+    },
+    {
+      "id": "government-023",
+      "topic": "ভোটার হওয়া",
+      "question_bn": "বাংলাদেশে ভোটার হতে বয়স কত লাগে?",
+      "answer_bn": "বাংলাদেশে ভোটার হতে নাগরিকের বয়স কমপক্ষে ১৮ বছর হতে হয়। ১৮ বছর পূর্ণ হলে ভোটার তালিকায় নাম অন্তর্ভুক্ত করা যায়।",
+      "question_en": "What age is needed to vote in Bangladesh?",
+      "answer_en": "To vote in Bangladesh a citizen must be at least 18 years old. Once 18, a citizen can be enrolled in the voter list.",
+      "source": "https://bdlaws.minlaw.gov.bd/act-367/part-details-205.html"
+    },
+    {
+      "id": "government-025",
+      "topic": "পাসপোর্ট",
+      "question_bn": "বাংলাদেশি পাসপোর্ট কে দেয়?",
+      "answer_bn": "বাংলাদেশি পাসপোর্ট ইমিগ্রেশন ও পাসপোর্ট অধিদপ্তর প্রদান করে। পাসপোর্ট বিদেশ ভ্রমণের জন্য প্রয়োজনীয় ভ্রমণ দলিল।",
+      "question_en": "Who issues Bangladeshi passports?",
+      "answer_en": "Bangladeshi passports are issued by the Department of Immigration and Passports. A passport is the travel document needed to travel abroad.",
+      "source": "https://en.wikipedia.org/wiki/Bangladeshi_passport"
+    },
+    {
+      "id": "government-026",
+      "topic": "বিসিএস",
+      "question_bn": "বিসিএস পরীক্ষা কী?",
+      "answer_bn": "বিসিএস (বাংলাদেশ সিভিল সার্ভিস) পরীক্ষা সরকারি চাকরিতে নিয়োগের প্রতিযোগিতামূলক পরীক্ষা। এটি পাবলিক সার্ভিস কমিশন (পিএসসি) পরিচালনা করে।",
+      "question_en": "What is the BCS exam?",
+      "answer_en": "The BCS (Bangladesh Civil Service) exam is the competitive exam for recruitment to government service. It is conducted by the Public Service Commission (PSC).",
+      "source": "https://en.wikipedia.org/wiki/Government_of_Bangladesh"
+    },
+    {
+      "id": "government-027",
+      "topic": "পিএসসি",
+      "question_bn": "পাবলিক সার্ভিস কমিশন কী?",
+      "answer_bn": "পাবলিক সার্ভিস কমিশন একটি সাংবিধানিক সংস্থা, যা সরকারি চাকরিতে নিয়োগ পরীক্ষা পরিচালনা করে এবং নিয়োগের সুপারিশ করে।",
+      "question_en": "What is the Public Service Commission?",
+      "answer_en": "The Public Service Commission is a constitutional body that conducts recruitment exams for government service and recommends appointments.",
+      "source": "https://en.banglapedia.org/index.php?title=Bangladesh_Public_Service_Commission"
+    },
+    {
+      "id": "government-028",
+      "topic": "স্থানীয় সরকার",
+      "question_bn": "বাংলাদেশের স্থানীয় সরকার কাঠামো কেমন?",
+      "answer_bn": "বাংলাদেশের স্থানীয় সরকারের স্তরগুলো হলো বিভাগ, জেলা, উপজেলা, ইউনিয়ন পরিষদ, পৌরসভা ও সিটি করপোরেশন। স্থানীয় সরকারের প্রতিনিধিরা জনগণের ভোটে নির্বাচিত হন।",
+      "question_en": "What is Bangladesh's local government structure?",
+      "answer_en": "Bangladesh's local government has divisions, districts, upazilas, union parishads, pourashavas (municipalities) and city corporations. Local representatives are elected by the people.",
+      "source": "https://en.wikipedia.org/wiki/Government_of_Bangladesh"
+    },
+    {
+      "id": "government-029",
+      "topic": "ইউনিয়ন পরিষদ",
+      "question_bn": "ইউনিয়ন পরিষদ কী?",
+      "answer_bn": "ইউনিয়ন পরিষদ গ্রামীণ এলাকার সর্বনিম্ন স্তরের স্থানীয় সরকার। প্রতিটি ইউনিয়ন পরিষদের প্রধান চেয়ারম্যান এবং এতে নয়টি ওয়ার্ড থাকে।",
+      "question_en": "What is a Union Parishad?",
+      "answer_en": "A Union Parishad is the lowest tier of local government in rural areas. Each union parishad is headed by a Chairman, and consists of nine wards.",
+      "source": "https://en.wikipedia.org/wiki/Union_council_(Bangladesh)"
+    },
+    {
+      "id": "government-030",
+      "topic": "উপজেলা",
+      "question_bn": "উপজেলা কী?",
+      "answer_bn": "উপজেলা জেলার অধীন প্রশাসনিক একক। দেশে ৫০৩টি উপজেলা আছে। উপজেলা পরিষদের প্রধানকে চেয়ারম্যান এবং প্রশাসনিক প্রধানকে উপজেলা নির্বাহী কর্মকর্তা (ইউএনও) বলা হয়।",
+      "question_en": "What is an upazila?",
+      "answer_en": "An upazila is an administrative unit under a district. There are 503 upazilas. The Upazila Parishad is headed by a Chairman, and the administrative head is the Upazila Nirbahi Officer (UNO).",
+      "source": "https://en.wikipedia.org/wiki/Upazila"
+    },
+    {
+      "id": "government-031",
+      "topic": "সিটি করপোরেশন",
+      "question_bn": "সিটি করপোরেশন কী?",
+      "answer_bn": "সিটি করপোরেশন বড় শহরের স্থানীয় সরকার। এর প্রধান মেয়র, যিনি জনগণের ভোটে নির্বাচিত হন। ঢাকায় দুটি সিটি করপোরেশন আছে: ঢাকা উত্তর ও ঢাকা দক্ষিণ।",
+      "question_en": "What is a City Corporation?",
+      "answer_en": "A City Corporation is the local government of a large city, headed by a Mayor elected by the people. Dhaka has two: Dhaka North and Dhaka South City Corporations.",
+      "source": "https://en.wikipedia.org/wiki/List_of_city_corporations_in_Bangladesh"
+    },
+    {
+      "id": "government-032",
+      "topic": "পৌরসভা",
+      "question_bn": "পৌরসভা কী?",
+      "answer_bn": "পৌরসভা ছোট শহরের স্থানীয় সরকার। এর প্রধান মেয়র এবং সদস্যরা কাউন্সিলর। পৌরসভা শহরের পানি, রাস্তা, বর্জ্য ব্যবস্থাপনাসহ নানা সেবা দেয়।",
+      "question_en": "What is a Pourashava (municipality)?",
+      "answer_en": "A Pourashava is the local government of a small town, headed by a Mayor with councillors. It provides water, roads, waste management and other town services.",
+      "source": "https://en.wikipedia.org/wiki/Municipalities_of_Bangladesh"
+    },
+    {
+      "id": "government-033",
+      "topic": "জেলা প্রশাসক",
+      "question_bn": "জেলা প্রশাসক (ডিসি) কে?",
+      "answer_bn": "জেলা প্রশাসক জেলার প্রধান প্রশাসনিক ও রাজস্ব কর্মকর্তা এবং আইনশৃঙ্খলা, ভূমি প্রশাসন, দুর্যোগ ব্যবস্থাপনা ও নির্বাচনের ক্ষেত্রে সরকারের চোখ-কান।",
+      "question_en": "Who is the Deputy Commissioner (DC)?",
+      "answer_en": "The Deputy Commissioner is the chief administrative and revenue officer of a district, and the government's eyes and ears on law and order, land administration, disaster management and elections.",
+      "source": "https://en.banglapedia.org/index.php?title=Deputy_Commissioner"
+    },
+    {
+      "id": "government-034",
+      "topic": "মৌলিক অধিকার",
+      "question_bn": "সংবিধানে মৌলিক অধিকার কী কী?",
+      "answer_bn": "সংবিধানের তৃতীয় ভাগে মৌলিক অধিকারের নিশ্চয়তা আছে: আইনের চোখে সমতা, ব্যক্তি স্বাধীনতা, চলাফেরার স্বাধীনতা, মতপ্রকাশের স্বাধীনতা, ধর্মের স্বাধীনতা ও সম্পত্তির অধিকার।",
+      "question_en": "What are the fundamental rights in the Constitution?",
+      "answer_en": "Part III of the Constitution guarantees fundamental rights: equality before the law, personal liberty, freedom of movement, freedom of speech, freedom of religion and protection of property.",
+      "source": "https://en.wikipedia.org/wiki/Constitution_of_Bangladesh"
+    },
+    {
+      "id": "government-035",
+      "topic": "সংবিধান সংশোধন",
+      "question_bn": "সংবিধান সংশোধন করতে কত ভোট লাগে?",
+      "answer_bn": "সংবিধান সংশোধন করতে সংসদের মোট সদস্যের দুই-তৃতীয়াংশের ভোট লাগে। সংবিধানের ১৪২ অনুচ্ছেদে এই নিয়ম আছে।",
+      "question_en": "How many votes are needed to amend the Constitution?",
+      "answer_en": "Amending the Constitution needs a two-thirds majority of the total membership of Parliament, under Article 142.",
+      "source": "https://en.wikipedia.org/wiki/Government_of_Bangladesh"
+    },
+    {
+      "id": "government-036",
+      "topic": "জাতীয় বাজেট",
+      "question_bn": "জাতীয় বাজেট কী?",
+      "answer_bn": "জাতীয় বাজেট হলো সরকারের এক অর্থবছরের আয়-ব্যয়ের পরিকল্পনা। অর্থ মন্ত্রণালয় এটি প্রণয়ন করে, অর্থমন্ত্রী সংসদে তা পেশ করেন এবং সংসদ তা অনুমোদন করে।",
+      "question_en": "What is the national budget?",
+      "answer_en": "The national budget is the government's plan of income and spending for one financial year. The Ministry of Finance prepares it, the Finance Minister presents it in Parliament, and Parliament approves it.",
+      "source": "https://en.wikipedia.org/wiki/Government_of_Bangladesh"
+    },
+    {
+      "id": "government-037",
+      "topic": "অর্থবছর",
+      "question_bn": "বাংলাদেশের অর্থবছর কবে শুরু হয়?",
+      "answer_bn": "বাংলাদেশের অর্থবছর ১ জুলাই শুরু হয়ে পরের বছরের ৩০ জুন শেষ হয়।",
+      "question_en": "When does Bangladesh's financial year start?",
+      "answer_en": "Bangladesh's financial year starts on 1 July and ends on 30 June the next year.",
+      "source": "https://en.wikipedia.org/wiki/Government_of_Bangladesh"
+    },
+    {
+      "id": "government-038",
+      "topic": "জাতীয় রাজস্ব বোর্ড",
+      "question_bn": "জাতীয় রাজস্ব বোর্ড কী করে?",
+      "answer_bn": "জাতীয় রাজস্ব বোর্ড (এনবিআর) প্রত্যক্ষ ও পরোক্ষ কর আদায় করে, যার মধ্যে আয়কর, মূল্য সংযোজন কর (ভ্যাট) ও শুল্ক অন্তর্ভুক্ত। অভ্যন্তরীণ সম্পদ বিভাগের সচিব এনবিআরের পদাধিকারবলে চেয়ারম্যান।",
+      "question_en": "What does the National Board of Revenue do?",
+      "answer_en": "The National Board of Revenue (NBR) collects direct and indirect taxes, including income tax, value added tax (VAT) and customs duty. The secretary of the Internal Resources Division is the ex-officio chairman of the NBR.",
+      "source": "https://en.banglapedia.org/index.php?title=National_Board_of_Revenue"
+    },
+    {
+      "id": "government-039",
+      "topic": "বাংলাদেশ ব্যাংক",
+      "question_bn": "বাংলাদেশ ব্যাংক কী?",
+      "answer_bn": "বাংলাদেশ ব্যাংক দেশের কেন্দ্রীয় ব্যাংক। এটি মুদ্রা নীতি পরিচালনা করে, টাকা ছাপায় এবং ব্যাংকগুলোর তদারকি করে।",
+      "question_en": "What is Bangladesh Bank?",
+      "answer_en": "Bangladesh Bank is the central bank of the country. It manages monetary policy, issues currency and supervises banks.",
+      "source": "https://en.banglapedia.org/index.php?title=Bangladesh_Bank"
+    },
+    {
+      "id": "government-040",
+      "topic": "টাকা",
+      "question_bn": "বাংলাদেশের মুদ্রার নাম কী?",
+      "answer_bn": "বাংলাদেশের মুদ্রার নাম টাকা (৳), আন্তর্জাতিক কোড বিডিটি। ১ টাকা ১০০ পয়সায় ভাগ করা হয়।",
+      "question_en": "What is Bangladesh's currency?",
+      "answer_en": "Bangladesh's currency is the Taka (৳), with the international code BDT. One taka is divided into 100 poysha.",
+      "source": "https://en.wikipedia.org/wiki/Bangladeshi_taka"
+    },
+    {
+      "id": "government-041",
+      "topic": "সশস্ত্র বাহিনী",
+      "question_bn": "বাংলাদেশের সশস্ত্র বাহিনীতে কী কী আছে?",
+      "answer_bn": "বাংলাদেশের সশস্ত্র বাহিনীতে সেনাবাহিনী, নৌবাহিনী ও বিমান বাহিনী আছে। রাষ্ট্রপতি সশস্ত্র বাহিনীর সর্বাধিনায়ক।",
+      "question_en": "What are the branches of Bangladesh's Armed Forces?",
+      "answer_en": "Bangladesh's Armed Forces consist of the Army, the Navy and the Air Force. The President is the Commander-in-Chief.",
+      "source": "https://en.wikipedia.org/wiki/Bangladesh_Armed_Forces"
+    },
+    {
+      "id": "government-042",
+      "topic": "বিজিবি",
+      "question_bn": "বর্ডার গার্ড বাংলাদেশ (বিজিবি) কী?",
+      "answer_bn": "বর্ডার গার্ড বাংলাদেশ দেশের সীমান্তরক্ষী বাহিনী। এটি সীমান্ত পাহারা দেয় এবং চোরাচালান ও অনুপ্রবেশ রোধ করে।",
+      "question_en": "What is the Border Guard Bangladesh (BGB)?",
+      "answer_en": "Border Guard Bangladesh is the country's border guard force. It guards the borders and prevents smuggling and illegal entry.",
+      "source": "https://en.wikipedia.org/wiki/Border_Guard_Bangladesh"
+    },
+    {
+      "id": "government-043",
+      "topic": "পুলিশ",
+      "question_bn": "বাংলাদেশ পুলিশ কী করে?",
+      "answer_bn": "বাংলাদেশ পুলিশ আইনশৃঙ্খলা রক্ষা ও জননিরাপত্তার দায়িত্বে থাকে। এটি স্বরাষ্ট্র মন্ত্রণালয়ের অধীনে কাজ করে।",
+      "question_en": "What does Bangladesh Police do?",
+      "answer_en": "Bangladesh Police maintains law and order and protects public safety. It works under the Ministry of Home Affairs.",
+      "source": "https://en.wikipedia.org/wiki/Bangladesh_Police"
+    },
+    {
+      "id": "government-044",
+      "topic": "র‍্যাব",
+      "question_bn": "র‍্যাব কী?",
+      "answer_bn": "র‍্যাপিড অ্যাকশন ব্যাটালিয়ন (র‍্যাব) ছিল বাংলাদেশের একটি আইনশৃঙ্খলা সংস্থা, যা সংঘবদ্ধ অপরাধ ও সন্ত্রাসবাদ দমনের দায়িত্বে ছিল। এটি পুলিশ ও সশস্ত্র বাহিনীর সদস্যদের নিয়ে গঠিত একটি যৌথ বাহিনী ছিল। ২০২৬ সালের ১৫ সেপ্টেম্বর এটি আনুষ্ঠানিকভাবে বিলুপ্ত করা হয় এবং এর স্থলে স্পেশাল রেসপন্স ব্যাটালিয়ন গঠিত হয়।",
+      "question_en": "What is RAB?",
+      "answer_en": "The Rapid Action Battalion (RAB) was a law-enforcement agency in Bangladesh tasked with combating organised crime and terrorism. It was a composite force made up of personnel from the police and the armed forces. It was officially dissolved on 15 September 2026 and replaced by the Special Response Battalion.",
+      "source": "https://en.wikipedia.org/wiki/Rapid_Action_Battalion"
+    },
+    {
+      "id": "government-045",
+      "topic": "দুদক",
+      "question_bn": "দুর্নীতি দমন কমিশন কী?",
+      "answer_bn": "দুর্নীতি দমন কমিশন (দুদক) দুর্নীতি তদন্ত ও প্রতিরোধের জন্য গঠিত একটি স্বাধীন সংস্থা।",
+      "question_en": "What is the Anti-Corruption Commission?",
+      "answer_en": "The Anti-Corruption Commission (ACC) is an independent body formed to investigate and prevent corruption.",
+      "source": "https://en.banglapedia.org/index.php?title=Anti-Corruption_Commission"
+    },
+    {
+      "id": "government-046",
+      "topic": "মানবাধিকার কমিশন",
+      "question_bn": "জাতীয় মানবাধিকার কমিশন কী?",
+      "answer_bn": "জাতীয় মানবাধিকার কমিশন মানবাধিকার রক্ষা ও প্রচারের জন্য গঠিত একটি স্বাধীন সংস্থা।",
+      "question_en": "What is the National Human Rights Commission?",
+      "answer_en": "The National Human Rights Commission is an independent body formed to protect and promote human rights.",
+      "source": "https://en.wikipedia.org/wiki/Government_of_Bangladesh"
+    },
+    {
+      "id": "government-047",
+      "topic": "তথ্য কমিশন",
+      "question_bn": "তথ্য কমিশন কী করে?",
+      "answer_bn": "তথ্য কমিশন তথ্য অধিকার আইন, ২০০৯ এর অধীনে তথ্য অধিকার বাস্তবায়নের তদারকি করে। এটি তথ্য পাওয়া সংক্রান্ত অভিযোগ বিবেচনা করে এবং জনপ্রশাসনে স্বচ্ছতা ও জবাবদিহি বাড়াতে সাহায্য করে।",
+      "question_en": "What does the Information Commission do?",
+      "answer_en": "The Information Commission oversees implementation of the right to information under the Right to Information Act, 2009. It considers complaints about access to information and helps promote transparency and accountability in public administration.",
+      "source": "https://en.wikipedia.org/wiki/Government_of_Bangladesh"
+    },
+    {
+      "id": "government-048",
+      "topic": "তথ্য অধিকার",
+      "question_bn": "তথ্য অধিকার আইন কী?",
+      "answer_bn": "তথ্য অধিকার আইন, ২০০৯ এর অধীনে তথ্য কমিশন গঠিত হয়, যা তথ্য অধিকার বাস্তবায়নের তদারকি করে এবং জনপ্রশাসনে স্বচ্ছতা ও জবাবদিহি বাড়াতে সাহায্য করে।",
+      "question_en": "What is the Right to Information Act?",
+      "answer_en": "The Right to Information Act, 2009 established the Information Commission, which oversees implementation of the right to information and helps promote transparency and accountability in public administration.",
+      "source": "https://en.wikipedia.org/wiki/Government_of_Bangladesh"
+    },
+    {
+      "id": "government-049",
+      "topic": "সরকারি ওয়েবসাইট",
+      "question_bn": "বাংলাদেশ সরকারের প্রধান ওয়েবসাইট কোনটি?",
+      "answer_bn": "বাংলাদেশ সরকারের প্রধান ওয়েবসাইট bangladesh.gov.bd। এখানে সব মন্ত্রণালয় ও সরকারি সেবার তথ্য পাওয়া যায়।",
+      "question_en": "What is the main website of the Government of Bangladesh?",
+      "answer_en": "The main website of the Government of Bangladesh is bangladesh.gov.bd, where information on all ministries and government services is available.",
+      "source": "https://bangladesh.gov.bd"
+    },
+    {
+      "id": "government-050",
+      "topic": "আইন প্রণয়ন",
+      "question_bn": "বাংলাদেশে আইন কীভাবে তৈরি হয়?",
+      "answer_bn": "আইন তৈরি হয় জাতীয় সংসদে বিল পেশ ও পাসের মাধ্যমে। বিল পাস হলে রাষ্ট্রপতির সম্মতিতে তা আইনে পরিণত হয়।",
+      "question_en": "How are laws made in Bangladesh?",
+      "answer_en": "Laws are made in Bangladesh by introducing and passing a bill in the Jatiya Sangsad. Once passed, the bill becomes law with the President's assent.",
+      "source": "https://en.wikipedia.org/wiki/Constitution_of_Bangladesh"
+    },
+    {
+      "id": "government-051",
+      "topic": "অধ্যাদেশ",
+      "question_bn": "অধ্যাদেশ কী?",
+      "answer_bn": "সংসদ অধিবেশনে না থাকলে রাষ্ট্রপতি অধ্যাদেশ জারি করতে পারেন। অধ্যাদেশের আইনের মতোই ক্ষমতা থাকে, তবে তা সংসদের প্রথম বৈঠকে পেশ করতে হয় এবং অনুমোদন না পেলে ত্রিশ দিন পর তা বাতিল হয়ে যায়।",
+      "question_en": "What is an ordinance?",
+      "answer_en": "When Parliament is not in session, the President can issue an ordinance. An ordinance has the force of law, but it must be laid before Parliament at its first meeting and lapses after thirty days unless it is approved.",
+      "source": "https://bdlaws.minlaw.gov.bd/act-367/part-details-202.html"
+    },
+    {
+      "id": "government-052",
+      "topic": "রাজনৈতিক দল",
+      "question_bn": "বাংলাদেশের প্রধান রাজনৈতিক দলগুলো কী কী?",
+      "answer_bn": "বাংলাদেশের প্রধান রাজনৈতিক দলগুলোর মধ্যে আওয়ামী লীগ ও বাংলাদেশ জাতীয়তাবাদী দল (বিএনপি) অন্যতম। ১৯৯১ সাল থেকে ক্ষমতা প্রধানত আওয়ামী লীগ ও বিএনপির মধ্যে আবর্তিত হয়েছে।",
+      "question_en": "What are the main political parties of Bangladesh?",
+      "answer_en": "The main political parties of Bangladesh include the Awami League and the Bangladesh Nationalist Party (BNP). Since 1991 power has mainly alternated between the Awami League and the BNP.",
+      "source": "https://en.wikipedia.org/wiki/Bangladesh"
+    },
+    {
+      "id": "government-053",
+      "topic": "আওয়ামী লীগ",
+      "question_bn": "আওয়ামী লীগ কবে প্রতিষ্ঠিত হয়?",
+      "answer_bn": "আওয়ামী লীগ ১৯৪৯ সালে আওয়ামী মুসলিম লীগ নামে প্রতিষ্ঠিত হয়। এটি ভাষা আন্দোলন ও স্বাধীনতা সংগ্রামে নেতৃত্ব দেয়।",
+      "question_en": "When was the Awami League founded?",
+      "answer_en": "The Awami League was founded in 1949 as the Awami Muslim League. It led the Language Movement and the independence struggle.",
+      "source": "https://en.wikipedia.org/wiki/Awami_League"
+    },
+    {
+      "id": "government-054",
+      "topic": "বিএনপি",
+      "question_bn": "বিএনপি কবে প্রতিষ্ঠিত হয়?",
+      "answer_bn": "বাংলাদেশ জাতীয়তাবাদী দল (বিএনপি) ১৯৭৮ সালে জিয়াউর রহমান প্রতিষ্ঠা করেন।",
+      "question_en": "When was the BNP founded?",
+      "answer_en": "The Bangladesh Nationalist Party (BNP) was founded in 1978 by Ziaur Rahman.",
+      "source": "https://en.wikipedia.org/wiki/Bangladesh"
+    },
+    {
+      "id": "government-055",
+      "topic": "জাতীয় পার্টি",
+      "question_bn": "জাতীয় পার্টি কবে প্রতিষ্ঠিত হয়?",
+      "answer_bn": "জাতীয় পার্টি ১৯৮৬ সালে হুসেইন মুহাম্মদ এরশাদ প্রতিষ্ঠা করেন।",
+      "question_en": "When was the Jatiya Party founded?",
+      "answer_en": "The Jatiya Party was founded in 1986 by Hussain Muhammad Ershad.",
+      "source": "https://en.wikipedia.org/wiki/Jatiya_Party_(Ershad)"
+    },
+    {
+      "id": "government-056",
+      "topic": "জামায়াতে ইসলামী",
+      "question_bn": "জামায়াতে ইসলামী সম্পর্কে কী জানা যায়?",
+      "answer_bn": "জামায়াতে ইসলামী বাংলাদেশের একটি ইসলামপন্থী রাজনৈতিক দল। স্বাধীনতার পর ধর্মভিত্তিক রাজনীতি নিষিদ্ধ ছিল, পরে তা আবার চালু হয়।",
+      "question_en": "What is known about Jamaat-e-Islami?",
+      "answer_en": "Jamaat-e-Islami is an Islamist political party in Bangladesh. Religion-based politics was banned after independence and later allowed again.",
+      "source": "https://en.wikipedia.org/wiki/Jamaat-e-Islami_Bangladesh"
+    },
+    {
+      "id": "government-057",
+      "topic": "নির্বাচনী এলাকা",
+      "question_bn": "বাংলাদেশে কয়টি সংসদীয় আসন আছে?",
+      "answer_bn": "বাংলাদেশে ৩০০টি সংসদীয় নির্বাচনী এলাকা (আসন) আছে। প্রতিটি আসন থেকে একজন সংসদ সদস্য সরাসরি ভোটে নির্বাচিত হন।",
+      "question_en": "How many parliamentary constituencies are there in Bangladesh?",
+      "answer_en": "Bangladesh has 300 parliamentary constituencies. One member of Parliament is directly elected from each constituency.",
+      "source": "https://en.wikipedia.org/wiki/Government_of_Bangladesh"
+    },
+    {
+      "id": "government-058",
+      "topic": "সংরক্ষিত নারী আসন",
+      "question_bn": "সংরক্ষিত নারী আসন কী?",
+      "answer_bn": "জাতীয় সংসদে নারীদের জন্য ৫০টি আসন সংরক্ষিত আছে। এসব আসনের সদস্যরা নির্বাচিত সংসদ সদস্যদের ভোটে নির্বাচিত হন।",
+      "question_en": "What are the reserved seats for women?",
+      "answer_en": "Fifty seats in the Jatiya Sangsad are reserved for women. Members for these seats are elected by the votes of the elected members of Parliament.",
+      "source": "https://en.wikipedia.org/wiki/Government_of_Bangladesh"
+    },
+    {
+      "id": "government-059",
+      "topic": "ভোটের নিয়ম",
+      "question_bn": "বাংলাদেশে ভোট কীভাবে দেওয়া হয়?",
+      "answer_bn": "বাংলাদেশে ভোট দেওয়া হয় ব্যালট পেপারে সিল মেরে। ভোটাররা পরিচয় যাচাইয়ের জন্য প্রিসাইডিং অফিসারকে জাতীয় পরিচয়পত্র দেখান।",
+      "question_en": "How is voting done in Bangladesh?",
+      "answer_en": "Voting in Bangladesh is done by stamping a ballot paper. Voters show their national identity card to the presiding officer to verify their identity.",
+      "source": "https://www.thedailystar.net/life-living/lifehacks/news/confused-about-voting-heres-step-step-guide-4102776"
+    },
+    {
+      "id": "government-060",
+      "topic": "উপজেলা নির্বাচন",
+      "question_bn": "উপজেলা পরিষদ নির্বাচন কী?",
+      "answer_bn": "উপজেলা পরিষদ নির্বাচনে উপজেলা চেয়ারম্যান, ভাইস চেয়ারম্যান ও মহিলা ভাইস চেয়ারম্যান জনগণের ভোটে নির্বাচিত হন।",
+      "question_en": "What is the Upazila Parishad election?",
+      "answer_en": "In the Upazila Parishad election, the Upazila Chairman, Vice-Chairman and female Vice-Chairman are elected by the people.",
+      "source": "https://en.wikipedia.org/wiki/Upazila_Parishad"
+    },
+    {
+      "id": "government-061",
+      "topic": "ইউনিয়ন নির্বাচন",
+      "question_bn": "ইউনিয়ন পরিষদ নির্বাচনে কারা নির্বাচিত হন?",
+      "answer_bn": "ইউনিয়ন পরিষদ নির্বাচনে চেয়ারম্যান ও সদস্যরা জনগণের ভোটে নির্বাচিত হন। প্রতিটি ইউনিয়নে ৯টি ওয়ার্ড থাকে এবং প্রতি ওয়ার্ড থেকে একজন করে সদস্য নির্বাচিত হন।",
+      "question_en": "Who is elected in the Union Parishad election?",
+      "answer_en": "In the Union Parishad election, the Chairman and members are elected by the people. Each union has 9 wards, and one member is elected from each ward.",
+      "source": "https://en.wikipedia.org/wiki/Union_council_(Bangladesh)"
+    },
+    {
+      "id": "government-062",
+      "topic": "বিভাগীয় কমিশনার",
+      "question_bn": "বিভাগীয় কমিশনার কে?",
+      "answer_bn": "বিভাগীয় কমিশনার একটি বিভাগের সর্বোচ্চ সরকারি কর্মকর্তা। তিনি বিভাগের জেলাগুলোর প্রশাসনিক কাজের সমন্বয় করেন।",
+      "question_en": "Who is the Divisional Commissioner?",
+      "answer_en": "The Divisional Commissioner is the highest government officer of a division, coordinating the administration of its districts.",
+      "source": "https://en.banglapedia.org/index.php?title=Divisional_Commissioner"
+    },
+    {
+      "id": "government-063",
+      "topic": "জেলা পরিষদ",
+      "question_bn": "জেলা পরিষদ কী?",
+      "answer_bn": "জেলা পরিষদ জেলা পর্যায়ের স্থানীয় সরকার সংস্থা।",
+      "question_en": "What is a Zila Parishad?",
+      "answer_en": "A Zila Parishad is the local government body at the district level.",
+      "source": "https://en.wikipedia.org/wiki/District_councils_of_Bangladesh"
+    },
+    {
+      "id": "government-064",
+      "topic": "গ্রাম আদালত",
+      "question_bn": "গ্রাম আদালত কী?",
+      "answer_bn": "গ্রাম আদালত ছোটখাটো দেওয়ানি ও ফৌজদারি বিরোধ নিষ্পত্তির একটি ব্যবস্থা। ১৯৭৬ সালে সব ইউনিয়নে গ্রাম আদালত গঠন করা হয়।",
+      "question_en": "What is a Village Court?",
+      "answer_en": "A Village Court is a system for settling small civil and criminal disputes locally. Village courts were set up in all unions in 1976.",
+      "source": "https://en.banglapedia.org/index.php/Shalish"
+    },
+    {
+      "id": "government-065",
+      "topic": "সালিশ",
+      "question_bn": "সালিশ কী?",
+      "answer_bn": "সালিশ হলো গ্রামে স্থানীয় গণ্যমান্য ব্যক্তিদের মাধ্যমে বিরোধ মীমাংসার প্রথা। ছোটখাটো বিরোধ সালিশে মিটলে প্রায়ই আর্থিক সমঝোতায় তা শেষ হয়।",
+      "question_en": "What is shalish?",
+      "answer_en": "Shalish is the traditional practice of settling disputes through respected local people in a village. When a petty dispute is resolved through shalish, the resolution is often a financial settlement.",
+      "source": "https://en.banglapedia.org/index.php?title=Shalish"
+    },
+    {
+      "id": "government-066",
+      "topic": "জাতীয় সংসদ ভবন",
+      "question_bn": "জাতীয় সংসদ ভবন কে নকশা করেন?",
+      "answer_bn": "জাতীয় সংসদ ভবন স্থপতি লুই আই কান নকশা করেন। এটি ঢাকার শেরেবাংলা নগরে অবস্থিত।",
+      "question_en": "Who designed the National Parliament House?",
+      "answer_en": "The National Parliament House was designed by the architect Louis I. Kahn. It stands at Sher-e-Bangla Nagar in Dhaka.",
+      "source": "https://en.wikipedia.org/wiki/Jatiya_Sangsad_Bhaban"
+    },
+    {
+      "id": "government-067",
+      "topic": "সচিবালয়",
+      "question_bn": "বাংলাদেশ সচিবালয় কোথায়?",
+      "answer_bn": "বাংলাদেশ সচিবালয় ঢাকায় অবস্থিত। এটি বাংলাদেশ সরকারের প্রশাসনিক সদর দপ্তর এবং বেশিরভাগ মন্ত্রণালয় ও সরকারি সংস্থার কেন্দ্রীয় কার্যালয় এখানে রয়েছে।",
+      "question_en": "Where is the Bangladesh Secretariat?",
+      "answer_en": "The Bangladesh Secretariat is in Dhaka. It is the administrative headquarters of the Government of Bangladesh and houses most ministries and government agencies.",
+      "source": "https://en.wikipedia.org/wiki/Bangladesh_Secretariat"
+    },
+    {
+      "id": "government-068",
+      "topic": "সচিব",
+      "question_bn": "সচিব কে?",
+      "answer_bn": "সচিব একটি মন্ত্রণালয়ের প্রশাসন পরিচালনাকারী জ্যেষ্ঠ সরকারি কর্মকর্তা, যিনি নীতি বাস্তবায়নের তদারকি করেন এবং মন্ত্রণালয়ের সামগ্রিক কার্যক্রম পরিচালনা করেন।",
+      "question_en": "Who is a Secretary?",
+      "answer_en": "A Secretary is the senior civil servant who administers a ministry, overseeing policy implementation and managing its overall operation.",
+      "source": "https://en.wikipedia.org/wiki/Government_of_Bangladesh"
+    },
+    {
+      "id": "government-069",
+      "topic": "মন্ত্রী",
+      "question_bn": "মন্ত্রী ও প্রতিমন্ত্রীর পার্থক্য কী?",
+      "answer_bn": "একটি মন্ত্রণালয়ের প্রধান হন মন্ত্রী অথবা স্বতন্ত্র দায়িত্বে থাকা প্রতিমন্ত্রী, যিনি মন্ত্রণালয় বা বিভাগের কাজ পরিচালনার দায়িত্বে থাকেন।",
+      "question_en": "What is the difference between a Minister and a State Minister?",
+      "answer_en": "A ministry is headed by a Minister or a State Minister in independent charge, who is responsible for conducting the business of the ministry or division.",
+      "source": "https://en.wikipedia.org/wiki/Cabinet_of_Bangladesh"
+    },
+    {
+      "id": "government-070",
+      "topic": "অ্যাটর্নি জেনারেল",
+      "question_bn": "অ্যাটর্নি জেনারেল কে?",
+      "answer_bn": "অ্যাটর্নি জেনারেল সরকারের প্রধান আইন কর্মকর্তা। তিনি আদালতে সরকারের পক্ষে মামলা পরিচালনা করেন।",
+      "question_en": "Who is the Attorney General?",
+      "answer_en": "The Attorney General is the government's chief law officer, representing the government in court.",
+      "source": "https://en.wikipedia.org/wiki/Attorney_General_of_Bangladesh"
+    },
+    {
+      "id": "government-071",
+      "topic": "মহা হিসাব নিরীক্ষক",
+      "question_bn": "মহা হিসাব নিরীক্ষক কী করেন?",
+      "answer_bn": "মহা হিসাব নিরীক্ষক ও নিয়ন্ত্রক (সিএজি) সরকারের আয়-ব্যয়ের হিসাব নিরীক্ষা করেন। এটি একটি স্বাধীন সাংবিধানিক পদ।",
+      "question_en": "What does the Comptroller and Auditor General do?",
+      "answer_en": "The Comptroller and Auditor General (CAG) audits the government's income and spending. It is an independent constitutional office.",
+      "source": "https://en.banglapedia.org/index.php?title=Comptroller_and_Auditor-General"
+    },
+    {
+      "id": "government-072",
+      "topic": "ওম্বাডসম্যান",
+      "question_bn": "ওম্বাডসম্যান কী?",
+      "answer_bn": "সংবিধানে ওম্বাডসম্যান পদের বিধান আছে, যিনি সরকারি কর্মকর্তাদের বিরুদ্ধে অভিযোগ তদন্ত করবেন। তবে বাংলাদেশে এখনো এই পদে কাউকে নিয়োগ দেওয়া হয়নি।",
+      "question_en": "What is the Ombudsman?",
+      "answer_en": "The Constitution provides for an Ombudsman to investigate complaints against public officials, but no one has yet been appointed to this office in Bangladesh.",
+      "source": "https://en.banglapedia.org/index.php?title=Ombudsman"
+    },
+    {
+      "id": "government-073",
+      "topic": "জরুরি অবস্থা",
+      "question_bn": "জরুরি অবস্থা কী?",
+      "answer_bn": "জরুরি অবস্থা হলো যুদ্ধ, বহিরাগত আগ্রাসন বা অভ্যন্তরীণ গোলযোগে বাংলাদেশের নিরাপত্তা বা অর্থনৈতিক জীবন হুমকির মুখে পড়লে রাষ্ট্রপতির ঘোষিত বিশেষ অবস্থা, যাতে কিছু মৌলিক অধিকার সাময়িকভাবে স্থগিত করা যায়।",
+      "question_en": "What is a state of emergency?",
+      "answer_en": "A state of emergency is a special situation declared by the President when the security or economic life of Bangladesh is threatened by war, external aggression or internal disturbance, in which certain fundamental rights can be temporarily suspended.",
+      "source": "https://bdlaws.minlaw.gov.bd/act-367/part-details-208.html"
+    },
+    {
+      "id": "government-074",
+      "topic": "সামরিক আইন",
+      "question_bn": "সামরিক আইন কী ছিল?",
+      "answer_bn": "সামরিক আইন হলো সংবিধানের বাইরে সেনাবাহিনীর রাষ্ট্রক্ষমতা দখল, যার অধীনে সংবিধান স্থগিত থাকে। বাংলাদেশে ১৯৭৫ সালে এবং আবার ১৯৮২ সালের ২৪ মার্চ সামরিক আইন জারি হয়েছিল; ১৯৮২ সালের সামরিক আইনের সময় সংবিধান প্রায় চার বছর সম্পূর্ণ স্থগিত ছিল।",
+      "question_en": "What was martial law?",
+      "answer_en": "Martial law is the military's extra-constitutional takeover of state power, under which the Constitution is suspended. In Bangladesh martial law was imposed in 1975 and again on 24 March 1982, when the Constitution remained totally suspended for around four years.",
+      "source": "https://www.thedailystar.net/news-detail-148533"
+    },
+    {
+      "id": "government-075",
+      "topic": "গণভোট",
+      "question_bn": "গণভোট কী?",
+      "answer_bn": "গণভোট হলো কোনো গুরুত্বপূর্ণ বিষয়ে জনগণের সরাসরি ভোট। বাংলাদেশে ১৯৭৭ সালে গণভোট অনুষ্ঠিত হয়, যখন ভোটারদের জিজ্ঞাসা করা হয় রাষ্ট্রপতি জিয়াউর রহমানের প্রতি তাদের আস্থা আছে কি না।",
+      "question_en": "What is a referendum?",
+      "answer_en": "A referendum is a direct vote by the people on an important issue. A referendum was held in Bangladesh in 1977, when voters were asked whether they had confidence in President Ziaur Rahman.",
+      "source": "https://en.wikipedia.org/wiki/1977_Bangladeshi_presidential_confidence_referendum"
+    },
+    {
+      "id": "government-076",
+      "topic": "জাতীয় দিবস",
+      "question_bn": "বাংলাদেশের জাতীয় দিবস কোনগুলো?",
+      "answer_bn": "বাংলাদেশের প্রধান জাতীয় দিবসগুলো হলো ২১ ফেব্রুয়ারি (শহীদ দিবস), ২৬ মার্চ (স্বাধীনতা দিবস), ১৬ ডিসেম্বর (বিজয় দিবস) ও ১৪ ডিসেম্বর (শহীদ বুদ্ধিজীবী দিবস)।",
+      "question_en": "What are Bangladesh's national days?",
+      "answer_en": "Bangladesh's main national days are 21 February (Martyrs' Day), 26 March (Independence Day), 16 December (Victory Day) and 14 December (Martyred Intellectuals Day).",
+      "source": "https://teachers.gov.bd/blog/details/764677"
+    },
+    {
+      "id": "government-077",
+      "topic": "সরকারি ছুটি",
+      "question_bn": "বাংলাদেশে সাপ্তাহিক ছুটি কবে?",
+      "answer_bn": "বাংলাদেশে সাপ্তাহিক ছুটি শুক্রবার ও শনিবার। সরকারি অফিস রোববার থেকে বৃহস্পতিবার পর্যন্ত খোলা থাকে।",
+      "question_en": "What are the weekly holidays in Bangladesh?",
+      "answer_en": "The weekly holidays in Bangladesh are Friday and Saturday. Government offices are open from Sunday to Thursday.",
+      "source": "https://www.tbsnews.net/bangladesh/government-offices-return-9am-5pm-schedule-1-dec-1618996"
+    },
+    {
+      "id": "government-078",
+      "topic": "জাতীয় সংসদ নির্বাচন পদ্ধতি",
+      "question_bn": "জাতীয় সংসদ নির্বাচন কী পদ্ধতিতে হয়?",
+      "answer_bn": "জাতীয় সংসদ নির্বাচন প্রথম-পাস-দ্য-পোস্ট পদ্ধতিতে হয়, অর্থাৎ প্রতিটি আসনে সবচেয়ে বেশি ভোট পাওয়া প্রার্থী জয়ী হন।",
+      "question_en": "How are Jatiya Sangsad elections held?",
+      "answer_en": "Jatiya Sangsad elections use the first-past-the-post system: the candidate with the most votes in each constituency wins.",
+      "source": "https://en.wikipedia.org/wiki/Elections_in_Bangladesh"
+    },
+    {
+      "id": "government-079",
+      "topic": "নির্বাচনী আচরণবিধি",
+      "question_bn": "নির্বাচনী আচরণবিধি কী?",
+      "answer_bn": "নির্বাচনী আচরণবিধি হলো নির্বাচনের সময় প্রার্থী ও দলগুলোর জন্য নির্ধারিত নিয়ম। এটি ভোট কেনা ও পেশিশক্তির ব্যবহার নিষিদ্ধ করে।",
+      "question_en": "What is the electoral code of conduct?",
+      "answer_en": "The electoral code of conduct is the set of rules for candidates and parties during elections. It bans vote buying and the use of muscle power in campaigning.",
+      "source": "https://www.thedailystar.net/news/bangladesh/national-election-2024/news/the-dos-and-donts-campaigning-3497666"
+    },
+    {
+      "id": "government-080",
+      "topic": "দল নিবন্ধন",
+      "question_bn": "রাজনৈতিক দল নিবন্ধন কী?",
+      "answer_bn": "নির্বাচনে অংশ নিতে রাজনৈতিক দলকে নির্বাচন কমিশনে নিবন্ধন করতে হয়।",
+      "question_en": "What is political party registration?",
+      "answer_en": "To take part in elections, a political party must be registered with the Election Commission.",
+      "source": "https://en.wikipedia.org/wiki/Bangladesh_Election_Commission"
+    },
+    {
+      "id": "government-081",
+      "topic": "আদালতের স্তর",
+      "question_bn": "বাংলাদেশের আদালতের স্তরগুলো কী কী?",
+      "answer_bn": "বাংলাদেশের আদালতের স্তরগুলো হলো সুপ্রিম কোর্ট (আপিল ও হাইকোর্ট বিভাগ), জেলা ও দায়রা জজ আদালত এবং ম্যাজিস্ট্রেট আদালত।",
+      "question_en": "What are the tiers of courts in Bangladesh?",
+      "answer_en": "The tiers of courts in Bangladesh are the Supreme Court (Appellate and High Court Divisions), District and Sessions Judge courts, and Magistrate courts.",
+      "source": "https://en.wikipedia.org/wiki/Government_of_Bangladesh"
+    },
+    {
+      "id": "government-082",
+      "topic": "হাইকোর্ট",
+      "question_bn": "হাইকোর্ট বিভাগ কী করে?",
+      "answer_bn": "হাইকোর্ট বিভাগ অধস্তন আদালতের রায়ের বিরুদ্ধে আপিল ও রিভিশন শোনে এবং রিট আবেদনের বিষয়ে এখতিয়ার রাখে।",
+      "question_en": "What does the High Court Division do?",
+      "answer_en": "The High Court Division hears appeals and revisions from subordinate courts and has jurisdiction over writ petitions.",
+      "source": "https://en.wikipedia.org/wiki/Government_of_Bangladesh"
+    },
+    {
+      "id": "government-083",
+      "topic": "আপিল বিভাগ",
+      "question_bn": "আপিল বিভাগ কী?",
+      "answer_bn": "আপিল বিভাগ সুপ্রিম কোর্টের সর্বোচ্চ বিভাগ। হাইকোর্টের রায়ের বিরুদ্ধে এখানে আপিল করা যায় এবং এর সিদ্ধান্তই চূড়ান্ত।",
+      "question_en": "What is the Appellate Division?",
+      "answer_en": "The Appellate Division is the highest division of the Supreme Court. Appeals against High Court judgments go here, and its decision is final.",
+      "source": "https://en.wikipedia.org/wiki/Appellate_Division,_Supreme_Court_of_Bangladesh"
+    },
+    {
+      "id": "government-084",
+      "topic": "রিট",
+      "question_bn": "রিট আবেদন কী?",
+      "answer_bn": "রিট আবেদন হলো হাইকোর্ট বিভাগে করা আবেদন। সংবিধানের ১০২ অনুচ্ছেদে রিটের বিধান আছে।",
+      "question_en": "What is a writ petition?",
+      "answer_en": "A writ petition is an application to the High Court Division. Article 102 of the Constitution allows writ petitions to be filed there.",
+      "source": "https://en.wikipedia.org/wiki/Constitution_of_Bangladesh"
+    },
+    {
+      "id": "government-085",
+      "topic": "বিচার বিভাগের স্বাধীনতা",
+      "question_bn": "বিচার বিভাগের স্বাধীনতা কী?",
+      "answer_bn": "সংবিধানের ২২ অনুচ্ছেদে বিচার বিভাগকে নির্বাহী বিভাগ থেকে পৃথক রাখার নির্দেশ আছে, যাতে বিচারকরা স্বাধীনভাবে বিচার করতে পারেন।",
+      "question_en": "What is the independence of the judiciary?",
+      "answer_en": "Article 22 of the Constitution directs the state to keep the judiciary separate from the executive, so that judges can decide cases independently.",
+      "source": "https://en.wikipedia.org/wiki/Government_of_Bangladesh"
+    },
+    {
+      "id": "government-086",
+      "topic": "দুর্নীতি দমন আইন",
+      "question_bn": "দুর্নীতি দমন কমিশন কবে গঠিত হয়?",
+      "answer_bn": "দুর্নীতি দমন কমিশন ২০০৪ সালে গঠিত হয়। এটি দুর্নীতির অভিযোগ তদন্ত করে এবং মামলা করে।",
+      "question_en": "When was the Anti-Corruption Commission formed?",
+      "answer_en": "The Anti-Corruption Commission was formed in 2004. It investigates corruption complaints and files cases.",
+      "source": "https://en.banglapedia.org/index.php?title=Anti-Corruption_Commission"
+    },
+    {
+      "id": "government-087",
+      "topic": "ডিজিটাল সেবা",
+      "question_bn": "বাংলাদেশে সরকারি সেবা কীভাবে পাওয়া যায়?",
+      "answer_bn": "বাংলাদেশে অনেক সরকারি সেবা অনলাইনে পাওয়া যায়, যেমন পাসপোর্ট ও ভিসা সেবা, ইউটিলিটি বিল পরিশোধ, পরীক্ষার ফলাফল ও আয়কর। জাতীয় তথ্য বাতায়ন (bangladesh.gov.bd) থেকে এসব সেবার তথ্য পাওয়া যায়।",
+      "question_en": "How are government services accessed in Bangladesh?",
+      "answer_en": "Many government services in Bangladesh are available online, such as passport and visa services, utility bill payment, exam results and income tax. Information on these services is available on the National Portal (bangladesh.gov.bd).",
+      "source": "https://bangladesh.gov.bd"
+    },
+    {
+      "id": "government-088",
+      "topic": "জন্ম নিবন্ধন",
+      "question_bn": "জন্ম নিবন্ধন কেন জরুরি?",
+      "answer_bn": "জন্ম নিবন্ধন শিশুর পরিচয় ও নাগরিকত্বের প্রমাণ। স্কুলে ভর্তি, পাসপোর্ট ও জাতীয় পরিচয়পত্র পেতে জন্ম নিবন্ধন সনদ লাগে।",
+      "question_en": "Why is birth registration important?",
+      "answer_en": "Birth registration is proof of a child's identity and citizenship. A birth certificate is needed for school admission, passports and the national identity card.",
+      "source": "http://bangladeshembassy.nl/birth-registration/"
+    },
+    {
+      "id": "government-089",
+      "topic": "ভূমি সেবা",
+      "question_bn": "ভূমি সেবা কী কী?",
+      "answer_bn": "ভূমি সেবার মধ্যে আছে খতিয়ান সংগ্রহ, নামজারি, ভূমি উন্নয়ন কর প্রদান ও জমির মালিকানা যাচাই। এসব সেবা এখন অনলাইনেও পাওয়া যায়।",
+      "question_en": "What are land services?",
+      "answer_en": "Land services include obtaining records of rights (khatian), mutation (namjari), paying land development tax and verifying land ownership. These services are now available online too.",
+      "source": "https://land.gov.bd"
+    },
+    {
+      "id": "government-090",
+      "topic": "আয়কর",
+      "question_bn": "আয়কর কী?",
+      "answer_bn": "আয়কর হলো ব্যক্তি ও প্রতিষ্ঠানের আয়ের উপর সরকারকে দেওয়া কর। জাতীয় রাজস্ব বোর্ড সরকারের জন্য আয়কর আদায় করে।",
+      "question_en": "What is income tax?",
+      "answer_en": "Income tax is the tax paid to the government on the income of individuals and organisations. The National Board of Revenue collects income tax for the government.",
+      "source": "https://en.wikipedia.org/wiki/Taxation_in_Bangladesh"
+    },
+    {
+      "id": "government-091",
+      "topic": "ভ্যাট",
+      "question_bn": "ভ্যাট কী?",
+      "answer_bn": "ভ্যাট (মূল্য সংযোজন কর) হলো পণ্য ও সেবা কেনার সময় দেওয়া পরোক্ষ কর। বাংলাদেশে ভ্যাটের হার সাধারণত ১৫ শতাংশ।",
+      "question_en": "What is VAT?",
+      "answer_en": "VAT (value added tax) is an indirect tax paid when buying goods and services. In Bangladesh the standard VAT rate is 15 percent.",
+      "source": "https://en.wikipedia.org/wiki/Taxation_in_Bangladesh"
+    },
+    {
+      "id": "government-092",
+      "topic": "ই-পাসপোর্ট",
+      "question_bn": "ই-পাসপোর্ট কী?",
+      "answer_bn": "ই-পাসপোর্ট হলো ইলেকট্রনিক চিপযুক্ত পাসপোর্ট, যাতে ধারকের বায়োমেট্রিক তথ্য সংরক্ষিত থাকে। বাংলাদেশে ই-পাসপোর্ট চালু আছে।",
+      "question_en": "What is an e-passport?",
+      "answer_en": "An e-passport is a passport with an electronic chip storing the holder's biometric information. E-passports are issued in Bangladesh.",
+      "source": "https://en.wikipedia.org/wiki/Bangladeshi_passport"
+    },
+    {
+      "id": "government-093",
+      "topic": "বিআরটিএ",
+      "question_bn": "বিআরটিএ কী করে?",
+      "answer_bn": "বাংলাদেশ সড়ক পরিবহন কর্তৃপক্ষ (বিআরটিএ) ড্রাইভিং লাইসেন্স দেয়, যানবাহনের নিবন্ধন করে এবং সড়ক পরিবহন নিয়ন্ত্রণ করে।",
+      "question_en": "What does BRTA do?",
+      "answer_en": "The Bangladesh Road Transport Authority (BRTA) issues driving licences, registers vehicles and regulates road transport.",
+      "source": "https://en.wikipedia.org/wiki/Bangladesh_Road_Transport_Authority"
+    },
+    {
+      "id": "government-094",
+      "topic": "বিমান বাংলাদেশ",
+      "question_bn": "বিমান বাংলাদেশ এয়ারলাইন্স কী?",
+      "answer_bn": "বিমান বাংলাদেশ এয়ারলাইন্স দেশের জাতীয় পতাকাবাহী বিমান সংস্থা। এটি ১৯৭২ সালে প্রতিষ্ঠিত হয়।",
+      "question_en": "What is Biman Bangladesh Airlines?",
+      "answer_en": "Biman Bangladesh Airlines is the national flag carrier of the country. It was founded in 1972.",
+      "source": "https://en.banglapedia.org/index.php?title=Biman_Bangladesh_Airlines_Limited"
+    },
+    {
+      "id": "government-095",
+      "topic": "বাংলাদেশ রেলওয়ে",
+      "question_bn": "বাংলাদেশ রেলওয়ে কী?",
+      "answer_bn": "বাংলাদেশ রেলওয়ে রেল মন্ত্রণালয়ের অধীন রেল পরিবহন সংস্থা।",
+      "question_en": "What is Bangladesh Railway?",
+      "answer_en": "Bangladesh Railway is the railway organisation under the Ministry of Railways.",
+      "source": "https://en.wikipedia.org/wiki/Government_of_Bangladesh"
+    },
+    {
+      "id": "government-096",
+      "topic": "নির্বাচন কমিশন গঠন",
+      "question_bn": "নির্বাচন কমিশন কীভাবে গঠিত হয়?",
+      "answer_bn": "সংবিধানের ১১৮ অনুচ্ছেদ অনুযায়ী প্রধান নির্বাচন কমিশনার এবং অনধিক চারজন নির্বাচন কমিশনারকে নিয়ে নির্বাচন কমিশন গঠিত হয়। রাষ্ট্রপতি তাঁদের নিয়োগ দেন।",
+      "question_en": "How is the Election Commission formed?",
+      "answer_en": "Under Article 118 of the Constitution, the Election Commission consists of the Chief Election Commissioner and up to four Election Commissioners, appointed by the President.",
+      "source": "https://bdlaws.minlaw.gov.bd/act-367/part-details-205.html"
+    },
+    {
+      "id": "government-097",
+      "topic": "নির্বাচন কমিশনের দায়িত্ব",
+      "question_bn": "নির্বাচন কমিশনের দায়িত্ব কী কী?",
+      "answer_bn": "সংবিধানের ১১৯ অনুচ্ছেদ অনুযায়ী নির্বাচন কমিশন রাষ্ট্রপতি ও সংসদ নির্বাচনের জন্য ভোটার তালিকা প্রস্তুত করে, নির্বাচন পরিচালনা করে এবং নির্বাচনী এলাকার সীমানা নির্ধারণ করে।",
+      "question_en": "What are the Election Commission's duties?",
+      "answer_en": "Under Article 119 of the Constitution, the Election Commission prepares voter lists, conducts presidential and parliamentary elections, and delimits constituencies.",
+      "source": "https://bdlaws.minlaw.gov.bd/act-367/part-details-205.html"
+    },
+    {
+      "id": "government-098",
+      "topic": "নির্বাচন কমিশনের মাঠ অফিস",
+      "question_bn": "নির্বাচন কমিশনের মাঠ পর্যায়ের অফিস কী কী?",
+      "answer_bn": "নির্বাচন কমিশনের মাঠ পর্যায়ে আঞ্চলিক নির্বাচন কার্যালয়, জেলা নির্বাচন কার্যালয়, উপজেলা নির্বাচন কার্যালয় ও থানা নির্বাচন কার্যালয় আছে।",
+      "question_en": "What field offices does the Election Commission have?",
+      "answer_en": "The Election Commission has regional election offices, district election offices, upazila election offices and thana election offices at the field level.",
+      "source": "https://en.wikipedia.org/wiki/Bangladesh_Election_Commission"
+    },
+    {
+      "id": "government-099",
+      "topic": "প্রবাসী ভোট",
+      "question_bn": "প্রবাসী বাংলাদেশিরা কীভাবে ভোট দেন?",
+      "answer_bn": "প্রবাসী ভোটাররা 'পোস্টাল ভোট বিডি' মোবাইল অ্যাপের মাধ্যমে নিবন্ধন করে ভোট দিতে পারেন। নির্বাচন কমিশন এই ব্যবস্থা পরিচালনা করে।",
+      "question_en": "How do expatriate Bangladeshis vote?",
+      "answer_en": "Expatriate voters can register and vote through the 'Postal Vote BD' mobile app, run by the Election Commission.",
+      "source": "https://www.thedailystar.net/news/bangladesh/news/postal-vote-bd-app-launched-enfranchise-bangladeshi-expat-voters-4038046"
+    },
+    {
+      "id": "government-100",
+      "topic": "ই-রিটার্ন",
+      "question_bn": "ই-রিটার্ন কী?",
+      "answer_bn": "ই-রিটার্ন হলো অনলাইনে আয়কর রিটার্ন জমা দেওয়ার ব্যবস্থা। জাতীয় রাজস্ব বোর্ডের ওয়েবসাইট থেকে আয়কর রিটার্ন অনলাইনে জমা দেওয়া যায়।",
+      "question_en": "What is e-Return?",
+      "answer_en": "e-Return is the system for filing income tax returns online, through the National Board of Revenue's website.",
+      "source": "https://en.prothomalo.com/amp/story/business/local/fr963kt9lm"
+    },
+    {
+      "id": "government-101",
+      "topic": "ই-টিআইএন",
+      "question_bn": "ই-টিআইএন কী?",
+      "answer_bn": "ই-টিআইএন হলো ইলেকট্রনিক করদাতা শনাক্তকরণ নম্বর। আয়কর দিতে হলে টিআইএন নম্বর নিতে হয়, যা অনলাইনে নেওয়া যায়।",
+      "question_en": "What is e-TIN?",
+      "answer_en": "e-TIN is the electronic Taxpayer Identification Number. To pay income tax one needs a TIN, which can be obtained online.",
+      "source": "https://secure.incometax.gov.bd/"
+    },
+    {
+      "id": "government-103",
+      "topic": "দ্বৈত কর পরিহার",
+      "question_bn": "দ্বৈত কর পরিহার চুক্তি কী?",
+      "answer_bn": "দ্বৈত কর পরিহার চুক্তি হলো দুটি দেশের মধ্যে চুক্তি, যাতে একই আয়ের উপর দুই দেশে কর দিতে না হয়।",
+      "question_en": "What is a double taxation avoidance agreement?",
+      "answer_en": "A double taxation avoidance agreement is a treaty between two countries so the same income is not taxed in both.",
+      "source": "https://en.wikipedia.org/wiki/Tax_treaty"
+    },
+    {
+      "id": "government-104",
+      "topic": "সর্বজনীন পেনশন",
+      "question_bn": "সর্বজনীন পেনশন স্কিম কী?",
+      "answer_bn": "সর্বজনীন পেনশন স্কিম হলো সরকারের পেনশন ব্যবস্থা, যাতে সব নাগরিক মাসিক চাঁদা দিয়ে বৃদ্ধ বয়সে পেনশন পেতে পারেন। জাতীয় পেনশন কর্তৃপক্ষ এই স্কিম পরিচালনা করে।",
+      "question_en": "What is the Universal Pension Scheme?",
+      "answer_en": "The Universal Pension Scheme is a government pension system in which all citizens can pay monthly contributions and receive a pension in old age. It is run by the National Pension Authority.",
+      "source": "https://www.upension.gov.bd/"
+    },
+    {
+      "id": "government-105",
+      "topic": "এ-চালান",
+      "question_bn": "এ-চালান কী?",
+      "answer_bn": "এ-চালান হলো সরকারি ফি ও কর অনলাইনে জমা দেওয়ার ব্যবস্থা। অটোমেটেড চালান সিস্টেমের মাধ্যমে এটি করা যায়।",
+      "question_en": "What is A-Challan?",
+      "answer_en": "A-Challan is the system for paying government fees and taxes online, through the automated challan system.",
+      "source": "https://www.achallan.gov.bd/"
+    },
+    {
+      "id": "government-106",
+      "topic": "বাজেট পরিপত্র",
+      "question_bn": "বাজেট পরিপত্র কী?",
+      "answer_bn": "বাজেট পরিপত্র হলো অর্থ বিভাগের নির্দেশনা, যাতে এক অর্থবছরের বাজেট প্রাক্কলন এবং পরের দুই অর্থবছরের বাজেট প্রক্ষেপণ থাকে।",
+      "question_en": "What is a budget circular?",
+      "answer_en": "A budget circular is the Finance Division's instruction containing the budget estimates for one financial year and projections for the next two years.",
+      "source": "https://www.tbsnews.net/bangladesh/govt-prioritise-12-sectors-upcoming-budget-1416786"
+    },
+    {
+      "id": "government-107",
+      "topic": "মুদ্রানীতি বিবৃতি",
+      "question_bn": "বাংলাদেশ ব্যাংক মুদ্রানীতি বিবৃতি কীভাবে দেয়?",
+      "answer_bn": "বাংলাদেশ ব্যাংক প্রতি ত্রৈমাসিকে মুদ্রানীতি বিবৃতি প্রকাশ করে। এতে সুদের হার ও মুদ্রানীতির দিকনির্দেশনা থাকে।",
+      "question_en": "How does Bangladesh Bank issue monetary policy statements?",
+      "answer_en": "Bangladesh Bank publishes a Monetary Policy Statement every quarter, setting out interest rates and the direction of monetary policy.",
+      "source": "https://www.bb.org.bd/monetaryactivity/mps/mps_q2fy27.pdf"
+    },
+    {
+      "id": "government-108",
+      "topic": "বিটিআরসি",
+      "question_bn": "বিটিআরসি কী করে?",
+      "answer_bn": "বাংলাদেশ টেলিযোগাযোগ নিয়ন্ত্রণ কমিশন (বিটিআরসি) একটি স্বতন্ত্র কমিশন, যা বাংলাদেশের সব টেলিযোগাযোগ সেবা নিয়ন্ত্রণ করে।",
+      "question_en": "What does BTRC do?",
+      "answer_en": "The Bangladesh Telecommunication Regulatory Commission (BTRC) is the independent commission that regulates all telecommunication services in Bangladesh.",
+      "source": "https://en.wikipedia.org/wiki/Bangladesh_Telecommunication_Regulatory_Commission"
+    },
+    {
+      "id": "government-109",
+      "topic": "বেতার যন্ত্র লাইসেন্স",
+      "question_bn": "ওয়াকি-টকি ব্যবহারে লাইসেন্স লাগে কি?",
+      "answer_bn": "হ্যাঁ, বিটিআরসির লাইসেন্স ছাড়া ওয়াকি-টকি বা বেতার যোগাযোগ যন্ত্র ব্যবহার, সংরক্ষণ, আমদানি বা বিক্রি দণ্ডনীয় অপরাধ।",
+      "question_en": "Is a licence needed to use a walkie-talkie?",
+      "answer_en": "Yes, using, keeping, importing or selling walkie-talkies or radio equipment without a BTRC licence is a punishable offence.",
+      "source": "https://www.tbsnews.net/economy/corporates/btrc-warns-against-unlicensed-walkie-talkie-use-1472661"
+    },
+    {
+      "id": "government-110",
+      "topic": "স্বাস্থ্য অধিদপ্তর",
+      "question_bn": "স্বাস্থ্য অধিদপ্তর কী করে?",
+      "answer_bn": "স্বাস্থ্য অধিদপ্তর (ডিজিএইচএস) দেশের স্বাস্থ্যসেবা পরিচালনা করে।",
+      "question_en": "What does the Directorate General of Health Services do?",
+      "answer_en": "The Directorate General of Health Services (DGHS) runs the country's health services.",
+      "source": "https://en.wikipedia.org/wiki/Directorate_General_of_Health_Services_%28Bangladesh%29"
+    },
+    {
+      "id": "government-111",
+      "topic": "ই-জিপি",
+      "question_bn": "ই-জিপি কী?",
+      "answer_bn": "ই-জিপি হলো সরকারি কেনাকাটার ইলেকট্রনিক ব্যবস্থা। বিশ্বব্যাংকের তথ্য অনুযায়ী ই-জিপি ব্যবস্থা ২০১২-২০১৬ সালে সরকারের ৫০০ মিলিয়ন মার্কিন ডলারের বেশি সাশ্রয় করেছে।",
+      "question_en": "What is e-GP?",
+      "answer_en": "e-GP is the electronic system for government procurement. According to the World Bank, the e-GP system saved the government over $500 million between 2012 and 2016.",
+      "source": "https://www.worldbank.org/en/country/bangladesh/overview"
+    },
+    {
+      "id": "government-112",
+      "topic": "সামাজিক সুরক্ষা",
+      "question_bn": "বাংলাদেশে সামাজিক সুরক্ষা কর্মসূচি কী?",
+      "answer_bn": "বাংলাদেশে সামাজিক সুরক্ষা কর্মসূচির মাধ্যমে দরিদ্র ও ঝুঁকিতে থাকা মানুষকে সহায়তা দেওয়া হয়। বিশ্বব্যাংকের তথ্য অনুযায়ী এসব কর্মসূচি ১ কোটি ৪৪ লাখ মানুষের কাছে পৌঁছেছে।",
+      "question_en": "What are social protection programmes in Bangladesh?",
+      "answer_en": "Social protection programmes in Bangladesh support poor and vulnerable people. According to the World Bank, they have reached 14.4 million beneficiaries.",
+      "source": "https://www.worldbank.org/en/country/bangladesh/overview"
+    },
+    {
+      "id": "government-113",
+      "topic": "জাতীয় ভোটার দিবস",
+      "question_bn": "জাতীয় ভোটার দিবস কবে?",
+      "answer_bn": "বাংলাদেশে জাতীয় ভোটার দিবস পালিত হয় ২ মার্চ। ২০২৬ সালের ৮ম জাতীয় ভোটার দিবসের প্রতিপাদ্য ছিল 'ভোটারদের শক্তি গণতন্ত্রের মুক্তি'।",
+      "question_en": "When is National Voter Day?",
+      "answer_en": "Bangladesh observes National Voter Day on 2 March. The theme of the 8th National Voter Day in 2026 was 'Voters' Power is the Liberation of Democracy'.",
+      "source": "https://www.tbsnews.net/bangladesh/8th-natl-voters-day-today-1374831"
+    },
+    {
+      "id": "government-114",
+      "topic": "সংবিধান কার্যকর",
+      "question_bn": "বাংলাদেশের সংবিধান কখন কার্যকর হয়?",
+      "answer_bn": "সংবিধান গণপরিষদে ১৯৭২ সালের ৪ নভেম্বর গৃহীত হয় এবং একই বছরের ১৬ ডিসেম্বর, বিজয় দিবসে, কার্যকর হয়।",
+      "question_en": "When did Bangladesh's Constitution come into force?",
+      "answer_en": "The Constitution was adopted by the Constituent Assembly on 4 November 1972 and came into force on 16 December of the same year, on Victory Day.",
+      "source": "https://en.banglapedia.org/index.php/Constitution"
+    },
+    {
+      "id": "government-115",
+      "topic": "সংবিধানের গঠন",
+      "question_bn": "বাংলাদেশের সংবিধানে কয়টি অনুচ্ছেদ আছে?",
+      "answer_bn": "বাংলাদেশের সংবিধানে ১৫৩টি অনুচ্ছেদ আছে, যা এগারোটি ভাগ ও চারটি তফসিলে সাজানো।",
+      "question_en": "How many articles are in Bangladesh's Constitution?",
+      "answer_en": "Bangladesh's Constitution has 153 Articles, arranged under eleven parts and four schedules.",
+      "source": "https://en.banglapedia.org/index.php/Constitution"
+    },
+    {
+      "id": "government-116",
+      "topic": "সংবিধান সংশোধন সংখ্যা",
+      "question_bn": "বাংলাদেশের সংবিধান কতবার সংশোধন হয়েছে?",
+      "answer_bn": "১৯৭২ সালের পর থেকে সংবিধানে সতেরোটি সংশোধন ও পরিবর্তন এসেছে, যার কিছু সংবিধান সংশোধনীর মাধ্যমে এবং কিছু সামরিক আইনের ঘোষণার মাধ্যমে।",
+      "question_en": "How many times has Bangladesh's Constitution been amended?",
+      "answer_en": "Since 1972 the Constitution has undergone seventeen amendments and changes, some through constitutional amendments and some under Martial Law Proclamation Orders.",
+      "source": "https://en.banglapedia.org/index.php/Constitution"
+    },
+    {
+      "id": "government-117",
+      "topic": "চতুর্থ সংশোধনী",
+      "question_bn": "১৯৭৫ সালের চতুর্থ সংশোধনীতে কী পরিবর্তন হয়?",
+      "answer_bn": "১৯৭৫ সালের জানুয়ারিতে চতুর্থ সংশোধনীতে সংসদীয় ব্যবস্থা বাতিল করে রাষ্ট্রপতি-শাসিত ব্যবস্থা চালু করা হয়।",
+      "question_en": "What changed under the Fourth Amendment in 1975?",
+      "answer_en": "In January 1975 the Constitution (Fourth Amendment) abandoned the parliamentary system and introduced the presidential system.",
+      "source": "https://en.banglapedia.org/index.php/Constitution"
+    },
+    {
+      "id": "government-118",
+      "topic": "দ্বাদশ সংশোধনী",
+      "question_bn": "১৯৯১ সালের দ্বাদশ সংশোধনীতে কী হয়?",
+      "answer_bn": "১৯৯১ সালের দ্বাদশ সংশোধনীতে আবার সংসদীয় ব্যবস্থা ফিরিয়ে আনা হয়। প্রধানমন্ত্রী হন নির্বাহী প্রধান এবং রাষ্ট্রপতি হন সাংবিধানিক প্রধান।",
+      "question_en": "What did the Twelfth Amendment of 1991 do?",
+      "answer_en": "The Constitution (Twelfth Amendment) Act, 1991 restored the parliamentary system. The Prime Minister became the executive head and the President the constitutional head.",
+      "source": "https://en.banglapedia.org/index.php/Constitution"
+    },
+    {
+      "id": "government-119",
+      "topic": "তত্ত্বাবধায়ক সরকার সংশোধনী",
+      "question_bn": "তত্ত্বাবধায়ক সরকার ব্যবস্থা কোন সংশোধনীতে আসে ও কখন বাতিল হয়?",
+      "answer_bn": "১৯৯৬ সালের ত্রয়োদশ সংশোধনীতে নির্দলীয় তত্ত্বাবধায়ক সরকারের ব্যবস্থা চালু হয়। ২০১১ সালের পঞ্চদশ সংশোধনীতে এই ব্যবস্থা বাতিল করা হয়।",
+      "question_en": "Which amendments introduced and removed the caretaker government?",
+      "answer_en": "The Constitution (Thirteenth Amendment) Act, 1996 provided for a non-party caretaker government. Under the Constitution (Fifteenth Amendment) Act, 2011, that provision was removed.",
+      "source": "https://en.banglapedia.org/index.php/Constitution"
+    },
+    {
+      "id": "government-120",
+      "topic": "বাংলাদেশ ব্যাংক প্রতিষ্ঠা",
+      "question_bn": "বাংলাদেশ ব্যাংক কখন প্রতিষ্ঠিত হয়?",
+      "answer_bn": "বাংলাদেশ ব্যাংক ১৯৭২ সালের বাংলাদেশ ব্যাংক আদেশের (রাষ্ট্রপতির আদেশ নং ১২৭) মাধ্যমে প্রতিষ্ঠিত হয়, যা ১৯৭১ সালের ১৬ ডিসেম্বর থেকে কার্যকর হয়।",
+      "question_en": "When was Bangladesh Bank established?",
+      "answer_en": "Bangladesh Bank was established under the Bangladesh Bank Order, 1972 (President's Order No. 127 of 1972), with effect from 16 December 1971.",
+      "source": "https://en.banglapedia.org/index.php/Bangladesh_Bank"
+    },
+    {
+      "id": "government-121",
+      "topic": "বাংলাদেশ ব্যাংকের প্রথম গভর্নর",
+      "question_bn": "বাংলাদেশ ব্যাংকের প্রথম গভর্নর কে ছিলেন?",
+      "answer_bn": "এ. এন. এম. হামিদুল্লাহ ছিলেন বাংলাদেশ ব্যাংকের প্রথম গভর্নর। তিনি ১৯৭২ থেকে ১৯৭৪ সাল পর্যন্ত দায়িত্ব পালন করেন।",
+      "question_en": "Who was the first Governor of Bangladesh Bank?",
+      "answer_en": "A. N. M. Hamidullah was the first Governor of Bangladesh Bank, serving from 1972 to 1974.",
+      "source": "https://en.banglapedia.org/index.php/Bangladesh_Bank"
+    },
+    {
+      "id": "government-122",
+      "topic": "বাংলাদেশ ব্যাংকের গভর্নরের মেয়াদ",
+      "question_bn": "বাংলাদেশ ব্যাংকের গভর্নর কতদিনের জন্য নিয়োগ পান?",
+      "answer_bn": "বাংলাদেশ ব্যাংকের গভর্নর ও ডেপুটি গভর্নরদের সরকার পাঁচ বছরের বেশি নয় এমন মেয়াদের জন্য নিয়োগ দেয় এবং তাঁরা পুনরায় নিয়োগ পেতে পারেন।",
+      "question_en": "For how long is the Governor of Bangladesh Bank appointed?",
+      "answer_en": "The Governor and Deputy Governors of Bangladesh Bank are appointed by the government for a period not exceeding five years, and are eligible for reappointment.",
+      "source": "https://en.banglapedia.org/index.php/Bangladesh_Bank"
+    },
+    {
+      "id": "government-123",
+      "topic": "টাকা চালু",
+      "question_bn": "বাংলাদেশের টাকা কখন চালু হয়?",
+      "answer_bn": "১৯৭২ সালের ৪ মার্চ বাংলাদেশের টাকা চালু হয় এবং এটি পাকিস্তানি রুপির স্থলাভিষিক্ত হয়।",
+      "question_en": "When was the Bangladeshi taka introduced?",
+      "answer_en": "The Bangladeshi taka was introduced on 4 March 1972, replacing the Pakistani rupee.",
+      "source": "https://www.tbsnews.net/features/panorama/evolution-bangladeshi-currency-notes-and-what-it-says-about-our-past-322393"
+    },
+    {
+      "id": "government-124",
+      "topic": "জাতীয় রাজস্ব বোর্ড প্রতিষ্ঠা",
+      "question_bn": "জাতীয় রাজস্ব বোর্ড কখন প্রতিষ্ঠিত হয়?",
+      "answer_bn": "১৯৭২ সালে রাষ্ট্রপতির আদেশ নং ৭৬ (জাতীয় রাজস্ব বোর্ড আদেশ, ১৯৭২) এর মাধ্যমে জাতীয় রাজস্ব বোর্ড প্রতিষ্ঠিত হয়।",
+      "question_en": "When was the National Board of Revenue established?",
+      "answer_en": "The National Board of Revenue was established in 1972 through Presidential Order No. 76 (The National Board of Revenue Order, 1972).",
+      "source": "https://en.banglapedia.org/index.php/National_Board_of_Revenue"
+    },
+    {
+      "id": "government-125",
+      "topic": "ভ্যাট চালু",
+      "question_bn": "বাংলাদেশে ভ্যাট কখন চালু হয়?",
+      "answer_bn": "ভ্যাট আইন ১৯৯১ সালের ১ জুলাই থেকে কার্যকর হয়। এতে বিক্রয় কর ও ব্যবসায়িক লেনদেন কর অধ্যাদেশের স্থলে ভ্যাট চালু হয়।",
+      "question_en": "When was VAT introduced in Bangladesh?",
+      "answer_en": "The VAT Act 1991 came into force on 1 July 1991, replacing the Sales Tax and Business Turnover Tax ordinances.",
+      "source": "https://en.banglapedia.org/index.php/National_Board_of_Revenue"
+    },
+    {
+      "id": "government-126",
+      "topic": "বিটিআরসি প্রতিষ্ঠা",
+      "question_bn": "বিটিআরসি কখন গঠিত হয়?",
+      "answer_bn": "বাংলাদেশ টেলিযোগাযোগ নিয়ন্ত্রণ কমিশন (বিটিআরসি) ২০০২ সালের ৩১ জানুয়ারি থেকে কাজ শুরু করে। এটি বাংলাদেশ টেলিযোগাযোগ নিয়ন্ত্রণ আইন, ২০০১ এর অধীনে প্রতিষ্ঠিত।",
+      "question_en": "When was the BTRC formed?",
+      "answer_en": "The Bangladesh Telecommunication Regulatory Commission (BTRC) started operating on 31 January 2002. It was founded under the Bangladesh Telecommunication Regulation Act, 2001.",
+      "source": "https://en.wikipedia.org/wiki/Bangladesh_Telecommunication_Regulatory_Commission"
+    },
+    {
+      "id": "government-127",
+      "topic": "প্রথম সাধারণ নির্বাচন",
+      "question_bn": "স্বাধীন বাংলাদেশের প্রথম সাধারণ নির্বাচন কখন হয়?",
+      "answer_bn": "স্বাধীন বাংলাদেশের প্রথম সাধারণ নির্বাচন ১৯৭৩ সালের ৭ মার্চ অনুষ্ঠিত হয়। এতে আওয়ামী লীগ ৩০০ আসনের মধ্যে ২৯৩টি আসনে জয়লাভ করে।",
+      "question_en": "When was independent Bangladesh's first general election?",
+      "answer_en": "Independent Bangladesh's first general election was held on 7 March 1973. The Awami League won 293 of the 300 seats.",
+      "source": "https://en.wikipedia.org/wiki/1973_Bangladeshi_general_election"
+    },
+    {
+      "id": "government-128",
+      "topic": "ই-পাসপোর্ট চালু",
+      "question_bn": "বাংলাদেশে ই-পাসপোর্ট কখন চালু হয়?",
+      "answer_bn": "২০২০ সালের ২২ জানুয়ারি বাংলাদেশে ই-পাসপোর্ট চালু হয়। বাংলাদেশ দক্ষিণ এশিয়ার প্রথম দেশ হিসেবে ই-পাসপোর্ট চালু করে।",
+      "question_en": "When was the e-passport launched in Bangladesh?",
+      "answer_en": "The e-passport was launched in Bangladesh on 22 January 2020. Bangladesh was the first country in South Asia to introduce e-passports.",
+      "source": "https://www.thedailystar.net/historical/city/news/country-enters-e-passport-era-1857979"
+    },
+    {
+      "id": "government-129",
+      "topic": "জাতীয় পরিচয়পত্রের ইতিহাস",
+      "question_bn": "জাতীয় পরিচয়পত্র কীভাবে শুরু হয়?",
+      "answer_bn": "২০০৮-২০০৯ সালে কাগজের ভোটার পরিচয়পত্র দেওয়া শুরু হয়। ২০১০ সালের আইনে এর নাম হয় জাতীয় পরিচয়পত্র এবং ২০১৬ সাল থেকে কাগজের কার্ডের বদলে বায়োমেট্রিক স্মার্ট জাতীয় পরিচয়পত্র দেওয়া শুরু হয়।",
+      "question_en": "How did the National Identity Card begin?",
+      "answer_en": "Paper voter ID cards were issued in 2008-2009. The National Identity Registration Act, 2010 renamed it the National Identity Card, and paper NID cards have gradually been replaced by biometric smart NID cards since 2016.",
+      "source": "https://thefinancialexpress.com.bd/views/views/how-to-build-e-nid-with-existing-ids-in-bangladesh-1632321580"
+    },
+    {
+      "id": "government-130",
+      "topic": "বিমান প্রতিষ্ঠা",
+      "question_bn": "বিমান বাংলাদেশ এয়ারলাইন্স কখন প্রতিষ্ঠিত হয় এবং প্রথম ফ্লাইট কখন?",
+      "answer_bn": "বিমান বাংলাদেশ এয়ারলাইন্স ১৯৭২ সালে তৈরি হয়। ১৯৭২ সালের ৪ ফেব্রুয়ারি ডগলাস ডিসি-৩ বিমানে ঢাকা থেকে চট্টগ্রাম ও সিলেটে প্রথম অভ্যন্তরীণ ফ্লাইট চালু হয়।",
+      "question_en": "When was Biman founded and when was its first flight?",
+      "answer_en": "Biman Bangladesh Airlines was created in 1972. Its first domestic flight flew on 4 February 1972, using a Douglas DC-3, from Dhaka to Chittagong and Sylhet.",
+      "source": "https://en.wikipedia.org/wiki/Biman_Bangladesh_Airlines"
+    },
+    {
+      "id": "government-131",
+      "topic": "বিমানের প্রথম আন্তর্জাতিক ফ্লাইট",
+      "question_bn": "বিমানের প্রথম আন্তর্জাতিক ফ্লাইট কোথায় যায়?",
+      "answer_bn": "১৯৭২ সালের ৪ মার্চ বিমানের প্রথম আন্তর্জাতিক ফ্লাইট লন্ডনে যায়। ব্রিটিশ ক্যালেডোনিয়ান থেকে ভাড়া করা বিমানে সপ্তাহে একবার এই ফ্লাইট চলত।",
+      "question_en": "Where did Biman's first international flight go?",
+      "answer_en": "Biman's first international flight went to London on 4 March 1972, a weekly service flown with an aircraft chartered from British Caledonian.",
+      "source": "https://en.wikipedia.org/wiki/Biman_Bangladesh_Airlines"
+    },
+    {
+      "id": "government-132",
+      "topic": "প্রথম রেলপথ",
+      "question_bn": "বাংলাদেশে প্রথম রেলপথ কখন চালু হয়?",
+      "answer_bn": "বাংলাদেশের প্রথম রেলপথ দর্শনা থেকে জগতি পর্যন্ত ৫৩.১২ কিলোমিটার দীর্ঘ পথ, যা ১৮৬২ সালের ১৫ নভেম্বর আনুষ্ঠানিকভাবে চালু হয়।",
+      "question_en": "When did the first railway line open in Bangladesh?",
+      "answer_en": "The first railway line in Bangladesh was the 53.12-kilometre line between Darshana and Jagati, formally opened on 15 November 1862.",
+      "source": "https://en.banglapedia.org/index.php/Transport"
+    },
+    {
+      "id": "government-133",
+      "topic": "বাংলাদেশ রেলওয়ে গঠন",
+      "question_bn": "বাংলাদেশ রেলওয়ে কখন গঠিত হয়?",
+      "answer_bn": "বাংলাদেশ রেলওয়ে ১৯৭১ সালের ১৬ ডিসেম্বর গঠিত হয়। এটি ১৮৯১ সালে তৈরি আসাম বেঙ্গল রেলওয়ের পুনর্গঠনের ফল।",
+      "question_en": "When was Bangladesh Railway formed?",
+      "answer_en": "Bangladesh Railway was formed on 16 December 1971, from the reorganisation of the Assam Bengal Railway, created in 1891.",
+      "source": "https://en.banglapedia.org/index.php/Transport"
+    },
+    {
+      "id": "government-134",
+      "topic": "তথ্য অধিকার ও মানবাধিকার কমিশন",
+      "question_bn": "তথ্য কমিশন ও মানবাধিকার কমিশন কখন গঠিত হয়?",
+      "answer_bn": "২০০৯ সালে তথ্য অধিকার আইনের অধীনে তথ্য কমিশন এবং জাতীয় মানবাধিকার কমিশন আইন, ২০০৯ এর অধীনে জাতীয় মানবাধিকার কমিশন গঠিত হয়।",
+      "question_en": "When were the Information Commission and the Human Rights Commission formed?",
+      "answer_en": "In 2009 the Information Commission was established under the Right to Information Act, 2009, and the National Human Rights Commission under the National Human Rights Commission Act, 2009.",
+      "source": "https://en.wikipedia.org/wiki/Government_of_Bangladesh"
+    }
+  ]
+}

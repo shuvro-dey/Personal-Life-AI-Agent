@@ -1,0 +1,1253 @@
+{
+  "version": "1.0",
+  "date": "2026-12-06",
+  "domain": "farming",
+  "language": "bn+en",
+  "counts": {
+    "total": 128
+  },
+  "sources": [
+    "http://www.fao.org/newsroom/detail/Fisheries-management-works-so-it-s-time-to-apply-it-more-broadly/en",
+    "https://bn.wikipedia.org/wiki/%E0%A6%86%E0%A6%89%E0%A6%B6_%E0%A6%A7%E0%A6%BE%E0%A6%A8",
+    "https://bn.wikipedia.org/wiki/%E0%A6%86%E0%A6%96",
+    "https://bn.wikipedia.org/wiki/%E0%A6%86%E0%A6%AE",
+    "https://bn.wikipedia.org/wiki/%E0%A6%86%E0%A6%AE%E0%A6%A8",
+    "https://bn.wikipedia.org/wiki/%E0%A6%86%E0%A6%B2%E0%A7%81",
+    "https://bn.wikipedia.org/wiki/%E0%A6%87%E0%A6%B2%E0%A6%BF%E0%A6%B6",
+    "https://bn.wikipedia.org/wiki/%E0%A6%95%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A7%8B%E0%A6%B8%E0%A7%8D%E0%A6%9F",
+    "https://bn.wikipedia.org/wiki/%E0%A6%95%E0%A6%B2%E0%A6%BE",
+    "https://bn.wikipedia.org/wiki/%E0%A6%95%E0%A6%BE%E0%A6%81%E0%A6%A0%E0%A6%BE%E0%A6%B2",
+    "https://bn.wikipedia.org/wiki/%E0%A6%95%E0%A7%83%E0%A6%B7%E0%A6%BF_%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%A3",
+    "https://bn.wikipedia.org/wiki/%E0%A6%9A%E0%A6%BE",
+    "https://bn.wikipedia.org/wiki/%E0%A6%9C%E0%A6%BE%E0%A6%9F_%E0%A6%8F%E0%A6%B2%E0%A6%BE%E0%A6%95%E0%A6%BE",
+    "https://bn.wikipedia.org/wiki/%E0%A6%9C%E0%A7%88%E0%A6%AC%E0%A6%97%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B8",
+    "https://bn.wikipedia.org/wiki/%E0%A6%9C%E0%A7%88%E0%A6%AC_%E0%A6%B8%E0%A6%BE%E0%A6%B0",
+    "https://bn.wikipedia.org/wiki/%E0%A6%A7%E0%A6%BE%E0%A6%A8",
+    "https://bn.wikipedia.org/wiki/%E0%A6%AA%E0%A6%B6%E0%A7%81%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%A8%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A6%BE",
+    "https://bn.wikipedia.org/wiki/%E0%A6%AA%E0%A6%BE%E0%A6%9F",
+    "https://bn.wikipedia.org/wiki/%E0%A6%AA%E0%A7%87%E0%A6%81%E0%A6%AA%E0%A7%87",
+    "https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%AF%E0%A6%BE",
+    "https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%B0%E0%A6%AC%E0%A6%9F%E0%A6%BF",
+    "https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6_%E0%A6%A7%E0%A6%BE%E0%A6%A8_%E0%A6%97%E0%A6%AC%E0%A7%87%E0%A6%B7%E0%A6%A3%E0%A6%BE_%E0%A6%87%E0%A6%A8%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A6%BF%E0%A6%9F%E0%A6%BF%E0%A6%89%E0%A6%9F",
+    "https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A7%87%E0%A6%97%E0%A7%81%E0%A6%A8",
+    "https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A7%8B%E0%A6%B0%E0%A7%8B_%E0%A6%A7%E0%A6%BE%E0%A6%A8",
+    "https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A7%8D%E0%A6%B0%E0%A6%BF_%E0%A6%A7%E0%A6%BE%E0%A6%A8-%E0%A7%AA%E0%A7%AD",
+    "https://bn.wikipedia.org/wiki/%E0%A6%AD%E0%A7%81%E0%A6%9F%E0%A7%8D%E0%A6%9F%E0%A6%BE",
+    "https://bn.wikipedia.org/wiki/%E0%A6%AE%E0%A6%BE%E0%A6%9F%E0%A6%BF",
+    "https://bn.wikipedia.org/wiki/%E0%A6%B0%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%A4_%E0%A6%B0%E0%A7%8B%E0%A6%97",
+    "https://bn.wikipedia.org/wiki/%E0%A6%B2%E0%A6%BF%E0%A6%9A%E0%A7%81",
+    "https://bn.wikipedia.org/wiki/%E0%A6%B6%E0%A6%BE%E0%A6%95_%E0%A6%B8%E0%A6%AC%E0%A6%9C%E0%A6%BF",
+    "https://bn.wikipedia.org/wiki/%E0%A6%B8%E0%A6%AC%E0%A7%81%E0%A6%9C_%E0%A6%B8%E0%A6%BE%E0%A6%B0",
+    "https://bn.wikipedia.org/wiki/%E0%A6%B8%E0%A6%B0%E0%A6%BF%E0%A6%B7%E0%A6%BE_%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%AD%E0%A6%BF%E0%A6%A6",
+    "https://bn.wikipedia.org/wiki/%E0%A6%B8%E0%A7%87%E0%A6%9A",
+    "https://bn.wikipedia.org/wiki/%E0%A6%B9%E0%A6%B0%E0%A6%BF_%E0%A6%A7%E0%A6%BE%E0%A6%A8",
+    "https://data.worldbank.org/indicator/AG.LND.AGRI.ZS?locations=BD",
+    "https://data.worldbank.org/indicator/AG.LND.FRST.ZS?locations=BD",
+    "https://data.worldbank.org/indicator/NV.AGR.TOTL.KD",
+    "https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=BD",
+    "https://data.worldbank.org/indicator/SL.AGR.EMPL.ZS?locations=BD",
+    "https://en.banglapedia.org/index.php/Fisheries",
+    "https://en.banglapedia.org/index.php/Jute",
+    "https://en.banglapedia.org/index.php/Spice",
+    "https://en.banglapedia.org/index.php/Vegetable",
+    "https://en.banglapedia.org/index.php/Wheat",
+    "https://en.wikipedia.org/wiki/Agricultural_marketing",
+    "https://en.wikipedia.org/wiki/Agricultural_technology",
+    "https://en.wikipedia.org/wiki/Climate_change_in_Bangladesh",
+    "https://en.wikipedia.org/wiki/Crop_rotation",
+    "https://en.wikipedia.org/wiki/Cultivation_of_tobacco",
+    "https://en.wikipedia.org/wiki/Dairy_cattle",
+    "https://en.wikipedia.org/wiki/Drip_irrigation",
+    "https://en.wikipedia.org/wiki/Drought",
+    "https://en.wikipedia.org/wiki/Fish_farming",
+    "https://en.wikipedia.org/wiki/Food_storage",
+    "https://en.wikipedia.org/wiki/Foot-and-mouth_disease",
+    "https://en.wikipedia.org/wiki/Forest",
+    "https://en.wikipedia.org/wiki/Goat_farming",
+    "https://en.wikipedia.org/wiki/Haor",
+    "https://en.wikipedia.org/wiki/Irrigation",
+    "https://en.wikipedia.org/wiki/Jute",
+    "https://en.wikipedia.org/wiki/Loam",
+    "https://en.wikipedia.org/wiki/Pest_control",
+    "https://en.wikipedia.org/wiki/Poultry_farming",
+    "https://en.wikipedia.org/wiki/Rainwater_harvesting",
+    "https://en.wikipedia.org/wiki/Seedbed",
+    "https://en.wikipedia.org/wiki/Soil_test",
+    "https://en.wikipedia.org/wiki/Soil_texture",
+    "https://en.wikipedia.org/wiki/Threshing",
+    "https://en.wikipedia.org/wiki/Tractor",
+    "https://ffwc.gov.bd/",
+    "https://live6.bmd.gov.bd/file/2016/08/17/pdf/7037.pdf",
+    "https://mdass.bmd.gov.bd/file/2021/02/16/pdf/109889.pdf",
+    "https://openknowledge.fao.org/server/api/core/bitstreams/1273bc36-339b-43d2-8163-af4d805f2ad2/content/sofia/2024/world-fisheries-aquaculture-production.html",
+    "https://ourworldindata.org/employment-in-agriculture",
+    "https://ourworldindata.org/grapher/fertilizer-use-nutrient",
+    "https://ourworldindata.org/grapher/share-of-employment-in-agriculture",
+    "https://www.bighaat.com/kisan-vedika/blogs/post-harvest-management-guide-for-farmers",
+    "https://www.fao.org/4/i2490e/i2490e03b.pdf",
+    "https://www.fao.org/plant-treaty/areas-of-work/the-multilateral-system/annex1/en/",
+    "https://www.globalseafood.org/advocate/correct-liming-improves-pond-water-bottom-quality/",
+    "https://www.globalseafood.org/advocate/drying-liming-other-treatments-disinfect-pond-bottoms/",
+    "https://www.globalseafood.org/advocate/feeding-affects-pond-water-quality/",
+    "https://www.thedailystar.net/country/news/jute-retting-pollutes-rivers-canals-ponds-1263562",
+    "https://www.fao.org/newsroom/detail/fao-statistical-yearbook-2024-reveals-critical-insights-on-the-sustainability-of-agriculture-food-security-and-the-importance-of-agrifood-in-employment/",
+    "https://ourworldindata.org/grapher/maize-production.csv",
+    "https://server6.bmd.gov.bd/file/2019/03/29/pdf/74716.pdf",
+    "https://en.wikipedia.org/wiki/Animal_vaccination",
+    "https://en.wikipedia.org/wiki/Seed_saving"
+  ],
+  "entries": [
+    {
+      "id": "far-001",
+      "topic": "ধান",
+      "question_bn": "বাংলাদেশে ধানের কয়টি প্রধান মৌসুম?",
+      "answer_bn": "বাংলাদেশে ধানের তিনটি প্রধান মৌসুম: আউশ, আমন ও বোরো। আউশ চৈত্র-বৈশাখ মাসে বোনা হয় এবং আষাঢ়-শ্রাবণ মাসে কাটা হয়।",
+      "question_en": "How many main rice seasons are there in Bangladesh?",
+      "answer_en": "Bangladesh has three main rice seasons: Aus, Aman and Boro. Aus is sown in Chaitra-Baishakh and harvested in Ashar-Shraban.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%86%E0%A6%89%E0%A6%B6_%E0%A6%A7%E0%A6%BE%E0%A6%A8"
+    },
+    {
+      "id": "far-002",
+      "topic": "আমন ধান",
+      "question_bn": "আমন ধান কী?",
+      "answer_bn": "আমন ধান হেমন্তকালীন ধান; আমন শব্দটি সংস্কৃত 'হৈমন' থেকে এসেছে। এর অপর নাম আগুনী বা হৈমন্তিক ধান।",
+      "question_en": "What is Aman rice?",
+      "answer_en": "Aman is the autumn rice season; the word Aman comes from the Sanskrit 'haimana'. It is also called Aguni or Haimantik rice.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%86%E0%A6%AE%E0%A6%A8"
+    },
+    {
+      "id": "far-003",
+      "topic": "আমন ধান",
+      "question_bn": "আমন ধান কখন বোনা ও কাটা হয়?",
+      "answer_bn": "আমন ধান বোনা হয় জুন-জুলাই মাসে এবং কাটা হয় অক্টোবর-নভেম্বর মাসে। রোপা আমন জ্যৈষ্ঠ-আষাঢ় মাসে বীজতলায় বোনা হয় এবং শ্রাবণ-ভাদ্র মাসে মূল জমিতে রোপণ করা হয়।",
+      "question_en": "When is Aman rice sown and harvested?",
+      "answer_en": "Aman rice is sown in June-July and harvested in October-November. Transplanted Aman is sown in seedbeds in Jaishtha-Ashar (May-July) and transplanted to the main field in Shraban-Bhadra (July-September).",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%86%E0%A6%AE%E0%A6%A8"
+    },
+    {
+      "id": "far-004",
+      "topic": "আমন ধান",
+      "question_bn": "আমন ধান কয় প্রকার?",
+      "answer_bn": "আমন ধান তিন প্রকার—রোপা আমন, বোনা আমন ও বাওয়া আমন; রোপা আমনে চারা তৈরি করে রোপণ করা হয়।",
+      "question_en": "How many types of Aman rice are there?",
+      "answer_en": "There are three types of Aman rice: transplanted (Ropa), broadcast (Bona) and deep-water (Bawa) Aman; in Ropa Aman, seedlings are raised and then transplanted.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%86%E0%A6%AE%E0%A6%A8"
+    },
+    {
+      "id": "far-005",
+      "topic": "বোরো ধান",
+      "question_bn": "বোরো ধান কী?",
+      "answer_bn": "বোরো ধান বা বাসন্তিক ধান বাংলাদেশের ধানের একটি প্রধান জাত; এটি শীতকালীন ধান ও রবিশস্য, যার মূল ফলন বসন্তকালে হয় বলে একে বাসন্তিক ধানও বলা হয়।",
+      "question_en": "What is Boro rice?",
+      "answer_en": "Boro, also called spring rice, is a major rice type in Bangladesh; it is a winter rice and rabi crop, and because its main harvest comes in spring it is called Basantik rice.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A7%8B%E0%A6%B0%E0%A7%8B_%E0%A6%A7%E0%A6%BE%E0%A6%A8"
+    },
+    {
+      "id": "far-006",
+      "topic": "বোরো ধান",
+      "question_bn": "বোরো ধান কখন রোপণ ও কাটা হয়?",
+      "answer_bn": "বোরো ধান রোপণ শুরু হয় বাংলা কার্তিক-অগ্রহায়ণ (অক্টোবর-নভেম্বর) মাস থেকে এবং ধান কাটা চলে বাংলা জ্যৈষ্ঠ (এপ্রিল-জুন) মাস পর্যন্ত।",
+      "question_en": "When is Boro rice planted and harvested?",
+      "answer_en": "Boro rice planting starts in the Bengali months of Kartik-Agrahayan (October-November) and harvesting continues until Jaishtha (April-June).",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A7%8B%E0%A6%B0%E0%A7%8B_%E0%A6%A7%E0%A6%BE%E0%A6%A8"
+    },
+    {
+      "id": "far-007",
+      "topic": "বোরো ধান",
+      "question_bn": "বোরো ধান চাষে কী বেশি দরকার?",
+      "answer_bn": "বোরো শুষ্ক মৌসুমের ধান বলে এতে সেচ বেশি দরকার; কার্তিক-অগ্রহায়ণ (অক্টোবর-নভেম্বর) মাসে রোপণ শুরু হয় এবং জ্যৈষ্ঠ (এপ্রিল-জুন) মাসের মধ্যে কাটা হয়।",
+      "question_en": "What does Boro rice need most?",
+      "answer_en": "Boro is a dry-season rice, so it needs irrigation; planting starts in Kartik-Agrahayan (October-November) and it is harvested by Jaishtha (April-June).",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A7%8B%E0%A6%B0%E0%A7%8B_%E0%A6%A7%E0%A6%BE%E0%A6%A8"
+    },
+    {
+      "id": "far-008",
+      "topic": "আউশ ধান",
+      "question_bn": "আউশ ধান কী?",
+      "answer_bn": "আউশ ধান প্রধানত বাংলাদেশে উৎপাদিত একটি মৌসুমি ধান; এটি সাধারণত বর্ষাকালের আষাঢ় মাসে জন্মে বলে এর অপর নাম আষাঢ়ী ধান।",
+      "question_en": "What is Aus rice?",
+      "answer_en": "Aus is a seasonal rice grown mainly in Bangladesh; it usually grows in the Bengali month of Ashar during the monsoon, so it is also called Ashari rice.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%86%E0%A6%89%E0%A6%B6_%E0%A6%A7%E0%A6%BE%E0%A6%A8"
+    },
+    {
+      "id": "far-009",
+      "topic": "আউশ ধান",
+      "question_bn": "আউশ ধান কখন বোনা ও কাটা হয়?",
+      "answer_bn": "আউশ ধান সাধারণত চৈত্র-বৈশাখ (মার্চ-মে) মাসে বোনা হয় এবং আষাঢ়-শ্রাবণ (জুন-আগস্ট) মাসে কাটা হয়।",
+      "question_en": "When is Aus rice sown and harvested?",
+      "answer_en": "Aus rice is usually sown in Chaitra-Baishakh (March-May) and harvested in Ashar-Shraban (June-August).",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%86%E0%A6%89%E0%A6%B6_%E0%A6%A7%E0%A6%BE%E0%A6%A8"
+    },
+    {
+      "id": "far-010",
+      "topic": "আউশ ধান",
+      "question_bn": "আউশ ধান কেন পরিবেশবান্ধব বলা হয়?",
+      "answer_bn": "আউশ ধান পরিবেশবান্ধব ও কৃষকবান্ধব; প্রাচীন কাল থেকে বাংলাদেশে আউশ, আমন ও বোরো—এই তিনটি ধানের মৌসুম চলে আসছে।",
+      "question_en": "Why is Aus rice called environment-friendly?",
+      "answer_en": "Aus rice is considered environment-friendly and farmer-friendly; the three rice seasons Aus, Aman and Boro have been grown in Bangladesh since ancient times.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%86%E0%A6%89%E0%A6%B6_%E0%A6%A7%E0%A6%BE%E0%A6%A8"
+    },
+    {
+      "id": "far-011",
+      "topic": "ধান",
+      "question_bn": "বোরো ধান কেন বাংলাদেশের প্রধান ফসল?",
+      "answer_bn": "বোরো শীতকালে সেচ দিয়ে চাষ করা হয় এবং আউশ ও আমনের চেয়ে বেশি ফলন দেয় বলে এটি বাংলাদেশের প্রধান ধান।",
+      "question_en": "Why is Boro the main rice crop of Bangladesh?",
+      "answer_en": "Boro is grown in winter with irrigation and gives higher yields than Aus and Aman, which makes it the main rice crop of Bangladesh.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A7%8B%E0%A6%B0%E0%A7%8B_%E0%A6%A7%E0%A6%BE%E0%A6%A8"
+    },
+    {
+      "id": "far-012",
+      "topic": "ধান",
+      "question_bn": "ব্রি ধান-৪৭ কী?",
+      "answer_bn": "ব্রি ধান-৪৭ হচ্ছে লবণাক্ততা সহনশীল ধানের জাত, যা বাংলাদেশ ধান গবেষণা ইনস্টিটিউটের (ব্রি) বিজ্ঞানীরা আবিষ্কার করেন; এটি বাগেরহাট, খুলনা ও সাতক্ষীরার লবণাক্ত এলাকায় চাষের উপযোগী।",
+      "question_en": "What is BRRI dhan47?",
+      "answer_en": "BRRI dhan47 is a salt-tolerant rice variety developed by scientists of the Bangladesh Rice Research Institute (BRRI); it suits the saline areas of Bagerhat, Khulna and Satkhira.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A7%8D%E0%A6%B0%E0%A6%BF_%E0%A6%A7%E0%A6%BE%E0%A6%A8-%E0%A7%AA%E0%A7%AD"
+    },
+    {
+      "id": "far-013",
+      "topic": "ধান",
+      "question_bn": "হরি ধান কী?",
+      "answer_bn": "হরি ধান একটি উচ্চ ফলনশীল ধানের জাত, যা ঝিনাইদহের কৃষক-বিজ্ঞানী হরিপদ কাপালী ১৯৯৯ সালে নিজের জমিতে আবিষ্কার করেন; বিঘাপ্রতি ফলন ২০ থেকে ২২ মণ।",
+      "question_en": "What is Hari rice?",
+      "answer_en": "Hari is a high-yielding rice variety discovered in 1999 by farmer-scientist Haripada Kapali of Jhenaidah in his own field; its yield is 20 to 22 maunds per bigha.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%B9%E0%A6%B0%E0%A6%BF_%E0%A6%A7%E0%A6%BE%E0%A6%A8"
+    },
+    {
+      "id": "far-014",
+      "topic": "ধান",
+      "question_bn": "ধান চাষে বীজতলা কেন দরকার?",
+      "answer_bn": "বীজতলায় বীজ বুনে সুস্থ চারা তৈরি করা হয়, তারপর সেই চারা মূল জমিতে রোপণ করা হয়; এতে চারা সুস্থভাবে বেড়ে ওঠে।",
+      "question_en": "Why is a seedbed needed in rice farming?",
+      "answer_en": "Seeds are sown in a seedbed to raise healthy seedlings, which are then transplanted to the main field; this helps seedlings grow well.",
+      "source": "https://en.wikipedia.org/wiki/Seedbed"
+    },
+    {
+      "id": "far-015",
+      "topic": "ধান",
+      "question_bn": "ধান কাটার পর কী করতে হয়?",
+      "answer_bn": "ধান কাটার পর সাধারণত রোদে শুকানো হয়, যাতে ধানের আর্দ্রতা কমে ও পচে না যায়; তারপর খোসা ছাড়িয়ে চাল পাওয়া যায়; মাড়াই করে ধান আলাদা করা হয়।",
+      "question_en": "What is done after harvesting rice?",
+      "answer_en": "After harvesting, rice is dried in the sun to reduce the moisture in the grain so it does not rot, then husked to remove the husk and get rice; it is also threshed to separate the grain.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%A7%E0%A6%BE%E0%A6%A8"
+    },
+    {
+      "id": "far-016",
+      "topic": "পাট",
+      "question_bn": "পাটকে সোনালী আঁশ বলা হয় কেন?",
+      "answer_bn": "পাটের আঁশের সোনালী রং ও অর্থনৈতিক মূল্যের কারণে একে সোনালী আঁশ বলা হয়; এক সময় পাট ছিল বাংলাদেশের বৈদেশিক মুদ্রা অর্জনের প্রধান উৎস।",
+      "question_en": "Why is jute called the golden fibre?",
+      "answer_en": "Jute is called the golden fibre because of its golden-coloured fibre and economic value; it was once the main source of foreign exchange earnings for Bangladesh.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%AA%E0%A6%BE%E0%A6%9F"
+    },
+    {
+      "id": "far-017",
+      "topic": "পাট",
+      "question_bn": "পাট কী ধরনের ফসল?",
+      "answer_bn": "পাট একটি বর্ষাকালীন অর্থকরী ফসল; এর জীবনকাল ১০০ থেকে ১২০ দিন এবং এর বৈজ্ঞানিক নাম করকোরাস প্রজাতি (Corchorus spp.)।",
+      "question_en": "What kind of crop is jute?",
+      "answer_en": "Jute is a rainy-season cash crop; its life cycle is 100 to 120 days and its scientific name is Corchorus spp.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%AA%E0%A6%BE%E0%A6%9F"
+    },
+    {
+      "id": "far-018",
+      "topic": "পাট",
+      "question_bn": "পাটের আঁশ কীভাবে পাওয়া যায়?",
+      "answer_bn": "পাট গাছ কেটে কাণ্ড বেঁধে ধীরগতির পানিতে ভিজিয়ে রাখা হয় (পাট পচানো); তারপর আঁশ ছাড়া অংশ ছেঁটে ফেলে আঁশ আলাদা করা হয়।",
+      "question_en": "How is jute fibre obtained?",
+      "answer_en": "Jute plants are cut and their stems are bundled and immersed in slow running water (retting); then the non-fibrous matter is scraped off and the fibres are taken out.",
+      "source": "https://en.wikipedia.org/wiki/Jute"
+    },
+    {
+      "id": "far-019",
+      "topic": "পাট",
+      "question_bn": "জাট এলাকা কী?",
+      "answer_bn": "জাট এলাকা হলো পাট চাষের একটি অঞ্চল, যা ঢাকা, ময়মনসিংহ, টাঙ্গাইল ও কুমিল্লা জেলার অংশ নিয়ে গঠিত; এখানে বন্যার পলি মাটিতে তাজা সার দেয় বলে সবচেয়ে ভালো মানের পাট জন্মে।",
+      "question_en": "What is the Jat area?",
+      "answer_en": "The Jat area is a jute-growing region covering parts of Dhaka, Mymensingh, Tangail and Cumilla districts; flood silt refreshes its soil, so the finest quality jute grows there.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%9C%E0%A6%BE%E0%A6%9F_%E0%A6%8F%E0%A6%B2%E0%A6%BE%E0%A6%95%E0%A6%BE"
+    },
+    {
+      "id": "far-020",
+      "topic": "পাট",
+      "question_bn": "পাট পরিবেশের জন্য কেন ভালো?",
+      "answer_bn": "পাট প্রাকৃতিক ও জৈব-বিয়োজ্য আঁশ; প্লাস্টিক ও পলিথিনের ক্ষতিকর প্রভাবের কারণে বিশ্বজুড়ে এখন পাটের মতো বায়োডিগ্রেডেবল আঁশের চাহিদা বাড়ছে।",
+      "question_en": "Why is jute good for the environment?",
+      "answer_en": "Jute is a natural, biodegradable fibre; because of the harmful effects of plastic and polythene, demand for biodegradable fibres like jute is rising worldwide.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%AA%E0%A6%BE%E0%A6%9F"
+    },
+    {
+      "id": "far-021",
+      "topic": "পাট",
+      "question_bn": "পাট দিয়ে কী কী তৈরি হয়?",
+      "answer_bn": "পাট দিয়ে বস্তা, দড়ি, কার্পেট ও কাপড় তৈরি হয়; পাটকাঠি ঘরের বেড়া, ছাউনি ও জ্বালানি হিসেবে ব্যবহৃত হয়।",
+      "question_en": "What is jute used to make?",
+      "answer_en": "Jute is used to make sacks, ropes, carpets and cloth; jute sticks are used for fencing, roofing and fuel.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%AA%E0%A6%BE%E0%A6%9F"
+    },
+    {
+      "id": "far-022",
+      "topic": "কৃষি অর্থনীতি",
+      "question_bn": "বাংলাদেশের অর্থনীতিতে কৃষির অবদান কত?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৫ সালে কৃষি, বন ও মৎস্য খাত বাংলাদেশের জিডিপির প্রায় ১১.৪ শতাংশ দিয়েছে।",
+      "question_en": "What is agriculture's share in Bangladesh's economy?",
+      "answer_en": "According to World Bank data, agriculture, forestry and fishing contributed about 11.4 percent of Bangladesh's GDP in 2025.",
+      "source": "https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=BD"
+    },
+    {
+      "id": "far-023",
+      "topic": "কৃষি অর্থনীতি",
+      "question_bn": "বাংলাদেশের কত শতাংশ মানুষ কৃষিতে কাজ করে?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৫ সালে বাংলাদেশের মোট কর্মসংস্থানের প্রায় ৪৪ শতাংশ ছিল কৃষিতে।",
+      "question_en": "What share of Bangladesh's workers are in agriculture?",
+      "answer_en": "According to World Bank data, about 44 percent of total employment in Bangladesh was in agriculture in 2025.",
+      "source": "https://data.worldbank.org/indicator/SL.AGR.EMPL.ZS?locations=BD"
+    },
+    {
+      "id": "far-024",
+      "topic": "কৃষি অর্থনীতি",
+      "question_bn": "বাংলাদেশের কত শতাংশ জমি কৃষিজমি?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৩ সালে বাংলাদেশের মোট জমির প্রায় ৭২ শতাংশ ছিল কৃষিজমি।",
+      "question_en": "What share of Bangladesh's land is agricultural land?",
+      "answer_en": "According to World Bank data, about 72 percent of Bangladesh's total land was agricultural land in 2023.",
+      "source": "https://data.worldbank.org/indicator/AG.LND.AGRI.ZS?locations=BD"
+    },
+    {
+      "id": "far-026",
+      "topic": "জলবায়ু",
+      "question_bn": "বাংলাদেশ আবহাওয়া অধিদপ্তর অনুযায়ী বাংলাদেশের চারটি আবহাওয়া ঋতু কী কী?",
+      "answer_bn": "বাংলাদেশ আবহাওয়া অধিদপ্তর (বিএমডি) বছরে চারটি আবহাওয়া ঋতু ভাগ করে: শীতকাল (ডিসেম্বর-ফেব্রুয়ারি), গ্রীষ্ম বা প্রাক-বর্ষা (মার্চ-মে), বর্ষাকাল (জুন-সেপ্টেম্বর) ও শরৎ বা বর্ষা-পরবর্তী (অক্টোবর-নভেম্বর)। ঐতিহ্যগতভাবে বাংলা পঞ্জিকায় ছয়টি ঋতু গণনা করা হয়।",
+      "question_en": "What are the four meteorological seasons of Bangladesh according to the Bangladesh Meteorological Department?",
+      "answer_en": "The Bangladesh Meteorological Department (BMD) divides the year into four meteorological seasons: winter (December-February), summer or pre-monsoon (March-May), monsoon (June-September) and autumn or post-monsoon (October-November). Traditionally, the Bengali calendar counts six seasons.",
+      "source": "https://mdass.bmd.gov.bd/file/2021/02/16/pdf/109889.pdf"
+    },
+    {
+      "id": "far-027",
+      "topic": "জলবায়ু",
+      "question_bn": "বাংলাদেশে বর্ষাকাল কখন শুরু হয়?",
+      "answer_bn": "দক্ষিণ-পশ্চিম মৌসুমি বায়ু সাধারণত ২ জুন উপকূলীয় জেলায় পৌঁছায় এবং ১৪ জুনের মধ্যে সারা দেশে ছড়িয়ে পড়ে।",
+      "question_en": "When does the monsoon start in Bangladesh?",
+      "answer_en": "The south-west monsoon normally reaches the coastal districts on 2 June and spreads over the whole country by 14 June.",
+      "source": "https://live6.bmd.gov.bd/file/2016/08/17/pdf/7037.pdf"
+    },
+    {
+      "id": "far-028",
+      "topic": "জলবায়ু",
+      "question_bn": "বাংলাদেশের বার্ষিক বৃষ্টিপাতের কত ভাগ বর্ষায় হয়?",
+      "answer_bn": "বাংলাদেশের মোট বার্ষিক বৃষ্টিপাতের প্রায় ৭১ শতাংশ বর্ষাকালে (জুন-সেপ্টেম্বর) হয়।",
+      "question_en": "What share of Bangladesh's annual rainfall comes in the monsoon?",
+      "answer_en": "About 71 percent of Bangladesh's total annual rainfall occurs during the monsoon season (June-September).",
+      "source": "https://live6.bmd.gov.bd/file/2016/08/17/pdf/7037.pdf"
+    },
+    {
+      "id": "far-029",
+      "topic": "জলবায়ু",
+      "question_bn": "বাংলাদেশে বছরে গড়ে কত বৃষ্টি হয়?",
+      "answer_bn": "বাংলাদেশে বছরের বেশির ভাগ বৃষ্টি জুন-সেপ্টেম্বর বর্ষায় হয়; মোট বার্ষিক বৃষ্টিপাতের ৭১ শতাংশের বেশি এই মৌসুমে পড়ে।",
+      "question_en": "How much rain does Bangladesh get in a year on average?",
+      "answer_en": "Bangladesh receives most of its rain in the June-September monsoon; more than 71 percent of the total annual rainfall occurs in this season.",
+      "source": "https://mdass.bmd.gov.bd/file/2021/02/16/pdf/109889.pdf"
+    },
+    {
+      "id": "far-030",
+      "topic": "জলবায়ু",
+      "question_bn": "বাংলাদেশের কোন এলাকায় সবচেয়ে বেশি বৃষ্টি হয়?",
+      "answer_bn": "বাংলাদেশের উত্তর-পূর্বাঞ্চলের সিলেট অঞ্চলে সবচেয়ে বেশি গড় বৃষ্টিপাত হয়, বছরে ৩,২৮০ থেকে ৪,৭৮০ মিলিমিটার; আর তুলনামূলক শুষ্ক পশ্চিমাঞ্চল রাজশাহীতে বছরে প্রায় ১,৬০০ মিলিমিটার বৃষ্টি হয়।",
+      "question_en": "Which part of Bangladesh gets the most rain?",
+      "answer_en": "The Sylhet region in north-eastern Bangladesh receives the greatest average rainfall, between 3,280 and 4,780 mm a year, while the relatively dry western region of Rajshahi gets about 1,600 mm.",
+      "source": "https://mdass.bmd.gov.bd/file/2021/02/16/pdf/109889.pdf"
+    },
+    {
+      "id": "far-031",
+      "topic": "জলবায়ু",
+      "question_bn": "বর্ষাকালে তাপমাত্রা কেমন থাকে?",
+      "answer_bn": "বর্ষাকালে গড় তাপমাত্রা গ্রীষ্মের তুলনায় সামান্য কমে; সর্বোচ্চ তাপমাত্রা ২-৫ ডিগ্রি সেলসিয়াস কমে যায়, উপকূলীয় জেলায় ৫-৬ ডিগ্রি কমে।",
+      "question_en": "What is the temperature like in the monsoon?",
+      "answer_en": "In the monsoon the average temperature falls slightly compared with summer; maximum temperatures fall by 2-5 degrees Celsius, and by 5-6 degrees in coastal districts.",
+      "source": "https://live6.bmd.gov.bd/file/2016/08/17/pdf/7037.pdf"
+    },
+    {
+      "id": "far-032",
+      "topic": "জলবায়ু",
+      "question_bn": "বাংলাদেশের শীতকাল কেমন?",
+      "answer_bn": "শীতকালে (ডিসেম্বর-ফেব্রুয়ারি) গড় তাপমাত্রা ১৮-২২ ডিগ্রি সেলসিয়াস থাকে এবং এই মৌসুমে মোট বার্ষিক বৃষ্টিপাতের মাত্র প্রায় ২ শতাংশ হয়।",
+      "question_en": "What is winter like in Bangladesh?",
+      "answer_en": "In winter (December-February) the mean temperature is 18-22 degrees Celsius, and only about 2 percent of the total annual rainfall occurs in this season.",
+      "source": "https://mdass.bmd.gov.bd/file/2021/02/16/pdf/109889.pdf"
+    },
+    {
+      "id": "far-033",
+      "topic": "জলবায়ু",
+      "question_bn": "বাংলাদেশের গ্রীষ্মকাল কেমন?",
+      "answer_bn": "গ্রীষ্ম বা প্রাক-বর্ষা মৌসুমে (মার্চ-মে) গড় তাপমাত্রা ২৩-৩০ ডিগ্রি সেলসিয়াস থাকে এবং বার্ষিক বৃষ্টিপাতের প্রায় ১৯ শতাংশ হয়; এই সময় প্রবল বজ্রঝড় হয়।",
+      "question_en": "What is summer like in Bangladesh?",
+      "answer_en": "In summer or the pre-monsoon season (March-May) the mean temperature is 23-30 degrees Celsius and about 19 percent of annual rainfall occurs; severe thunderstorms occur in this season.",
+      "source": "https://mdass.bmd.gov.bd/file/2021/02/16/pdf/109889.pdf"
+    },
+    {
+      "id": "far-034",
+      "topic": "বন্যা",
+      "question_bn": "বন্যা ধান চাষের জন্য কখন ভালো ও কখন খারাপ?",
+      "answer_bn": "বন্যার পানি পলি বয়ে আনে, আর নদীর তীরের জমি সমতল ও উর্বর বলে মানুষ নদীর তীরে বাস করে ও চাষ করে; তবে বন্যায় বাড়িঘর ও ব্যবসার ক্ষতি হয় এবং বাসিন্দারা দীর্ঘদিনের জন্য স্থানচ্যুত হতে পারে।",
+      "question_en": "When is flooding good or bad for rice farming?",
+      "answer_en": "Flood water carries silt, and riverside land is flat and fertile, so people live and farm by rivers; but floods damage homes and businesses and can displace residents for a long time.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%AF%E0%A6%BE"
+    },
+    {
+      "id": "far-035",
+      "topic": "মাটি",
+      "question_bn": "ভালো চাষের মাটি কেমন হয়?",
+      "answer_bn": "ভালো চাষের মাটিতে প্রচুর জৈব পদার্থ (হিউমাস) থাকে; হিউমাস মাটির গুণাগুণ ভালো করে, ক্ষয় রোধ করে ও পানি ধারণক্ষমতা বাড়ায়, আর মাটিতে হিউমাস যত বেশি, মাটি তত উর্বর।",
+      "question_en": "What is good farming soil like?",
+      "answer_en": "Good farming soil has plenty of organic matter (humus); humus improves the soil, prevents erosion and raises its water-holding capacity, and the more humus the soil has, the more fertile it is.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%AE%E0%A6%BE%E0%A6%9F%E0%A6%BF"
+    },
+    {
+      "id": "far-036",
+      "topic": "মাটি",
+      "question_bn": "মাটির উর্বরতা কীভাবে বাড়ানো যায়?",
+      "answer_bn": "একই মাটিতে বারবার ফসল ফলালে উর্বরতা কমে যায়; জৈব সার দিলে উর্বরতা ফিরে আসে ও অক্ষুণ্ণ থাকে।",
+      "question_en": "How can soil fertility be increased?",
+      "answer_en": "Repeated cropping lowers soil fertility; applying organic manure restores fertility and keeps it intact.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%AE%E0%A6%BE%E0%A6%9F%E0%A6%BF"
+    },
+    {
+      "id": "far-037",
+      "topic": "সার",
+      "question_bn": "জৈব সার কী?",
+      "answer_bn": "জৈব সার হলো গোবর, কম্পোস্ট ও সবুজ গাছপালা পচিয়ে তৈরি সার, যা মাটিতে পুষ্টি যোগায় ও মাটির গঠন ভালো করে।",
+      "question_en": "What is organic manure?",
+      "answer_en": "Organic manure is fertiliser made from rotted cow dung, compost and green plants; it adds nutrients to the soil and improves its structure.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%9C%E0%A7%88%E0%A6%AC_%E0%A6%B8%E0%A6%BE%E0%A6%B0"
+    },
+    {
+      "id": "far-038",
+      "topic": "সার",
+      "question_bn": "কম্পোস্ট কীভাবে তৈরি হয়?",
+      "answer_bn": "সবুজ বর্জ্য যেমন গাছের পাতা ও ঘাস, খাবারের বর্জ্য ও গোবর একসঙ্গে পচিয়ে কম্পোস্ট তৈরি হয়; এটি মাটির জন্য উত্তম সার।",
+      "question_en": "How is compost made?",
+      "answer_en": "Compost is made by rotting together green waste such as leaves and grass, food waste and cow dung; it is an excellent fertiliser for soil.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%95%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A7%8B%E0%A6%B8%E0%A7%8D%E0%A6%9F"
+    },
+    {
+      "id": "far-039",
+      "topic": "সেচ",
+      "question_bn": "সেচ কী?",
+      "answer_bn": "সেচ হলো জমিতে ফসল ফলানোর জন্য কৃত্রিমভাবে মাটিতে পানি দেওয়ার ব্যবস্থা।",
+      "question_en": "What is irrigation?",
+      "answer_en": "Irrigation is the system of giving water artificially to the soil to grow crops in the field.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%B8%E0%A7%87%E0%A6%9A"
+    },
+    {
+      "id": "far-040",
+      "topic": "সেচ",
+      "question_bn": "বাংলাদেশে সেচের প্রধান উৎস কী?",
+      "answer_bn": "সেচের পানি আসে নদী, প্রাকৃতিক জলাশয়, বাঁধ দিয়ে তৈরি কৃত্রিম জলাশয়, গভীর নলকূপ ও কৃত্রিম খাল থেকে।",
+      "question_en": "What are the main sources of irrigation in Bangladesh?",
+      "answer_en": "Irrigation water comes from rivers, natural water bodies, reservoirs made by dams, deep tube wells and artificial canals.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%B8%E0%A7%87%E0%A6%9A"
+    },
+    {
+      "id": "far-041",
+      "topic": "সেচ",
+      "question_bn": "অতিরিক্ত সেচের ক্ষতি কী?",
+      "answer_bn": "অতিরিক্ত সেচে ভূগর্ভস্থ পানির স্তর নিচে নেমে যায় এবং মাটিতে লবণাক্ততা বাড়তে পারে।",
+      "question_en": "What harm does excessive irrigation cause?",
+      "answer_en": "Excessive irrigation lowers the groundwater level and can increase soil salinity.",
+      "source": "https://en.wikipedia.org/wiki/Irrigation"
+    },
+    {
+      "id": "far-042",
+      "topic": "সবজি",
+      "question_bn": "বরবটি কী?",
+      "answer_bn": "বরবটি বাংলাদেশের একটি জনপ্রিয় সবজি; এটি সারা বছর চাষ করা যায়, প্রোটিনসমৃদ্ধ এবং বসতবাড়িতেও চাষ করা যায়।",
+      "question_en": "What is yardlong bean (borboti)?",
+      "answer_en": "Yardlong bean is a popular vegetable in Bangladesh; it can be grown all year, is rich in protein, and can even be grown in the homestead.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%B0%E0%A6%AC%E0%A6%9F%E0%A6%BF"
+    },
+    {
+      "id": "far-043",
+      "topic": "সবজি",
+      "question_bn": "বাংলাদেশে কোন সবজি বেশি চাষ হয়?",
+      "answer_bn": "বাংলাদেশে অনেক শাকসবজি চাষ হয়; প্রধান শীতকালীন সবজি হলো বাঁধাকপি, ফুলকপি, টমেটো, বেগুন, মুলা, শিম ও লাউ, আর প্রধান গ্রীষ্মকালীন সবজি হলো কুমড়া, করলা, ঢেঁড়স, বরবটি ও পুঁইশাক।",
+      "question_en": "Which vegetables are grown most in Bangladesh?",
+      "answer_en": "Bangladesh grows many vegetables; the major winter vegetables are cabbage, cauliflower, tomato, brinjal, radish, hyacinth bean and bottle gourd, while the major summer vegetables are pumpkin, bitter gourd, okra, yard-long bean and Indian spinach.",
+      "source": "https://en.banglapedia.org/index.php/Vegetable"
+    },
+    {
+      "id": "far-044",
+      "topic": "সবজি",
+      "question_bn": "শীতকালীন সবজি কোনগুলো?",
+      "answer_bn": "বাঁধাকপি, ফুলকপি, টমেটো, বেগুন, মুলা, শিম ও লাউ প্রধান শীতকালীন সবজি; কুমড়া, করলা, ঢেঁড়স ও বরবটি প্রধান গ্রীষ্মকালীন সবজি।",
+      "question_en": "Which vegetables grow in winter?",
+      "answer_en": "Cabbage, cauliflower, tomato, brinjal, radish, hyacinth bean and bottle gourd are major winter vegetables; pumpkin, bitter gourd, okra and yard-long bean are major summer vegetables.",
+      "source": "https://en.banglapedia.org/index.php/Vegetable"
+    },
+    {
+      "id": "far-045",
+      "topic": "সবজি",
+      "question_bn": "সবজি চাষে বীজতলা কেন দরকার?",
+      "answer_bn": "বীজতলায় নিয়ন্ত্রিত পরিবেশে চারা বড় করে মূল জমিতে রোপণ করা হয়; বীজতলা অঙ্কুরিত বীজের সংখ্যা বাড়ায়।",
+      "question_en": "Why is a seedbed needed for vegetables?",
+      "answer_en": "A seedbed grows seedlings in a controlled environment into larger young plants before they are transplanted into the field, and it increases the number of seeds that germinate.",
+      "source": "https://en.wikipedia.org/wiki/Seedbed"
+    },
+    {
+      "id": "far-046",
+      "topic": "গম",
+      "question_bn": "গম কী ধরনের ফসল?",
+      "answer_bn": "গম একটি শীতকালীন (রবি) ফসল; বাংলাদেশে ধানের পর গম একটি গুরুত্বপূর্ণ খাদ্যশস্য।",
+      "question_en": "What kind of crop is wheat?",
+      "answer_en": "Wheat is a winter (rabi) crop; in Bangladesh it is an important food grain after rice.",
+      "source": "https://en.banglapedia.org/index.php/Wheat"
+    },
+    {
+      "id": "far-047",
+      "topic": "ভুট্টা",
+      "question_bn": "ভুট্টা কী কাজে লাগে?",
+      "answer_bn": "ভুট্টা খাদ্যশস্য হিসেবে মানুষের খাবার এবং গবাদি পশু, হাঁস, মুরগি ও পুকুরের মাছের খাবার হিসেবে ব্যবহৃত হয়।",
+      "question_en": "What is maize used for?",
+      "answer_en": "Maize is a food grain used as human food and as feed for cattle, ducks, chickens and pond fish.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%AD%E0%A7%81%E0%A6%9F%E0%A7%8D%E0%A6%9F%E0%A6%BE"
+    },
+    {
+      "id": "far-048",
+      "topic": "আলু",
+      "question_bn": "আলু কী ধরনের ফসল?",
+      "answer_bn": "আলু একটি শ্বেতসারযুক্ত ফসল, মাটির নিচে পরিবর্তিত কাণ্ড হিসেবে জন্মে; এটি বিশ্বের চতুর্থ বৃহত্তম খাদ্যশস্য (ভুট্টা, গম ও ধানের পর, ২০১৪) এবং বিশ্বের অন্যতম প্রধান খাদ্য।",
+      "question_en": "What kind of crop is potato?",
+      "answer_en": "Potato is a starchy crop that grows underground as a modified stem; it was the world's fourth largest food crop after maize, wheat and rice (2014), and it is one of the main foods in the world.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%86%E0%A6%B2%E0%A7%81"
+    },
+    {
+      "id": "far-049",
+      "topic": "ফল",
+      "question_bn": "বাংলাদেশের জাতীয় ফল কী?",
+      "answer_bn": "কাঁঠাল বাংলাদেশ ও শ্রীলঙ্কার জাতীয় ফল; এটি হলুদ, মিষ্টি গ্রীষ্মকালীন ফল।",
+      "question_en": "What is the national fruit of Bangladesh?",
+      "answer_en": "Jackfruit is the national fruit of Bangladesh and Sri Lanka; it is a yellow, sweet summer fruit.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%95%E0%A6%BE%E0%A6%81%E0%A6%A0%E0%A6%BE%E0%A6%B2"
+    },
+    {
+      "id": "far-050",
+      "topic": "ফল",
+      "question_bn": "আম কখন পাকে?",
+      "answer_bn": "মুকুল থেকে আম পাকা পর্যন্ত প্রায় ৩-৬ মাস সময় লাগে।",
+      "question_en": "When do mangoes ripen?",
+      "answer_en": "From flowering to ripening, a mango takes about 3-6 months.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%86%E0%A6%AE"
+    },
+    {
+      "id": "far-051",
+      "topic": "ফল",
+      "question_bn": "কলা সারা বছর পাওয়া যায় কেন?",
+      "answer_bn": "কলা সারা বছর এ দেশের প্রায় সব অঞ্চলের উঁচু জমিতে চাষ করা যায়, তাই এটি সারা বছর পাওয়া যায়।",
+      "question_en": "Why is banana available all year?",
+      "answer_en": "Banana can be grown all year on high land in almost every region of Bangladesh, so it is available all year.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%95%E0%A6%B2%E0%A6%BE"
+    },
+    {
+      "id": "far-052",
+      "topic": "মসলা",
+      "question_bn": "বাংলাদেশে কোন মসলা চাষ হয়?",
+      "answer_bn": "বাংলাদেশে মরিচ, হলুদ, আদা, রসুন, পেঁয়াজ ও ধনিয়া চাষ হয়; এগুলো রান্নার অপরিহার্য মসলা।",
+      "question_en": "Which spices are grown in Bangladesh?",
+      "answer_en": "Bangladesh grows chilli, turmeric, ginger, garlic, onion and coriander; these are essential cooking spices.",
+      "source": "https://en.banglapedia.org/index.php/Spice"
+    },
+    {
+      "id": "far-053",
+      "topic": "সরিষা",
+      "question_bn": "সরিষা কী কাজে লাগে?",
+      "answer_bn": "সরিষা থেকে তেল পাওয়া যায়; সরিষা একটি শীতকালীন তেলবীজ ফসল।",
+      "question_en": "What is mustard used for?",
+      "answer_en": "Mustard gives cooking oil; it is a winter oilseed crop.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%B8%E0%A6%B0%E0%A6%BF%E0%A6%B7%E0%A6%BE_%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%AD%E0%A6%BF%E0%A6%A6"
+    },
+    {
+      "id": "far-054",
+      "topic": "পশুপালন",
+      "question_bn": "পশুপালন কী?",
+      "answer_bn": "পশুপালন হলো মাংস, দুধ, ডিম, চামড়া ও অন্যান্য প্রাণীজ পণ্যের জন্য গরু, ছাগল, ভেড়া, মুরগি ও অন্যান্য প্রাণী লালন-পালন করা।",
+      "question_en": "What is animal husbandry?",
+      "answer_en": "Animal husbandry is raising cattle, goats, sheep, poultry and other animals for meat, milk, eggs, leather and other animal products.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%AA%E0%A6%B6%E0%A7%81%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%A8%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A6%BE"
+    },
+    {
+      "id": "far-055",
+      "topic": "পশুপালন",
+      "question_bn": "গরু পালনে কী কী পাওয়া যায়?",
+      "answer_bn": "গরু থেকে দুধ, মাংস ও চামড়া পাওয়া যায়।",
+      "question_en": "What do we get from cattle?",
+      "answer_en": "Cattle give milk, meat and leather.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%AA%E0%A6%B6%E0%A7%81%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%A8%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A6%BE"
+    },
+    {
+      "id": "far-056",
+      "topic": "পশুপালন",
+      "question_bn": "ছাগল পালন কেন লাভজনক?",
+      "answer_bn": "ছাগল অন্য গবাদিপশু যে ঘাসপাতা খায় না তা খেতে পারে এবং খুব অনুর্বর জমিতেও বাঁচতে পারে, তাই ছাগল পালন অনুর্বর এলাকার কৃষকের জন্য গুরুত্বপূর্ণ সম্পদ।",
+      "question_en": "Why is goat rearing profitable?",
+      "answer_en": "Goats eat vegetation that most other livestock will not eat and can live even on very poor land, so goat herds are an important asset where vegetation is sparse and poor.",
+      "source": "https://en.wikipedia.org/wiki/Goat_farming"
+    },
+    {
+      "id": "far-057",
+      "topic": "পশুপালন",
+      "question_bn": "মুরগি পালনে কী পাওয়া যায়?",
+      "answer_bn": "মুরগি থেকে ডিম ও মাংস পাওয়া যায়; মুরগির বিষ্ঠা ভালো জৈব সার।",
+      "question_en": "What do we get from poultry?",
+      "answer_en": "Poultry gives eggs and meat, and poultry droppings are good organic manure.",
+      "source": "https://en.wikipedia.org/wiki/Poultry_farming"
+    },
+    {
+      "id": "far-058",
+      "topic": "পশুপালন",
+      "question_bn": "দুধ বেশি পেতে গাভির যত্ন কীভাবে নিতে হয়?",
+      "answer_bn": "দুধের গাভি বেশি পরিমাণ দুধ উৎপাদনের জন্য পালন করা হয়।",
+      "question_en": "How do you care for a cow to get more milk?",
+      "answer_en": "Dairy cattle are bred to produce large quantities of milk.",
+      "source": "https://en.wikipedia.org/wiki/Dairy_cattle"
+    },
+    {
+      "id": "far-059",
+      "topic": "পশুপালন",
+      "question_bn": "পশুর টিকা কেন দরকার?",
+      "answer_bn": "টিকা গবাদি পশুর রোগ প্রতিরোধের সবচেয়ে সাশ্রয়ী উপায়; ক্ষুদ্র খামারিদের বেশিরভাগ পশু রোগেই মারা যায়, তাই টিকা তাদের রক্ষা করে।",
+      "question_en": "Why vaccinate livestock?",
+      "answer_en": "Vaccines are the most cost-effective measure in preventing disease in livestock; most smallholder farmers' livestock die as a result of a disease, so vaccination protects them.",
+      "source": "https://en.wikipedia.org/wiki/Animal_vaccination"
+    },
+    {
+      "id": "far-060",
+      "topic": "মাছ চাষ",
+      "question_bn": "মাছ চাষ বাংলাদেশে কেন গুরুত্বপূর্ণ?",
+      "answer_bn": "মৎস্যখাত বাংলাদেশের জাতীয় অর্থনীতিতে গুরুত্বপূর্ণ ভূমিকা রাখে; এটি জিডিপির ৪.৭ শতাংশ এবং প্রায় ১৪ লাখ মানুষ মাছ ধরা ও মাছ চাষে জড়িত; মাছ একাই প্রাণিজ আমিষের প্রায় ৬০ শতাংশ জোগায়।",
+      "question_en": "Why is fish farming important in Bangladesh?",
+      "answer_en": "Fisheries play an important role in Bangladesh's national economy, accounting for 4.7 percent of GDP, with about 1.4 million people engaged in fishing and fish farming; fish alone supply about 60 percent of animal protein.",
+      "source": "https://en.banglapedia.org/index.php/Fisheries"
+    },
+    {
+      "id": "far-061",
+      "topic": "মাছ চাষ",
+      "question_bn": "পুকুরে মাছ চাষের জন্য কী দরকার?",
+      "answer_bn": "পুকুরে মাছ চাষের জন্য পরিষ্কার পানি, পর্যাপ্ত অক্সিজেন, সঠিক মাছের পোনা ও নিয়মিত খাবার দরকার।",
+      "question_en": "What is needed for pond fish farming?",
+      "answer_en": "Pond fish farming needs clean water, enough oxygen, good-quality fingerlings and regular feeding.",
+      "source": "https://en.wikipedia.org/wiki/Fish_farming"
+    },
+    {
+      "id": "far-062",
+      "topic": "মাছ চাষ",
+      "question_bn": "পুকুরের পানিতে অক্সিজেন কেন দরকার?",
+      "answer_bn": "মাছের বৃদ্ধির জন্য পানিতে পর্যাপ্ত অক্সিজেন দরকার; পানিতে বায়ুচলাচল অপরিহার্য এবং পানির গুণাগুণ নিয়ন্ত্রণ খুব জরুরি।",
+      "question_en": "Why do fish ponds need oxygen?",
+      "answer_en": "Fish need a sufficient oxygen level in the water for growth; aeration of the water is essential, and control of water quality is crucial.",
+      "source": "https://en.wikipedia.org/wiki/Fish_farming"
+    },
+    {
+      "id": "far-063",
+      "topic": "মাছ চাষ",
+      "question_bn": "পুকুরে বেশি খাবার দিলে কী হয়?",
+      "answer_bn": "পুকুরে বেশি খাবার দিলে অবশিষ্ট খাবার পচে পানি দূষিত হয় ও অক্সিজেন কমে যায়, যা মাছের ক্ষতি করে।",
+      "question_en": "What happens if you overfeed a fish pond?",
+      "answer_en": "Overfeeding leaves uneaten food that rots, pollutes the water and lowers oxygen, harming the fish.",
+      "source": "https://www.globalseafood.org/advocate/feeding-affects-pond-water-quality/"
+    },
+    {
+      "id": "far-064",
+      "topic": "মাছ চাষ",
+      "question_bn": "পাট পচানোর পানি কি মাছ চাষের উপযোগী?",
+      "answer_bn": "পাট পচানোর পর পানি কালো ও দুর্গন্ধযুক্ত হয়ে নদী, খাল ও পুকুর দূষিত করে; এতে মাছের উৎপাদন ও প্রজনন ব্যাহত হয়, তাই সেই পানি মাছ চাষের উপযোগী নাও হতে পারে।",
+      "question_en": "Is jute-retting water suitable for fish farming?",
+      "answer_en": "After jute retting, the water turns black and stinky and pollutes rivers, canals and ponds, hampering fish production and breeding, so it may not be suitable for fish farming.",
+      "source": "https://www.thedailystar.net/country/news/jute-retting-pollutes-rivers-canals-ponds-1263562"
+    },
+    {
+      "id": "far-065",
+      "topic": "মাছ চাষ",
+      "question_bn": "বাংলাদেশের জাতীয় মাছ কী?",
+      "answer_bn": "ইলিশ বাংলাদেশের জাতীয় মাছ; ২০১৭ সালে বাংলাদেশ সরকার ইলিশ মাছকে ভৌগোলিক নির্দেশক বা জিআই পণ্য হিসেবে স্বীকৃতি দিয়েছে।",
+      "question_en": "What is the national fish of Bangladesh?",
+      "answer_en": "Hilsa is the national fish of Bangladesh; in 2017 the Government of Bangladesh recognised hilsa as a Geographical Indication (GI) product.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%87%E0%A6%B2%E0%A6%BF%E0%A6%B6"
+    },
+    {
+      "id": "far-066",
+      "topic": "মাছ চাষ",
+      "question_bn": "মাছের পোনা কী?",
+      "answer_bn": "পোনা হলো ছোট মাছ, যা ডিম থেকে পোনা বা আঙুল-আকারের মাছ পর্যন্ত বড় করে তারপর জলাশয়ে ছেড়ে দেওয়া হয়।",
+      "question_en": "What are fish fingerlings?",
+      "answer_en": "Fingerlings are young fish raised from eggs to the fry or fingerling stage and then released into streams.",
+      "source": "https://en.wikipedia.org/wiki/Fish_farming"
+    },
+    {
+      "id": "far-067",
+      "topic": "মাছ চাষ",
+      "question_bn": "হাওর-বিলে মাছ চাষের সুবিধা কী?",
+      "answer_bn": "হাওর-বিল মাছ ধরা ও মৌসুমি কৃষির মাধ্যমে স্থানীয় জীবিকা জোগায়; বর্ষায় এগুলো বিশাল জলাশয়ে পরিণত হয় যা মাছের প্রজননক্ষেত্র হয়।",
+      "question_en": "What is the advantage of fishing in haors and beels?",
+      "answer_en": "Haors and beels support local livelihoods through fisheries and seasonal agriculture; in the monsoon they become vast water bodies that provide breeding grounds for fish.",
+      "source": "https://en.wikipedia.org/wiki/Haor"
+    },
+    {
+      "id": "far-068",
+      "topic": "পোকামাকড়",
+      "question_bn": "ফসলের ক্ষতিকর পোকা কীভাবে দমন করা যায়?",
+      "answer_bn": "জৈব উপায়ে, পোকামাকড়ের প্রাকৃতিক শত্রুদের উৎসাহ দিয়ে পোকা দমন করা যায়; ফসল পর্যবেক্ষণ করে শুধু প্রয়োজন হলে কীটনাশক দিতে হয়।",
+      "question_en": "How can harmful crop pests be controlled?",
+      "answer_en": "Pests can be controlled by biological means, encouraging the natural enemies of pests, and by monitoring the crop and only applying pesticides when necessary.",
+      "source": "https://en.wikipedia.org/wiki/Pest_control"
+    },
+    {
+      "id": "far-069",
+      "topic": "পোকামাকড়",
+      "question_bn": "ইঁদুর ফসলের কী ক্ষতি করে?",
+      "answer_bn": "ইঁদুর ও অন্যান্য ইঁদুরজাতীয় প্রাণী জিনিসপত্র খেয়ে বা নষ্ট করে এবং গুদামে শুকনো খাদ্য আক্রমণ করে; ফাঁদ, বিষযুক্ত টোপ ও পরিষ্কার গুদাম দিয়ে এগুলো দমন করা যায়।",
+      "question_en": "How do rats damage crops?",
+      "answer_en": "Rats and other rodents feed on or spoil possessions and infest stored dry goods; they can be controlled with traps, poisoned bait and clean stores.",
+      "source": "https://en.wikipedia.org/wiki/Pest_control"
+    },
+    {
+      "id": "far-070",
+      "topic": "সংরক্ষণ",
+      "question_bn": "ধান-গম সংরক্ষণের নিয়ম কী?",
+      "answer_bn": "ধান-গম ভালোভাবে শুকিয়ে সঠিকভাবে সংরক্ষণ করতে হয়, যাতে পোকামাকড় বা ইঁদুরের উপদ্রব না হয়; গম ও ভুট্টার মতো শস্য সংরক্ষণে সাইলো ব্যবহার করা হয়।",
+      "question_en": "How should rice and wheat be stored?",
+      "answer_en": "Rice and wheat must be dried well and stored correctly to prevent insect or rodent infestation; silos are used to store grains such as wheat and maize.",
+      "source": "https://en.wikipedia.org/wiki/Food_storage"
+    },
+    {
+      "id": "far-071",
+      "topic": "সংরক্ষণ",
+      "question_bn": "বীজ সংরক্ষণে কী খেয়াল রাখতে হয়?",
+      "answer_bn": "বীজ সংরক্ষণের পদ্ধতি এমন হতে হবে যাতে বীজের জীবনীশক্তি বজায় থাকে, এবং অঙ্কুরোদগমের শর্ত জানা থাকতে হবে যাতে নিয়মিত পরীক্ষা করা যায়।",
+      "question_en": "What should be kept in mind when storing seeds?",
+      "answer_en": "Seed storage methods must be good enough to maintain the viability of the seed, and germination requirements must be known so that periodic tests can be made.",
+      "source": "https://en.wikipedia.org/wiki/Seed_saving"
+    },
+    {
+      "id": "far-072",
+      "topic": "কৃষি যন্ত্র",
+      "question_bn": "ট্রাক্টর কী কাজে লাগে?",
+      "answer_bn": "ট্রাক্টর জমি চাষসহ কৃষিকাজ যান্ত্রিকভাবে করার শক্তি ও টান দেয় এবং ট্রেলার ও কৃষি যন্ত্রপাতি টানতে ব্যবহৃত হয়।",
+      "question_en": "What is a tractor used for?",
+      "answer_en": "A tractor provides the power and traction to mechanise agricultural tasks, especially tillage, and to haul trailers and farm machinery.",
+      "source": "https://en.wikipedia.org/wiki/Tractor"
+    },
+    {
+      "id": "far-073",
+      "topic": "কৃষি যন্ত্র",
+      "question_bn": "সেচ পাম্প কী?",
+      "answer_bn": "সেচ পাম্প দিয়ে নদী, খাল বা ভূগর্ভস্থ কূপ থেকে পানি তুলে জমিতে দেওয়া হয়।",
+      "question_en": "What is an irrigation pump?",
+      "answer_en": "An irrigation pump lifts water from rivers, canals or groundwater wells and delivers it to fields.",
+      "source": "https://en.wikipedia.org/wiki/Irrigation"
+    },
+    {
+      "id": "far-074",
+      "topic": "চা",
+      "question_bn": "চা কোথায় চাষ হয়?",
+      "answer_bn": "বাংলাদেশে চা মূলত সিলেট ও চট্টগ্রামের পাহাড়ি এলাকায় চাষ হয়।",
+      "question_en": "Where is tea grown in Bangladesh?",
+      "answer_en": "In Bangladesh tea is grown mainly in the hilly areas of Sylhet and Chattogram.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%9A%E0%A6%BE"
+    },
+    {
+      "id": "far-075",
+      "topic": "আখ",
+      "question_bn": "আখ কী কাজে লাগে?",
+      "answer_bn": "আখ থেকে চিনি ও গুড় তৈরি হয়।",
+      "question_en": "What is sugarcane used for?",
+      "answer_en": "Sugarcane is used to make sugar and molasses (gur).",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%86%E0%A6%96"
+    },
+    {
+      "id": "far-076",
+      "topic": "তামাক",
+      "question_bn": "তামাক চাষের ক্ষতি কী?",
+      "answer_bn": "তামাক চাষ অন্যান্য অনেক ফসলের চেয়ে মাটির পুষ্টি বেশি কমিয়ে দেয় এবং ভারী সার ব্যবহারের প্রয়োজন হয়, যা মাটির ক্ষয় ও পানি দূষণ ঘটায়; ব্যবহৃত কীটনাশক কৃষকদের স্বাস্থ্যের ঝুঁকি তৈরি করে।",
+      "question_en": "What harm does tobacco farming cause?",
+      "answer_en": "Tobacco farming depletes soil nutrients more than many other crops, needing heavy fertiliser use, which contributes to soil erosion and water pollution; the pesticides used pose health risks to tobacco farmers.",
+      "source": "https://en.wikipedia.org/wiki/Cultivation_of_tobacco"
+    },
+    {
+      "id": "far-077",
+      "topic": "বন",
+      "question_bn": "বন কেন দরকার?",
+      "answer_bn": "বন অক্সিজেন দেয়, মাটির ক্ষয় রোধ করে, বন্যপ্রাণীর আবাস দেয় এবং জলবায়ু নিয়ন্ত্রণে সাহায্য করে।",
+      "question_en": "Why are forests needed?",
+      "answer_en": "Forests give oxygen, prevent soil erosion, provide homes for wildlife and help regulate the climate.",
+      "source": "https://en.wikipedia.org/wiki/Forest"
+    },
+    {
+      "id": "far-078",
+      "topic": "বন",
+      "question_bn": "বাংলাদেশের কত ভাগ জমি বন?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে বাংলাদেশের প্রায় ১৪.৪ শতাংশ জমি বনভূমি ছিল।",
+      "question_en": "What share of Bangladesh's land is forest?",
+      "answer_en": "According to World Bank data, about 14.4 percent of Bangladesh's land was forest in 2024.",
+      "source": "https://data.worldbank.org/indicator/AG.LND.FRST.ZS?locations=BD"
+    },
+    {
+      "id": "far-079",
+      "topic": "জলবায়ু পরিবর্তন",
+      "question_bn": "জলবায়ু পরিবর্তন কৃষিতে কী প্রভাব ফেলে?",
+      "answer_bn": "জলবায়ু পরিবর্তনে বৃষ্টির ধরন বদলায়, বন্যা ও খরা বাড়ে এবং লবণাক্ততা ছড়ায়, যা ধানসহ ফসলের ফলন কমিয়ে দেয়।",
+      "question_en": "How does climate change affect farming?",
+      "answer_en": "Climate change alters rainfall, increases floods and droughts and spreads salinity, which lowers crop yields including rice.",
+      "source": "https://en.wikipedia.org/wiki/Climate_change_in_Bangladesh"
+    },
+    {
+      "id": "far-080",
+      "topic": "জলবায়ু পরিবর্তন",
+      "question_bn": "লবণাক্ততা ধান চাষের কী ক্ষতি করে?",
+      "answer_bn": "লবণাক্ত মাটিতে সাধারণ ধান ভালো হয় না; লবণাক্ত এলাকায় ব্রি ধান-৪৭-এর মতো লবণসহনশীল জাত চাষ করা হয়।",
+      "question_en": "How does salinity harm rice farming?",
+      "answer_en": "Ordinary rice grows poorly in saline soil; in saline areas, salt-tolerant varieties like BRRI dhan47 are grown.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A7%8D%E0%A6%B0%E0%A6%BF_%E0%A6%A7%E0%A6%BE%E0%A6%A8-%E0%A7%AA%E0%A7%AD"
+    },
+    {
+      "id": "far-081",
+      "topic": "কৃষি",
+      "question_bn": "কৃষকবান্ধব প্রযুক্তি কী?",
+      "answer_bn": "কৃষকবান্ধব প্রযুক্তি হলো কৃষিতে প্রযুক্তি ব্যবহার—যেমন উন্নত বীজ, সার ও সেচ—যা ফলন, দক্ষতা ও লাভজনকতা বাড়ায়।",
+      "question_en": "What is farmer-friendly technology?",
+      "answer_en": "Farmer-friendly technology means using technology in farming — such as improved seeds, fertiliser and irrigation — to improve yield, efficiency and profitability.",
+      "source": "https://en.wikipedia.org/wiki/Agricultural_technology"
+    },
+    {
+      "id": "far-082",
+      "topic": "ফসলচক্র",
+      "question_bn": "ফসলচক্র (ক্রপ রোটেশন) কী?",
+      "answer_bn": "একই জমিতে ভিন্ন ভিন্ন ফসল পর্যায়ক্রমে চাষ করাকে ফসলচক্র বলে; এতে মাটির উর্বরতা বজায় থাকে ও রোগ-পোকা কমে।",
+      "question_en": "What is crop rotation?",
+      "answer_en": "Crop rotation means growing different crops in the same field in turn; it keeps soil fertile and reduces pests and diseases.",
+      "source": "https://en.wikipedia.org/wiki/Crop_rotation"
+    },
+    {
+      "id": "far-083",
+      "topic": "ফসলচক্র",
+      "question_bn": "একই জমিতে বারবার একই ফসল চাষ করলে কী হয়?",
+      "answer_bn": "একই ফসল বারবার চাষ করলে মাটির নির্দিষ্ট পুষ্টি শেষ হয়ে যায় ও রোগ-পোকা বাড়ে।",
+      "question_en": "What happens if the same crop is grown repeatedly in one field?",
+      "answer_en": "Growing the same crop repeatedly drains specific nutrients from the soil and increases pests and diseases.",
+      "source": "https://en.wikipedia.org/wiki/Crop_rotation"
+    },
+    {
+      "id": "far-084",
+      "topic": "মাটি",
+      "question_bn": "দোআঁশ মাটি কী?",
+      "answer_bn": "দোআঁশ মাটিতে বালি, পলি ও কাদার ভারসাম্য থাকে; এটি বেশিরভাগ ফসলের জন্য সবচেয়ে ভালো মাটি।",
+      "question_en": "What is loamy soil?",
+      "answer_en": "Loamy soil has a balance of sand, silt and clay; it is the best soil for most crops.",
+      "source": "https://en.wikipedia.org/wiki/Loam"
+    },
+    {
+      "id": "far-085",
+      "topic": "মাটি",
+      "question_bn": "বেলে মাটি ও কাদামাটির পার্থক্য কী?",
+      "answer_bn": "বেলে মাটিতে বড় ছিদ্র থাকে বলে পানি দ্রুত নিষ্কাশিত হয়, আর সূক্ষ্ম কণার (কাদা) মাটি পানি ও পুষ্টি ভালোভাবে ধরে রাখে।",
+      "question_en": "What is the difference between sandy and clay soil?",
+      "answer_en": "Sandy soils have large pore spaces that let water drain away, while fine-textured (clay) soils hold water and nutrients better.",
+      "source": "https://en.wikipedia.org/wiki/Soil_texture"
+    },
+    {
+      "id": "far-086",
+      "topic": "মাটি",
+      "question_bn": "মাটি পরীক্ষা কেন করা হয়?",
+      "answer_bn": "মাটি পরীক্ষায় মাটির পুষ্টি ও অম্লত্ব জানা যায়, ফলে সঠিক পরিমাণে সার দেওয়া যায়।",
+      "question_en": "Why test soil?",
+      "answer_en": "Soil testing shows the soil's nutrients and acidity, so the right amount of fertiliser can be applied.",
+      "source": "https://en.wikipedia.org/wiki/Soil_test"
+    },
+    {
+      "id": "far-087",
+      "topic": "সবুজ সার",
+      "question_bn": "সবুজ সার কী?",
+      "answer_bn": "মুগ কলাইয়ের মতো ডাল জাতীয় গাছ জমিতে চাষ করে মাটিতে মিশিয়ে দিলে তাকে সবুজ সার বলে; এতে মাটির উর্বরতা বাড়ে।",
+      "question_en": "What is green manure?",
+      "answer_en": "Green manure means growing legume plants like mung bean in a field and mixing them into the soil; it increases the fertility of the soil.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%B8%E0%A6%AC%E0%A7%81%E0%A6%9C_%E0%A6%B8%E0%A6%BE%E0%A6%B0"
+    },
+    {
+      "id": "far-088",
+      "topic": "সেচ",
+      "question_bn": "ড্রিপ সেচ কী?",
+      "answer_bn": "ড্রিপ সেচে পাইপ ও এমিটারের মাধ্যমে গাছের গোড়ায় ফোঁটা ফোঁটা পানি দেওয়া হয়; এতে পানি সরাসরি শিকড়ের অঞ্চলে যায়, বাষ্পীভবন কম হয় এবং অন্য সেচের চেয়ে এটি বেশি কার্যকর।",
+      "question_en": "What is drip irrigation?",
+      "answer_en": "Drip irrigation delivers water drop by drop to the roots of plants through pipes and emitters; it places water directly into the root zone, minimises evaporation and is more efficient than other types of irrigation.",
+      "source": "https://en.wikipedia.org/wiki/Drip_irrigation"
+    },
+    {
+      "id": "far-089",
+      "topic": "সেচ",
+      "question_bn": "স্প্রিংকলার সেচ কী?",
+      "answer_bn": "স্প্রিংকলার সেচে পানি মাঠের কেন্দ্রীয় স্থানে পাইপ দিয়ে এনে ওপর থেকে উচ্চচাপে ছিটানো হয়; চলমান স্প্রিংকলার ছোট খামার, চারণভূমি ও এ ধরনের জায়গায় নিজে নিজে সেচ দিতে পারে।",
+      "question_en": "What is sprinkler irrigation?",
+      "answer_en": "In sprinkler irrigation, water is piped to central locations in the field and distributed by overhead high-pressure sprinklers; travelling sprinklers can irrigate small farms, pastures and similar areas unattended.",
+      "source": "https://en.wikipedia.org/wiki/Irrigation"
+    },
+    {
+      "id": "far-090",
+      "topic": "সেচ",
+      "question_bn": "বৃষ্টির পানি সংরক্ষণ কেন দরকার?",
+      "answer_bn": "বৃষ্টির পানি সংরক্ষণ করলে শুষ্ক মৌসুমে সেচ দেওয়া যায় ও ভূগর্ভস্থ পানির ওপর চাপ কমে।",
+      "question_en": "Why store rainwater?",
+      "answer_en": "Storing rainwater allows irrigation in the dry season and reduces pressure on groundwater.",
+      "source": "https://en.wikipedia.org/wiki/Rainwater_harvesting"
+    },
+    {
+      "id": "far-091",
+      "topic": "ধান",
+      "question_bn": "ধান মাড়াই কী?",
+      "answer_bn": "ধান মাড়াই হলো শস্যের খাদ্যোপযোগী অংশকে খড় থেকে আলাদা করা; ধান কাটার পর শস্য প্রস্তুতের এই ধাপটি আসে।",
+      "question_en": "What is threshing rice?",
+      "answer_en": "Threshing is the process of loosening the edible part of grain from the straw it is attached to; it is the step in grain preparation after reaping.",
+      "source": "https://en.wikipedia.org/wiki/Threshing"
+    },
+    {
+      "id": "far-092",
+      "topic": "ধান",
+      "question_bn": "চাল কীভাবে তৈরি হয়?",
+      "answer_bn": "ধান শুকিয়ে মিলে ছাঁটাই করলে খোসা ছাড়িয়ে চাল পাওয়া যায়।",
+      "question_en": "How is rice made from paddy?",
+      "answer_en": "Paddy is dried and milled to remove the husk, producing rice.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%A7%E0%A6%BE%E0%A6%A8"
+    },
+    {
+      "id": "far-093",
+      "topic": "পাট",
+      "question_bn": "পাট পচাতে কতদিন লাগে?",
+      "answer_bn": "পাট পচাতে সাধারণত ১২ থেকে ১৫ দিন লাগে; পচা শেষ হলে আঁশ কাঠি থেকে হাতে আলাদা করা হয়।",
+      "question_en": "How long does jute retting take?",
+      "answer_en": "Jute retting usually takes 12 to 15 days, after which the fibre is separated from the stick by hand.",
+      "source": "https://en.banglapedia.org/index.php/Jute"
+    },
+    {
+      "id": "far-094",
+      "topic": "পাট",
+      "question_bn": "পাট কাটার সঠিক সময় কখন?",
+      "answer_bn": "বোনার পর ফসল কাটতে চার থেকে পাঁচ মাস লাগে; গাছে ফুল আসার সময় পাট কাটা হয়।",
+      "question_en": "When is the right time to harvest jute?",
+      "answer_en": "After sowing, four to five months are needed before harvest; jute is harvested at the flowering stage.",
+      "source": "https://en.banglapedia.org/index.php/Jute"
+    },
+    {
+      "id": "far-095",
+      "topic": "সবজি",
+      "question_bn": "বেগুন সারা বছর চাষ করা যায় কি?",
+      "answer_bn": "বেগুন শীতকাল ও বর্ষাকাল—দুই মৌসুমেই চাষ করা যায়; ভালো ফলন পেতে জমি ভালোভাবে তৈরি করতে হয়।",
+      "question_en": "Can brinjal be grown all year?",
+      "answer_en": "Brinjal is grown in both the winter and the rainy season; good yields need well-prepared land.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A7%87%E0%A6%97%E0%A7%81%E0%A6%A8"
+    },
+    {
+      "id": "far-096",
+      "topic": "সবজি",
+      "question_bn": "টমেটো চাষে কী খেয়াল রাখতে হয়?",
+      "answer_bn": "টমেটো বাংলাদেশের অন্যতম প্রধান শীতকালীন সবজি, তাই এটি শীত মৌসুমে চাষ করা হয়।",
+      "question_en": "What should be kept in mind when growing tomatoes?",
+      "answer_en": "Tomato is one of the major winter vegetables of Bangladesh, so it is grown in the winter season.",
+      "source": "https://en.banglapedia.org/index.php/Vegetable"
+    },
+    {
+      "id": "far-097",
+      "topic": "সবজি",
+      "question_bn": "শাকসবজি কেন খাওয়া উচিত?",
+      "answer_bn": "শাকসবজিতে ভিটামিন, খনিজ পদার্থ ও আঁশ উচ্চ মাত্রায় থাকে এবং মানুষের পুষ্টিতে এগুলো গুরুত্বপূর্ণ ভূমিকা পালন করে।",
+      "question_en": "Why eat vegetables?",
+      "answer_en": "Vegetables contain vitamins, minerals and fibre in high amounts and play an important role in human nutrition.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%B6%E0%A6%BE%E0%A6%95_%E0%A6%B8%E0%A6%AC%E0%A6%9C%E0%A6%BF"
+    },
+    {
+      "id": "far-098",
+      "topic": "ফল",
+      "question_bn": "পেঁপে কেন উপকারী?",
+      "answer_bn": "পেঁপেতে প্রচুর ভিটামিন ও হজমকারী এনজাইম প্যাপাইন থাকে, যা হজমে সাহায্য করে; পেঁপে প্রায় সারা বছরই ফুল ও ফল দেয়।",
+      "question_en": "Why is papaya beneficial?",
+      "answer_en": "Papaya fruit contains plenty of vitamins and the digestive enzyme papain, which aids digestion; it flowers and fruits almost all year.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%AA%E0%A7%87%E0%A6%81%E0%A6%AA%E0%A7%87"
+    },
+    {
+      "id": "far-099",
+      "topic": "ফল",
+      "question_bn": "লিচু কখন পাকে?",
+      "answer_bn": "বাংলাদেশে লিচু সাধারণত মে-জুন মাসে পাকে।",
+      "question_en": "When does litchi ripen?",
+      "answer_en": "In Bangladesh litchi usually ripens in May-June.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%B2%E0%A6%BF%E0%A6%9A%E0%A7%81"
+    },
+    {
+      "id": "far-100",
+      "topic": "পশুপালন",
+      "question_bn": "গাভির দুধ কখন বেশি হয়?",
+      "answer_bn": "গাভি বাচ্চা দেওয়ার প্রায় ৪০ থেকে ৬০ দিন পর সবচেয়ে বেশি দুধ দেয়; আরামদায়ক, সুস্থ, পরিষ্কার ও ভালোভাবে খাওয়ানো গাভি বেশি দুধ দেয়।",
+      "question_en": "When does a cow give the most milk?",
+      "answer_en": "A cow gives the most milk around 40 to 60 days after calving; a comfortable, healthy, hygienic and well-fed cow gives better milk yields.",
+      "source": "https://en.wikipedia.org/wiki/Dairy_cattle"
+    },
+    {
+      "id": "far-101",
+      "topic": "পশুপালন",
+      "question_bn": "খুরা রোগ কী?",
+      "answer_bn": "খুরা রোগ গবাদিপশুর একটি সংক্রামক রোগ, যাতে মুখে ও খুরে ঘা হয়; টিকা দিয়ে এটি প্রতিরোধ করা যায়।",
+      "question_en": "What is foot-and-mouth disease?",
+      "answer_en": "Foot-and-mouth disease is an infectious disease of cattle that causes sores in the mouth and hooves; vaccination prevents it.",
+      "source": "https://en.wikipedia.org/wiki/Foot-and-mouth_disease"
+    },
+    {
+      "id": "far-102",
+      "topic": "পশুপালন",
+      "question_bn": "রানীক্ষেত রোগ কী?",
+      "answer_bn": "রানীক্ষেত মুরগির একটি সংক্রামক রোগ; টিকা দিয়ে মুরগিকে রক্ষা করা যায়।",
+      "question_en": "What is Ranikhet disease?",
+      "answer_en": "Ranikhet is an infectious disease of poultry; vaccination protects chickens from it.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%B0%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%A4_%E0%A6%B0%E0%A7%8B%E0%A6%97"
+    },
+    {
+      "id": "far-103",
+      "topic": "পশুপালন",
+      "question_bn": "গোবর গ্যাস কী?",
+      "answer_bn": "গোবর ও অন্যান্য পচনশীল পদার্থ অক্সিজেন ছাড়া পচিয়ে বায়োগ্যাস তৈরি হয়; বায়োগ্যাসে বেশিরভাগই মিথেন থাকে, এতে বিদ্যুৎ উৎপাদন করা যায় এবং অবশিষ্টাংশ উত্তম জৈব সার।",
+      "question_en": "What is biogas from cow dung?",
+      "answer_en": "Cow dung and other rotting matter produce biogas when rotted without oxygen; biogas is mostly methane, it can be used to generate electricity, and the residue is an excellent organic fertiliser.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%9C%E0%A7%88%E0%A6%AC%E0%A6%97%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B8"
+    },
+    {
+      "id": "far-104",
+      "topic": "মাছ চাষ",
+      "question_bn": "মিশ্র মাছ চাষ কী?",
+      "answer_bn": "একই পুকুরে রুই, কাতলা ও মৃগেলের মতো ভিন্ন স্তরের মাছ একসঙ্গে চাষ করাকে মিশ্র মাছ চাষ বলে; এতে পুকুরের সব স্তরের খাবার ব্যবহৃত হয়।",
+      "question_en": "What is mixed fish farming?",
+      "answer_en": "Mixed fish farming means growing different fish like rohu, catla and mrigal together in one pond; it uses food from all levels of the pond.",
+      "source": "https://en.wikipedia.org/wiki/Fish_farming"
+    },
+    {
+      "id": "far-105",
+      "topic": "মাছ চাষ",
+      "question_bn": "পুকুরে চুন দেওয়া হয় কেন?",
+      "answer_bn": "পুকুরে চুন দিলে মাটি ও পানির অম্লত্ব কমে এবং পিএইচ, কঠোরতা ও ক্ষারত্ব বাড়ে।",
+      "question_en": "Why is lime applied to ponds?",
+      "answer_en": "Liming a pond lowers the acidity of its soil and water and raises the pH, hardness and alkalinity.",
+      "source": "https://www.globalseafood.org/advocate/correct-liming-improves-pond-water-bottom-quality/"
+    },
+    {
+      "id": "far-106",
+      "topic": "মাছ চাষ",
+      "question_bn": "মাছের খাবার কী?",
+      "answer_bn": "মাছকে খৈল ও গম বা ধানের ভুসি এবং অন্যান্য সম্পূরক খাবার দেওয়া হয়।",
+      "question_en": "What is fish feed?",
+      "answer_en": "Fish are fed oil cake and wheat or rice bran, along with other supplemental feed.",
+      "source": "https://en.banglapedia.org/index.php/Fisheries"
+    },
+    {
+      "id": "far-107",
+      "topic": "মাছ চাষ",
+      "question_bn": "পুকুর শুকিয়ে প্রস্তুত করা হয় কেন?",
+      "answer_bn": "চক্রের মাঝে পুকুরের তলদেশ শুকানো জীবাণুমুক্ত করার প্রথম ধাপ; শুকানো ও রাসায়নিক জীবাণুমুক্তকরণ অনাকাঙ্ক্ষিত ও কাঙ্ক্ষিত সব জীবই মেরে ফেলে।",
+      "question_en": "Why dry a pond before stocking fish?",
+      "answer_en": "Drying pond bottoms between cycles is the first step toward disinfection; drying and chemical disinfection kill unwanted and desirable organisms alike.",
+      "source": "https://www.globalseafood.org/advocate/drying-liming-other-treatments-disinfect-pond-bottoms/"
+    },
+    {
+      "id": "far-108",
+      "topic": "কৃষি",
+      "question_bn": "কৃষি সম্প্রসারণ কী?",
+      "answer_bn": "কৃষি সম্প্রসারণ হলো কৃষক শিক্ষার মাধ্যমে কৃষি পদ্ধতিতে বৈজ্ঞানিক গবেষণা ও নতুন জ্ঞানের প্রয়োগ; সম্প্রসারণ কর্মীরা গ্রামীণ মানুষের জন্য শিক্ষামূলক কার্যক্রম পরিচালনা করেন।",
+      "question_en": "What is agricultural extension?",
+      "answer_en": "Agricultural extension means applying scientific research and new knowledge to farming through farmer education; extension workers organise educational programmes for rural people.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%95%E0%A7%83%E0%A6%B7%E0%A6%BF_%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%A3"
+    },
+    {
+      "id": "far-109",
+      "topic": "কৃষি",
+      "question_bn": "বাংলাদেশের কৃষি গবেষণা প্রতিষ্ঠান কোনটি?",
+      "answer_bn": "বাংলাদেশ ধান গবেষণা ইনস্টিটিউট (ব্রি) ধানের নতুন জাত উদ্ভাবন করে, যেমন লবণসহনশীল ব্রি ধান-৪৭।",
+      "question_en": "Which institute researches rice in Bangladesh?",
+      "answer_en": "The Bangladesh Rice Research Institute (BRRI) develops new rice varieties, such as the salt-tolerant BRRI dhan47.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6_%E0%A6%A7%E0%A6%BE%E0%A6%A8_%E0%A6%97%E0%A6%AC%E0%A7%87%E0%A6%B7%E0%A6%A3%E0%A6%BE_%E0%A6%87%E0%A6%A8%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A6%BF%E0%A6%9F%E0%A6%BF%E0%A6%89%E0%A6%9F"
+    },
+    {
+      "id": "far-110",
+      "topic": "বাজার",
+      "question_bn": "কৃষক ফসল কোথায় বিক্রি করে?",
+      "answer_bn": "কৃষক উৎপাদন এলাকার গ্রামীণ সমাবেশ বাজারে, যেমন হাটবাজারে, ব্যবসায়ীদের সঙ্গে মিলে ফসল বিক্রি করে; এরপর ফসল বড় শহরের টার্মিনাল পাইকারি বাজারের মাধ্যমে পাইকার ও খুচরা বিক্রেতাদের হাত ধরে ভোক্তার কাছে যায়।",
+      "question_en": "Where do farmers sell their crops?",
+      "answer_en": "Farmers sell their crops at rural assembly markets in production areas, such as haat bazaars, where they meet traders; produce is then channelled through terminal wholesale markets in major metropolitan areas to consumers through wholesalers and retailers.",
+      "source": "https://en.wikipedia.org/wiki/Agricultural_marketing"
+    },
+    {
+      "id": "far-111",
+      "topic": "বাজার",
+      "question_bn": "ফসলের ন্যায্য দাম পেতে কী করা যায়?",
+      "answer_bn": "ফসল ভালোভাবে শুকিয়ে, পরিষ্কার করে ও সঠিক সময়ে বাজারে নিলে ভালো দাম পাওয়া যায়।",
+      "question_en": "How can farmers get a fair price for crops?",
+      "answer_en": "Drying and cleaning crops well and taking them to market at the right time helps farmers get a good price.",
+      "source": "https://www.bighaat.com/kisan-vedika/blogs/post-harvest-management-guide-for-farmers"
+    },
+    {
+      "id": "far-112",
+      "topic": "জলবায়ু",
+      "question_bn": "খরা কী?",
+      "answer_bn": "খরা হলো স্বাভাবিকের চেয়ে শুষ্ক আবহাওয়ার একটি সময়কাল, যা দিন, মাস বা বছর ধরে চলতে পারে; এতে ফসলের জন্য পানি কম পড়ে।",
+      "question_en": "What is a drought?",
+      "answer_en": "A drought is a period of drier-than-normal conditions that can last for days, months or years, leaving too little water for crops.",
+      "source": "https://en.wikipedia.org/wiki/Drought"
+    },
+    {
+      "id": "far-113",
+      "topic": "জলবায়ু",
+      "question_bn": "ঘূর্ণিঝড় কখন হয়?",
+      "answer_bn": "বঙ্গোপসাগরে ঘূর্ণিঝড় মূলত প্রাক-বর্ষা (মার্চ-মে) ও বর্ষা-পরবর্তী (অক্টোবর-নভেম্বর) মৌসুমে তৈরি হয়।",
+      "question_en": "When do cyclones occur?",
+      "answer_en": "Cyclones in the Bay of Bengal form mainly in the pre-monsoon (March-May) and post-monsoon (October-November) seasons.",
+      "source": "https://server6.bmd.gov.bd/file/2019/03/29/pdf/74716.pdf"
+    },
+    {
+      "id": "far-114",
+      "topic": "জলবায়ু",
+      "question_bn": "বন্যার পূর্বাভাস কোথা থেকে পাওয়া যায়?",
+      "answer_bn": "বাংলাদেশের বন্যার পূর্বাভাস দেয় বাংলাদেশ পানি উন্নয়ন বোর্ডের বন্যা পূর্বাভাস ও সতর্কীকরণ কেন্দ্র (এফএফডব্লিউসি)।",
+      "question_en": "Where can flood forecasts be found?",
+      "answer_en": "Flood forecasts for Bangladesh are issued by the Flood Forecasting and Warning Centre (FFWC) of the Bangladesh Water Development Board.",
+      "source": "https://ffwc.gov.bd/"
+    },
+    {
+      "id": "far-115",
+      "topic": "ধান",
+      "question_bn": "বিশ্বে ধান কত মানুষের প্রধান খাবার?",
+      "answer_bn": "ধান বিশ্বের অর্ধেকের বেশি মানুষের প্রধান খাবার; ২০১৮ সালে বিশ্বে ৭৮২ মিলিয়ন টন ধান উৎপাদিত হয়েছিল।",
+      "question_en": "How many people in the world eat rice as a staple?",
+      "answer_en": "Rice is a staple food for over half the world's population; in 2018 the world produced 782 million tonnes of rice.",
+      "source": "https://www.fao.org/plant-treaty/areas-of-work/the-multilateral-system/annex1/en/"
+    },
+    {
+      "id": "far-116",
+      "topic": "ধান",
+      "question_bn": "বিশ্বের সবচেয়ে বড় ধান উৎপাদক দেশ কোনগুলো?",
+      "answer_bn": "বিশ্বের সবচেয়ে বড় ধান উৎপাদক দেশগুলো হলো চীন, ভারত, ইন্দোনেশিয়া, বাংলাদেশ ও ভিয়েতনাম।",
+      "question_en": "Which countries produce the most rice?",
+      "answer_en": "The biggest rice producers in the world are China, India, Indonesia, Bangladesh and Viet Nam.",
+      "source": "https://www.fao.org/plant-treaty/areas-of-work/the-multilateral-system/annex1/en/"
+    },
+    {
+      "id": "far-117",
+      "topic": "শস্য",
+      "question_bn": "বিশ্বে সবচেয়ে বেশি উৎপাদিত শস্য কোনটি?",
+      "answer_bn": "ভুট্টা বিশ্বে সবচেয়ে বেশি উৎপাদিত শস্য; ধান দ্বিতীয় এবং গম তৃতীয়।",
+      "question_en": "Which cereal is produced most in the world?",
+      "answer_en": "Maize has the highest cereal production in the world; rice is second and wheat is third.",
+      "source": "https://www.fao.org/4/i2490e/i2490e03b.pdf"
+    },
+    {
+      "id": "far-118",
+      "topic": "শস্য",
+      "question_bn": "বিশ্বের প্রধান চারটি ফসল কী কী?",
+      "answer_bn": "আখ, ভুট্টা, গম ও ধান—এই চারটি ফসল মিলে বিশ্বের মোট ফসল উৎপাদনের প্রায় অর্ধেক।",
+      "question_en": "What are the world's four main crops?",
+      "answer_en": "Sugar cane, maize, wheat and rice together account for nearly half of global crop production.",
+      "source": "https://www.fao.org/newsroom/detail/fao-statistical-yearbook-2024-reveals-critical-insights-on-the-sustainability-of-agriculture-food-security-and-the-importance-of-agrifood-in-employment/"
+    },
+    {
+      "id": "far-119",
+      "topic": "কৃষি অর্থনীতি",
+      "question_bn": "বিশ্বের কত শতাংশ শ্রমিক কৃষিতে কাজ করে?",
+      "answer_bn": "বিশ্বের শ্রমশক্তির প্রায় এক-চতুর্থাংশ কৃষিতে কাজ করে।",
+      "question_en": "What share of the world's workers are in agriculture?",
+      "answer_en": "Around one-quarter of the world's labour force works in agriculture.",
+      "source": "https://ourworldindata.org/employment-in-agriculture"
+    },
+    {
+      "id": "far-120",
+      "topic": "কৃষি অর্থনীতি",
+      "question_bn": "বিশ্বে কৃষিতে কর্মসংস্থান কমছে কেন?",
+      "answer_bn": "২০০০ সালে বিশ্বের প্রায় ৩৯ শতাংশ শ্রমিক কৃষিতে কাজ করত; ২০২২ সালে তা কমে প্রায় ২৭ শতাংশ হয়েছে।",
+      "question_en": "Why is farm employment falling worldwide?",
+      "answer_en": "In 2000, about 39 percent of the world's workers were in agriculture; by 2022 it had fallen to about 27 percent.",
+      "source": "https://ourworldindata.org/grapher/share-of-employment-in-agriculture"
+    },
+    {
+      "id": "far-121",
+      "topic": "কৃষি অর্থনীতি",
+      "question_bn": "বিশ্বের কৃষি খাতের মূল্য কত?",
+      "answer_bn": "২০২২ সালে বিশ্বের কৃষি খাতের মূল্য ছিল ৩.৯ ট্রিলিয়ন ডলার, যা ২০০০ সালের তুলনায় বাস্তব হিসাবে ৯১ শতাংশ বেশি।",
+      "question_en": "What is the value of world agriculture?",
+      "answer_en": "In 2022 the world's agricultural sector was worth 3.9 trillion dollars, 91 percent more in real terms than in 2000.",
+      "source": "https://data.worldbank.org/indicator/NV.AGR.TOTL.KD"
+    },
+    {
+      "id": "far-122",
+      "topic": "সার",
+      "question_bn": "বিশ্বে সার ব্যবহার কত বেড়েছে?",
+      "answer_bn": "২০২২ সালে বিশ্বে ১৮৭ মিলিয়ন টন সার পুষ্টি ব্যবহৃত হয়েছে, যার ৫৮ শতাংশ নাইট্রোজেন; ২০০০ সালের তুলনায় এটি ৩৯ শতাংশ বেশি।",
+      "question_en": "How much has fertiliser use grown worldwide?",
+      "answer_en": "In 2022 the world used 187 million tonnes of fertiliser nutrients, 58 percent of it nitrogen, 39 percent more than in 2000.",
+      "source": "https://ourworldindata.org/grapher/fertilizer-use-nutrient"
+    },
+    {
+      "id": "far-123",
+      "topic": "ধান",
+      "question_bn": "২০১০ সালে বিশ্বে কত ধান উৎপাদিত হয়েছিল?",
+      "answer_bn": "২০১০ সালে বিশ্বে ৬৭২ মিলিয়ন টন ধান কাটা হয়েছিল বলে এফএও-র পরিসংখ্যানে জানা যায়।",
+      "question_en": "How much rice was harvested in the world in 2010?",
+      "answer_en": "672 million tonnes of rice were harvested in the world in 2010, according to FAO statistics.",
+      "source": "https://www.fao.org/4/i2490e/i2490e03b.pdf"
+    },
+    {
+      "id": "far-124",
+      "topic": "শস্য",
+      "question_bn": "২০০৯ সালে বিশ্বে কত ভুট্টা উৎপাদিত হয়েছিল?",
+      "answer_bn": "২০০৯ সালে বিশ্বে ৮২২ মিলিয়ন টন ভুট্টা উৎপাদিত হয়েছিল।",
+      "question_en": "How much maize was produced in the world in 2009?",
+      "answer_en": "822 million tonnes of maize were produced in the world in 2009.",
+      "source": "https://ourworldindata.org/grapher/maize-production.csv"
+    },
+    {
+      "id": "far-125",
+      "topic": "ধান",
+      "question_bn": "ধান কোন অঞ্চলের প্রধান খাবার?",
+      "answer_bn": "ধান বিশ্বের অর্ধেকের বেশি মানুষের প্রধান খাদ্য, এবং এশিয়া ধানের সবচেয়ে বড় উৎপাদক ও ভোক্তা অঞ্চল।",
+      "question_en": "Which region's staple food is rice?",
+      "answer_en": "Rice is the primary staple for more than half the world's population, with Asia representing the largest producing and consuming region.",
+      "source": "https://www.fao.org/4/i2490e/i2490e03b.pdf"
+    },
+    {
+      "id": "far-126",
+      "topic": "মাছ চাষ",
+      "question_bn": "বিশ্বে মাছ উৎপাদন কত বেড়েছে?",
+      "answer_bn": "বিশ্বে মাছ ও জলজ প্রাণীর মোট উৎপাদন ১৯৫০ সালে ১৯ মিলিয়ন টন থেকে বেড়ে ২০২২ সালে ১৮৫ মিলিয়ন টন হয়েছে।",
+      "question_en": "How much has world fish production grown?",
+      "answer_en": "Total world production of aquatic animals grew from 19 million tonnes in 1950 to a record of over 185 million tonnes in 2022.",
+      "source": "https://openknowledge.fao.org/server/api/core/bitstreams/1273bc36-339b-43d2-8163-af4d805f2ad2/content/sofia/2024/world-fisheries-aquaculture-production.html"
+    },
+    {
+      "id": "far-127",
+      "topic": "মাছ চাষ",
+      "question_bn": "মাছ চাষ কবে ধরা মাছকে ছাড়িয়ে গেল?",
+      "answer_bn": "২০২২ সালে ইতিহাসে প্রথমবার মাছ চাষ (অ্যাকুয়াকালচার) ধরা মাছকে ছাড়িয়ে যায়—মোট ১৮৫ মিলিয়ন টনের ৫১ শতাংশ ছিল চাষের মাছ, ৪৯ শতাংশ ধরা মাছ।",
+      "question_en": "When did fish farming overtake wild catch?",
+      "answer_en": "In 2022, for the first time in history, aquaculture production surpassed capture fisheries: 51 percent (94 million tonnes) of the 185 million tonnes produced was farmed, and 49 percent was wild-caught.",
+      "source": "https://openknowledge.fao.org/server/api/core/bitstreams/1273bc36-339b-43d2-8163-af4d805f2ad2/content/sofia/2024/world-fisheries-aquaculture-production.html"
+    },
+    {
+      "id": "far-128",
+      "topic": "মাছ চাষ",
+      "question_bn": "এশিয়া বিশ্বের কত মাছ উৎপাদন করে?",
+      "answer_bn": "২০২২ সালে এশিয়ার দেশগুলো বিশ্বের মোট জলজ প্রাণী উৎপাদনের ৭০ শতাংশ উৎপাদন করেছে।",
+      "question_en": "How much of the world's fish does Asia produce?",
+      "answer_en": "In 2022, Asian countries produced 70 percent of the total output of aquatic animals in the world.",
+      "source": "https://openknowledge.fao.org/server/api/core/bitstreams/1273bc36-339b-43d2-8163-af4d805f2ad2/content/sofia/2024/world-fisheries-aquaculture-production.html"
+    },
+    {
+      "id": "far-129",
+      "topic": "মাছ চাষ",
+      "question_bn": "মানুষ মাথাপিছু কত মাছ খায়?",
+      "answer_bn": "বিশ্বে মাথাপিছু মাছ খাওয়া নতুন রেকর্ড ২০.৫ কিলোগ্রাম প্রতি বছরে পৌঁছেছে, যা খাদ্য ও পুষ্টি নিরাপত্তায় মাছের গুরুত্ব দেখায়।",
+      "question_en": "How much fish does a person eat per year?",
+      "answer_en": "Worldwide per capita fish consumption has reached a new record of 20.5 kilograms per year, showing the critical role of fish in global food and nutrition security.",
+      "source": "http://www.fao.org/newsroom/detail/Fisheries-management-works-so-it-s-time-to-apply-it-more-broadly/en"
+    }
+  ]
+}

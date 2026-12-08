@@ -1,0 +1,1126 @@
+{
+  "version": "1.0",
+  "date": "2026-12-06",
+  "domain": "profile, settings, account and notifications",
+  "language": "bn+en",
+  "counts": {
+    "total": 139
+  },
+  "sources": [
+    "630-feature registry: hidden_files/features-part-A..G.json (his agent's own feature list)"
+  ],
+  "entries": [
+    {
+      "id": "profile-settings-001",
+      "feature_id": "299",
+      "feature": "Online Reputation & Profile Management",
+      "section": "12. Social Media & Content",
+      "text_bn": "আমার অনলাইন প্রোফাইলটা ঠিকঠাক আছে কি না দেখো",
+      "text_en": "Check whether my online profile is all right"
+    },
+    {
+      "id": "profile-settings-002",
+      "feature_id": "299",
+      "feature": "Online Reputation & Profile Management",
+      "section": "12. Social Media & Content",
+      "text_bn": "প্রোফাইলের তথ্য আপডেট করতে চাই",
+      "text_en": "I want to update my profile information"
+    },
+    {
+      "id": "profile-settings-003",
+      "feature_id": "299",
+      "feature": "Online Reputation & Profile Management",
+      "section": "12. Social Media & Content",
+      "text_bn": "আমার প্রোফাইল ছবি বদলাতে সাহায্য করো",
+      "text_en": "Help me change my profile picture"
+    },
+    {
+      "id": "profile-settings-004",
+      "feature_id": "574",
+      "feature": "LinkedIn Profile for Students",
+      "section": "21. Students — ভর্তি, স্কলারশিপ ও ক্যারিয়ার",
+      "text_bn": "ছাত্র হিসেবে লিংকডইন প্রোফাইল সাজিয়ে দাও",
+      "text_en": "Arrange my LinkedIn profile as a student"
+    },
+    {
+      "id": "profile-settings-005",
+      "feature_id": "574",
+      "feature": "LinkedIn Profile for Students",
+      "section": "21. Students — ভর্তি, স্কলারশিপ ও ক্যারিয়ার",
+      "text_bn": "লিংকডইন প্রোফাইলটা সুন্দর করে লিখে দাও",
+      "text_en": "Write my LinkedIn profile nicely"
+    },
+    {
+      "id": "profile-settings-006",
+      "feature_id": "419",
+      "feature": "LinkedIn Personal Branding",
+      "section": "17. Career, Job & Business",
+      "text_bn": "লিংকডইনে নিজের পরিচিতি বাড়াতে সাহায্য করো",
+      "text_en": "Help me build my personal brand on LinkedIn"
+    },
+    {
+      "id": "profile-settings-007",
+      "feature_id": "419",
+      "feature": "LinkedIn Personal Branding",
+      "section": "17. Career, Job & Business",
+      "text_bn": "পেশাদার প্রোফাইল বানিয়ে দাও",
+      "text_en": "Make a professional profile for me"
+    },
+    {
+      "id": "profile-settings-008",
+      "feature_id": "417",
+      "feature": "Portfolio & Work Samples",
+      "section": "17. Career, Job & Business",
+      "text_bn": "আমার কাজের পোর্টফোলিও বানিয়ে দাও",
+      "text_en": "Make a portfolio of my work"
+    },
+    {
+      "id": "profile-settings-009",
+      "feature_id": "417",
+      "feature": "Portfolio & Work Samples",
+      "section": "17. Career, Job & Business",
+      "text_bn": "কাজের নমুনাগুলো সাজিয়ে রাখো",
+      "text_en": "Keep my work samples arranged"
+    },
+    {
+      "id": "profile-settings-010",
+      "feature_id": "326",
+      "feature": "Password Security & Manager",
+      "section": "14. Personal Safety, Security & Privacy",
+      "text_bn": "আমার পাসওয়ার্ডগুলো নিরাপদে সংরক্ষণ করো",
+      "text_en": "Store my passwords safely"
+    },
+    {
+      "id": "profile-settings-011",
+      "feature_id": "326",
+      "feature": "Password Security & Manager",
+      "section": "14. Personal Safety, Security & Privacy",
+      "text_bn": "দুর্বল পাসওয়ার্ডগুলো বদলাতে সাহায্য করো",
+      "text_en": "Help me change the weak passwords"
+    },
+    {
+      "id": "profile-settings-012",
+      "feature_id": "326",
+      "feature": "Password Security & Manager",
+      "section": "14. Personal Safety, Security & Privacy",
+      "text_bn": "নতুন অ্যাকাউন্টের জন্য শক্তিশালী পাসওয়ার্ড বানিয়ে দাও",
+      "text_en": "Make a strong password for the new account"
+    },
+    {
+      "id": "profile-settings-013",
+      "feature_id": "328",
+      "feature": "Personal Data Leak Alerts",
+      "section": "14. Personal Safety, Security & Privacy",
+      "text_bn": "আমার তথ্য কোথাও ফাঁস হয়েছে কি?",
+      "text_en": "Has my information leaked anywhere?"
+    },
+    {
+      "id": "profile-settings-014",
+      "feature_id": "328",
+      "feature": "Personal Data Leak Alerts",
+      "section": "14. Personal Safety, Security & Privacy",
+      "text_bn": "ডেটা ফাঁস হলে আমাকে জানিও",
+      "text_en": "Let me know if my data leaks"
+    },
+    {
+      "id": "profile-settings-015",
+      "feature_id": "329",
+      "feature": "Lost Phone Finder & Lock",
+      "section": "14. Personal Safety, Security & Privacy",
+      "text_bn": "আমার হারানো ফোনটা খুঁজে দাও",
+      "text_en": "Find my lost phone"
+    },
+    {
+      "id": "profile-settings-016",
+      "feature_id": "329",
+      "feature": "Lost Phone Finder & Lock",
+      "section": "14. Personal Safety, Security & Privacy",
+      "text_bn": "ফোন হারিয়ে গেলে লক করার ব্যবস্থা করো",
+      "text_en": "Arrange to lock the phone if it is lost"
+    },
+    {
+      "id": "profile-settings-017",
+      "feature_id": "333",
+      "feature": "App Permission & Privacy Audit",
+      "section": "14. Personal Safety, Security & Privacy",
+      "text_bn": "কোন অ্যাপ কী কী অনুমতি নিয়েছে, দেখাও",
+      "text_en": "Show me what permissions each app has taken"
+    },
+    {
+      "id": "profile-settings-018",
+      "feature_id": "333",
+      "feature": "App Permission & Privacy Audit",
+      "section": "14. Personal Safety, Security & Privacy",
+      "text_bn": "অপ্রয়োজনীয় অনুমতিগুলো বন্ধ করে দাও",
+      "text_en": "Turn off the unnecessary permissions"
+    },
+    {
+      "id": "profile-settings-019",
+      "feature_id": "336",
+      "feature": "Digital Identity & Account Protection",
+      "section": "14. Personal Safety, Security & Privacy",
+      "text_bn": "আমার অ্যাকাউন্টগুলো নিরাপদ আছে কি না দেখো",
+      "text_en": "Check whether my accounts are safe"
+    },
+    {
+      "id": "profile-settings-020",
+      "feature_id": "336",
+      "feature": "Digital Identity & Account Protection",
+      "section": "14. Personal Safety, Security & Privacy",
+      "text_bn": "অনলাইন পরিচয় রক্ষার ব্যবস্থা করো",
+      "text_en": "Arrange to protect my online identity"
+    },
+    {
+      "id": "profile-settings-021",
+      "feature_id": "344",
+      "feature": "Privacy Settings Manager",
+      "section": "14. Personal Safety, Security & Privacy",
+      "text_bn": "প্রাইভেসি সেটিংস ঠিক করে দাও",
+      "text_en": "Fix my privacy settings"
+    },
+    {
+      "id": "profile-settings-022",
+      "feature_id": "344",
+      "feature": "Privacy Settings Manager",
+      "section": "14. Personal Safety, Security & Privacy",
+      "text_bn": "আমার তথ্য কে কে দেখতে পারবে, ঠিক করো",
+      "text_en": "Set who can see my information"
+    },
+    {
+      "id": "profile-settings-023",
+      "feature_id": "344",
+      "feature": "Privacy Settings Manager",
+      "section": "14. Personal Safety, Security & Privacy",
+      "text_bn": "প্রোফাইলের গোপনীয়তা বাড়িয়ে দাও",
+      "text_en": "Increase my profile's privacy"
+    },
+    {
+      "id": "profile-settings-024",
+      "feature_id": "337",
+      "feature": "Private Files & Photos Privacy",
+      "section": "14. Personal Safety, Security & Privacy",
+      "text_bn": "ব্যক্তিগত ফাইলগুলো নিরাপদে রাখো",
+      "text_en": "Keep my private files safe"
+    },
+    {
+      "id": "profile-settings-025",
+      "feature_id": "337",
+      "feature": "Private Files & Photos Privacy",
+      "section": "14. Personal Safety, Security & Privacy",
+      "text_bn": "ছবিগুলো শুধু আমার জন্য লুকিয়ে রাখো",
+      "text_en": "Keep the photos hidden for me only"
+    },
+    {
+      "id": "profile-settings-026",
+      "feature_id": "465",
+      "feature": "Smart Notification Filtering",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "অপ্রয়োজনীয় নোটিফিকেশন বন্ধ করে দাও",
+      "text_en": "Turn off the unnecessary notifications"
+    },
+    {
+      "id": "profile-settings-027",
+      "feature_id": "465",
+      "feature": "Smart Notification Filtering",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "শুধু গুরুত্বপূর্ণ নোটিফিকেশন দেখাও",
+      "text_en": "Show only the important notifications"
+    },
+    {
+      "id": "profile-settings-028",
+      "feature_id": "465",
+      "feature": "Smart Notification Filtering",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "নোটিফিকেশনগুলো সাজিয়ে দাও",
+      "text_en": "Arrange the notifications"
+    },
+    {
+      "id": "profile-settings-029",
+      "feature_id": "484",
+      "feature": "Permissions and Access Manager",
+      "section": "20. Automation, Integrations & Control Center",
+      "text_bn": "এআইকে কোন কোন অনুমতি দিয়েছি, দেখাও",
+      "text_en": "Show me what permissions I have given the AI"
+    },
+    {
+      "id": "profile-settings-030",
+      "feature_id": "484",
+      "feature": "Permissions and Access Manager",
+      "section": "20. Automation, Integrations & Control Center",
+      "text_bn": "অনুমতিগুলো পর্যালোচনা করে দাও",
+      "text_en": "Review the permissions for me"
+    },
+    {
+      "id": "profile-settings-031",
+      "feature_id": "488",
+      "feature": "Family Shared Access with Roles",
+      "section": "20. Automation, Integrations & Control Center",
+      "text_bn": "পরিবারের সদস্যদের অ্যাক্সেসের ব্যবস্থা করো",
+      "text_en": "Arrange access for family members"
+    },
+    {
+      "id": "profile-settings-032",
+      "feature_id": "488",
+      "feature": "Family Shared Access with Roles",
+      "section": "20. Automation, Integrations & Control Center",
+      "text_bn": "কে কী দেখতে পারবে, ঠিক করে দাও",
+      "text_en": "Set who can see what"
+    },
+    {
+      "id": "profile-settings-033",
+      "feature_id": "490",
+      "feature": "Security Alerts and Anomaly Detection",
+      "section": "20. Automation, Integrations & Control Center",
+      "text_bn": "অস্বাভাবিক কিছু ঘটলে আমাকে জানিও",
+      "text_en": "Let me know if anything unusual happens"
+    },
+    {
+      "id": "profile-settings-034",
+      "feature_id": "490",
+      "feature": "Security Alerts and Anomaly Detection",
+      "section": "20. Automation, Integrations & Control Center",
+      "text_bn": "অ্যাকাউন্টে সন্দেহজনক কার্যকলাপ আছে কি?",
+      "text_en": "Is there any suspicious activity in my account?"
+    },
+    {
+      "id": "profile-settings-035",
+      "feature_id": "483",
+      "feature": "Control Center Dashboard",
+      "section": "20. Automation, Integrations & Control Center",
+      "text_bn": "কন্ট্রোল সেন্টারটা দেখাও",
+      "text_en": "Show me the control centre"
+    },
+    {
+      "id": "profile-settings-036",
+      "feature_id": "483",
+      "feature": "Control Center Dashboard",
+      "section": "20. Automation, Integrations & Control Center",
+      "text_bn": "ড্যাশবোর্ডে সবকিছু একসঙ্গে দেখতে চাই",
+      "text_en": "I want to see everything together on the dashboard"
+    },
+    {
+      "id": "profile-settings-037",
+      "feature_id": "485",
+      "feature": "Audit Log of Everything the AI Did",
+      "section": "20. Automation, Integrations & Control Center",
+      "text_bn": "এআই আজ কী কী করেছে, দেখাও",
+      "text_en": "Show me what the AI did today"
+    },
+    {
+      "id": "profile-settings-038",
+      "feature_id": "485",
+      "feature": "Audit Log of Everything the AI Did",
+      "section": "20. Automation, Integrations & Control Center",
+      "text_bn": "এআইয়ের কাজের রেকর্ড দেখতে চাই",
+      "text_en": "I want to see the record of the AI's work"
+    },
+    {
+      "id": "profile-settings-039",
+      "feature_id": "486",
+      "feature": "Undo and Rollback",
+      "section": "20. Automation, Integrations & Control Center",
+      "text_bn": "শেষ কাজটা বাতিল করে দাও",
+      "text_en": "Undo the last action"
+    },
+    {
+      "id": "profile-settings-040",
+      "feature_id": "486",
+      "feature": "Undo and Rollback",
+      "section": "20. Automation, Integrations & Control Center",
+      "text_bn": "ভুলটা আগের অবস্থায় ফিরিয়ে দাও",
+      "text_en": "Revert the mistake to the previous state"
+    },
+    {
+      "id": "profile-settings-041",
+      "feature_id": "487",
+      "feature": "Approval Queue and Inbox",
+      "section": "20. Automation, Integrations & Control Center",
+      "text_bn": "অনুমোদনের জন্য অপেক্ষমাণ কাজগুলো দেখাও",
+      "text_en": "Show me the tasks waiting for approval"
+    },
+    {
+      "id": "profile-settings-042",
+      "feature_id": "487",
+      "feature": "Approval Queue and Inbox",
+      "section": "20. Automation, Integrations & Control Center",
+      "text_bn": "কোন কাজগুলো আমার অনুমোদন চায়?",
+      "text_en": "Which tasks need my approval?"
+    },
+    {
+      "id": "profile-settings-043",
+      "feature_id": "492",
+      "feature": "Home Screen Widget and Shortcuts",
+      "section": "20. Automation, Integrations & Control Center",
+      "text_bn": "হোম স্ক্রিনে শর্টকাট যোগ করে দাও",
+      "text_en": "Add a shortcut to the home screen"
+    },
+    {
+      "id": "profile-settings-044",
+      "feature_id": "492",
+      "feature": "Home Screen Widget and Shortcuts",
+      "section": "20. Automation, Integrations & Control Center",
+      "text_bn": "উইজেটটা সাজিয়ে দাও",
+      "text_en": "Arrange the widget"
+    },
+    {
+      "id": "profile-settings-045",
+      "feature_id": "493",
+      "feature": "Scheduled Reports",
+      "section": "20. Automation, Integrations & Control Center",
+      "text_bn": "প্রতি সপ্তাহে রিপোর্ট পাঠানোর ব্যবস্থা করো",
+      "text_en": "Arrange to send a report every week"
+    },
+    {
+      "id": "profile-settings-046",
+      "feature_id": "493",
+      "feature": "Scheduled Reports",
+      "section": "20. Automation, Integrations & Control Center",
+      "text_bn": "মাসিক রিপোর্ট স্বয়ংক্রিয়ভাবে পেতে চাই",
+      "text_en": "I want to receive the monthly report automatically"
+    },
+    {
+      "id": "profile-settings-047",
+      "feature_id": "494",
+      "feature": "One-Tap Approval",
+      "section": "20. Automation, Integrations & Control Center",
+      "text_bn": "এক ট্যাপে অনুমোদন দেওয়ার ব্যবস্থা করো",
+      "text_en": "Arrange one-tap approval"
+    },
+    {
+      "id": "profile-settings-048",
+      "feature_id": "494",
+      "feature": "One-Tap Approval",
+      "section": "20. Automation, Integrations & Control Center",
+      "text_bn": "অনুমোদন সহজ করে দাও",
+      "text_en": "Make approval easy"
+    },
+    {
+      "id": "profile-settings-049",
+      "feature_id": "495",
+      "feature": "Emergency Mode",
+      "section": "20. Automation, Integrations & Control Center",
+      "text_bn": "জরুরি মোড চালু করে দাও",
+      "text_en": "Turn on emergency mode"
+    },
+    {
+      "id": "profile-settings-050",
+      "feature_id": "495",
+      "feature": "Emergency Mode",
+      "section": "20. Automation, Integrations & Control Center",
+      "text_bn": "বিপদে জরুরি সাহায্যের ব্যবস্থা করো",
+      "text_en": "Arrange emergency help in danger"
+    },
+    {
+      "id": "profile-settings-051",
+      "feature_id": "466",
+      "feature": "Multi-Device Sync",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "সব ডিভাইসের তথ্য একসঙ্গে মিলিয়ে দাও",
+      "text_en": "Sync the information of all devices together"
+    },
+    {
+      "id": "profile-settings-052",
+      "feature_id": "466",
+      "feature": "Multi-Device Sync",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "নতুন ফোনে আমার তথ্য আনতে সাহায্য করো",
+      "text_en": "Help me bring my information to the new phone"
+    },
+    {
+      "id": "profile-settings-053",
+      "feature_id": "467",
+      "feature": "Offline Mode",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "অফলাইন মোড চালু করে দাও",
+      "text_en": "Turn on offline mode"
+    },
+    {
+      "id": "profile-settings-054",
+      "feature_id": "467",
+      "feature": "Offline Mode",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "ইন্টারনেট ছাড়া কাজ করার ব্যবস্থা করো",
+      "text_en": "Arrange to work without internet"
+    },
+    {
+      "id": "profile-settings-055",
+      "feature_id": "452",
+      "feature": "Custom Wake Word",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "নিজের মতো করে ডাকনাম ঠিক করে দাও",
+      "text_en": "Set a custom wake word for me"
+    },
+    {
+      "id": "profile-settings-056",
+      "feature_id": "452",
+      "feature": "Custom Wake Word",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "এআইকে ডাকার শব্দটা বদলে দাও",
+      "text_en": "Change the word I use to call the AI"
+    },
+    {
+      "id": "profile-settings-057",
+      "feature_id": "453",
+      "feature": "Hands-Free Mode",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "হ্যান্ডস-ফ্রি মোড চালু করো",
+      "text_en": "Turn on hands-free mode"
+    },
+    {
+      "id": "profile-settings-058",
+      "feature_id": "453",
+      "feature": "Hands-Free Mode",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "হাত না লাগিয়ে কাজ করার ব্যবস্থা করো",
+      "text_en": "Arrange to work without using my hands"
+    },
+    {
+      "id": "profile-settings-059",
+      "feature_id": "454",
+      "feature": "Conversational Memory",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "আমার আগের কথাগুলো মনে রেখো",
+      "text_en": "Remember my earlier conversations"
+    },
+    {
+      "id": "profile-settings-060",
+      "feature_id": "454",
+      "feature": "Conversational Memory",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "আগে যা বলেছিলাম, সেটা মনে করিয়ে দাও",
+      "text_en": "Remind me of what I said before"
+    },
+    {
+      "id": "profile-settings-061",
+      "feature_id": "468",
+      "feature": "Personal Knowledge Base",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "আমার সম্পর্কে সংরক্ষিত তথ্যগুলো দেখাও",
+      "text_en": "Show me the information saved about me"
+    },
+    {
+      "id": "profile-settings-062",
+      "feature_id": "468",
+      "feature": "Personal Knowledge Base",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "আমার পছন্দগুলো মনে রেখো",
+      "text_en": "Remember my preferences"
+    },
+    {
+      "id": "profile-settings-063",
+      "feature_id": "476",
+      "feature": "Automation Rule Builder (If-This-Then-That)",
+      "section": "20. Automation, Integrations & Control Center",
+      "text_bn": "একটা অটোমেশন নিয়ম বানিয়ে দাও",
+      "text_en": "Make an automation rule for me"
+    },
+    {
+      "id": "profile-settings-064",
+      "feature_id": "476",
+      "feature": "Automation Rule Builder (If-This-Then-That)",
+      "section": "20. Automation, Integrations & Control Center",
+      "text_bn": "মেইল এলেই স্বয়ংক্রিয়ভাবে উত্তর দেওয়ার নিয়ম বানাও",
+      "text_en": "Make a rule to automatically reply when an email arrives"
+    },
+    {
+      "id": "profile-settings-065",
+      "feature_id": "476",
+      "feature": "Automation Rule Builder (If-This-Then-That)",
+      "section": "20. Automation, Integrations & Control Center",
+      "text_bn": "সকাল ৭টায় অ্যালার্ম চালু করার নিয়ম ঠিক করো",
+      "text_en": "Set a rule to turn on the alarm at 7am"
+    },
+    {
+      "id": "profile-settings-066",
+      "feature_id": "500",
+      "feature": "Integration Marketplace",
+      "section": "20. Automation, Integrations & Control Center",
+      "text_bn": "নতুন কোন অ্যাপ যুক্ত করা যায়, দেখাও",
+      "text_en": "Show me which new apps can be connected"
+    },
+    {
+      "id": "profile-settings-067",
+      "feature_id": "500",
+      "feature": "Integration Marketplace",
+      "section": "20. Automation, Integrations & Control Center",
+      "text_bn": "ইন্টিগ্রেশনের তালিকা দেখাও",
+      "text_en": "Show me the list of integrations"
+    },
+    {
+      "id": "profile-settings-068",
+      "feature_id": "491",
+      "feature": "Own-App Connections and Webhooks",
+      "section": "20. Automation, Integrations & Control Center",
+      "text_bn": "আমার অ্যাপের সঙ্গে সংযোগ করো",
+      "text_en": "Connect it to my app"
+    },
+    {
+      "id": "profile-settings-069",
+      "feature_id": "491",
+      "feature": "Own-App Connections and Webhooks",
+      "section": "20. Automation, Integrations & Control Center",
+      "text_bn": "ওয়েবহুকের ব্যবস্থা করে দাও",
+      "text_en": "Arrange the webhook"
+    },
+    {
+      "id": "profile-settings-070",
+      "feature_id": "489",
+      "feature": "Data Export and Backup",
+      "section": "20. Automation, Integrations & Control Center",
+      "text_bn": "আমার ডেটার ব্যাকআপ নিয়ে রাখো",
+      "text_en": "Take a backup of my data"
+    },
+    {
+      "id": "profile-settings-071",
+      "feature_id": "489",
+      "feature": "Data Export and Backup",
+      "section": "20. Automation, Integrations & Control Center",
+      "text_bn": "সব তথ্য এক্সপোর্ট করতে চাই",
+      "text_en": "I want to export all my information"
+    },
+    {
+      "id": "profile-settings-072",
+      "feature_id": "244",
+      "feature": "Backup Automation",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "স্বয়ংক্রিয় ব্যাকআপের সেটিং ঠিক করে দাও",
+      "text_en": "Fix the automatic backup settings"
+    },
+    {
+      "id": "profile-settings-073",
+      "feature_id": "244",
+      "feature": "Backup Automation",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "প্রতিদিন ব্যাকআপ নেওয়ার ব্যবস্থা করো",
+      "text_en": "Arrange to take a backup every day"
+    },
+    {
+      "id": "profile-settings-074",
+      "feature_id": "239",
+      "feature": "Password & Account Organiser",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "আমার অ্যাকাউন্টগুলো গুছিয়ে রাখো",
+      "text_en": "Keep my accounts organised"
+    },
+    {
+      "id": "profile-settings-075",
+      "feature_id": "239",
+      "feature": "Password & Account Organiser",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "সব অ্যাকাউন্টের তালিকা দেখাও",
+      "text_en": "Show me the list of all my accounts"
+    },
+    {
+      "id": "profile-settings-076",
+      "feature_id": "343",
+      "feature": "Virus & Harmful File Protection",
+      "section": "14. Personal Safety, Security & Privacy",
+      "text_bn": "ফোনে ভাইরাস আছে কি না পরীক্ষা করো",
+      "text_en": "Check whether there is a virus on my phone"
+    },
+    {
+      "id": "profile-settings-077",
+      "feature_id": "343",
+      "feature": "Virus & Harmful File Protection",
+      "section": "14. Personal Safety, Security & Privacy",
+      "text_bn": "ক্ষতিকর ফাইল থেকে রক্ষা করো",
+      "text_en": "Protect me from harmful files"
+    },
+    {
+      "id": "profile-settings-078",
+      "feature_id": "346",
+      "feature": "Unknown Call & Spam Blocker",
+      "section": "14. Personal Safety, Security & Privacy",
+      "text_bn": "অজানা নম্বরের কল বন্ধ করে দাও",
+      "text_en": "Block calls from unknown numbers"
+    },
+    {
+      "id": "profile-settings-079",
+      "feature_id": "346",
+      "feature": "Unknown Call & Spam Blocker",
+      "section": "14. Personal Safety, Security & Privacy",
+      "text_bn": "স্প্যাম কলগুলো আটকে দাও",
+      "text_en": "Block the spam calls"
+    },
+    {
+      "id": "profile-settings-080",
+      "feature_id": "349",
+      "feature": "Wi-Fi & Public Network Safety",
+      "section": "14. Personal Safety, Security & Privacy",
+      "text_bn": "পাবলিক ওয়াইফাই নিরাপদ কি না দেখো",
+      "text_en": "Check whether the public Wi-Fi is safe"
+    },
+    {
+      "id": "profile-settings-081",
+      "feature_id": "349",
+      "feature": "Wi-Fi & Public Network Safety",
+      "section": "14. Personal Safety, Security & Privacy",
+      "text_bn": "ওয়াইফাইয়ের নিরাপত্তা বাড়িয়ে দাও",
+      "text_en": "Increase the Wi-Fi security"
+    },
+    {
+      "id": "profile-settings-082",
+      "feature_id": "350",
+      "feature": "Weekly Safety Habits Report",
+      "section": "14. Personal Safety, Security & Privacy",
+      "text_bn": "এই সপ্তাহের নিরাপত্তা রিপোর্ট দাও",
+      "text_en": "Give me this week's safety report"
+    },
+    {
+      "id": "profile-settings-083",
+      "feature_id": "350",
+      "feature": "Weekly Safety Habits Report",
+      "section": "14. Personal Safety, Security & Privacy",
+      "text_bn": "নিরাপত্তা অভ্যাসের সারাংশ দেখাও",
+      "text_en": "Show me a summary of my safety habits"
+    },
+    {
+      "id": "profile-settings-084",
+      "feature_id": "331",
+      "feature": "Child Online Safety Guard",
+      "section": "14. Personal Safety, Security & Privacy",
+      "text_bn": "বাচ্চার অনলাইন নিরাপত্তার ব্যবস্থা করো",
+      "text_en": "Arrange my child's online safety"
+    },
+    {
+      "id": "profile-settings-085",
+      "feature_id": "331",
+      "feature": "Child Online Safety Guard",
+      "section": "14. Personal Safety, Security & Privacy",
+      "text_bn": "সন্তানের ফোন ব্যবহারের নিয়ম ঠিক করো",
+      "text_en": "Set rules for my child's phone use"
+    },
+    {
+      "id": "profile-settings-086",
+      "feature_id": "332",
+      "feature": "Emergency SOS & Help Request",
+      "section": "14. Personal Safety, Security & Privacy",
+      "text_bn": "জরুরি সাহায্য চাই",
+      "text_en": "I need emergency help"
+    },
+    {
+      "id": "profile-settings-087",
+      "feature_id": "332",
+      "feature": "Emergency SOS & Help Request",
+      "section": "14. Personal Safety, Security & Privacy",
+      "text_bn": "বিপদে পড়েছি, সাহায্য পাঠাও",
+      "text_en": "I am in danger, send help"
+    },
+    {
+      "id": "profile-settings-088",
+      "feature_id": "287",
+      "feature": "Social Media Usage Control",
+      "section": "12. Social Media & Content",
+      "text_bn": "ফেসবুক ব্যবহারের সময়সীমা বেঁধে দাও",
+      "text_en": "Set a time limit for Facebook use"
+    },
+    {
+      "id": "profile-settings-089",
+      "feature_id": "287",
+      "feature": "Social Media Usage Control",
+      "section": "12. Social Media & Content",
+      "text_bn": "সোশ্যাল মিডিয়ার আসক্তি কমাতে সাহায্য করো",
+      "text_en": "Help me reduce social media addiction"
+    },
+    {
+      "id": "profile-settings-090",
+      "feature_id": "117",
+      "feature": "Screen Time & Digital Breaks",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "স্ক্রিন টাইমের রিপোর্ট দেখাও",
+      "text_en": "Show me the screen time report"
+    },
+    {
+      "id": "profile-settings-091",
+      "feature_id": "117",
+      "feature": "Screen Time & Digital Breaks",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "ডিজিটাল বিরতি নিতে মনে করিয়ে দাও",
+      "text_en": "Remind me to take a digital break"
+    },
+    {
+      "id": "profile-settings-092",
+      "feature_id": "435",
+      "feature": "Screen Time Control",
+      "section": "18. Mental Health, Mindfulness & Personal Growth",
+      "text_bn": "ফোন ব্যবহারের সময় নিয়ন্ত্রণ করো",
+      "text_en": "Control my phone usage time"
+    },
+    {
+      "id": "profile-settings-093",
+      "feature_id": "435",
+      "feature": "Screen Time Control",
+      "section": "18. Mental Health, Mindfulness & Personal Growth",
+      "text_bn": "রাতে ফোন বন্ধ রাখার নিয়ম বানাও",
+      "text_en": "Make a rule to keep the phone off at night"
+    },
+    {
+      "id": "profile-settings-094",
+      "feature_id": "434",
+      "feature": "Digital Detox Plan",
+      "section": "18. Mental Health, Mindfulness & Personal Growth",
+      "text_bn": "ডিজিটাল ডিটক্সের পরিকল্পনা দাও",
+      "text_en": "Give me a digital detox plan"
+    },
+    {
+      "id": "profile-settings-095",
+      "feature_id": "434",
+      "feature": "Digital Detox Plan",
+      "section": "18. Mental Health, Mindfulness & Personal Growth",
+      "text_bn": "একদিন ফোন ছাড়া থাকার পরিকল্পনা বানাও",
+      "text_en": "Make a plan to stay one day without a phone"
+    },
+    {
+      "id": "profile-settings-096",
+      "feature_id": "335",
+      "feature": "Financial Fraud Protection",
+      "section": "14. Personal Safety, Security & Privacy",
+      "text_bn": "আর্থিক প্রতারণা থেকে রক্ষা করো",
+      "text_en": "Protect me from financial fraud"
+    },
+    {
+      "id": "profile-settings-097",
+      "feature_id": "335",
+      "feature": "Financial Fraud Protection",
+      "section": "14. Personal Safety, Security & Privacy",
+      "text_bn": "সন্দেহজনক লেনদেন হলে সতর্ক করো",
+      "text_en": "Alert me if there is a suspicious transaction"
+    },
+    {
+      "id": "profile-settings-098",
+      "feature_id": "97",
+      "feature": "Suspicious Transaction Alert",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "অ্যাকাউন্টে অচেনা লেনদেন হলে জানিও",
+      "text_en": "Let me know if there is an unfamiliar transaction in my account"
+    },
+    {
+      "id": "profile-settings-099",
+      "feature_id": "97",
+      "feature": "Suspicious Transaction Alert",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "লেনদেনের সতর্কতা চালু করে দাও",
+      "text_en": "Turn on transaction alerts"
+    },
+    {
+      "id": "profile-settings-100",
+      "feature_id": "327",
+      "feature": "Scam & Phishing Message Detection",
+      "section": "14. Personal Safety, Security & Privacy",
+      "text_bn": "এই মেসেজটা প্রতারণা কি না যাচাই করো",
+      "text_en": "Check whether this message is a scam"
+    },
+    {
+      "id": "profile-settings-101",
+      "feature_id": "327",
+      "feature": "Scam & Phishing Message Detection",
+      "section": "14. Personal Safety, Security & Privacy",
+      "text_bn": "সন্দেহজনক মেসেজ এলে আমাকে জানিও",
+      "text_en": "Let me know when a suspicious message arrives"
+    },
+    {
+      "id": "profile-settings-102",
+      "feature_id": "5",
+      "feature": "Phishing & Scam Shield",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "প্রতারণামূলক মেইল থেকে আমাকে রক্ষা করো",
+      "text_en": "Protect me from fraudulent emails"
+    },
+    {
+      "id": "profile-settings-103",
+      "feature_id": "5",
+      "feature": "Phishing & Scam Shield",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "সন্দেহজনক লিংক চিনতে সাহায্য করো",
+      "text_en": "Help me recognise suspicious links"
+    },
+    {
+      "id": "profile-settings-104",
+      "feature_id": "472",
+      "feature": "Voice Diary & Journal",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "ভয়েসে ডায়েরি লিখতে চাই",
+      "text_en": "I want to write a diary by voice"
+    },
+    {
+      "id": "profile-settings-105",
+      "feature_id": "472",
+      "feature": "Voice Diary & Journal",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "মুখে বলে আজকের কথা রেকর্ড করো",
+      "text_en": "Record today's events by speaking"
+    },
+    {
+      "id": "profile-settings-106",
+      "feature_id": "480",
+      "feature": "Social Apps Connector",
+      "section": "20. Automation, Integrations & Control Center",
+      "text_bn": "সোশ্যাল অ্যাপগুলো যুক্ত করো",
+      "text_en": "Connect the social apps"
+    },
+    {
+      "id": "profile-settings-107",
+      "feature_id": "480",
+      "feature": "Social Apps Connector",
+      "section": "20. Automation, Integrations & Control Center",
+      "text_bn": "হোয়াটসঅ্যাপ অ্যাকাউন্টটা সংযুক্ত করো",
+      "text_en": "Connect my WhatsApp account"
+    },
+    {
+      "id": "profile-settings-108",
+      "feature_id": "481",
+      "feature": "Smart Home Control",
+      "section": "20. Automation, Integrations & Control Center",
+      "text_bn": "বাড়ির স্মার্ট ডিভাইসগুলো নিয়ন্ত্রণ করো",
+      "text_en": "Control the smart devices at home"
+    },
+    {
+      "id": "profile-settings-109",
+      "feature_id": "481",
+      "feature": "Smart Home Control",
+      "section": "20. Automation, Integrations & Control Center",
+      "text_bn": "ঘরের বাতি চালু করে দাও",
+      "text_en": "Turn on the room light"
+    },
+    {
+      "id": "profile-settings-110",
+      "feature_id": "206",
+      "feature": "Smart Lights Automation",
+      "section": "9. Home & Smart Home",
+      "text_bn": "সন্ধ্যায় স্বয়ংক্রিয়ভাবে বাতি জ্বালানোর ব্যবস্থা করো",
+      "text_en": "Arrange for the lights to turn on automatically in the evening"
+    },
+    {
+      "id": "profile-settings-111",
+      "feature_id": "206",
+      "feature": "Smart Lights Automation",
+      "section": "9. Home & Smart Home",
+      "text_bn": "বাতির সময়সূচি ঠিক করে দাও",
+      "text_en": "Fix the light schedule"
+    },
+    {
+      "id": "profile-settings-112",
+      "feature_id": "207",
+      "feature": "Home Security Camera Summary",
+      "section": "9. Home & Smart Home",
+      "text_bn": "সিকিউরিটি ক্যামেরার সারাংশ দাও",
+      "text_en": "Give me a summary of the security camera"
+    },
+    {
+      "id": "profile-settings-113",
+      "feature_id": "207",
+      "feature": "Home Security Camera Summary",
+      "section": "9. Home & Smart Home",
+      "text_bn": "বাড়িতে কেউ এসেছিল কি না দেখো",
+      "text_en": "Check whether anyone came to the house"
+    },
+    {
+      "id": "profile-settings-114",
+      "feature_id": "330",
+      "feature": "Home Security & Camera Monitoring",
+      "section": "14. Personal Safety, Security & Privacy",
+      "text_bn": "বাড়ির নিরাপত্তা ক্যামেরা দেখাও",
+      "text_en": "Show me the home security camera"
+    },
+    {
+      "id": "profile-settings-115",
+      "feature_id": "330",
+      "feature": "Home Security & Camera Monitoring",
+      "section": "14. Personal Safety, Security & Privacy",
+      "text_bn": "বাড়ির নিরাপত্তা পরীক্ষা করো",
+      "text_en": "Check the home security"
+    },
+    {
+      "id": "profile-settings-116",
+      "feature_id": "496",
+      "feature": "Morning and Evening Routine Automation",
+      "section": "20. Automation, Integrations & Control Center",
+      "text_bn": "সকালের রুটিন স্বয়ংক্রিয় করে দাও",
+      "text_en": "Automate the morning routine"
+    },
+    {
+      "id": "profile-settings-117",
+      "feature_id": "496",
+      "feature": "Morning and Evening Routine Automation",
+      "section": "20. Automation, Integrations & Control Center",
+      "text_bn": "সন্ধ্যার রুটিনের অটোমেশন চালু করো",
+      "text_en": "Turn on the evening routine automation"
+    },
+    {
+      "id": "profile-settings-118",
+      "feature_id": "498",
+      "feature": "Location-Based Automation",
+      "section": "20. Automation, Integrations & Control Center",
+      "text_bn": "বাড়িতে পৌঁছালে স্বয়ংক্রিয়ভাবে ওয়াইফাই চালু করো",
+      "text_en": "Turn on Wi-Fi automatically when I reach home"
+    },
+    {
+      "id": "profile-settings-119",
+      "feature_id": "498",
+      "feature": "Location-Based Automation",
+      "section": "20. Automation, Integrations & Control Center",
+      "text_bn": "অফিসে গেলে ফোন সাইলেন্ট করার নিয়ম বানাও",
+      "text_en": "Make a rule to silence the phone when I go to the office"
+    },
+    {
+      "id": "profile-settings-120",
+      "feature_id": "499",
+      "feature": "Voice Command Control Center",
+      "section": "20. Automation, Integrations & Control Center",
+      "text_bn": "ভয়েস কমান্ড দিয়ে সব নিয়ন্ত্রণ করতে চাই",
+      "text_en": "I want to control everything by voice commands"
+    },
+    {
+      "id": "profile-settings-121",
+      "feature_id": "499",
+      "feature": "Voice Command Control Center",
+      "section": "20. Automation, Integrations & Control Center",
+      "text_bn": "ভয়েসে বাতি বন্ধ করে দাও",
+      "text_en": "Turn off the light by voice"
+    },
+    {
+      "id": "profile-settings-122",
+      "feature_id": "451",
+      "feature": "Bangla & English Voice Commands",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "বাংলায় ভয়েস কমান্ড দিতে চাই",
+      "text_en": "I want to give voice commands in Bengali"
+    },
+    {
+      "id": "profile-settings-123",
+      "feature_id": "451",
+      "feature": "Bangla & English Voice Commands",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "ইংরেজিতে ভয়েসে নির্দেশ দিলে কি বুঝবে?",
+      "text_en": "Will you understand if I give instructions by voice in English?"
+    },
+    {
+      "id": "profile-settings-124",
+      "feature_id": "473",
+      "feature": "Voice Scheduling & Calendar Control",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "ভয়েসে ক্যালেন্ডারে ইভেন্ট যোগ করো",
+      "text_en": "Add an event to the calendar by voice"
+    },
+    {
+      "id": "profile-settings-125",
+      "feature_id": "473",
+      "feature": "Voice Scheduling & Calendar Control",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "মুখে বলে মিটিং ঠিক করো",
+      "text_en": "Fix a meeting by speaking"
+    },
+    {
+      "id": "profile-settings-126",
+      "feature_id": "462",
+      "feature": "Voice Notes to Tasks, Shopping & Reminders",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "ভয়েস নোট থেকে কাজের তালিকা বানিয়ে দাও",
+      "text_en": "Make a task list from the voice note"
+    },
+    {
+      "id": "profile-settings-127",
+      "feature_id": "462",
+      "feature": "Voice Notes to Tasks, Shopping & Reminders",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "মুখে বলে বাজারের তালিকা বানাও",
+      "text_en": "Make the shopping list by speaking"
+    },
+    {
+      "id": "profile-settings-128",
+      "feature_id": "475",
+      "feature": "Emergency Voice Help & Quick Shortcuts",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "ভয়েসে জরুরি সাহায্য চাই",
+      "text_en": "I need emergency help by voice"
+    },
+    {
+      "id": "profile-settings-129",
+      "feature_id": "475",
+      "feature": "Emergency Voice Help & Quick Shortcuts",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "দ্রুত সাহায্যের শর্টকাট বানিয়ে দাও",
+      "text_en": "Make a shortcut for quick help"
+    },
+    {
+      "id": "profile-settings-130",
+      "feature_id": "607",
+      "feature": "Accessible Voice and Easy Mode for Persons with Disabilities",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "সহজ মোড চালু করে দাও",
+      "text_en": "Turn on the easy mode"
+    },
+    {
+      "id": "profile-settings-131",
+      "feature_id": "607",
+      "feature": "Accessible Voice and Easy Mode for Persons with Disabilities",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "ভয়েসে সবকিছু চালাতে চাই",
+      "text_en": "I want to operate everything by voice"
+    },
+    {
+      "id": "profile-settings-132",
+      "feature_id": "612",
+      "feature": "Voice-Only Mode for People with Low Literacy",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "শুধু ভয়েসে ব্যবহার করতে চাই",
+      "text_en": "I want to use it by voice only"
+    },
+    {
+      "id": "profile-settings-133",
+      "feature_id": "612",
+      "feature": "Voice-Only Mode for People with Low Literacy",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "লেখা ছাড়া ভয়েসে সব কাজ করতে চাই",
+      "text_en": "I want to do all the work by voice without writing"
+    },
+    {
+      "id": "profile-settings-134",
+      "feature_id": "461",
+      "feature": "Bangla–English Translation",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "বাংলা থেকে ইংরেজিতে অনুবাদ করে দাও",
+      "text_en": "Translate from Bengali to English"
+    },
+    {
+      "id": "profile-settings-135",
+      "feature_id": "461",
+      "feature": "Bangla–English Translation",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "ইংরেজি থেকে বাংলায় অনুবাদ করো",
+      "text_en": "Translate from English to Bengali"
+    },
+    {
+      "id": "profile-settings-136",
+      "feature_id": "240",
+      "feature": "Bengali-English Translation",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "এই লেখাটা ইংরেজিতে অনুবাদ করে দাও",
+      "text_en": "Translate this writing into English"
+    },
+    {
+      "id": "profile-settings-137",
+      "feature_id": "240",
+      "feature": "Bengali-English Translation",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "বাংলা বাক্যটা ইংরেজিতে বলো",
+      "text_en": "Say the Bengali sentence in English"
+    },
+    {
+      "id": "profile-settings-138",
+      "feature_id": "469",
+      "feature": "Quick Answers",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "একটা দ্রুত উত্তর দাও",
+      "text_en": "Give me a quick answer"
+    },
+    {
+      "id": "profile-settings-139",
+      "feature_id": "469",
+      "feature": "Quick Answers",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "সংক্ষেপে বলো",
+      "text_en": "Tell me briefly"
+    }
+  ]
+}
