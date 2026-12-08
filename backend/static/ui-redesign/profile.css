@@ -1,0 +1,81 @@
+/* ============================================================
+   Profile — god-level elevation (ui-redesign, 2026-12-03).
+   The Facebook-style rebuild (2026-12-02) was already premium:
+   gradient cover, camera overlays, bio pencil, Intro card,
+   hobby chips. This file only elevates what was still flat:
+   hero depth, empty-cover richness, intro-row polish, avatar
+   ring. White glass cards + blue accent only; all colours via
+   design tokens so dark mode keeps working. No behaviour change.
+   Loaded after styles.css; coordinator adds the <link> at merge.
+   ============================================================ */
+
+/* --- Hero card: layered depth instead of a flat white box --- */
+.pf-hero{
+  box-shadow:var(--shadow-md), var(--shadow-glow);
+  border-radius:var(--radius-xl);
+}
+.pf-hero:hover{box-shadow:var(--shadow-lg), var(--shadow-glow)}
+
+/* --- Empty cover (no photo yet): richer than a flat gradient.
+     Only the placeholder div, never a real photo (img.cover). --- */
+div.cover{
+  background:
+    radial-gradient(420px 180px at 18% -10%, rgba(255,255,255,.34), rgba(255,255,255,0) 62%),
+    radial-gradient(520px 240px at 88% 118%, rgba(96,165,250,.55), rgba(96,165,250,0) 62%),
+    linear-gradient(115deg,#2563EB 0%,#1E40AF 55%,#172554 100%);
+}
+div.cover::after{
+  content:"";position:absolute;inset:0;
+  background-image:radial-gradient(rgba(255,255,255,.16) 1px, transparent 1.4px);
+  background-size:22px 22px;opacity:.5;pointer-events:none;
+}
+.cover-wrap{overflow:hidden;border-radius:var(--radius-xl) var(--radius-xl) 0 0}
+
+/* --- Avatar: soft blue ring glow + deeper shadow --- */
+.profile-ava,.profile-ava-fallback{
+  box-shadow:0 0 0 4px var(--surface), 0 0 0 6px rgba(37,99,235,.28), var(--shadow-md);
+}
+.pf-ava-cam,.pf-cover-cam{
+  background:rgba(255,255,255,.92);
+  -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
+  border:1px solid rgba(255,255,255,.7);
+  box-shadow:0 4px 14px rgba(0,0,0,.30);
+}
+.pf-ava-cam:hover,.pf-cover-cam:hover{transform:scale(1.1)}
+
+/* --- Name / bio hierarchy --- */
+.pf-hero .profile-head h1{font-size:32px;letter-spacing:-.025em}
+.pf-bio{font-size:16px;line-height:1.55}
+.pf-hero .profile-head .muted{font-size:14.5px}
+.pf-edit-btn{margin-top:14px}
+.pf-edit-btn:hover{border-color:var(--accent);color:var(--accent-text)}
+
+/* --- Intro card: icon chips, row dividers, hover --- */
+.pf-intro{box-shadow:var(--shadow), var(--shadow-glow)}
+.pf-intro-row{
+  padding:9px 10px;margin:0 -10px;border-radius:12px;
+  border-top:1px solid var(--border);
+  transition:background .15s var(--ease);
+}
+.pf-intro-row:first-of-type{border-top:none}
+.pf-intro-row:hover{background:var(--surface-2)}
+.pf-intro-ic{
+  flex:none;width:30px;height:30px;border-radius:10px;margin-top:-3px;
+  display:grid;place-items:center;
+  background:var(--accent-soft);color:var(--accent-text);
+}
+.pf-intro-ic svg{width:16px;height:16px}
+.pf-hobby-chip{
+  font-weight:700;padding:5px 12px;
+  box-shadow:inset 0 0 0 1px rgba(37,99,235,.18);
+  transition:transform .15s var(--ease), box-shadow .15s var(--ease);
+}
+.pf-hobby-chip:hover{transform:translateY(-1px);box-shadow:var(--shadow-sm), inset 0 0 0 1px rgba(37,99,235,.25)}
+
+/* --- My posts card: same depth language as Intro --- */
+.pf-posts{box-shadow:var(--shadow), var(--shadow-glow)}
+
+@media (max-width:640px){
+  .pf-hero .profile-head h1{font-size:26px}
+  .profile-ava,.profile-ava-fallback{width:104px;height:104px}
+}

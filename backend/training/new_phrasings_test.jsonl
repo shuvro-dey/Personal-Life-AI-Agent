@@ -1,0 +1,48 @@
+{"text": "I need a paragraph on the importance of trees for my class work", "label": "assignment", "note": "new-phrasing test only, not training data"}
+{"text": "help me draft my physics lab report", "label": "assignment", "note": "new-phrasing test only, not training data"}
+{"text": "আমার ইতিহাস অ্যাসাইনমেন্টের জন্য একটা ভূমিকা লিখে দাও", "label": "assignment", "note": "new-phrasing test only, not training data"}
+{"text": "what is 15 percent of 2400", "label": "calc", "note": "new-phrasing test only, not training data"}
+{"text": "৮৪ ভাগ ৭ কত হয়", "label": "calc", "note": "new-phrasing test only, not training data"}
+{"text": "add 1250 and 875 together", "label": "calc", "note": "new-phrasing test only, not training data"}
+{"text": "which day of the week is it today", "label": "datetime", "note": "new-phrasing test only, not training data"}
+{"text": "আজ তারিখ কত", "label": "datetime", "note": "new-phrasing test only, not training data"}
+{"text": "what time is it right now", "label": "datetime", "note": "new-phrasing test only, not training data"}
+{"text": "paid 120 taka for rickshaw fare", "label": "expense_add", "note": "new-phrasing test only, not training data"}
+{"text": "lunch cost me 250 taka today", "label": "expense_add", "note": "new-phrasing test only, not training data"}
+{"text": "আজ বাজারে ৮০০ টাকা খরচ করলাম", "label": "expense_add", "note": "new-phrasing test only, not training data"}
+{"text": "show me everything I spent money on this week", "label": "expense_list", "note": "new-phrasing test only, not training data"}
+{"text": "আমার খরচের তালিকাটা দেখাও", "label": "expense_list", "note": "new-phrasing test only, not training data"}
+{"text": "list all my expenses", "label": "expense_list", "note": "new-phrasing test only, not training data"}
+{"text": "how much did I spend in total this month", "label": "expense_total", "note": "new-phrasing test only, not training data"}
+{"text": "এই সপ্তাহে মোট কত খরচ হলো", "label": "expense_total", "note": "new-phrasing test only, not training data"}
+{"text": "add up all my spending", "label": "expense_total", "note": "new-phrasing test only, not training data"}
+{"text": "good afternoon everyone", "label": "greeting", "note": "new-phrasing test only, not training data"}
+{"text": "আসসালামু আলাইকুম, কেমন আছো", "label": "greeting", "note": "new-phrasing test only, not training data"}
+{"text": "hey there", "label": "greeting", "note": "new-phrasing test only, not training data"}
+{"text": "what things can you do for me", "label": "help", "note": "new-phrasing test only, not training data"}
+{"text": "আমি কী কী করতে পারবো তোমার দিয়ে", "label": "help", "note": "new-phrasing test only, not training data"}
+{"text": "show me what you are capable of", "label": "help", "note": "new-phrasing test only, not training data"}
+{"text": "what is the number for the ambulance service", "label": "number", "note": "new-phrasing test only, not training data"}
+{"text": "পুলিশের হেল্পলাইন নম্বর কত", "label": "number", "note": "new-phrasing test only, not training data"}
+{"text": "give me the number to call for fire emergencies", "label": "number", "note": "new-phrasing test only, not training data"}
+{"text": "where can I find the National Museum", "label": "place", "note": "new-phrasing test only, not training data"}
+{"text": "চট্টগ্রাম বিশ্ববিদ্যালয় কোথায় অবস্থিত", "label": "place", "note": "new-phrasing test only, not training data"}
+{"text": "how do I get to Cox's Bazar", "label": "place", "note": "new-phrasing test only, not training data"}
+{"text": "ping me at 7 in the morning to take my medicine", "label": "reminder_create", "note": "new-phrasing test only, not training data"}
+{"text": "আগামীকাল সকালে আমাকে ঘুম থেকে উঠতে মনে করিয়ে দিও", "label": "reminder_create", "note": "new-phrasing test only, not training data"}
+{"text": "do not let me forget my 3pm meeting", "label": "reminder_create", "note": "new-phrasing test only, not training data"}
+{"text": "I already took my medicine, mark it done", "label": "reminder_done", "note": "new-phrasing test only, not training data"}
+{"text": "ওই রিমাইন্ডারটা শেষ, মুছে ফেলো", "label": "reminder_done", "note": "new-phrasing test only, not training data"}
+{"text": "done with the morning reminder", "label": "reminder_done", "note": "new-phrasing test only, not training data"}
+{"text": "what am I supposed to remember today", "label": "reminder_list", "note": "new-phrasing test only, not training data"}
+{"text": "আমার সব রিমাইন্ডারগুলো দেখাও", "label": "reminder_list", "note": "new-phrasing test only, not training data"}
+{"text": "show my pending reminders", "label": "reminder_list", "note": "new-phrasing test only, not training data"}
+{"text": "how do you say thank you in Bangla", "label": "translate", "note": "new-phrasing test only, not training data"}
+{"text": "এই বাক্যটা ইংরেজিতে অনুবাদ করো", "label": "translate", "note": "new-phrasing test only, not training data"}
+{"text": "translate this sentence to English for me", "label": "translate", "note": "new-phrasing test only, not training data"}
+{"text": "will it rain in Sylhet tomorrow", "label": "weather", "note": "new-phrasing test only, not training data"}
+{"text": "চট্টগ্রামে আজ গরম কেমন", "label": "weather", "note": "new-phrasing test only, not training data"}
+{"text": "is it going to be cold tonight in Dhaka", "label": "weather", "note": "new-phrasing test only, not training data"}
+{"text": "who was Kazi Nazrul Islam", "label": "wiki", "note": "new-phrasing test only, not training data"}
+{"text": "tell me about the Amazon rainforest", "label": "wiki", "note": "new-phrasing test only, not training data"}
+{"text": "বঙ্গবন্ধু কে ছিলেন", "label": "wiki", "note": "new-phrasing test only, not training data"}

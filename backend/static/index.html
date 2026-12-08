@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="bn" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Personal Life AI Assistant — social media and everyday help in one app. Bengali and English.">
+<title>AIVERSE — Personal Life AI Assistant</title>
+<link rel="icon" type="image/svg+xml" href="/static/favicon.svg">
+<link rel="stylesheet" href="/static/styles.css?v=321">
+<link rel="stylesheet" href="/static/ui-redesign/friends.css?v=1">
+<link rel="stylesheet" href="/static/ui-redesign/groups.css?v=1">
+<link rel="stylesheet" href="/static/ui-redesign/ai.css?v=2">
+<link rel="stylesheet" href="/static/ui-redesign/feed.css?v=1">
+<link rel="stylesheet" href="/static/ui-redesign/dashboard.css?v=1">
+<link rel="stylesheet" href="/static/ui-redesign/audit.css?v=1">
+<link rel="stylesheet" href="/static/ui-redesign/features.css?v=1">
+<link rel="stylesheet" href="/static/ui-redesign/storage.css?v=1">
+<link rel="stylesheet" href="/static/ui-redesign/map.css?v=1">
+<link rel="stylesheet" href="/static/ui-redesign/profile.css?v=1">
+<link rel="stylesheet" href="/static/ui-redesign/settings.css?v=1">
+<link rel="stylesheet" href="/static/ui-redesign/messages.css?v=1">
+<link rel="stylesheet" href="/static/ui-redesign/email.css?v=1">
+<link rel="stylesheet" href="/static/ui-redesign/zerotouch.css?v=1">
+<link rel="stylesheet" href="/static/ui-redesign/demo-eve.css?v=1">
+<link rel="stylesheet" href="/static/aiverse.css?v=1">
+<meta name="theme-color" content="#2563EB">
+</head>
+<body>
+<!-- Blue gradient used by the active reaction icons (reactions, v3.1.2). -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="rxGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2563EB"/><stop offset="1" stop-color="#38BDF8"/></linearGradient></defs></svg>
+<!-- Shown (by the inline script at the bottom) only if styles.css or app.js
+     failed to load. Inline styles only, so it is visible even with no CSS. -->
+<div id="load-error-banner" hidden style="display:none;position:fixed;top:0;left:0;right:0;z-index:9999;background:#b91c1c;color:#fff;font-family:system-ui,sans-serif;font-size:15px;line-height:1.5;padding:12px 16px;box-sizing:border-box">
+  <strong>⚠️ পেজের স্টাইল / স্ক্রিপ্ট লোড হয়নি — The page's styles/scripts did not load.</strong><br>
+  ১) আনজিপ করা app ফোল্ডার থেকে <code>python3 server.py</code> চালান (VS Code Live Server ব্যবহার করবেন না — do NOT use VS Code Live Server)।<br>
+  ২) ব্রাউজারে খুলুন <code>http://localhost:8000</code> (অন্য পোর্ট হলে সেই পোর্ট — or your PORT)।<br>
+  ৩) Hard refresh করুন: <code>Ctrl+Shift+R</code> (Mac-এ Cmd+Shift+R)।<br>
+  ৪) নিশ্চিত করুন আপনি FINAL ZIP (<code>Personal-Life-AI-Agent-FINAL.zip</code>) আনজিপ করেছেন, পুরোনো v1/v2 ZIP নয়।
+</div>
+<a class="skip-link" href="#view" data-i18n="skip">Skip to content</a>
+
+<header class="topbar" id="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#/dashboard" aria-label="Home">
+      <span class="brand-mark" aria-hidden="true">✦</span>
+      <span class="brand-text"><strong data-brand-name>Personal Life AI Assistant</strong><small data-brand-tag>AI Personal Life Assistant</small></span>
+    </a>
+    <div class="search-wrap">
+      <label class="visually-hidden" for="global-search" data-i18n="searchLabel">Search people</label>
+      <input id="global-search" type="search" autocomplete="off" data-i18n-ph="searchPh" placeholder="Search people…">
+      <div class="search-results" id="search-results" hidden></div>
+    </div>
+    <div class="topbar-actions">
+      <button class="icon-btn" id="lang-toggle" type="button" aria-label="Switch language">EN / বাং</button>
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle dark mode">◐</button>
+      <button class="icon-btn" id="notif-btn" type="button" aria-label="Notifications"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span class="notif-dot" id="notif-dot" hidden></span></button>
+      <a class="avatar-btn" href="#/profile" id="avatar-btn" aria-label="My profile"><img id="avatar-img" src="" alt="" hidden><span id="avatar-fallback">?</span></a>
+    </div>
+  </div>
+  <div class="notif-panel" id="notif-panel" hidden></div>
+</header>
+
+<div class="layout">
+  <aside class="sidebar" id="sidebar" aria-label="Main navigation">
+    <nav id="main-nav"></nav>
+    <div class="sidebar-card card-ai">
+      <p class="sidebar-card-title" data-i18n="aiCardTitle">Your AI assistant</p>
+      <p class="sidebar-card-text" data-i18n="aiCardText">Ask in Bengali or English. Nothing is sent or posted without your approval.</p>
+      <a class="btn btn-primary btn-block" href="#/ai" data-i18n="askAi">Ask the AI</a>
+    </div>
+    <div class="sidebar-card sidebar-card-muted">
+      <p class="sidebar-card-title" data-i18n="phase2Title">Coming in Phase 3</p>
+      <p class="sidebar-card-text" data-i18n="phase2Text">The remaining features need live external services or official data — they are listed honestly, not faked.</p>
+      <a class="link" href="#/features" data-i18n="seeAllFeatures">See all 630 features</a>
+    </div>
+    <p class="sidebar-foot" data-i18n="sidebarFoot">Free forever. No paid API. Your data stays yours.</p>
+  </aside>
+
+  <main class="main" id="main">
+    <div id="view" class="view" tabindex="-1"></div>
+  </main>
+</div>
+
+<nav class="bottomnav" id="bottomnav" aria-label="Mobile navigation"></nav>
+
+<div class="toast-stack" id="toasts" aria-live="polite"></div>
+<div class="modal-root" id="modal-root" hidden></div>
+
+<script src="/static/v2/cardkit.js?v=321"></script>
+<script src="/static/aiverse.js?v=1"></script>
+<script src="/static/app.js?v=322"></script>
+<script>
+/* Static-load guard (no external dependency): ~2s after load, check that
+   styles.css applied (it sets body margin to 0) and that app.js ran
+   (it sets window.__APP_LOADED__). If either failed, show the banner. */
+setTimeout(function () {
+  var cssOK = false;
+  try { cssOK = getComputedStyle(document.body).marginTop === '0px'; } catch (e) { cssOK = false; }
+  var jsOK = !!window.__APP_LOADED__;
+  if (cssOK && jsOK) return;
+  var b = document.getElementById('load-error-banner');
+  if (b) { b.hidden = false; b.style.display = 'block'; }
+}, 2000);
+</script>
+</body>
+</html>

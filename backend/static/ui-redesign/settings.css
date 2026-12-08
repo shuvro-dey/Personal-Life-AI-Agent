@@ -1,0 +1,110 @@
+/* ============================================================
+   Settings — god-level elevation (ui-redesign, 2026-12-03).
+   Before: stacked flat white cards, bare selects, plain switch.
+   After: identity hero, layered-depth cards with staggered
+   entrance, polished selects, highlighted location row,
+   rose-tinted danger zone. White glass cards + blue accent
+   only (blue-limit rule); all colours via design tokens so
+   dark mode keeps working. No behaviour change; every control
+   keeps its id and handler. Loaded after styles.css; the
+   coordinator adds the <link> at merge.
+   ============================================================ */
+
+/* --- Entrance: cards rise in, staggered --- */
+.st-page .st-card{animation:stRise .45s var(--ease) both}
+.st-page .st-card:nth-of-type(2){animation-delay:.06s}
+.st-page .st-card:nth-of-type(3){animation-delay:.12s}
+.st-page .st-card:nth-of-type(4){animation-delay:.18s}
+.st-page .st-card:nth-of-type(5){animation-delay:.24s}
+@keyframes stRise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+
+/* --- Identity hero: who these settings belong to --- */
+.st-hero{
+  display:flex;align-items:center;gap:16px;
+  background:
+    radial-gradient(360px 130px at 88% -30%, rgba(96,165,250,.28), rgba(96,165,250,0) 70%),
+    linear-gradient(120deg, var(--accent-pale), var(--surface) 55%);
+  border:1px solid var(--border);border-radius:var(--radius-xl);
+  padding:18px 20px;margin-bottom:var(--space-2);
+  box-shadow:var(--shadow), var(--shadow-glow);
+}
+.st-hero-ava{
+  flex:none;width:64px;height:64px;border-radius:50%;
+  display:grid;place-items:center;overflow:hidden;
+  background:linear-gradient(135deg,var(--accent-bright),var(--accent-strong));
+  color:#fff;font-size:26px;font-weight:800;
+  border:3px solid var(--surface);
+  box-shadow:0 0 0 2px rgba(37,99,235,.30), var(--shadow);
+}
+.st-hero-ava img{width:100%;height:100%;object-fit:cover}
+.st-hero-info{flex:1;min-width:0}
+.st-hero-info strong{display:block;font-size:19px;letter-spacing:-.01em;line-height:1.25}
+.st-hero-info span{display:block;color:var(--muted);font-size:13.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.st-hero .btn{flex:none}
+
+/* --- Cards: deeper than base .crd, gentle lift on hover --- */
+.st-page .st-card{
+  border-radius:var(--radius-xl);
+  box-shadow:var(--shadow), var(--shadow-glow);
+}
+.st-page .st-card:hover{transform:translateY(-2px);box-shadow:var(--shadow-md), var(--shadow-glow)}
+.st-page .crd-head{padding:20px 20px 12px}
+.st-page .crd-body{padding:2px 20px 20px}
+.st-page .crd-foot{padding:0 20px 18px}
+
+/* --- Preferences: two-column selects on desktop, custom chevron --- */
+.st-grid-2{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+.st-page .field select{
+  appearance:none;-webkit-appearance:none;
+  padding-right:42px;cursor:pointer;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%235D6A65' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;background-position:right 14px center;
+  box-shadow:var(--shadow-xs);
+}
+.st-page .field select:hover{border-color:var(--accent-bright)}
+.st-page .field select:focus{box-shadow:var(--ring)}
+
+/* --- Location row: highlighted soft panel, switch gets presence --- */
+.st-loc-row{
+  background:var(--surface-2);
+  border:1px solid var(--border);border-radius:14px;
+  padding:14px 16px;margin-bottom:16px;
+  transition:border-color .2s var(--ease), box-shadow .2s var(--ease);
+}
+.st-loc-row:hover{border-color:var(--border-strong)}
+.st-loc-row .switch{margin-bottom:0 !important;width:100%}
+.st-loc-row .switch-track{box-shadow:var(--shadow-xs)}
+.st-page button[type="submit"]{box-shadow:var(--shadow-accent);padding:12px 26px}
+
+/* --- Export card: green-tinted icon already; give the button air --- */
+.st-export .crd-foot{padding-top:2px}
+
+/* --- Phase-3 card: coming-soon pills get depth --- */
+.st-phase2 .row-actions .btn{
+  background:var(--surface-2);box-shadow:var(--shadow-xs);
+}
+.st-phase2 .row-actions .btn:hover{transform:translateY(-1px);box-shadow:var(--shadow-sm)}
+
+/* --- Danger zone: rose tint, never a blue fill --- */
+.st-danger{
+  background:color-mix(in srgb, var(--danger) 4%, var(--surface));
+  border-color:color-mix(in srgb, var(--danger) 32%, var(--border));
+}
+.st-danger:hover{border-color:color-mix(in srgb, var(--danger) 45%, var(--border))}
+.st-danger .crd-ico{
+  background:var(--danger-soft);color:var(--danger);
+  box-shadow:inset 0 0 0 1px color-mix(in srgb, var(--danger) 25%, transparent);
+}
+.st-danger .btn-danger{box-shadow:0 8px 18px -8px rgba(179,38,30,.55)}
+
+/* --- Log out: full-width pill on small screens, clear separation --- */
+.st-logout{margin:6px 0 24px}
+.st-logout .btn{box-shadow:var(--shadow-sm)}
+.st-logout .btn:hover{border-color:var(--danger);color:var(--danger)}
+
+@media (max-width:640px){
+  .st-grid-2{grid-template-columns:1fr}
+  .st-hero{flex-wrap:wrap}
+  .st-hero .btn{width:100%}
+  .st-page button[type="submit"]{width:100%}
+}

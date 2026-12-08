@@ -1,0 +1,427 @@
+/* ============================================================
+   Dashboard (#/dashboard) — god-level premium pass.
+   Scoped ENTIRELY under .dash-redesign so no other section is
+   touched. White glass cards + blue accent only (blue-limit rule:
+   blue is the hero + primary buttons + key highlights, never a
+   fill for the whole page). All colours come from the design
+   tokens in styles.css, so light + dark themes both work.
+   No behaviour changes — classes and layout hooks only.
+   ============================================================ */
+
+/* ---------- entrance (subtle, staggered) ---------- */
+@keyframes dashFadeUp {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: none; }
+}
+.dash-redesign > .dash-page-head,
+.dash-redesign > .dash-welcome-hero,
+.dash-redesign > .stat-grid,
+.dash-redesign > .chart-row,
+.dash-redesign > .dash-grid {
+  animation: dashFadeUp .45s var(--ease) both;
+}
+.dash-redesign > .stat-grid { animation-delay: .06s; }
+.dash-redesign > .chart-row { animation-delay: .12s; }
+.dash-redesign > .dash-grid { animation-delay: .18s; }
+.dash-redesign > .dash-start-grid { animation-delay: .06s; }
+
+/* ---------- page head: glass hero band + live date chip ---------- */
+.dash-redesign .dash-page-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  background:
+    linear-gradient(135deg, color-mix(in srgb, var(--accent) 7%, var(--surface)) 0%, var(--surface) 55%),
+    var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  padding: 20px 22px 18px;
+  margin-bottom: 18px;
+}
+.dash-redesign .dash-page-head h1 { margin-bottom: 4px; }
+.dash-redesign .dash-page-head h1::after {
+  width: 64px;
+  height: 5px;
+  background: linear-gradient(90deg, var(--accent-bright), var(--accent) 60%, var(--accent-deep));
+}
+.dash-redesign .dash-page-head p { margin: 0; }
+.dash-date-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  flex: 0 0 auto;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  box-shadow: var(--shadow-sm);
+  padding: 9px 15px;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--text);
+  white-space: nowrap;
+}
+.dash-date-chip::before {
+  content: "";
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--accent-bright), var(--accent));
+  box-shadow: 0 0 0 3px var(--accent-soft);
+  flex-shrink: 0;
+}
+
+/* ---------- welcome hero (fresh users): layered blue, glow ---------- */
+.dash-redesign .dash-welcome-hero {
+  background:
+    radial-gradient(420px 160px at 88% -40%, rgba(96, 165, 250, .55), transparent 65%),
+    radial-gradient(300px 140px at 8% 120%, rgba(29, 78, 216, .5), transparent 60%),
+    linear-gradient(135deg, #60A5FA 0%, #2563EB 48%, #1D4ED8 78%, #1E40AF 100%);
+  border: none;
+  border-radius: 22px;
+  box-shadow: var(--shadow-accent), var(--shadow-md);
+  padding: 28px 26px 24px;
+  margin-bottom: 18px;
+  text-align: left;
+  overflow: hidden;
+  position: relative;
+}
+.dash-redesign .dash-welcome-hero::before { display: none; }
+.dash-redesign .dash-welcome-hero::after {
+  content: "";
+  position: absolute;
+  width: 260px;
+  height: 260px;
+  border: 1.5px solid rgba(255, 255, 255, .16);
+  border-radius: 50%;
+  top: -130px;
+  right: -70px;
+  box-shadow: 0 0 0 30px rgba(255, 255, 255, .05), 0 0 0 60px rgba(255, 255, 255, .03);
+  pointer-events: none;
+}
+.dash-redesign .dash-welcome-hero h1 {
+  color: #fff;
+  margin: 0 0 6px;
+  font-size: 30px;
+  letter-spacing: -.02em;
+}
+.dash-redesign .dash-welcome-hero .dash-welcome-sub {
+  display: block;
+  color: rgba(255, 255, 255, .88);
+  font-size: 15px;
+  font-weight: 400;
+  letter-spacing: 0;
+  text-transform: none;
+}
+.dash-redesign .dash-welcome-hero .dash-welcome-star {
+  float: right;
+  font-size: 34px;
+  line-height: 1;
+  color: rgba(255, 255, 255, .6);
+  text-shadow: 0 0 18px rgba(255, 255, 255, .55);
+}
+
+/* ---------- stat cards: icon chip, hierarchy, hover lift ---------- */
+.dash-redesign .stat-grid { gap: 16px; }
+.dash-redesign .dash-stat {
+  text-align: left;
+  padding: 18px 16px 16px;
+  border-radius: 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.dash-redesign .dash-stat::before { opacity: 1; }
+.dash-redesign .dash-stat:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--border-strong);
+}
+.dash-stat-ico {
+  width: 44px;
+  height: 44px;
+  border-radius: 13px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  margin: 0 0 12px;
+  background: color-mix(in srgb, var(--tint, #64748B) 13%, var(--surface));
+  color: var(--tint, #64748B);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--tint, #64748B) 22%, transparent);
+}
+.dash-redesign .dash-stat .dash-stat-ico { display: grid; }
+.dash-redesign .dash-stat > .dash-stat-ico { margin-top: 0; }
+.dash-stat-ico svg { width: 21px; height: 21px; }
+.dash-redesign .dash-stat b {
+  font-size: 30px;
+  line-height: 1.1;
+  letter-spacing: -.02em;
+}
+/* The count-up number is a <span> inside <b>: base .crd-stat span would
+   shrink it to 12px — inherit the big numeral size instead. */
+.dash-redesign .dash-stat b > span {
+  font-size: inherit;
+  color: inherit;
+  display: inline;
+  margin-top: 0;
+}
+.dash-redesign .dash-stat > span:not(.dash-stat-ico):not(.dash-stat-note) {
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--text);
+  margin-top: 3px;
+}
+.dash-redesign .dash-stat .dash-stat-note {
+  font-size: 12.5px;
+  font-weight: 400;
+  color: var(--muted);
+  line-height: 1.5;
+  margin-top: 7px;
+}
+.dash-redesign .dash-stat-empty b { color: var(--muted); }
+.dash-redesign .dash-stat-empty .dash-stat-ico { opacity: .75; }
+
+/* ---------- hero stat: deeper gradient, rings, frosted sparkline ---------- */
+.dash-redesign .dash-hero-stat {
+  background:
+    radial-gradient(300px 130px at 90% -30%, rgba(96, 165, 250, .6), transparent 60%),
+    linear-gradient(135deg, #60A5FA 0%, #2563EB 48%, #1D4ED8 78%, #1E40AF 100%);
+  border: none;
+  border-radius: 18px;
+  box-shadow: var(--shadow-accent), var(--shadow-md);
+  padding: 20px 18px 16px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.dash-redesign .dash-hero-stat::before { display: none; }
+.dash-redesign .dash-hero-stat::after {
+  content: "";
+  position: absolute;
+  width: 190px;
+  height: 190px;
+  border: 1.5px solid rgba(255, 255, 255, .16);
+  border-radius: 50%;
+  top: -95px;
+  right: -55px;
+  box-shadow: 0 0 0 24px rgba(255, 255, 255, .05), 0 0 0 48px rgba(255, 255, 255, .03);
+  pointer-events: none;
+}
+.dash-redesign .dash-hero-stat:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 32px -10px rgba(37, 99, 235, .55), var(--shadow-md);
+}
+.dash-redesign .dash-hero-stat b {
+  font-size: 34px;
+  line-height: 1.05;
+  letter-spacing: -.02em;
+}
+.dash-redesign .dash-hero-stat > span:not(.trend-chip):not(.stat-spark) {
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: rgba(255, 255, 255, .88);
+  margin-top: 3px;
+}
+.dash-redesign .dash-hero-stat .trend-chip {
+  margin-top: 10px;
+  background: rgba(255, 255, 255, .22);
+  color: #fff;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .25);
+}
+.dash-redesign .dash-hero-stat .stat-spark {
+  margin-top: 12px;
+  width: 100%;
+  background: rgba(255, 255, 255, .14);
+  border: 1px solid rgba(255, 255, 255, .16);
+  border-radius: 12px;
+  padding: 8px 10px 4px;
+}
+.dash-redesign .dash-hero-stat .stat-spark svg { height: 42px; }
+
+/* ---------- chart cards: depth, chart well, legend rows ---------- */
+.dash-redesign .chart-row { gap: 16px; }
+.dash-redesign .dash-chart-card,
+.dash-redesign .dash-panel {
+  border-radius: var(--radius-lg);
+  transition: box-shadow .25s var(--ease), transform .25s var(--ease), border-color .25s var(--ease);
+}
+.dash-redesign .dash-chart-card:hover,
+.dash-redesign .dash-panel:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--border-strong);
+}
+.dash-redesign .dash-chart-card .crd-head,
+.dash-redesign .dash-panel .crd-head { padding: 18px 20px 12px; }
+.dash-redesign .dash-chart-card .crd-body { padding: 2px 20px 20px; }
+.dash-redesign .area-svg {
+  background: linear-gradient(180deg, var(--surface-2), transparent 85%);
+  border-radius: 14px;
+  padding: 12px 8px 4px;
+}
+.dash-redesign .donut {
+  filter: drop-shadow(0 12px 20px rgba(37, 99, 235, .18));
+}
+.dash-redesign .legend-row {
+  padding: 8px 10px;
+  border-radius: 10px;
+  transition: background .15s var(--ease);
+}
+.dash-redesign .legend-row:hover { background: var(--surface-2); }
+
+/* ---------- lower panels: layout, rows, divider ---------- */
+.dash-redesign .dash-grid { align-items: start; gap: 16px; }
+.dash-redesign .dash-panel .crd-body { padding: 2px 20px 20px; }
+.dash-redesign .dash-panel .crd-row {
+  padding: 12px 10px;
+  border-radius: 12px;
+}
+.dash-redesign .dash-panel .crd-row:hover {
+  background: var(--surface-2);
+  transform: translateX(2px);
+}
+.dash-redesign .dash-panel .crd-row .crd-tile {
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--tint, #64748B) 22%, transparent), var(--shadow-xs);
+}
+.dash-redesign .dash-panel .divider {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--border-strong), transparent);
+  margin: 16px 0;
+  border: none;
+}
+.dash-total30 {
+  font-size: 15px;
+  padding: 12px 14px;
+  margin: 0 0 4px;
+  background: var(--accent-pale);
+  border-radius: 12px;
+  line-height: 1.4;
+}
+.dash-total30 strong { color: var(--accent-text); }
+
+/* ---------- forms: polished inputs + full-width primary button ---------- */
+.dash-redesign .dash-form .field { margin-bottom: 14px; }
+.dash-redesign .dash-form .field label {
+  font-weight: 700;
+  font-size: 13.5px;
+  color: var(--text);
+  margin-bottom: 7px;
+  display: block;
+}
+.dash-redesign .dash-form input {
+  height: 46px;
+  border-radius: 12px;
+  border: 1px solid var(--border-strong);
+  padding: 0 14px;
+  box-shadow: var(--shadow-xs);
+  transition: border-color .18s var(--ease), box-shadow .18s var(--ease);
+}
+.dash-redesign .dash-form input:hover { border-color: var(--accent-bright); }
+.dash-redesign .dash-form input:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: var(--ring);
+}
+.dash-redesign .dash-form input::placeholder { color: var(--faint); }
+.dash-redesign .dash-form .btn-primary {
+  width: 100%;
+  min-height: 46px;
+  border-radius: 12px;
+  font-size: 15px;
+  box-shadow: var(--shadow-accent);
+  transition: transform .18s var(--ease), box-shadow .18s var(--ease), filter .18s var(--ease);
+}
+.dash-redesign .dash-form .btn-primary:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.05);
+}
+.dash-redesign .dash-form .btn-primary:active { transform: translateY(0) scale(.99); }
+
+/* ---------- AI card: gradient border + glow ---------- */
+.dash-redesign .dash-ai-card {
+  border: 1px solid transparent;
+  background:
+    linear-gradient(var(--surface), var(--surface)) padding-box,
+    linear-gradient(135deg, var(--accent-bright), var(--accent) 60%, var(--accent-deep)) border-box;
+  box-shadow: var(--shadow-glow);
+}
+.dash-redesign .dash-ai-card .btn-primary { box-shadow: var(--shadow-accent); }
+
+/* ---------- getting-started cards (fresh users): equal height, lift ---------- */
+.dash-redesign .dash-start-grid { align-items: stretch; }
+.dash-redesign .dash-start-card {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 0;
+}
+.dash-redesign .dash-start-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--border-strong);
+}
+.dash-redesign .dash-start-card .crd-head { padding: 18px 18px 10px; }
+.dash-redesign .dash-start-card .crd-foot {
+  margin-top: auto;
+  padding: 6px 18px 18px;
+}
+.dash-redesign .dash-start-card .btn-primary { box-shadow: var(--shadow-accent); }
+
+/* ---------- empty states: soft solid well, no harsh dashed box ---------- */
+.dash-redesign .crd-empty {
+  border: 1px solid var(--border);
+  background: linear-gradient(180deg, var(--surface-2), var(--surface));
+  box-shadow: var(--shadow-xs);
+  padding: 34px 18px 30px;
+}
+.dash-redesign .crd-empty-ico {
+  box-shadow:
+    inset 0 0 0 1px color-mix(in srgb, var(--tint, #64748B) 22%, transparent),
+    var(--shadow-sm);
+}
+.dash-redesign .crd-empty .btn-primary { box-shadow: var(--shadow-accent); }
+
+/* ---------- dark theme: keep the blue hero luminous ---------- */
+html[data-theme="dark"] .dash-redesign .dash-page-head {
+  background:
+    linear-gradient(135deg, color-mix(in srgb, var(--accent) 14%, var(--surface)) 0%, var(--surface) 60%),
+    var(--surface);
+}
+html[data-theme="dark"] .dash-redesign .donut {
+  filter: drop-shadow(0 12px 20px rgba(59, 130, 246, .28));
+}
+
+/* ---------- responsive ---------- */
+@media (max-width: 720px) {
+  .dash-redesign .dash-page-head {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 18px 18px 16px;
+  }
+  .dash-date-chip { align-self: flex-start; }
+  .dash-redesign .dash-welcome-hero { padding: 24px 20px 20px; }
+  .dash-redesign .dash-welcome-hero h1 { font-size: 26px; }
+  .dash-redesign .dash-hero-stat b { font-size: 30px; }
+  .dash-redesign .dash-stat b { font-size: 26px; }
+}
+
+/* ---------- reduced motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .dash-redesign > .dash-page-head,
+  .dash-redesign > .dash-welcome-hero,
+  .dash-redesign > .stat-grid,
+  .dash-redesign > .chart-row,
+  .dash-redesign > .dash-grid,
+  .dash-redesign > .dash-start-grid { animation: none; }
+  .dash-redesign .dash-stat,
+  .dash-redesign .dash-hero-stat,
+  .dash-redesign .dash-chart-card,
+  .dash-redesign .dash-panel,
+  .dash-redesign .dash-start-card { transition: none; }
+}

@@ -1,0 +1,233 @@
+/* ============================================================
+   Messages — god-level premium (2026-12-03 UI redesign)
+   Scoped to .msg-layout only: nothing here touches any other
+   section. White glass cards + blue accent (accent only, never
+   a fill). All class names / ids / behaviour unchanged.
+   ============================================================ */
+
+/* --- Shell: deeper card, soft gradient top edge --- */
+.msg-layout{
+  position:relative;
+  border-radius:24px;
+  border:1px solid var(--border);
+  box-shadow:var(--shadow-lg);
+  min-height:600px;
+  background:var(--surface);
+  overflow:hidden;
+}
+.msg-layout::before{
+  content:"";
+  position:absolute;
+  top:0; left:0; right:0; height:4px;
+  background:linear-gradient(90deg,var(--accent-bright),var(--accent) 55%,var(--accent-deep));
+  opacity:.85;
+  z-index:2;
+  pointer-events:none;
+}
+
+/* --- Conversation list: soft gradient column, breathing room --- */
+.msg-layout .conv-list{
+  background:linear-gradient(180deg,var(--surface) 0%,var(--surface-2) 100%);
+  padding:6px 0 14px;
+  scrollbar-width:thin;
+}
+.msg-layout .conv-list > div:first-child{
+  padding:14px 14px 10px !important;
+  border-bottom:1px solid transparent !important;
+  position:sticky;
+  top:0;
+  z-index:3;
+  background:linear-gradient(180deg,var(--surface) 0%,rgba(255,255,255,0) 100%);
+}
+html[data-theme="dark"] .msg-layout .conv-list > div:first-child{
+  background:linear-gradient(180deg,var(--surface) 0%,rgba(23,30,46,0) 100%);
+}
+.msg-layout #new-msg-btn{
+  border-radius:14px;
+  padding:11px 14px;
+  font-size:15px;
+  letter-spacing:.01em;
+  transition:transform .2s var(--ease),box-shadow .2s var(--ease),filter .2s var(--ease);
+}
+.msg-layout #new-msg-btn:hover{
+  transform:translateY(-1px);
+  filter:brightness(1.06);
+  box-shadow:0 14px 28px -10px rgba(37,99,235,.65);
+}
+.msg-layout #new-msg-btn:active{transform:scale(.98)}
+
+/* --- Conversation rows: floating cards, staggered entrance --- */
+.msg-layout .conv-list .crd-row{
+  margin:6px 10px;
+  padding:12px 12px;
+  border-radius:16px;
+  border:1px solid transparent;
+  background:transparent;
+  transition:background .18s var(--ease),transform .18s var(--ease),
+    box-shadow .18s var(--ease),border-color .18s var(--ease);
+  animation:msgRowIn .35s var(--ease) both;
+}
+.msg-layout .conv-list .crd-row:nth-child(2){animation-delay:.03s}
+.msg-layout .conv-list .crd-row:nth-child(3){animation-delay:.06s}
+.msg-layout .conv-list .crd-row:nth-child(4){animation-delay:.09s}
+.msg-layout .conv-list .crd-row:nth-child(5){animation-delay:.12s}
+.msg-layout .conv-list .crd-row:nth-child(6){animation-delay:.15s}
+@keyframes msgRowIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.msg-layout .conv-list .crd-row:hover{
+  background:var(--surface);
+  border-color:var(--border);
+  box-shadow:var(--shadow);
+  transform:translateY(-1px);
+  text-decoration:none;
+}
+.msg-layout .conv-list .crd-row.conv-active{
+  background:linear-gradient(135deg,var(--accent-pale),var(--surface));
+  border-color:rgba(37,99,235,.28);
+  box-shadow:var(--shadow-sm),inset 3px 0 0 var(--accent);
+}
+.msg-layout .conv-list .crd-row .person-ava{
+  width:48px;height:48px;font-size:17px;
+  box-shadow:0 0 0 2px var(--surface),0 0 0 3.5px var(--accent-soft),var(--shadow-sm);
+}
+.msg-layout .conv-list .crd-row-t{font-size:15px;letter-spacing:-.01em}
+.msg-layout .conv-list .crd-row-s{
+  display:-webkit-box;
+  -webkit-line-clamp:2;
+  -webkit-box-orient:vertical;
+  overflow:hidden;
+}
+/* Empty conversation list: elevated, centred */
+.msg-layout .conv-list .crd-empty{
+  margin:14px 12px;
+  padding:34px 16px 28px;
+  background:linear-gradient(180deg,var(--surface),var(--surface-2));
+  box-shadow:var(--shadow-sm);
+}
+.msg-layout .conv-list .crd-empty-ico{width:60px;height:60px}
+.msg-layout .conv-list .crd-empty-ico svg{width:28px;height:28px}
+
+/* --- Chat pane --- */
+.msg-layout .chat{min-height:600px;background:var(--surface)}
+.msg-layout .chat-head{
+  display:flex;align-items:center;gap:12px;
+  padding:13px 20px;
+  background:color-mix(in srgb,var(--surface) 82%,transparent);
+  -webkit-backdrop-filter:blur(12px) saturate(1.4);
+  backdrop-filter:blur(12px) saturate(1.4);
+  box-shadow:0 1px 0 var(--border),var(--shadow-xs);
+  position:relative;
+  z-index:2;
+}
+.msg-layout .chat-head .person-ava{
+  width:42px;height:42px;font-size:16px;position:relative;
+  box-shadow:0 0 0 2px var(--surface),0 0 0 3.5px var(--accent-soft),var(--shadow-sm);
+}
+.msg-layout .chat-head .person-ava::after{
+  content:"";
+  position:absolute;
+  right:-1px;bottom:-1px;
+  width:11px;height:11px;border-radius:50%;
+  background:#22C55E;
+  border:2.5px solid var(--surface);
+}
+.msg-layout .chat-head a{
+  font-size:17px;font-weight:800;letter-spacing:-.01em;color:var(--text);
+}
+.msg-layout .chat-head a:hover{text-decoration:none;color:var(--accent-text)}
+.msg-layout .chat-head .chat-head-sub{
+  display:block;font-size:12.5px;font-weight:600;color:var(--muted);
+}
+
+/* --- Chat log: soft dotted texture, airy bubbles --- */
+.msg-layout .chat-log{
+  padding:22px 22px 16px;
+  gap:11px;
+  background:
+    radial-gradient(circle at 1px 1px,rgba(37,99,235,.07) 1px,transparent 0) 0 0/22px 22px,
+    linear-gradient(180deg,var(--surface-2),var(--surface) 30%);
+  scrollbar-width:thin;
+}
+html[data-theme="dark"] .msg-layout .chat-log{
+  background:
+    radial-gradient(circle at 1px 1px,rgba(96,165,250,.09) 1px,transparent 0) 0 0/22px 22px,
+    linear-gradient(180deg,var(--surface-2),var(--surface) 30%);
+}
+.msg-layout .bubble{
+  max-width:72%;
+  padding:12px 16px 10px;
+  border-radius:20px;
+  font-size:15.5px;
+  line-height:1.55;
+  transition:transform .18s var(--ease),box-shadow .18s var(--ease);
+}
+.msg-layout .bubble:hover{transform:translateY(-1px)}
+.msg-layout .bubble.me{
+  background:linear-gradient(135deg,#60A5FA 0%,var(--accent) 55%,var(--accent-strong) 100%);
+  box-shadow:0 10px 24px -8px rgba(37,99,235,.55),0 2px 6px -2px rgba(37,99,235,.3);
+}
+.msg-layout .bubble.them{
+  background:var(--surface);
+  border:1px solid var(--border);
+  box-shadow:var(--shadow);
+}
+.msg-layout .bubble time{font-size:11px;margin-top:5px;letter-spacing:.01em}
+.msg-layout .bubble.me time{color:rgba(255,255,255,.82)}
+.msg-layout .bubble.them time{color:var(--faint)}
+
+/* --- Empty chat (no conversation selected / no messages yet) --- */
+.msg-layout .chat-log .crd-empty{
+  margin:auto;
+  max-width:440px;
+  width:100%;
+  padding:40px 22px 34px;
+  background:linear-gradient(180deg,var(--surface),var(--surface-2));
+  box-shadow:var(--shadow-md);
+}
+.msg-layout .chat-log .crd-empty-ico{width:64px;height:64px}
+.msg-layout .chat-log .crd-empty-ico svg{width:30px;height:30px}
+.msg-layout .chat-log .crd-empty p{font-size:15px}
+
+/* --- Composer: floating pill, glowing send --- */
+.msg-layout .chat-input{
+  padding:14px 16px 16px;
+  gap:10px;
+  background:var(--surface);
+  border-top:1px solid var(--border);
+  box-shadow:0 -8px 24px -18px rgba(16,26,23,.25);
+}
+.msg-layout .chat-input input{
+  padding:13px 18px;
+  font-size:15.5px;
+  border:1.5px solid var(--border);
+  background:var(--surface-2);
+  box-shadow:inset 0 2px 6px rgba(16,26,23,.04);
+}
+.msg-layout .chat-input input:focus{
+  background:var(--surface);
+  border-color:var(--accent);
+  box-shadow:var(--ring),inset 0 2px 6px rgba(16,26,23,.03);
+}
+.msg-layout .chat-input .btn-primary{
+  border-radius:999px;
+  padding:0 22px;
+  font-size:15px;
+  transition:transform .18s var(--ease),box-shadow .18s var(--ease),filter .18s var(--ease);
+}
+.msg-layout .chat-input .btn-primary:hover{
+  transform:translateY(-1px);
+  filter:brightness(1.07);
+  box-shadow:0 12px 26px -8px rgba(37,99,235,.65);
+}
+.msg-layout .chat-input .btn-primary:active{transform:scale(.97)}
+
+/* --- Compose picker modal: roomier rows --- */
+.modal .crd-row{border-radius:12px}
+.modal .crd-row:hover{background:var(--surface-muted)}
+
+@media (max-width:700px){
+  .msg-layout{border-radius:18px;min-height:0}
+  .msg-layout .chat{min-height:520px}
+  .msg-layout .chat-log{padding:16px 14px 12px}
+  .msg-layout .bubble{max-width:85%}
+  .msg-layout .chat-input{padding:12px}
+}

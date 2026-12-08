@@ -290,7 +290,16 @@ def _norm_calc_text(text):
     Used by extract_calc_expr AND the calc branch's bare-expression
     check, so the two never disagree about what is arithmetic."""
     text = norm_digits(text)
-    return re.sub(r"(?<=\d)\s*[x×]\s*(?=\d)", " * ", text)
+    text = re.sub(r"(?<=\d)\s*[x×]\s*(?=\d)", " * ", text)
+    # Word operators between digits (demo-eve 2026-12-08): "144 divided
+    # by 12" fell to Wikipedia (a York terrace) because no arithmetic
+    # character run exists. Only digit-flanked forms, so prose like
+    # "divided by opinion" is untouched.
+    for _w, _op in (("divided by", "/"), ("multiplied by", "*"),
+                    ("times", "*"), ("plus", "+"), ("minus", "-")):
+        text = re.sub(r"(?<=\d)\s+%s\s+(?=\d)" % _w, " %s " % _op,
+                      text, flags=re.I)
+    return text
 
 
 def extract_calc_expr(message):
@@ -484,6 +493,22 @@ def _parse_calc_question(text, lang):
         if abs(pct) <= 10 ** 6 and abs(base) <= 10 ** 12:
             return ("result", _reply("%s টাকার %s%% = %s টাকা" % (
                 _fmt_calc(base), _fmt_calc(pct),
+                _fmt_calc(pct * base / 100.0))))
+    # "১০০ টাকার ২০ শতাংশ কত" — the percent WORD, not %: this used to
+    # fall to the currency branch and answer about dollar rates.
+    m = re.search(r"(\d+(?:\.\d+)?)\s*(?:টাকার|এর)\s*(\d+(?:\.\d+)?)\s*শতাংশ", t)
+    if m:
+        base, pct = float(m.group(1)), float(m.group(2))
+        if abs(pct) <= 10 ** 6 and abs(base) <= 10 ** 12:
+            return ("result", _reply("%s এর %s শতাংশ = %s" % (
+                _fmt_calc(base), _fmt_calc(pct),
+                _fmt_calc(pct * base / 100.0))))
+    m = re.search(r"(\d+(?:\.\d+)?)\s*শতাংশ\s*(?:এর|of)?\s*(\d+(?:\.\d+)?)", t)
+    if m:
+        pct, base = float(m.group(1)), float(m.group(2))
+        if abs(pct) <= 10 ** 6 and abs(base) <= 10 ** 12:
+            return ("result", _reply("%s শতাংশ এর %s = %s" % (
+                _fmt_calc(pct), _fmt_calc(base),
                 _fmt_calc(pct * base / 100.0))))
     m = re.search(r"(\d+(?:\.\d+)?)\s*এর\s*(\d+(?:\.\d+)?)\s*%", t)
     if m:
@@ -1649,6 +1674,19 @@ def handle_number(query, lang):
             if n.get("number") and re.sub(r"\D", "", str(n["number"])) == digits:
                 best = n
                 break
+    if best is None and any(k in qlow or k in q for k in (
+            "government information", "govt information",
+            "government service", "সরকারি তথ্য", "তথ্য সেবা",
+            "সরকারি সেবা")):
+        # The 333 entry is named "National Helpline (Government
+        # Services)" / জাতীয় হেল্পলাইন (সরকারি সেবা) — users ask for
+        # the "government information service number" / সরকারি তথ্য
+        # সেবার নম্বর, which shares no long name substring and was
+        # refused despite 333 being in the verified list.
+        for n in numbers:
+            if str(n.get("number")) == "333":
+                best = n
+                break
     if best is None:
         # Score-based: longest known name (BN or EN) contained in the query,
         # or the query contained in a known name. Handles inflected forms
@@ -1685,14 +1723,21 @@ def handle_number(query, lang):
                 "reply": _t("এই সেবার নম্বর আমার যাচাইকৃত তালিকায় পেলাম না। শুধু যাচাই করা নম্বরই আমি দিই — আন্দাজে নম্বর দিই না। জাতীয় জরুরি সেবা: 999",
                             "I couldn't find this service's number in my verified list. I only share verified numbers — never guessed ones. National Emergency Service: 999", lang),
                 "sources": [], "preview": None}
-    name = "%s (%s)" % (best.get("name_bn") or "", best.get("name_en") or "")
+    # Language purity: an English answer carries the English name
+    # only (the bilingual "BN (EN)" line + Bengali service text broke
+    # the EN-only rule); Bengali keeps the bilingual name.
+    name = (best.get("name_en") or best.get("name_bn") or "") \
+        if lang == "en" else \
+        "%s (%s)" % (best.get("name_bn") or "", best.get("name_en") or "")
     num = best.get("number")
     if not num:
         reply = _t("%s\nনম্বর: এখনো যাচাই হয়নি — অফিসিয়াল সূত্র থেকে যাচাই না হওয়া পর্যন্ত নম্বর দেওয়া হচ্ছে না। জরুরি হলে 999-এ কল করুন।" % name,
                     "%s\nNumber: not verified yet — it will only be shown after verification from an official source. In an emergency call 999." % name, lang)
         return {"intent": "number", "reply": reply, "sources": [], "preview": None}
+    # No service_en field exists — never put the Bengali service text
+    # in an English reply; name + number is the verified fact.
     reply = _t("%s\nনম্বর: %s\nসেবা: %s" % (name, num, best.get("service_bn") or ""),
-                "%s\nNumber: %s\nService: %s" % (name, num, best.get("service_bn") or ""), lang)
+                "%s\nNumber: %s" % (name, num), lang)
     return {"intent": "number", "reply": reply, "sources": [], "preview": None}
 
 
@@ -2833,6 +2878,24 @@ _STABLE_FACTS = {
     "জাতীয় সংগীতের প্রথম লাইন": (
         "The first line of Bangladesh's national anthem is 'Amar Shonar Bangla' (আমার সোনার বাংলা — 'My Golden Bengal'), written and composed by Rabindranath Tagore.",
         "বাংলাদেশের জাতীয় সংগীতের প্রথম লাইন 'আমার সোনার বাংলা' — রবীন্দ্রনাথ ঠাকুরের লেখা ও সুর করা।"),
+    "জাতীয় সঙ্গীতের রচয়িতা": (
+        "Bangladesh's national anthem 'Amar Shonar Bangla' was written and composed by Rabindranath Tagore in 1905.",
+        "বাংলাদেশের জাতীয় সঙ্গীত 'আমার সোনার বাংলা' রবীন্দ্রনাথ ঠাকুর ১৯০৫ সালে রচনা করেন।"),
+    "জাতীয় সংগীতের রচয়িতা": (
+        "Bangladesh's national anthem 'Amar Shonar Bangla' was written and composed by Rabindranath Tagore in 1905.",
+        "বাংলাদেশের জাতীয় সংগীত 'আমার সোনার বাংলা' রবীন্দ্রনাথ ঠাকুর ১৯০৫ সালে রচনা করেন।"),
+    "who wrote the national anthem of bangladesh": (
+        "Bangladesh's national anthem 'Amar Shonar Bangla' was written and composed by Rabindranath Tagore in 1905.",
+        "বাংলাদেশের জাতীয় সঙ্গীত 'আমার সোনার বাংলা' রবীন্দ্রনাথ ঠাকুর ১৯০৫ সালে রচনা করেন।"),
+    "মুক্তিযুদ্ধ কতদিন": (
+        "Bangladesh's Liberation War lasted about nine months, from 26 March to 16 December 1971.",
+        "মুক্তিযুদ্ধ ১৯৭১ সালের ২৬ মার্চ থেকে ১৬ ডিসেম্বর পর্যন্ত চলে — প্রায় নয় মাস।"),
+    "how long did the liberation war": (
+        "Bangladesh's Liberation War lasted about nine months, from 26 March to 16 December 1971.",
+        "মুক্তিযুদ্ধ ১৯৭১ সালের ২৬ মার্চ থেকে ১৬ ডিসেম্বর পর্যন্ত চলে — প্রায় নয় মাস।"),
+    "টেলিফোন আবিষ্কার": (
+        "The telephone was invented by Alexander Graham Bell, who received the first telephone patent in 1876.",
+        "টেলিফোন আবিষ্কার করেন আলেকজান্ডার গ্রাহাম বেল — ১৮৭৬ সালে তিনি টেলিফোনের প্রথম পেটেন্ট পান।"),
     "বাংলাদেশের জাতীয় উদ্ভিদ": (
         "Bangladesh has no separate official 'national plant' — the national tree is the mango tree (আম গাছ). The national flower is the water lily (শাপলা), the national fruit is the jackfruit, and the national fish is the hilsa.",
         "বাংলাদেশের আলাদা কোনো সরকারি 'জাতীয় উদ্ভিদ' নেই — জাতীয় বৃক্ষ আম গাছ। জাতীয় ফুল শাপলা, জাতীয় ফল কাঁঠাল, আর জাতীয় মাছ ইলিশ।"),
@@ -4031,6 +4094,30 @@ def _largest_division_reply(topic, lang):
 _WIKI_BUDGET_SECS = 14.0
 
 
+def _largest_district_reply(topic, lang):
+    """(EN, BN) reply for 'largest district of Bangladesh' — same
+    rationale as _largest_division_reply: the district list article
+    never states which district is largest, so the name (Rangamati,
+    the stable fact) is given and the area fetched live from
+    Wikidata, never hardcoded."""
+    t = (topic or "").casefold()
+    if not ("largest district" in t or "biggest district" in t
+            or "সবচেয়ে বড় জেলা" in t or "বৃহত্তম জেলা" in t
+            or "sobcheye boro jela" in t):
+        return None
+    fig = _wd_quantity_fact("Rangamati District", "area", lang)
+    if fig:
+        en = ("The largest district of Bangladesh by area is "
+              "Rangamati District — %s." % fig)
+        bn = ("আয়তনে বাংলাদেশের সবচেয়ে বড় জেলা রাঙ্গামাটি জেলা — "
+              "%s।" % fig)
+    else:
+        en = ("The largest district of Bangladesh by area is "
+              "Rangamati District.")
+        bn = "আয়তনে বাংলাদেশের সবচেয়ে বড় জেলা রাঙ্গামাটি জেলা।"
+    return (en, bn)
+
+
 def _wiki_add_latin_topic(reply, topic, lang):
     """A Latin-script topic name belongs in the reply, not only in
     Bengali script (X-CAPITAL / 469: 'give me a short paragraph about
@@ -4487,7 +4574,9 @@ def handle_wiki(topic, lang, detail=True, max_detail=False, question=None):
     # The symbol table is EXACT-match (a write-up request reaches the
     # real article); the division reply fetches its area LIVE from
     # Wikidata P2046 and never hardcodes it.
-    _sym = _national_symbol_lookup(cleaned) or _largest_division_reply(cleaned, lang)
+    _sym = (_national_symbol_lookup(cleaned)
+            or _largest_division_reply(cleaned, lang)
+            or _largest_district_reply(cleaned, lang))
     if _sym is not None:
         _en, _bn = _sym
         reply = "%s\n\n%s" % (_bn if lang == "bn" else _en,
@@ -6353,7 +6442,7 @@ def _norm_place_text(s):
     spaces — so 'Deputy Commissioner's Office, Dhaka' and 'deputy
     commissioners office dhaka' compare equal."""
     s = (s or "").lower()
-    s = re.sub(r"[''ʼ`]", "", s)
+    s = re.sub(r"[''ʼ`’]", "", s)
     s = re.sub(r"[(),.;:—\-/]", " ", s)
     return re.sub(r"\s+", " ", s).strip()
 
@@ -6440,7 +6529,13 @@ def _match_place_db(q, strict=False):
     # through to Nominatim, which resolves the city/district itself.
     _districts = {(p.get("district") or "").strip().lower()
                   for p in places} - {""}
-    if any(cand.lower() in _districts for cand in cands):
+    # English district names too (demo-eve 2026-12-08): bare
+    # "Cox's Bazar" substring-matched Cox's Bazar Airport (best
+    # ratio) and "Barishal" matched its university, while the
+    # Bengali forms correctly fell through to the city itself.
+    _districts |= {_norm_place_text(_district_en(d)) for d in _districts}
+    if any(cand.lower() in _districts
+           or _norm_place_text(cand) in _districts for cand in cands):
         return None
     # pass 2: substring ratio (query in name, or name in query),
     # space-insensitive too — best score wins, >= 0.4 required.
@@ -9626,7 +9721,8 @@ def parse_expense(message, lang):
 # expands the LAST topic to full detail from chat history.)
 
 _SHORT_MARKERS = (
-    "short paragraph", "short answer", "in short", "briefly",
+    "short paragraph", "short answer", "in short", "in shortly",
+    "briefly",
     "one line", "one-line", "keep it short", "short summary",
     "সংক্ষেপে", "এক লাইনে", "ছোট করে", "সংক্ষিপ্ত",
 )
@@ -9832,17 +9928,43 @@ def _expand_topic(kind, topic, lang):
                     "sources": srcs, "preview": None}
         return {"intent": "detail", "reply": card["reply"],
                 "sources": card.get("sources") or [], "preview": None}
-    elif kind == "wiki":
+    elif kind in ("wiki", "web"):
         res = handle_wiki(topic, lang, detail=True, max_detail=True)
+        if res.get("found") and _count_words(res.get("reply")) >= 150:
+            res["intent"] = "detail"
+            return res
+        # REV8: expansion must be LONGER than a short first answer —
+        # compose a full detailed text from sources (350 words).
+        _fast = _fast_topic_sentences(topic, 350, lang)
+        if _fast and _count_words(" ".join(_fast)) >= 150:
+            _src_url = ("https://%s.wikipedia.org/wiki/%s" % (
+                lang, urllib.parse.quote(topic.replace(" ", "_"))))
+            return {"intent": "detail",
+                    "reply": topic + "\n\n" + " ".join(_fast) +
+                    "\n\n" + _t("সূত্র: উইকিপিডিয়া — ",
+                                 "Source: Wikipedia — ", lang) + _src_url,
+                    "sources": [{"title": "Wikipedia", "url": _src_url}],
+                    "preview": None}
+        try:
+            comp = _compose_length_text(topic, lang, 350, "words",
+                                        topic, weave_multi=(lang == "en"))
+        except Exception:
+            comp = None
+        if comp is not None and _count_words(comp.get("reply")) >= 120:
+            comp["intent"] = "detail"
+            comp.pop("_composed_length", None)
+            return comp
         if res.get("found"):
             res["intent"] = "detail"
             return res
         web = handle_web_search(topic, lang, detail=True)
-        if web:
+        if web and _count_words(web.get("reply")) >= 80:
             web["intent"] = "detail"
             return web
-    else:  # kind == "web"
-        web = handle_web_search(topic, lang, detail=True)
+        if comp is not None:
+            comp["intent"] = "detail"
+            comp.pop("_composed_length", None)
+            return comp
         if web:
             web["intent"] = "detail"
             return web
@@ -10769,6 +10891,82 @@ def _title_case_topic(topic):
     return " ".join(out)
 
 
+
+def _clean_topic_phrase(topic):
+    """Clean a topic phrase: drop repeated leading articles
+    ("an the importance..." -> "the importance..."), cut instruction
+    tails glued on by flattened PDF text ("Water Cycle Write an
+    assignment explaining..." -> "Water Cycle"; "Gravity and submit
+    it by 2026-12-18" -> "Gravity"), strip type prefixes."""
+    t = re.sub(r"\s+", " ", (topic or "")).strip(" \t\"“”'|:—-.,;")
+    t = re.sub(r"(?i)^(assignment|homework|assessment|presentation|"
+               r"lab report|project|essay|paragraph|report)\s*[:\-]\s*",
+               "", t).strip()
+    # instruction tail: a capitalised instruction verb after the topic
+    t = re.split(r"\s+(?=(?:Write|Explain|Describe|Discuss|Prepare|"
+                 r"Submit|Complete|Answer|Create|Include|At least|"
+                 r"Deadline|Marks)\b)", t)[0].strip()
+    t = re.split(r"(?i)\s+and\s+(?:submit|upload|hand in|send)\b", t)[0]
+    t = re.split(r"(?i)\s+(?:by|before)\s+\d{4}-\d{2}-\d{2}\b", t)[0]
+    t = re.split(r"(?i)\s+in\s+(?:both\s+)?(?:pdf|docx|word)\b", t)[0]
+    # repeated leading articles / dangling article before "the"
+    t = re.sub(r"(?i)^(a|an)\s+(the)\s+", r"\2 ", t)
+    t = re.sub(r"(?i)^(the)\s+(the)\s+", r"\1 ", t)
+    t = t.strip(" ,.!?—-")
+    return t
+
+
+def _search_topic_for(topic):
+    """Retrieval topic for a framed assignment title: "the importance
+    of trees in our life" -> "trees"; "benefits of exercise" ->
+    "exercise". The display title keeps the full phrase."""
+    t = _clean_topic_phrase(topic)
+    m = re.match(r"(?i)^(?:the\s+)?(?:importance|benefits?|advantages?|"
+                 r"role|impact|effects?|uses?|value|significance)\s+of\s+"
+                 r"(.+?)(?:\s+in\s+(?:our|daily|modern|human)\s+"
+                 r"(?:life|lives|society|world))?$", t)
+    if m:
+        return m.group(1).strip()
+    return re.sub(r"(?i)^the\s+", "", t).strip() or t
+
+
+def _target_words_from_text(text, default=400):
+    """Word-count target from a brief: "800-1000 words" -> 900,
+    "at least 500 words" -> 530, "in 400 words" -> 400."""
+    t = norm_digits(text or "")
+    m = re.search(r"(\d[\d,]*)\s*(?:-|–|to)\s*(\d[\d,]*)\s*words?\b",
+                  t, re.I)
+    if m:
+        lo = int(m.group(1).replace(",", ""))
+        hi = int(m.group(2).replace(",", ""))
+        if 50 <= lo <= hi <= 5000:
+            return (lo + hi) // 2
+    m = re.search(r"(?i)(?:at least|minimum(?: of)?|not less than)\s*"
+                  r"(\d[\d,]*)\s*words?\b", t)
+    if m:
+        n = int(m.group(1).replace(",", ""))
+        if 50 <= n <= 5000:
+            return int(n * 1.06)
+    m = re.search(r"(\d[\d,]*)\s*words?\b", t, re.I)
+    if m:
+        n = int(m.group(1).replace(",", ""))
+        if 50 <= n <= 5000:
+            return n
+    return default
+
+
+def _strip_citation_artefacts(text):
+    """Remove snippet artefacts: [1][2][3] citations, replacement
+    chars, "This article is about..." hatnotes."""
+    t = (text or "").replace("\ufffd", "")
+    t = re.sub(r"(?:\[\d+\])+", "", t)
+    t = re.sub(r"(?i)\bThis article is about[^.]*\.\s*", "", t)
+    t = re.sub(r"(?i)\bFor other uses,? see[^.]*\.\s*", "", t)
+    t = re.sub(r"[ \t]{2,}", " ", t)
+    t = re.sub(r"\s+([.,;:!?])", r"\1", t)
+    return t
+
+
 def _split_para_blocks(text, chunk=4):
     """One text -> paragraph blocks of ~chunk sentences, so a long
     essay reads as a document instead of a wall of text. A short
@@ -10927,7 +11125,9 @@ def _weave_multi_source(sentences, topic, lang, sources):
         web_sents, web_urls = [], []
     _BANNED_WEB = ("paragraph", "essay", "read a", "click", "subscribe",
                    "download", "website", "homework", "buy ", "price",
-                   "http", "www.")
+                   "http", "www.", "shop ", "varieties", "guarantee",
+                   "delivered to your door", "add to cart", "% off",
+                   "free shipping", "order now", "list of")
     good_web = []
     for s, u in zip(web_sents, web_urls):
         sl = (s or "").lower()
@@ -11088,6 +11288,7 @@ def _parse_file_questions(text):
             val = re.split(r"\s+\d+\s*[.)]\s", val)[0].strip()
             val = re.split(r"(?i)\s*\bQ\s*\d{1,2}\s*[.)]?\s", val)[0].strip()
             val = val.strip(" |:—-").strip()
+            val = _clean_topic_phrase(val)
             if 3 <= len(val) <= 80:
                 topic = val
                 break
@@ -11107,10 +11308,62 @@ def _parse_file_questions(text):
             t = re.sub(r"(?i)^(what|why|how|when|where|which|who|discuss|describe|explain|write about|define)\b\s*", "", t).strip(" ?.")
             topic = t or None
         if not topic and lines and len(lines[0]) <= 80:
-            topic = lines[0]
+            _fl = lines[0]
+            if not re.match(r"(?i)^(dear|hello|hi|assalamu|greetings|"
+                            r"please|write|submit|complete)\b", _fl):
+                topic = _clean_topic_phrase(_fl)
     if topic and len(topic) > 80:
         topic = None
     return topic, questions
+
+
+
+def _fast_topic_sentences(topic, target_words, lang="en"):
+    """Fast composed-content pool: Wikipedia fulltext search for the
+    topic's keywords -> article extract sentences, up to ~target
+    words. Seconds, not the full multi-source compose pipeline.
+    Returns [] when nothing usable is found (caller falls back)."""
+    t = _search_topic_for(topic or "")
+    kw = re.sub(r"(?i)\b(should|whether|would|could|what|why|how|when|"
+                r"where|which|who|the|a|an|to|of|in|on|for|with|their|"
+                r"users?|people|our|your|my|is|are|was|were|do|does|"
+                r"importance|benefits?)\b", " ", t)
+    kw = re.sub(r"\s+", " ", kw).strip(" ?.") or t
+    if lang == "bn":
+        kw = t
+    try:
+        st, titles = _wiki_fulltext_search(kw, lang, timeout=8)
+    except Exception:
+        return []
+    if st != "ok" or not titles:
+        return []
+    for title in titles[:2]:
+        try:
+            st2, extract, _u = _wiki_extracts(title, lang, timeout=10)
+        except Exception:
+            continue
+        if st2 != "ok" or not extract:
+            continue
+        paras, sections = _split_extract_sections(extract)
+        pool = list(paras) + [p for sec in sections for p in sec["paras"]]
+        sents = []
+        total = 0
+        for sent in _split_sentences(" ".join(pool)):
+            sent = _strip_citation_artefacts(sent).strip()
+            if len(sent) < 40 or sent.endswith("?"):
+                continue
+            if re.search(r"(?i)table below|see also|archived|wayback|"
+                         r"^for other uses", sent):
+                continue
+            if not _sentence_lang_ok(sent, lang):
+                continue
+            sents.append(sent)
+            total += _count_words(sent)
+            if total >= target_words * 1.05:
+                break
+        if total >= min(120, target_words * 0.5):
+            return sents
+    return []
 
 
 def _build_assignment_from_file(file_text, message, lang):
@@ -11123,21 +11376,41 @@ def _build_assignment_from_file(file_text, message, lang):
     topic, questions = _parse_file_questions(file_text)
     if not topic:
         return None
+    topic = _clean_topic_phrase(topic)
+    _target = _target_words_from_text(
+        (file_text or "") + "\n" + (message or ""), default=400)
     body = None
     trace = None
-    try:
-        comp = _compose_length_text(topic, "en", 400, "words", message,
-                                    weave_multi=True)
-    except Exception:
+    _fast = _fast_topic_sentences(topic, _target)
+    if _fast and _count_words(" ".join(_fast)) >= _target * 0.85:
+        body = " ".join(_fast)
+        trace = {"fetched": {"wikipedia": ["fast-extract"]},
+                 "contributed": {"wikipedia": len(_fast)}}
         comp = None
+    else:
+        try:
+            comp = _compose_length_text(_search_topic_for(topic), "en",
+                                        _target, "words", message,
+                                        weave_multi=True)
+        except Exception:
+            comp = None
     if comp is not None:
         body = _doc_body_text(comp.get("reply") or "")
         trace = comp.get("_source_trace")
     if not body:
-        paras = [ln.strip() for ln in (file_text or "").splitlines()
-                 if ln.strip() and not ln.strip().endswith("?")
-                 and len(ln.strip()) > 40]
-        body = " ".join(paras)[:2500]
+        # Fallback = the file's own prose, but NEVER its instruction
+        # lines (a brief echoed back is not an assignment).
+        paras = []
+        for ln in (file_text or "").splitlines():
+            ln = ln.strip()
+            if len(ln) <= 40 or ln.endswith("?"):
+                continue
+            if re.match(r"(?i)^(dear|please|write|submit|complete|"
+                        r"include|at least|topic\s*:|assignment\b|"
+                        r"deadline|marks?\b|thank)", ln):
+                continue
+            paras.append(ln)
+        body = " ".join(paras)[:6000]
         trace = {"fetched": {"uploaded_file": True, "wikipedia": [],
                              "wikidata": [], "web": []},
                  "contributed": {"uploaded_file": 0, "wikipedia": 0,
@@ -11148,7 +11421,14 @@ def _build_assignment_from_file(file_text, message, lang):
     # become assignment body text (it used to land in the middle AND
     # get repeated as the conclusion).
     body = re.sub(r"\n\nNote: [^\n]*", "", body or "")
-    body = html.unescape(body or "").strip()
+    body = _strip_citation_artefacts(html.unescape(body or "")).strip()
+    _bs = [x for x in _split_sentences(body)
+           if not re.match(r"(?i)^(dear students|please (write|submit)|"
+                           r"write an assignment|submit (it|the)|"
+                           r"at least \d+ words|include references)",
+                           x.strip())]
+    if len(_bs) >= 3:
+        body = " ".join(_bs)
     sents = _split_sentences(body)
     if len(sents) < 3:
         return None
@@ -11183,6 +11463,112 @@ def _build_assignment_from_file(file_text, message, lang):
             "_source_trace": trace}
 
 
+
+def _answer_file_questions(file_text, message, lang):
+    """Answer the questions IN an uploaded file, from the file itself
+    first (story/comprehension questions), then from general sources
+    for questions the file does not answer (e.g. a capital city).
+    Never echoes the file back as a 'summary'."""
+    _topic, questions = _parse_file_questions(file_text)
+    if not questions:
+        # questions may be in the message itself
+        questions = [q.strip() for q in
+                     re.findall(r"[^?]{8,300}\?", message or "")
+                     if "file" not in q.lower()][:4]
+    if not questions:
+        return None
+    # candidate answer sentences: file prose, not question lines
+    prose = []
+    for ln in (file_text or "").splitlines():
+        ln = ln.strip()
+        if not ln or ln.endswith("?"):
+            continue
+        ln = re.sub(r"(?i)^story\s*:\s*", "", ln)
+        if len(ln) < 15:
+            continue
+        prose.extend(_split_sentences(ln))
+    prose = [p for p in prose if len(p) >= 15 and not p.endswith("?")]
+    _stop = set("what where when who whom whose which why how is are was "
+                "were the a an in on of to and or did do does for with "
+                "it its this that from by at as be been".split())
+    blocks = []
+    answered = 0
+    for q in questions:
+        qclean = re.sub(r"(?i)^(?:q\s*\d+|question\s*\d+)\s*[.)]?\s*",
+                        "", q).strip()
+        answer = None
+        cap = _extract_capital_question(qclean)
+        if cap:
+            try:
+                fact = handle_wikidata_fact(cap, "capital", "en")
+            except Exception:
+                fact = None
+            if fact and fact.get("reply"):
+                _fr = _strip_citation_artefacts(
+                    _doc_body_text(fact["reply"])).strip()
+                _cm = re.search(r"capital:\s*([^—\n]+)", _fr)
+                if _cm:
+                    answer = ("The capital of %s is %s."
+                              % (cap, _cm.group(1).strip()))
+                else:
+                    answer = "\n".join(
+                        ln for ln in _fr.splitlines()
+                        if not ln.startswith(("Map:", "Source:"))).strip()
+        if not answer:
+            qwords = [w for w in re.findall(r"[a-z]{3,}", qclean.lower())
+                      if w not in _stop]
+            scored = []
+            for sent in prose:
+                slow = sent.lower()
+                score = 0
+                for w in qwords:
+                    stem = w[:5]
+                    if stem in slow:
+                        score += 2 if w in slow else 1
+                # colour/where/who cues favour sentences carrying them
+                if "colour" in qclean.lower() or "color" in qclean.lower():
+                    if re.search(r"\b(red|green|blue|yellow|black|white|"
+                                 r"pink|purple|orange|brown|grey|gray)\b",
+                                 slow):
+                        score += 3
+                if score:
+                    scored.append((score, sent))
+            scored.sort(key=lambda x: -x[0])
+            picked = []
+            for _sc, sent in scored:
+                if sent not in picked:
+                    picked.append(sent)
+                if len(picked) >= 2:
+                    break
+            if picked:
+                answer = " ".join(picked)
+        if not answer:
+            # general knowledge fallback from sources, short
+            try:
+                comp = _compose_length_text(
+                    _strip_question_words(qclean), "en", 80, "words",
+                    qclean)
+            except Exception:
+                comp = None
+            if comp and comp.get("reply"):
+                answer = _strip_citation_artefacts(
+                    _doc_body_text(comp["reply"])).strip()
+        if not answer:
+            answer = ("I could not find the answer to this question in "
+                      "the file, and no reliable source covered it.")
+        else:
+            answered += 1
+        blocks.append({"kind": "h", "text": qclean})
+        blocks.append({"kind": "p", "text": answer})
+    if not answered:
+        return None
+    title = "Answers to the Questions in Your File"
+    reply = title + "\n\n" + "\n\n".join(b["text"] for b in blocks)
+    return {"intent": "wiki", "reply": reply, "sources": [],
+            "preview": None,
+            "document": {"title": title, "lang": "en", "blocks": blocks}}
+
+
 def _build_summary_from_file(file_text, message, lang):
     """Extractive summary of the uploaded file as a document: the
     file's own opening sentences, never invented. Returns a
@@ -11190,8 +11576,10 @@ def _build_summary_from_file(file_text, message, lang):
     topic, _q = _parse_file_questions(file_text)
     sents = _split_sentences(" ".join(
         ln.strip() for ln in (file_text or "").splitlines() if ln.strip()))
-    sents = [s for s in sents if len(s) >= 40]
-    if len(sents) < 2:
+    sents = [s for s in sents if len(s) >= 20]
+    # A one-sentence note still summarises to that sentence (demo-eve
+    # 2026-12-08: a short .docx note was refused as unparseable).
+    if not sents:
         return None
     picked, total = [], 0
     for s in sents:
@@ -11475,6 +11863,13 @@ def _compose_length_text(topic, lang, target, kind, question,
     # padded with foreign text.
     _cleaned = []
     for s in sentences:
+        if "\ufffd" in s:
+            continue
+        if re.search(r"(?i)table below|list below|see also|archived from|"
+                     r"wayback|নিম্নে|তালিকা যুক্ত|সারণি দেয়া|"
+                     r"ওয়েব্যাক|আর্কাইভকৃত|দেয়া হলও|দেওয়া হলও", s):
+            continue
+        s = _strip_citation_artefacts(s)
         if lang == "en":
             s = _strip_native_parentheticals(s)
         if _sentence_lang_ok(s, lang):
@@ -11518,9 +11913,20 @@ def _compose_length_text(topic, lang, target, kind, question,
                     sentences, text, n, _trace = _s2, _text2, _n2, _t2
     src_parts = []
     for s in sources[:3]:
-        if s.get("url"):
+        if not s.get("url"):
+            continue
+        if lang == "bn":
+            # Bengali answer: Bengali source titles only — no English
+            # title mixing in the source line.
+            if _BN_RE.search(s.get("title") or ""):
+                src_parts.append("%s — %s" % (s["title"], s["url"]))
+            elif "bn.wikipedia.org" in s["url"]:
+                src_parts.append("উইকিপিডিয়া — %s" % s["url"])
+        else:
             src_parts.append("%s — %s" % (s.get("title") or "Wikipedia",
                                           s["url"]))
+    if lang == "bn" and not src_parts and sources:
+        src_parts = ["উইকিপিডিয়া ও ওয়েব সূত্র"]
     reply = text
     if src_parts:
         reply += "\n\n" + _t("সূত্র: ", "Source: ", lang) + "; ".join(src_parts)
@@ -13086,10 +13492,14 @@ def _datetime_answer(message, lang):
                        "%s (%s): %s" % (_label, _wd, target.strftime("%d %B %Y")), lang)
         return {"intent": "datetime", "reply": reply, "sources": [], "preview": None}
     # --- plain "now" ---
+    # Bengali card in Bengali: BN weekday/month names + BN digits
+    # ("আজ কী বার?" used to answer with an English date line).
+    _bn_date = _to_bn_digits("%d %s %d" % (
+        now.day, _MONTH_BN_NAMES[now.month], now.year))
     reply = _t(
         "এখন: %s\nতারিখ: %s (%s)\nসময় অঞ্চল: Asia/Dhaka (UTC+6)" % (
-            now.strftime("%I:%M %p"), now.strftime("%d %B %Y"),
-            now.strftime("%A")),
+            _to_bn_digits(now.strftime("%I:%M %p")), _bn_date,
+            _WEEKDAY_BN_NAMES[now.weekday()]),
         "Now: %s\nDate: %s (%s)\nTimezone: Asia/Dhaka (UTC+6)" % (
             now.strftime("%I:%M %p"), now.strftime("%d %B %Y"),
             now.strftime("%A")),
@@ -13253,12 +13663,19 @@ def _handle_chat_impl(user_id, message, lang=None, attachment_text=None,
     # thin air when the file cannot be parsed.
     if attachment_text and lang == "en" and _wants_file_work(message):
         _fb = None
-        if any(k in low for k in ("assignment", "essay", "homework",
-                                  "রচনা")):
+        if any(k in low for k in ("answer the question", "answer these",
+                                  "answer the questions", "questions in it",
+                                  "questions in the file", "solve")):
+            _fb = _answer_file_questions(attachment_text, message, lang)
+        if _fb is None and any(k in low for k in ("assignment", "essay",
+                                                  "homework", "রচনা")):
             _fb = _build_assignment_from_file(attachment_text, message,
                                               lang)
         elif any(k in low for k in ("summar", "what does it say",
                                     "what is in", "explain this")):
+            _fb = _build_summary_from_file(attachment_text, message,
+                                           lang)
+        if _fb is None:
             _fb = _build_summary_from_file(attachment_text, message,
                                            lang)
         if _fb is not None:
@@ -13697,7 +14114,14 @@ def _handle_chat_impl(user_id, message, lang=None, attachment_text=None,
                                              "remember", "মনে রাখ", "trip", "flight",
                                              "diary", "assignment", "অ্যাসাইনমেন্ট",
                                              "memory", "job", "target", "calendar",
-                                             "admission", "court", "event"))
+                                             "admission", "court", "event",
+                                             # Historical duration is
+                                             # not a date question:
+                                             # "মুক্তিযুদ্ধ কতদিন
+                                             # চলেছিল?" answered with
+                                             # the current time.
+                                             "চলেছিল", "চলেছে", "স্থায়ী হয়েছিল",
+                                             "lasted", "duration of"))
         if (_dt_strong or (_dt_weak and _dt_short)) and not _dt_blocked:
             return _datetime_answer(message, lang)
 
@@ -14295,7 +14719,9 @@ def _handle_chat_impl(user_id, message, lang=None, attachment_text=None,
             _len_blocked = any(k in low for k in (
                 "translate", "অনুবাদ", "onubad", "remind me",
                 "মনে করিয়ে", "expense", "খরচ", "calculate",
-                "হিসাব", "post", "share", "পোস্ট")) \
+                "হিসাব", "post", "share", "পোস্ট",
+                "send a message", "message to", "call ", "book ",
+                "buy ", "order ")) \
                 or re.search(r"(?i)\b(add|new|create)\s+(a\s+)?task\b",
                              low) is not None
             if not _len_blocked:
@@ -14306,8 +14732,15 @@ def _handle_chat_impl(user_id, message, lang=None, attachment_text=None,
                 else:
                     _len_topic = _clean_write_topic(
                         _length_topic(_len_clean))
+                # A short marker on a plain info question ("Tell me
+                # about Bangladesh in shortly", "বাংলাদেশ সম্পর্কে
+                # সংক্ষেপে বলো", "Explain gravity briefly") composes
+                # at the short target too (user length rule: short
+                # markers apply to ANY topic) — before, it fell to
+                # a DuckDuckGo link list / a 40-word snippet, and
+                # সংক্ষেপে poisoned the BN topic (Diabetic Assoc.).
                 if _len_topic and (_is_write_request(_len_clean)
-                                  or _len_kind == "words"):
+                                  or _len_kind in ("words", "short")):
                     _comp = _compose_length_text(
                         _len_topic, lang, _len_target or _LEN_SHORT_TARGET,
                         _len_kind or ("short" if _len_bare_write else None),
@@ -14332,7 +14765,11 @@ def _handle_chat_impl(user_id, message, lang=None, attachment_text=None,
                         # professional document — title + clean body,
                         # no sources displayed, Word + PDF buttons.
                         # Bengali keeps the old sourced reply.
-                        if lang == "en":
+                        # A short info answer stays a sourced chat
+                        # answer; only write requests / explicit
+                        # word counts become Word+PDF documents.
+                        if lang == "en" and (_is_write_request(_len_clean)
+                                             or _len_kind == "words"):
                             _is_essay = ("essay" in _len_clean.casefold()
                                          or "রচনা" in _len_clean)
                             _title = _title_case_topic(_len_topic)
@@ -14370,6 +14807,7 @@ def _handle_chat_impl(user_id, message, lang=None, attachment_text=None,
                 r"(?i)\b(on|about|for|write|make|create|draft)\b",
                 r"নিয়ে", r"উপর", r"বানাও", r"লিখে দাও", r"লেখো",
             ])
+            topic = _clean_topic_phrase(topic)
             if not topic:
                 return {"intent": "assignment",
                         "reply": _t("অ্যাসাইনমেন্টের বিষয়টা লিখুন। যেমন: 'অ্যাসাইনমেন্ট: জলবায়ু পরিবর্তন'।",
@@ -14383,6 +14821,51 @@ def _handle_chat_impl(user_id, message, lang=None, attachment_text=None,
             _is_essay = ("রচনা" in message
                          or re.search(r"(?i)\bessay\b", low) is not None)
             _wants_outline = ("outline" in low or "রূপরেখা" in message)
+            # REV8: an assignment request gets REAL composed content
+            # (like an essay), not an outline-only scaffold. The
+            # outline remains only for an explicit outline request,
+            # or as an honest fallback when no source covers the topic.
+            if not _wants_outline and lang == "en":
+                _atarget = _target_words_from_text(message, default=400)
+                _fast = _fast_topic_sentences(topic, _atarget)
+                if _fast and _count_words(" ".join(_fast)) >= 200:
+                    _body = ("Introduction\n" + " ".join(_fast[:3]) +
+                             "\n\nMain Discussion\n" +
+                             " ".join(_fast[3:]) +
+                             "\n\nConclusion\nIn conclusion, the "
+                             "discussion above shows why %s matters "
+                             "and how it affects our daily life."
+                             % _search_topic_for(topic))
+                    _res = {"intent": "assignment", "reply": _body,
+                            "sources": [],
+                            "preview": {"kind": "assignment",
+                                        "summary": "Assignment draft: %s" % topic,
+                                        "payload": {"topic": topic,
+                                                    "outline": _body}}}
+                    return _as_document_reply(
+                        _res, "Assignment: " + _title_case_topic(topic),
+                        "en")
+                _comp = None
+                try:
+                    _comp = _compose_length_text(
+                        _search_topic_for(topic), "en", _atarget,
+                        "words", message, weave_multi=True)
+                except Exception:
+                    _comp = None
+                if _comp is not None and _count_words(
+                        _doc_body_text(_comp.get("reply") or "")) >= 120:
+                    _summary = "Assignment draft: %s" % topic
+                    _res = {"intent": "assignment",
+                            "reply": _comp["reply"],
+                            "sources": _comp.get("sources") or [],
+                            "preview": {"kind": "assignment",
+                                        "summary": _summary,
+                                        "payload": {"topic": topic,
+                                                    "outline": _comp["reply"]}}}
+                    _res = _as_document_reply(
+                        _res,
+                        "Assignment: " + _title_case_topic(topic), "en")
+                    return _res
             if _is_essay and not _wants_outline:
                 _essay = _build_essay(topic, lang)
                 if _essay is not None:
@@ -14675,7 +15158,8 @@ def _handle_chat_impl(user_id, message, lang=None, attachment_text=None,
                        or _tournament_winner_lookup(_sf_topic))
             if _sf_hit is None:
                 _sf_hit = (_national_symbol_lookup(_sf_topic)
-                           or _largest_division_reply(_sf_topic, lang))
+                           or _largest_division_reply(_sf_topic, lang)
+                           or _largest_district_reply(_sf_topic, lang))
                 if _sf_hit is not None:
                     _sf_src = "Wikipedia / Wikidata"
         if _sf_hit is not None:
@@ -15365,6 +15849,43 @@ def handle_chat(user_id, message, lang=None, attachment_text=None,
     # reply. Re-run the net on the final text.
     if not _symbols_allowed(message):
         res["reply"] = _sanitize_reply(res["reply"])
+    res["reply"] = _strip_citation_artefacts(res["reply"])
+    # REV8 two-part questions ("What is the capital of Japan and why
+    # is it important?"): if the second clause asks why/how and the
+    # reply is short, append a sourced section answering it.
+    try:
+        _m2 = re.search(r"(?i)\band\s+(why|how)\b(.{0,80})\?\s*$",
+                        message or "")
+        if (_m2 and _lang == "en" and _intent in ("wiki", "web_search",
+                                                  "wikidata")
+                and _count_words(res["reply"]) < 200
+                and "important" not in res["reply"].lower()[200:]):
+            _cap = _extract_capital_question(message)
+            _ent = None
+            _em = re.search(r"(?i)capital of [A-Z][a-z]+ is ([A-Z][a-z]+)",
+                            res["reply"])
+            if _em:
+                _ent = _em.group(1)
+            _topic2 = _ent or _extract_info_topic(message) or _cap
+            if _topic2:
+                _comp2 = _compose_length_text(_topic2, "en", 180,
+                                              "words", message)
+                if _comp2 is not None:
+                    _body2 = _strip_citation_artefacts(
+                        _doc_body_text(_comp2.get("reply") or ""))
+                    # drop sentences already in the main reply
+                    _have = res["reply"].lower()
+                    _new = [x for x in _split_sentences(_body2)
+                            if x.strip().lower()[:60] not in _have]
+                    if _new:
+                        res["reply"] = (res["reply"].rstrip() +
+                                        "\n\nWhy it matters\n" +
+                                        " ".join(_new))
+                        for _s in (_comp2.get("sources") or []):
+                            if _s not in (res.get("sources") or []):
+                                res.setdefault("sources", []).append(_s)
+    except Exception:
+        pass
     # Internal marker only — never leave the process.
     res.pop("_composed_length", None)
     return res

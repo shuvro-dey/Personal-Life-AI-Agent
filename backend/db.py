@@ -18,9 +18,20 @@ SCHEMA = """
 CREATE TABLE IF NOT EXISTS users (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     name TEXT NOT NULL,
-    email TEXT NOT NULL UNIQUE,
-    password_hash TEXT NOT NULL,
-    salt TEXT NOT NULL,
+    -- AIVERSE auth (2026-12-08): email OR phone (at least one, each
+    -- unique); password nullable for picture-only accounts.
+    email TEXT UNIQUE,
+    phone TEXT,
+    first_name TEXT NOT NULL DEFAULT '',
+    middle_name TEXT NOT NULL DEFAULT '',
+    last_name TEXT NOT NULL DEFAULT '',
+    age INTEGER,
+    gender TEXT,
+    is_verified INTEGER NOT NULL DEFAULT 0,
+    verified_at TEXT,
+    auth_mode TEXT NOT NULL DEFAULT 'password',
+    password_hash TEXT,
+    salt TEXT,
     lang TEXT NOT NULL DEFAULT 'bn',
     bio TEXT NOT NULL DEFAULT '',
     photo_url TEXT,
@@ -203,6 +214,9 @@ CREATE TABLE IF NOT EXISTS notifications (
     ref_token TEXT NOT NULL DEFAULT '',
     ref_message_id INTEGER,
     is_read INTEGER NOT NULL DEFAULT 0,
+    voice_text_bn TEXT,
+    voice_text_en TEXT,
+    payload TEXT,
     created_at TEXT NOT NULL DEFAULT (datetime('now'))
 );
 CREATE TABLE IF NOT EXISTS login_attempts (
@@ -219,6 +233,40 @@ CREATE TABLE IF NOT EXISTS login_history (
     user_agent TEXT NOT NULL DEFAULT '',
     success INTEGER NOT NULL DEFAULT 1,
     created_at TEXT NOT NULL DEFAULT (datetime('now'))
+);
+-- AIVERSE auth (2026-12-08): verification codes (HASH only, never the
+-- code itself) and picture-password fingerprints (hashes/metadata
+-- only — the raw picture is never stored anywhere).
+CREATE TABLE IF NOT EXISTS verification_codes (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    user_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+    code_hash TEXT NOT NULL,
+    salt TEXT NOT NULL,
+    attempts INTEGER NOT NULL DEFAULT 0,
+    expires_at TEXT NOT NULL,
+    consumed_at TEXT,
+    created_at TEXT NOT NULL DEFAULT (datetime('now'))
+);
+CREATE INDEX IF NOT EXISTS idx_verification_user
+    ON verification_codes(user_id, id);
+CREATE TABLE IF NOT EXISTS picture_passwords (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    user_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+    slot INTEGER NOT NULL,
+    sha256 TEXT NOT NULL,
+    ahash TEXT,
+    format TEXT NOT NULL,
+    width INTEGER,
+    height INTEGER,
+    size_bytes INTEGER NOT NULL,
+    created_at TEXT NOT NULL DEFAULT (datetime('now')),
+    UNIQUE(user_id, slot)
+);
+-- Operator settings (2026-12-08): e.g. the SMTP sender used for
+-- verification-code email. Secrets stored encrypted, never returned.
+CREATE TABLE IF NOT EXISTS app_settings (
+    key TEXT PRIMARY KEY,
+    value TEXT NOT NULL
 );
 CREATE INDEX IF NOT EXISTS idx_login_attempts_email ON login_attempts(email, created_at);
 CREATE INDEX IF NOT EXISTS idx_posts_user ON posts(user_id);
@@ -249,6 +297,7 @@ def init_db():
         _migrate_ai_previews_handled_at(conn)
         _migrate_notifications(conn)
         _migrate_reminders_notified_at(conn)
+        _migrate_aiverse_auth(conn)
     finally:
         conn.close()
 
@@ -355,6 +404,12 @@ _NOTIFICATION_COLS = (
     ("ref_token", "TEXT NOT NULL DEFAULT ''"),
     ("ref_message_id", "INTEGER"),
     ("is_read", "INTEGER NOT NULL DEFAULT 0"),
+    # DEMO-EVE briefing voice fields: created here at init_db so they
+    # exist on a fresh DB before any module runs (the briefing module
+    # also adds them additively; both are idempotent).
+    ("voice_text_bn", "TEXT"),
+    ("voice_text_en", "TEXT"),
+    ("payload", "TEXT"),
 )
 
 
@@ -391,6 +446,107 @@ def _migrate_reminders_notified_at(conn):
     conn.commit()
 
 
+_AIVERSE_AUTH_COLS = (
+    ("phone", "TEXT"),
+    ("first_name", "TEXT NOT NULL DEFAULT ''"),
+    ("middle_name", "TEXT NOT NULL DEFAULT ''"),
+    ("last_name", "TEXT NOT NULL DEFAULT ''"),
+    ("age", "INTEGER"),
+    ("gender", "TEXT"),
+    # Grandfathering: on a pre-AIVERSE DB every existing account is
+    # verified (DEFAULT 1 applies to the rows already there). Fresh
+    # DBs get is_verified DEFAULT 0 from the CREATE TABLE and new
+    # registrations always insert it explicitly.
+    ("is_verified", "INTEGER NOT NULL DEFAULT 1"),
+    ("verified_at", "TEXT"),
+    ("auth_mode", "TEXT NOT NULL DEFAULT 'password'"),
+)
+
+
+def _migrate_aiverse_auth(conn):
+    """AIVERSE auth columns + phone-only / picture-only support
+    (2026-12-08). Additive and idempotent; safe on a copied old
+    app.db: existing accounts keep working and are grandfathered
+    verified. email/password_hash/salt become nullable (phone-only
+    and picture-only accounts) via a one-time table rebuild that
+    preserves every column, row and index."""
+    info = conn.execute("PRAGMA table_info(users)").fetchall()
+    cols = [r[1] for r in info]
+    added = False
+    for col, ddl in _AIVERSE_AUTH_COLS:
+        if col not in cols:
+            conn.execute("ALTER TABLE users ADD COLUMN %s %s" % (col, ddl))
+            added = True
+    if added:
+        # Backfill name parts + verified_at for pre-existing accounts.
+        for row in conn.execute(
+                "SELECT id, name, first_name, verified_at, created_at "
+                "FROM users").fetchall():
+            first, last = row["first_name"], None
+            if not first:
+                parts = (row["name"] or "").split()
+                first = parts[0] if parts else ""
+                last = " ".join(parts[1:])
+            conn.execute(
+                "UPDATE users SET first_name=?, "
+                "last_name=CASE WHEN last_name='' THEN ? ELSE last_name END, "
+                "verified_at=COALESCE(verified_at, ?) WHERE id=?",
+                (first, last or "", row["created_at"], row["id"]))
+    conn.execute(
+        "CREATE UNIQUE INDEX IF NOT EXISTS idx_users_phone_unique "
+        "ON users(phone) WHERE phone IS NOT NULL")
+    conn.commit()
+    # One-time rebuild if email/password are still NOT NULL (old DB).
+    info = conn.execute("PRAGMA table_info(users)").fetchall()
+    notnull = {r[1]: r[3] for r in info}
+    if not any(notnull.get(c) for c in ("email", "password_hash", "salt")):
+        return
+    index_sql = [r[0] for r in conn.execute(
+        "SELECT sql FROM sqlite_master WHERE type='index' "
+        "AND tbl_name='users' AND sql IS NOT NULL").fetchall()]
+    defs = []
+    for _cid, cname, ctype, cnn, cdflt, cpk in info:
+        d = "%s %s" % (cname, ctype or "TEXT")
+        if cpk:
+            d += " PRIMARY KEY AUTOINCREMENT"
+        elif cnn and cname not in ("email", "password_hash", "salt"):
+            d += " NOT NULL"
+        if cname == "email":
+            d += " UNIQUE"
+        if cdflt is not None and not cpk:
+            # PRAGMA reports e.g. datetime('now') bare; expression
+            # defaults must be parenthesised in CREATE TABLE.
+            if "(" in str(cdflt) and not str(cdflt).strip().startswith("("):
+                d += " DEFAULT (%s)" % cdflt
+            else:
+                d += " DEFAULT %s" % cdflt
+        defs.append(d)
+    colnames = ", ".join(r[1] for r in info)
+    conn.commit()
+    conn.execute("PRAGMA foreign_keys = OFF")
+    conn.execute("PRAGMA legacy_alter_table = ON")
+    try:
+        conn.execute("BEGIN")
+        conn.execute("CREATE TABLE users_aiverse_new (%s)"
+                     % ", ".join(defs))
+        conn.execute("INSERT INTO users_aiverse_new (%s) SELECT %s "
+                     "FROM users" % (colnames, colnames))
+        conn.execute("DROP TABLE users")
+        conn.execute("ALTER TABLE users_aiverse_new RENAME TO users")
+        for sql in index_sql:
+            conn.execute(sql.replace("CREATE INDEX", "CREATE INDEX IF NOT EXISTS")
+                         .replace("CREATE UNIQUE INDEX",
+                                  "CREATE UNIQUE INDEX IF NOT EXISTS"))
+        conn.execute("COMMIT")
+    except Exception:
+        conn.execute("ROLLBACK")
+        raise
+    finally:
+        conn.execute("PRAGMA legacy_alter_table = OFF")
+        conn.execute("PRAGMA foreign_keys = ON")
+    conn.commit()
+
+
 # ---------- passwords / tokens ----------
 
 def hash_password(password: str, salt: bytes = None):
@@ -402,6 +558,8 @@ def hash_password(password: str, salt: bytes = None):
 
 
 def verify_password(password: str, stored_hash: str, stored_salt_hex: str) -> bool:
+    if not stored_hash or not stored_salt_hex:
+        return False  # picture-only account: no password set
     salt = bytes.fromhex(stored_salt_hex)
     dk = hashlib.pbkdf2_hmac("sha256", password.encode("utf-8"), salt, 200_000)
     return secrets.compare_digest(dk.hex(), stored_hash)
@@ -451,7 +609,15 @@ def full_user(row):
     return {
         "id": d["id"],
         "name": d["name"],
-        "email": d["email"],
+        "first_name": d.get("first_name", ""),
+        "middle_name": d.get("middle_name", ""),
+        "last_name": d.get("last_name", ""),
+        "email": d.get("email"),
+        "phone": d.get("phone"),
+        "age": d.get("age"),
+        "gender": d.get("gender"),
+        "is_verified": bool(d.get("is_verified", 1)),
+        "auth_mode": d.get("auth_mode", "password"),
         "bio": d.get("bio", ""),
         "photo_url": d.get("photo_url"),
         "cover_url": d.get("cover_url"),
@@ -471,10 +637,28 @@ def full_user(row):
     }
 
 
+import re as _re
+
+_AUDIT_SECRET_RE = _re.compile(
+    r"(?i)\b(password|app_password|enc_password|passwd|pin|secret|"
+    r"token|ref_token|csrf_token|session)\b\"?(\s*[:=]\s*)"
+    r"(\"[^\"]*\"|'[^']*'|[^\s,;}\]]+)")
+
+
+def _redact_audit_detail(detail):
+    """Privacy audit 2026-12-08: audit detail is returned to the client
+    (/api/audit, /api/export), so a credential or capability token must
+    never be stored in it — e.g. server.py once logged the full
+    ai_previews token, scheduler.py dumps result JSON. Redact the value
+    of any secret-shaped key, in both key=value and JSON key: value
+    form, whatever the caller passed."""
+    return _AUDIT_SECRET_RE.sub(r"\1\2<redacted>", str(detail or ""))
+
+
 def audit(conn, user_id, action, detail=""):
     conn.execute(
         "INSERT INTO audit_log (user_id, action, detail) VALUES (?, ?, ?)",
-        (user_id, action, detail[:1000]),
+        (user_id, action, _redact_audit_detail(detail)[:1000]),
     )
 
 

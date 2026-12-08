@@ -627,6 +627,14 @@ def classify_email(subject, body, lang="bn"):
     """Triage one mail by its own words. Returns (kind, reason).
     Never guesses beyond keywords — anything else is 'general'."""
     text = ((subject or "") + " " + (body or "")).lower()
+    # REV8: a newsletter mentioning "assignment tips" is not an
+    # assignment. Newsletter/unsubscribe mail with no submission
+    # instruction is general mail.
+    if ("newsletter" in text or "unsubscribe" in text) and not any(
+            w in text for w in ("submit by", "submit it", "submission "
+                                "deadline", "please submit")):
+        return "general", ("নিউজলেটার / সাধারণ মেইল" if lang == "bn"
+                           else "Newsletter / general mail")
     for kind, reason_bn, reason_en, kws in _TRIAGE_RULES:
         if any(k in text for k in kws):
             return kind, (reason_bn if lang == "bn" else reason_en)
@@ -974,38 +982,63 @@ def apply_rules(conn, user, account, messages, lang="bn"):
                                  "subject": d["subject"], "body": d["body"]})
                 created += 1
             elif r["action"] == "make_assignment":
-                # Teacher-assignment build (2026-12-06): the pipeline
-                # reads the stored attachment and prepares the
-                # assignment as a preview — preparation only, NEVER a
-                # send. Lazy import: a top-level import would be
-                # circular. A missing module (other worker still
-                # building it) or a pipeline failure must never crash
-                # the sync — skip to the next rule.
-                # Honest count: the pipeline returns the created
-                # preview token, or the ALREADY-EXISTING token when a
-                # preview was made for this message before (dedupe) —
-                # the dedupe token is not a new creation, so check
-                # first and only count a genuinely new token.
+                # Analyse-first (2026-12-08, supersedes the 2026-12-06
+                # auto-prepare): even a user-configured make_assignment
+                # rule only ANALYSES the mail and queues a
+                # teacher_task_approval preview asking
+                # "আমি কি অ্যাসাইনমেন্টটি করবো?" — NO Word/PDF is built
+                # before the user approves via
+                # POST /api/email/approve-task. force=True because the
+                # user's own rule matched this mail. Lazy import: a
+                # top-level import would be circular. A failure must
+                # never crash the sync — skip to the next rule. Only a
+                # genuinely new approval preview is counted (dedupe).
                 try:
                     from modules import mod_teacher_assignment
                 except ImportError:
                     continue
-                existed = _assignment_preview_exists(
-                    conn, user["id"], m.get("id"))
                 try:
-                    result = mod_teacher_assignment.process_assignment_mail(
-                        conn, user, account, m, lang)
+                    result = mod_teacher_assignment \
+                        .create_teacher_task_approval(
+                            conn, user, account, m, lang, force=True)
                 except Exception:
                     continue
-                if _preview_token_of(result) is not None and not existed:
+                if result is not None and result[2]:
                     created += 1
     conn.commit()
     return created
 
 
+def analyse_new_messages(conn, user, account, messages, lang="bn"):
+    """Analyse-first hook (2026-12-08): every NEW mail from a real
+    sync/poll is deep-analysed; a teacher task queues a
+    teacher_task_approval preview (analysis + question_bn) and a
+    notification — NO document is built before approval. Runs whether
+    or not the user configured a rule. Returns how many approval
+    previews were created. Never crashes the sync."""
+    if not messages:
+        return 0
+    try:
+        from modules import mod_teacher_assignment
+    except ImportError:
+        return 0
+    created = 0
+    for m in messages:
+        try:
+            result = mod_teacher_assignment.create_teacher_task_approval(
+                conn, user, account, m, lang)
+        except Exception:
+            continue
+        if result is not None and result[2]:
+            created += 1
+    return created
+
+
 def poll_account(conn, user, account_id):
-    """Fetch one mailbox now, store new mail, triage it, run the rules.
-    Returns {synced, new_messages, previews_created}."""
+    """Fetch one mailbox now, store new mail, triage it, analyse
+    teacher tasks (approval preview, no document yet), run the rules.
+    Returns {synced, new_messages, previews_created, analyses_created}.
+    Manual sync and the scheduler poll share this exact path."""
     ensure_tables(conn)
     row = _get_account(conn, user["id"], account_id)
     if row is None:
@@ -1029,14 +1062,17 @@ def poll_account(conn, user, account_id):
         raise ValueError(err_text)
     new = _store_messages(conn, user, account, messages, lang,
                           saver=save_attachment)
+    analyses = analyse_new_messages(conn, user, account, new, lang)
     previews = apply_rules(conn, user, account, new, lang)
     conn.execute("UPDATE email_accounts SET last_sync_at=?, last_error=NULL WHERE id=?",
                  (_now(), account_id))
     db.audit(conn, user["id"], "email_sync",
-             "account=%s new=%d previews=%d" % (account["email"], len(new), previews))
+             "account=%s new=%d previews=%d analyses=%d"
+             % (account["email"], len(new), previews + analyses, analyses))
     conn.commit()
     return {"synced": len(messages), "new_messages": len(new),
-            "previews_created": previews}
+            "previews_created": previews + analyses,
+            "analyses_created": analyses}
 
 
 def poll_due_accounts():
@@ -1474,6 +1510,35 @@ def dispatch(handler, method, path, user, query):
                 return _err("no readable assignment attachment in this message", 400)
             return _ok({"preview_token": token, "kind": kind})
 
+        if path == "/api/email/approve-task" and method == "POST":
+            # Analyse-first gate (2026-12-08): {token, decision:
+            # "approve"|"reject"} for a teacher_task_approval preview.
+            # Approve builds Word+PDF and queues the email_send draft
+            # preview (still preview-before-send — nothing is sent).
+            # Reject marks it handled and creates nothing. This kind
+            # must NOT go through /api/ai/approve (server.py does not
+            # know it); this endpoint is its only approval path.
+            try:
+                from modules import mod_teacher_assignment
+            except ImportError:
+                return _err("assignment builder is not available yet", 503)
+            token = body.get("token")
+            decision = body.get("decision")
+            if not isinstance(token, str) or not token.strip():
+                return _err("token is required", 400)
+            if decision not in ("approve", "reject"):
+                return _err("decision must be approve or reject", 400)
+            try:
+                result = mod_teacher_assignment.approve_teacher_task(
+                    conn, user, token.strip(), decision, lang)
+            except LookupError as e:
+                return _err(str(e), 404)
+            except TimeoutError as e:
+                return _err(str(e), 410)
+            except ValueError as e:
+                return _err(str(e)[:200], 400)
+            return _ok(result)
+
         if path == "/api/email/previews" and method == "GET":
             rows = conn.execute(
                 "SELECT token, kind, summary, created_at, payload FROM ai_previews "
@@ -1484,6 +1549,15 @@ def dispatch(handler, method, path, user, query):
             for r in rows:
                 d = dict(r)
                 d["payload"] = _parse_preview_payload(d.pop("payload", None))
+                # Analyse-first: lift analysis + the approval question
+                # to the item level too (payload keeps them as well),
+                # so the frontend can render the card without digging.
+                if isinstance(d["payload"].get("analysis"), dict):
+                    d["analysis"] = d["payload"]["analysis"]
+                if d["payload"].get("question_bn"):
+                    d["question_bn"] = d["payload"]["question_bn"]
+                if d["payload"].get("question_en"):
+                    d["question_en"] = d["payload"]["question_en"]
                 previews.append(d)
             return _ok({"previews": previews,
                         "sent": _recent_sent_email_previews(conn, user["id"])})

@@ -1,0 +1,178 @@
+/* ============================================================
+   Demo-eve premium pass (2026-12-08) — AI Assistant, Email, BLC,
+   Messages, Daily Briefing. White glass cards, blue as accent
+   only (never a fill), soft depth, mobile-safe wrapping.
+   Scoped by #view[data-route] so nothing leaks to other pages.
+   ============================================================ */
+
+/* ---- brand: long per-user names truncate, never overflow ---- */
+.brand-text{min-width:0}
+.brand-text strong{display:block;max-width:46vw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.brand-text small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dash-greeting{margin:0 0 2px;font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--accent-text,#2563eb)}
+
+/* ---- shared premium page head for the five sections ---- */
+#view[data-route="/ai"] .page-head,
+#view[data-route="/email"] .page-head,
+#view[data-route="/blc"] .page-head,
+#view[data-route="/messages"] .page-head,
+#view[data-route="/zerotouch"] .page-head{
+  background:linear-gradient(135deg,rgba(255,255,255,.92),rgba(239,246,255,.78));
+  border:1px solid rgba(191,219,254,.65);
+  border-radius:24px;
+  padding:22px 24px;
+  box-shadow:0 18px 40px -22px rgba(37,99,235,.35),inset 0 1px 0 rgba(255,255,255,.9);
+  backdrop-filter:blur(10px);
+}
+[data-theme="dark"] #view[data-route="/ai"] .page-head,
+[data-theme="dark"] #view[data-route="/email"] .page-head,
+[data-theme="dark"] #view[data-route="/blc"] .page-head,
+[data-theme="dark"] #view[data-route="/messages"] .page-head,
+[data-theme="dark"] #view[data-route="/zerotouch"] .page-head{
+  background:linear-gradient(135deg,rgba(30,41,59,.92),rgba(15,23,42,.85));
+  border-color:rgba(59,130,246,.35);
+}
+#view[data-route="/email"] .page-head h1,
+#view[data-route="/blc"] .page-head h1,
+#view[data-route="/messages"] .page-head h1,
+#view[data-route="/zerotouch"] .page-head h1{letter-spacing:-.02em}
+#view[data-route="/email"] .page-head p,
+#view[data-route="/blc"] .page-head p,
+#view[data-route="/messages"] .page-head p,
+#view[data-route="/zerotouch"] .page-head p{max-width:72ch;line-height:1.55}
+
+/* ---- glass section cards (Email / BLC) ---- */
+#email-root>.crd,#blc-root>.crd{
+  background:linear-gradient(180deg,rgba(255,255,255,.96),rgba(248,250,252,.92));
+  border:1px solid rgba(226,232,240,.9);
+  border-radius:22px;
+  box-shadow:0 16px 36px -24px rgba(15,23,42,.35),inset 0 1px 0 rgba(255,255,255,.95);
+}
+[data-theme="dark"] #email-root>.crd,[data-theme="dark"] #blc-root>.crd{
+  background:linear-gradient(180deg,rgba(30,41,59,.95),rgba(15,23,42,.92));
+  border-color:rgba(71,85,105,.6);
+}
+#blc-root>.crd{margin-bottom:16px;overflow:hidden;position:relative}
+#blc-root>.crd::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;
+  background:linear-gradient(90deg,#38bdf8,#2563eb 55%,#1d4ed8);opacity:.65;pointer-events:none}
+#blc-root .crd-head{padding:20px 20px 12px}
+#blc-root .crd-body{padding:2px 20px 20px}
+#blc-root .field input{min-height:48px;border-radius:14px}
+#blc-root .field input:focus{border-color:var(--accent,#2563eb);box-shadow:0 0 0 4px rgba(37,99,235,.14);outline:none}
+
+/* ---- analysis / teacher / draft cards ---- */
+.analysis-card{margin:12px 0;padding:14px 16px;border-radius:16px;
+  background:linear-gradient(180deg,rgba(239,246,255,.9),rgba(255,255,255,.85));
+  border:1px solid rgba(191,219,254,.8)}
+[data-theme="dark"] .analysis-card{background:rgba(30,58,138,.25);border-color:rgba(59,130,246,.4)}
+.analysis-card h5{margin:0 0 10px;font-size:13px;letter-spacing:.05em;text-transform:uppercase;color:var(--accent-text,#2563eb)}
+.analysis-grid{margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px 18px}
+.analysis-row dt{font-size:12px;font-weight:700;letter-spacing:.03em;color:var(--muted,#64748b);text-transform:uppercase}
+.analysis-row dd{margin:2px 0 0;line-height:1.5;word-break:break-word}
+.analysis-list{margin:0;padding-left:18px}
+.teacher-question{font-size:17px;font-weight:800;margin:14px 0 4px}
+.preview-teacher,.preview-blc{border-left:4px solid var(--accent,#2563eb)}
+.draft-box{white-space:pre-wrap;word-break:break-word;border:1px solid var(--border,#e2e8f0);
+  border-radius:12px;padding:12px 14px;background:var(--surface-2,#f8fafc);margin:10px 0;line-height:1.6}
+.completion-files{display:flex;gap:8px;flex-wrap:wrap}
+.upcoming-row .crd-chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+
+/* ---- AI Assistant: chips never overflow, glass composer ---- */
+.ai-chips{display:flex;flex-wrap:wrap;gap:8px;max-width:100%}
+.ai-chip-wrap{max-width:100%}
+.ai-chip{max-width:100%}
+.ai-chip-txt{overflow-wrap:anywhere}
+.ai-composer{background:rgba(255,255,255,.92);backdrop-filter:blur(12px);
+  border:1px solid rgba(191,219,254,.8);border-radius:20px;
+  box-shadow:0 18px 40px -20px rgba(37,99,235,.4)}
+[data-theme="dark"] .ai-composer{background:rgba(15,23,42,.92)}
+.ai-hero-text h1{overflow-wrap:anywhere}
+
+/* ---- Messages: glass panes, soft bubbles ---- */
+#view[data-route="/messages"] .msg-layout{gap:16px}
+#view[data-route="/messages"] .conv-list,
+#view[data-route="/messages"] .chat{
+  background:linear-gradient(180deg,rgba(255,255,255,.96),rgba(248,250,252,.92));
+  border:1px solid rgba(226,232,240,.9);border-radius:22px;
+  box-shadow:0 16px 36px -24px rgba(15,23,42,.35);overflow:hidden}
+[data-theme="dark"] #view[data-route="/messages"] .conv-list,
+[data-theme="dark"] #view[data-route="/messages"] .chat{
+  background:linear-gradient(180deg,rgba(30,41,59,.95),rgba(15,23,42,.92));border-color:rgba(71,85,105,.6)}
+#view[data-route="/messages"] .bubble{border-radius:18px;line-height:1.55;max-width:min(78%,560px);overflow-wrap:anywhere}
+#view[data-route="/messages"] .bubble.me{background:linear-gradient(135deg,#2563eb,#1d4ed8);color:#fff}
+#view[data-route="/messages"] .chat-input{backdrop-filter:blur(10px)}
+
+/* ---- Daily Briefing: glass cards ---- */
+.zt-card{background:linear-gradient(180deg,rgba(255,255,255,.96),rgba(248,250,252,.9))!important;
+  border:1px solid rgba(226,232,240,.9)!important;border-radius:20px!important;
+  box-shadow:0 16px 36px -24px rgba(15,23,42,.35)}
+[data-theme="dark"] .zt-card{background:linear-gradient(180deg,rgba(30,41,59,.95),rgba(15,23,42,.92))!important;border-color:rgba(71,85,105,.6)!important}
+.zt-date{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+/* ---- notification panel + permission box ---- */
+.notif-panel{width:min(400px,calc(100vw - 24px));border-radius:20px;
+  box-shadow:0 24px 60px -20px rgba(15,23,42,.45);backdrop-filter:blur(12px)}
+.notif-item{position:relative;border-radius:14px}
+.notif-unread-dot{display:inline-block;width:8px;height:8px;border-radius:50%;
+  background:var(--accent,#2563eb);margin-right:8px;vertical-align:2px}
+.notif-perm-box{margin:10px 12px;padding:14px;border-radius:16px;
+  background:linear-gradient(180deg,rgba(239,246,255,.9),rgba(255,255,255,.85));
+  border:1px solid rgba(191,219,254,.8)}
+[data-theme="dark"] .notif-perm-box{background:rgba(30,58,138,.25);border-color:rgba(59,130,246,.4)}
+.st-notif .notif-perm-box{margin:0}
+.notif-perm-state{font-weight:700}
+.notif-perm-note{margin:8px 0 0;font-size:13px;line-height:1.55}
+
+/* ---- mobile ---- */
+@media (max-width:640px){
+  .brand-text strong{max-width:38vw}
+  #view[data-route="/ai"] .page-head,#view[data-route="/email"] .page-head,
+  #view[data-route="/blc"] .page-head,#view[data-route="/messages"] .page-head,
+  #view[data-route="/zerotouch"] .page-head{padding:16px;border-radius:18px}
+  .analysis-grid{grid-template-columns:1fr}
+  #view[data-route="/messages"] .bubble{max-width:88%}
+  .crd-row{flex-wrap:wrap}
+  .crd-row-side{max-width:100%}
+}
+@media (max-width:640px){
+  .topbar-inner{gap:8px;padding:0 10px}
+  .brand{min-width:0;flex-shrink:1}
+  .brand-text strong{max-width:30vw;font-size:15px}
+  .topbar-actions{flex-shrink:0;gap:5px}
+  .topbar-actions .icon-btn{min-width:36px;padding:0 7px}
+}
+@media (max-width:900px){.brand-text small{display:none}}
+
+/* ---- final demo-eve polish (2026-12-08): collapsed connect-another,
+   editorial AI hero, compact voice banner ---- */
+.connect-another{padding:0}
+.connect-another-summary{display:flex;align-items:center;justify-content:space-between;gap:12px;
+  padding:16px 20px;cursor:pointer;list-style:none;font-weight:700;color:var(--text,#0f172a)}
+.connect-another-summary::-webkit-details-marker{display:none}
+.connect-another-summary::after{content:"+";flex-shrink:0;width:28px;height:28px;border-radius:50%;
+  display:grid;place-items:center;border:1px solid rgba(37,99,235,.35);color:#2563eb;font-size:18px;line-height:1}
+.connect-another[open] .connect-another-summary::after{content:"–"}
+.connect-another-hint{margin-left:auto;font-size:12.5px;font-weight:600;color:var(--muted,#64748b)}
+.connect-another .crd-body{padding:2px 20px 20px;border-top:1px solid rgba(226,232,240,.9)}
+#email-root>details.crd{margin-bottom:16px}
+.ai-page .page-head.ai-hero-editorial{background:linear-gradient(135deg,rgba(255,255,255,.94),rgba(239,246,255,.8));
+  border:1px solid rgba(191,219,254,.65);box-shadow:0 18px 40px -22px rgba(37,99,235,.35),inset 0 1px 0 rgba(255,255,255,.9);
+  min-height:0;padding:22px 24px}
+[data-theme="dark"] .ai-page .page-head.ai-hero-editorial{background:linear-gradient(135deg,rgba(30,41,59,.92),rgba(15,23,42,.85))}
+.ai-hero-mark{flex-shrink:0;width:52px;height:52px;border-radius:16px;display:grid;place-items:center;
+  font-size:26px;font-weight:800;color:#fff;background:linear-gradient(135deg,#2563eb,#1d4ed8);
+  box-shadow:0 10px 24px -10px rgba(37,99,235,.7)}
+.ai-hero-kicker{margin:0 0 4px!important;font-size:11.5px!important;font-weight:800;letter-spacing:.22em;color:#2563eb!important}
+.ai-page{background:none}
+.ai-ai-ava{background:#fff;color:#2563eb;border:1.5px solid rgba(37,99,235,.4);box-shadow:0 4px 12px -4px rgba(37,99,235,.45);font-size:15px}
+.ai-empty-orb{background:#eff6ff;color:#2563eb;box-shadow:none;border:1.5px solid rgba(37,99,235,.3)}
+.reminder-voice-banner{left:auto;right:16px;bottom:16px;width:min(430px,calc(100vw - 32px));
+  padding:12px 14px;font-size:14px;line-height:1.45}
+@media (max-width:640px){
+  .reminder-voice-banner{right:10px;bottom:76px;width:calc(100vw - 20px)}
+  .ai-hero-mark{width:44px;height:44px;border-radius:13px;font-size:22px}
+  .connect-another-summary{padding:14px 16px}
+}
+/* two voice banners stack instead of overlapping */
+body:has(#topic-voice-banner:not([hidden])) #reminder-voice-banner{bottom:124px}
+@media (max-width:640px){body:has(#topic-voice-banner:not([hidden])) #reminder-voice-banner{bottom:190px}}

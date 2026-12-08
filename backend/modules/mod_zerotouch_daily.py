@@ -24,6 +24,31 @@ Routes (the UI worker codes against these):
 - POST /api/v2/zerotouch-daily/briefing/refresh
 Scheduled action: ``zt_morning_briefing`` (daily 07:00 Dhaka).
 
+DEMO-EVE (2026-12-08) briefing contract: on-demand refresh works at
+any hour (not only the 07:00 job). The briefing keeps every legacy
+key and adds ``sections`` (blc / email / deadlines / weather / news,
+each with honest ``empty`` + ``empty_text_bn/en`` when its source has
+nothing — never invented), ``summary`` counts, detailed
+``body_bn/body_en``, topic-specific ``voice_text_bn/voice_text_en``
+(user's first name when known server-side, else the literal
+``{name}`` placeholder for the frontend to substitute), and a
+``notification`` object {kind, title_bn/en, body_bn/en, link,
+ref_token, voice_text_bn/en, payload}. NOTIFICATION POLICY: exactly
+ONE briefing notification per user per Dhaka day, enforced by the
+durable ``zt_briefing_notices`` UNIQUE(user_id, date) guard — repeat
+refreshes (and the 07:00 job after a manual refresh, or vice versa)
+never create a second row, even after the first is read or deleted;
+a repeat refresh only updates the existing row's detailed body /
+voice fields in place and reports ``notification_created`` False.
+The notification row also carries the voice text in added nullable
+``notifications.voice_text_bn/en`` + ``payload`` columns (created
+defensively by this module; the API responses carry the same fields
+so the frontend can voice without waiting for a list-endpoint change).
+Deadline/exam warnings (check_deadline_warnings) likewise carry
+voice_text_bn/en + payload on the row and in each fired item, and
+now include a due-TODAY window for exam / BLC / mail-assignment
+deadlines (reminders/bills keep their own at-due checkers).
+
 FEATURE 2: deadline watcher (ENGINE ONLY).
 - ``list_deadlines`` aggregates deadlines live from reminders (not
   done), stu_exams, the ``zt_deadlines`` mail cache and fin_bills
@@ -322,6 +347,18 @@ TABLES = [
         notified_at TEXT NOT NULL DEFAULT (datetime('now')),
         UNIQUE(user_id, birthday_id, next_date, window)
     )""",
+    # DEMO-EVE (index 9 — appended, never inserted, so the TABLES[n]
+    # slices above keep their meaning): durable exactly-one
+    # briefing-notification-per-day guard. Written only after a
+    # successful notify; survives read/delete of the notification.
+    """CREATE TABLE IF NOT EXISTS zt_briefing_notices (
+        id INTEGER PRIMARY KEY AUTOINCREMENT,
+        user_id INTEGER NOT NULL,
+        date TEXT NOT NULL,
+        notification_id INTEGER,
+        notified_at TEXT NOT NULL DEFAULT (datetime('now')),
+        UNIQUE(user_id, date)
+    )""",
 ]
 
 ROUTES = [
@@ -367,6 +404,8 @@ __all__ = ["compose_briefing", "get_briefing", "refresh_briefing",
            "delete_birthday", "_next_birthday_date",
            "run_news_digest", "run_birthday_watch",
            "get_news_digest", "get_birthdays", "add_birthday_route",
+           "_briefing_notification", "_deadline_voice",
+           "_ensure_notification_voice_cols",
            "delete_birthday_route"]
 
 # ---------------------------------------------------------------- constants
@@ -479,6 +518,19 @@ def _table_exists(conn, name):
     return row is not None
 
 
+def _cols(conn, name):
+    """Column-name set of a table, [] when absent/unreadable. Lets the
+    briefing read BLC/email tables defensively (fresh DBs may not
+    have them, or may have an older column set)."""
+    if not _table_exists(conn, name):
+        return set()
+    try:
+        return {r[1] for r in conn.execute(
+            "PRAGMA table_info(%s)" % name).fetchall()}
+    except Exception:
+        return set()
+
+
 def _ensure_briefings_table(conn):
     try:
         conn.execute(TABLES[0])
@@ -527,10 +579,14 @@ def _urgent_mails(conn, user_id):
     [{id, sender, subject, date, category}]."""
     if not _table_exists(conn, "email_messages"):
         return []
+    cols = _cols(conn, "email_messages")
+    triage_sel = ", triage" if "triage" in cols else ""
+    reason_sel = ", triage_reason" if "triage_reason" in cols else ""
     try:
         rows = conn.execute(
-            "SELECT id, sender, subject, snippet, body, received_at "
-            "FROM email_messages WHERE user_id=? AND is_read=0 "
+            "SELECT id, sender, subject, snippet, body, received_at"
+            + triage_sel + reason_sel +
+            " FROM email_messages WHERE user_id=? AND is_read=0 "
             "ORDER BY received_at DESC, id DESC",
             (user_id,)).fetchall()
     except Exception:
@@ -538,8 +594,13 @@ def _urgent_mails(conn, user_id):
     out = []
     for row in rows:
         d = dict(row)
-        category = classify_mail(d.get("subject"), d.get("body"), d.get("snippet"))
-        if category not in URGENT_CATEGORIES:
+        # Prefer the stored analysis (email_connect triage) when it
+        # already classified this mail; fall back to local keywords.
+        stored = (d.get("triage") or "").strip().lower()
+        category = stored if stored in URGENT_CATEGORIES | {"deadline"} \
+            else classify_mail(d.get("subject"), d.get("body"),
+                               d.get("snippet"))
+        if category not in URGENT_CATEGORIES | {"deadline"}:
             continue
         out.append({
             "id": d["id"],
@@ -547,6 +608,8 @@ def _urgent_mails(conn, user_id):
             "subject": d.get("subject") or "(no subject)",
             "date": d.get("received_at") or "",
             "category": category,
+            "triage": stored or category,
+            "triage_reason": d.get("triage_reason") or "",
         })
         if len(out) >= MAX_URGENT_MAILS:
             break
@@ -1066,7 +1129,8 @@ def _get_news(news_fn=None):
                 continue
             seen.add(link or title)
             seen.add(title)
-            scored.append((item, _parse_pubdate(item.get("published") or "")))
+            scored.append((dict(item, _source=NEWS_SOURCE_NAMES.get(url, "")),
+                           _parse_pubdate(item.get("published") or "")))
     # Newest first by parsed pubDate; undated items keep feed order
     # after the dated ones (stable sort, dated first).
     dated = [s for s in scored if s[1] is not None]
@@ -1074,30 +1138,507 @@ def _get_news(news_fn=None):
     dated.sort(key=lambda s: s[1], reverse=True)
     ordered = [item for item, _dt in dated + undated]
     return [{"title": (it.get("title") or "").strip(),
-             "link": (it.get("link") or "").strip()} for it in ordered[:MAX_NEWS]]
+             "link": (it.get("link") or "").strip(),
+             "source": it.get("_source") or "",
+             "published": it.get("published") or ""}
+            for it in ordered[:MAX_NEWS]]
+
+
+# ---------------------------------------------------------------- DEMO-EVE
+# Detailed briefing sections (BLC / email / deadlines) + voice/body
+# composition. All reads are defensive plain SQL: BLC/email tables
+# may not exist on a fresh DB, and older column sets are tolerated.
+# Nothing here invents an item: an absent source is an honest empty
+# section with empty_text_bn/en.
+
+BRIEFING_LINK = "#/v2/zerotouch"
+_BLC_HORIZON_DAYS = 14
+_EXAM_WORDS = ("quiz", "exam", "midterm", "mid-term", "final exam",
+               "lab test", "viva", "পরীক্ষা", "কুইজ")
+_TEACHER_KINDS = ("email_send", "blc_assignment", "assignment_failed")
+
+
+def _first_name(user):
+    """User's first name when known server-side, else the literal
+    {name} placeholder the frontend substitutes before voicing."""
+    try:
+        name = (user["name"] or "").strip()
+    except Exception:
+        name = ""
+    return name.split()[0] if name else "{name}"
+
+
+def _is_exam_item(title, source):
+    text = ((title or "") + " " + (source or "")).lower()
+    return (source or "").lower() == "quiz" or \
+        any(w in text for w in _EXAM_WORDS)
+
+
+def _blc_section(conn, user_id, day):
+    """BLC upcoming deadlines/exams (today- overdue .. +14d), latest
+    notices, forums + recent forum posts. Empty-honest when BLC was
+    never connected / tables absent."""
+    sec = {"connected": False, "deadlines_upcoming": [], "exams": [],
+           "notices": [], "forums": [], "forum_posts": []}
+    if _table_exists(conn, "blc_accounts"):
+        try:
+            sec["connected"] = conn.execute(
+                "SELECT 1 FROM blc_accounts WHERE user_id=? LIMIT 1",
+                (user_id,)).fetchone() is not None
+        except Exception:
+            pass
+    course_names = {}
+    if _table_exists(conn, "blc_courses"):
+        try:
+            for r in conn.execute(
+                    "SELECT course_id, fullname FROM blc_courses "
+                    "WHERE user_id=?", (user_id,)).fetchall():
+                d = dict(r)
+                if d.get("course_id") is not None:
+                    course_names[d["course_id"]] = d.get("fullname") or ""
+        except Exception:
+            pass
+    if _table_exists(conn, "blc_deadlines"):
+        cols = _cols(conn, "blc_deadlines")
+        sel = ["id", "title", "due_at"]
+        for c in ("course_id", "cmid", "url", "source"):
+            if c in cols:
+                sel.append(c)
+        try:
+            rows = conn.execute(
+                "SELECT %s FROM blc_deadlines WHERE user_id=?"
+                % ", ".join(sel), (user_id,)).fetchall()
+        except Exception:
+            rows = []
+        horizon = day + timedelta(days=_BLC_HORIZON_DAYS)
+        items = []
+        for r in rows:
+            d = dict(r)
+            due = _date_or_none(d.get("due_at"))
+            if due is None or due > horizon:
+                continue  # unparseable/far dates skipped, never guessed
+            item = {
+                "id": d.get("id"), "title": d.get("title") or "(untitled)",
+                "due": due.isoformat(),
+                "due_at": d.get("due_at") or "",
+                "days_until": (due - day).days,
+                "course_id": d.get("course_id"),
+                "course_name": course_names.get(d.get("course_id"), ""),
+                "cmid": d.get("cmid"), "url": d.get("url") or "",
+                "source": d.get("source") or "",
+                "is_exam": _is_exam_item(d.get("title"), d.get("source")),
+            }
+            items.append(item)
+        items.sort(key=lambda i: (i["due"], i["title"].lower()))
+        sec["deadlines_upcoming"] = items[:10]
+        sec["exams"] = [i for i in items if i["is_exam"]][:5]
+    if _table_exists(conn, "blc_notices"):
+        cols = _cols(conn, "blc_notices")
+        sel = ["id", "title"]
+        for c in ("body", "posted_at", "url", "course_id"):
+            if c in cols:
+                sel.append(c)
+        order = "posted_at DESC, id DESC" if "posted_at" in cols \
+            else "id DESC"
+        try:
+            rows = conn.execute(
+                "SELECT %s FROM blc_notices WHERE user_id=? "
+                "ORDER BY %s LIMIT 5" % (", ".join(sel), order),
+                (user_id,)).fetchall()
+        except Exception:
+            rows = []
+        sec["notices"] = [{
+            "id": dict(r).get("id"),
+            "title": dict(r).get("title") or "(untitled)",
+            "body": (dict(r).get("body") or "")[:300],
+            "posted_at": dict(r).get("posted_at") or "",
+            "url": dict(r).get("url") or "",
+            "course_name": course_names.get(dict(r).get("course_id"), ""),
+        } for r in rows]
+    if _table_exists(conn, "blc_forums"):
+        cols = _cols(conn, "blc_forums")
+        sel = ["id", "name"]
+        for c in ("course_id", "cmid", "url"):
+            if c in cols:
+                sel.append(c)
+        try:
+            rows = conn.execute(
+                "SELECT %s FROM blc_forums WHERE user_id=? "
+                "ORDER BY id LIMIT 5" % ", ".join(sel),
+                (user_id,)).fetchall()
+        except Exception:
+            rows = []
+        sec["forums"] = [{
+            "id": dict(r).get("id"), "name": dict(r).get("name") or "",
+            "course_id": dict(r).get("course_id"),
+            "course_name": course_names.get(dict(r).get("course_id"), ""),
+            "cmid": dict(r).get("cmid"), "url": dict(r).get("url") or "",
+        } for r in rows]
+    if _table_exists(conn, "blc_forum_posts"):
+        cols = _cols(conn, "blc_forum_posts")
+        sel = ["id", "subject"]
+        for c in ("author", "posted_at", "discussion_id", "course_id",
+                  "is_mine"):
+            if c in cols:
+                sel.append(c)
+        order = "posted_at DESC, id DESC" if "posted_at" in cols \
+            else "id DESC"
+        try:
+            rows = conn.execute(
+                "SELECT %s FROM blc_forum_posts WHERE user_id=? "
+                "ORDER BY %s LIMIT 5" % (", ".join(sel), order),
+                (user_id,)).fetchall()
+        except Exception:
+            rows = []
+        sec["forum_posts"] = [{
+            "id": dict(r).get("id"),
+            "subject": dict(r).get("subject") or "(no subject)",
+            "author": dict(r).get("author") or "",
+            "posted_at": dict(r).get("posted_at") or "",
+            "discussion_id": dict(r).get("discussion_id"),
+            "course_name": course_names.get(dict(r).get("course_id"), ""),
+            "is_mine": bool(dict(r).get("is_mine")),
+        } for r in rows]
+    sec["empty"] = not (sec["deadlines_upcoming"] or sec["notices"]
+                        or sec["forums"] or sec["forum_posts"])
+    if sec["empty"]:
+        sec["empty_text_en"] = (
+            "No BLC deadlines, notices or forum activity yet."
+            if sec["connected"] else
+            "BLC is not connected yet, so there is no BLC data to show.")
+        sec["empty_text_bn"] = (
+            "BLC-তে এখনো কোনো ডেডলাইন, নোটিশ বা ফোরাম কার্যক্রম নেই।"
+            if sec["connected"] else
+            "BLC এখনো সংযুক্ত নয়, তাই দেখানোর মতো BLC তথ্য নেই।")
+    return sec
+
+
+def _email_section(conn, user_id, urgent):
+    """Email highlights: urgent analysed mail (passed in), teacher
+    tasks + pending approvals from ai_previews, unread count."""
+    sec = {"urgent_mails": urgent, "teacher_tasks": [],
+           "pending_approvals": [], "unread_count": 0,
+           "connected": False}
+    if _table_exists(conn, "email_accounts"):
+        try:
+            sec["connected"] = conn.execute(
+                "SELECT 1 FROM email_accounts WHERE user_id=? LIMIT 1",
+                (user_id,)).fetchone() is not None
+        except Exception:
+            pass
+    if _table_exists(conn, "email_messages"):
+        try:
+            row = conn.execute(
+                "SELECT COUNT(*) AS c FROM email_messages "
+                "WHERE user_id=? AND is_read=0", (user_id,)).fetchone()
+            sec["unread_count"] = dict(row)["c"] if row else 0
+        except Exception:
+            pass
+    if _table_exists(conn, "ai_previews"):
+        cols = _cols(conn, "ai_previews")
+        if {"kind", "summary", "status"} <= cols:
+            sel = ["kind", "summary", "status"]
+            for c in ("token", "payload", "expires_at", "created_at"):
+                if c in cols:
+                    sel.append(c)
+            try:
+                rows = conn.execute(
+                    "SELECT %s FROM ai_previews WHERE user_id=? "
+                    "AND status='pending' ORDER BY id DESC LIMIT 10"
+                    % ", ".join(sel), (user_id,)).fetchall()
+            except Exception:
+                rows = []
+            for r in rows:
+                d = dict(r)
+                try:
+                    payload = json.loads(d.get("payload") or "{}")
+                except (ValueError, TypeError):
+                    payload = {}
+                if not isinstance(payload, dict):
+                    payload = {}
+                item = {
+                    "kind": d.get("kind") or "",
+                    "summary": d.get("summary") or "",
+                    "status": d.get("status") or "pending",
+                    "token": d.get("token") or "",
+                    "expires_at": d.get("expires_at") or "",
+                    "topic": payload.get("topic") or
+                             payload.get("subject") or "",
+                    "message_id": payload.get("message_id"),
+                    "cmid": payload.get("cmid"),
+                }
+                sec["pending_approvals"].append(item)
+                if item["kind"] in _TEACHER_KINDS:
+                    sec["teacher_tasks"].append(item)
+    sec["empty"] = not (urgent or sec["pending_approvals"]
+                        or sec["unread_count"])
+    if sec["empty"]:
+        sec["empty_text_en"] = (
+            "No urgent mail and nothing waiting for your approval."
+            if sec["connected"] else
+            "No email account is connected yet, so there is no mail "
+            "to highlight.")
+        sec["empty_text_bn"] = (
+            "কোনো জরুরি মেইল নেই এবং আপনার অনুমোদনের অপেক্ষায় কিছু নেই।"
+            if sec["connected"] else
+            "কোনো ইমেইল অ্যাকাউন্ট এখনো সংযুক্ত নয়, তাই দেখানোর মতো "
+            "মেইল নেই।")
+    return sec
+
+
+def _bn_num(n):
+    return str(n).translate(_BN_DIGITS) if "_BN_DIGITS" in globals() \
+        else str(n)
+
+
+def _briefing_voice_and_body(name, day, blc, email, buckets, weather,
+                             news):
+    """(voice_bn, voice_en, body_bn, body_en) — topic-specific: the
+    actual first deadline/exam/approval/headline titles are spoken,
+    empty sources are said honestly, nothing is invented."""
+    overdue, today = buckets["overdue"], buckets["today"]
+    soon = buckets["soon"]
+    exams = blc["exams"] or [i for i in today + soon
+                             if i.get("source") == "exam"]
+    approvals = email["pending_approvals"]
+    urgent = email["urgent_mails"]
+    # ---- voice (short, speakable) ----
+    en = ["Good morning, %s. Here is your daily briefing." % name]
+    bn = ["শুভ সকাল, %s। আপনার আজকের দৈনিক ব্রিফিং শুনুন।" % name]
+    if overdue:
+        en.append("You have %d overdue deadline(s), starting with %s."
+                  % (len(overdue), overdue[0]["title"]))
+        bn.append("আপনার %sটি ডেডলাইন পেরিয়ে গেছে, প্রথমটি %s।"
+                  % (_bn_num(len(overdue)), overdue[0]["title"]))
+    if today:
+        en.append("%d deadline(s) are due today, including %s."
+                  % (len(today), today[0]["title"]))
+        bn.append("আজ %sটি ডেডলাইন জমা দিতে হবে, তার মধ্যে আছে %s।"
+                  % (_bn_num(len(today)), today[0]["title"]))
+    elif not overdue:
+        en.append("No deadline is due today.")
+        bn.append("আজ কোনো ডেডলাইন জমা দেওয়ার নেই।")
+    if exams:
+        e = exams[0]
+        en.append("Your next exam is %s, due %s."
+                  % (e["title"], e.get("due") or ""))
+        bn.append("আপনার পরবর্তী পরীক্ষা %s, তারিখ %s।"
+                  % (e["title"], e.get("due") or ""))
+    if blc["deadlines_upcoming"] and not today:
+        b = blc["deadlines_upcoming"][0]
+        en.append("On BLC, %s is coming up on %s."
+                  % (b["title"], b["due"]))
+        bn.append("BLC-তে %s আসছে, তারিখ %s।" % (b["title"], b["due"]))
+    if blc["notices"]:
+        en.append("Latest BLC notice: %s." % blc["notices"][0]["title"])
+        bn.append("BLC-র সর্বশেষ নোটিশ: %s।" % blc["notices"][0]["title"])
+    if approvals:
+        en.append("%d item(s) are waiting for your approval, "
+                  "including %s."
+                  % (len(approvals),
+                     approvals[0]["topic"] or approvals[0]["summary"]
+                     or approvals[0]["kind"]))
+        bn.append("%sটি বিষয় আপনার অনুমোদনের অপেক্ষায় আছে, তার মধ্যে "
+                  "আছে %s।"
+                  % (_bn_num(len(approvals)),
+                     approvals[0]["topic"] or approvals[0]["summary"]
+                     or approvals[0]["kind"]))
+    if urgent:
+        en.append("You have %d urgent mail(s); the newest is %s."
+                  % (len(urgent), urgent[0]["subject"]))
+        bn.append("আপনার %sটি জরুরি মেইল আছে; সর্বশেষটি %s।"
+                  % (_bn_num(len(urgent)), urgent[0]["subject"]))
+    if weather:
+        _g, cond_en = _condition_label(weather.get("code"), "en") \
+            if isinstance(weather.get("code"), int) \
+            else (None, weather.get("condition") or "")
+        _g, cond_bn = _condition_label(weather.get("code"), "bn") \
+            if isinstance(weather.get("code"), int) \
+            else (None, weather.get("condition") or "")
+        en.append("Dhaka weather: %s, %s degrees."
+                  % (cond_en, weather.get("temp")))
+        bn.append("ঢাকার আবহাওয়া: %s, তাপমাত্রা %s ডিগ্রি।"
+                  % (cond_bn, weather.get("temp")))
+    else:
+        en.append("Weather is unavailable right now.")
+        bn.append("এই মুহূর্তে আবহাওয়ার তথ্য পাওয়া যাচ্ছে না।")
+    if news:
+        en.append("Top headline: %s." % news[0]["title"])
+        bn.append("প্রধান শিরোনাম: %s।" % news[0]["title"])
+    # ---- detailed body ----
+    def _dl_lines(items, lang):
+        if not items:
+            return ["  - " + ("কিছু নেই।" if lang == "bn" else "None.")]
+        return ["  - %s (%s, %s)" % (i["title"], i["due"],
+                                     i.get("source") or "")
+                for i in items[:5]]
+    body_en = ["Daily briefing for %s" % day.isoformat(), "",
+               "Deadlines overdue (%d):" % len(overdue)]
+    body_en += _dl_lines(overdue, "en")
+    body_en += ["Due today (%d):" % len(today)] + _dl_lines(today, "en")
+    body_en += ["Coming in 7 days (%d):" % len(soon)] \
+        + _dl_lines(soon, "en")
+    body_en += ["", "BLC:"]
+    if blc["empty"]:
+        body_en.append("  " + blc["empty_text_en"])
+    else:
+        for i in blc["deadlines_upcoming"][:5]:
+            body_en.append("  - %s — due %s%s" % (
+                i["title"], i["due"],
+                (" (%s)" % i["course_name"]) if i["course_name"] else ""))
+        for n in blc["notices"][:3]:
+            body_en.append("  - Notice: %s" % n["title"])
+        for p in blc["forum_posts"][:3]:
+            body_en.append("  - Forum: %s" % p["subject"])
+    body_en += ["", "Email:"]
+    if email["empty"]:
+        body_en.append("  " + email["empty_text_en"])
+    else:
+        body_en.append("  Unread: %d; urgent: %d; waiting approval: %d"
+                       % (email["unread_count"], len(urgent),
+                          len(approvals)))
+        for m in urgent[:5]:
+            body_en.append("  - %s (%s)" % (m["subject"], m["category"]))
+        for a in approvals[:5]:
+            body_en.append("  - Approval: %s"
+                           % (a["topic"] or a["summary"] or a["kind"]))
+    body_en += ["", "Weather (Dhaka): " + (
+        "%s, %s°C" % (cond_en, weather.get("temp"))
+        if weather else "unavailable right now.")]
+    body_en += ["", "News:"]
+    body_en += (["  - %s" % n["title"] for n in news[:5]]
+                or ["  No headlines available right now."])
+    body_bn = ["%s-এর দৈনিক ব্রিফিং" % day.isoformat(), "",
+               "পেরিয়ে যাওয়া ডেডলাইন (%sটি):" % _bn_num(len(overdue))]
+    body_bn += _dl_lines(overdue, "bn")
+    body_bn += ["আজ জমা দিতে হবে (%sটি):" % _bn_num(len(today))] \
+        + _dl_lines(today, "bn")
+    body_bn += ["আগামী ৭ দিনে (%sটি):" % _bn_num(len(soon))] \
+        + _dl_lines(soon, "bn")
+    body_bn += ["", "BLC:"]
+    if blc["empty"]:
+        body_bn.append("  " + blc["empty_text_bn"])
+    else:
+        for i in blc["deadlines_upcoming"][:5]:
+            body_bn.append("  - %s — শেষ তারিখ %s%s" % (
+                i["title"], i["due"],
+                (" (%s)" % i["course_name"]) if i["course_name"] else ""))
+        for n in blc["notices"][:3]:
+            body_bn.append("  - নোটিশ: %s" % n["title"])
+        for p in blc["forum_posts"][:3]:
+            body_bn.append("  - ফোরাম: %s" % p["subject"])
+    body_bn += ["", "ইমেইল:"]
+    if email["empty"]:
+        body_bn.append("  " + email["empty_text_bn"])
+    else:
+        body_bn.append("  অপঠিত: %s; জরুরি: %s; অনুমোদনের অপেক্ষায়: %s"
+                       % (_bn_num(email["unread_count"]),
+                          _bn_num(len(urgent)), _bn_num(len(approvals))))
+        for m in urgent[:5]:
+            body_bn.append("  - %s (%s)" % (m["subject"], m["category"]))
+        for a in approvals[:5]:
+            body_bn.append("  - অনুমোদন: %s"
+                           % (a["topic"] or a["summary"] or a["kind"]))
+    body_bn += ["", "আবহাওয়া (ঢাকা): " + (
+        "%s, %s°C" % (cond_bn, weather.get("temp"))
+        if weather else "এই মুহূর্তে পাওয়া যাচ্ছে না।")]
+    body_bn += ["", "সংবাদ:"]
+    body_bn += (["  - %s" % n["title"] for n in news[:5]]
+                or ["  এই মুহূর্তে কোনো শিরোনাম পাওয়া যাচ্ছে না।"])
+    return (" ".join(bn), " ".join(en),
+            "\n".join(body_bn), "\n".join(body_en))
 
 
 # ---------------------------------------------------------------- compose
 
 def compose_briefing(conn, user, date_str, weather_fn=None, news_fn=None):
-    """Pure logic: build the briefing dict for ``date_str`` (YYYY-MM-DD).
+    """Pure logic: build the detailed briefing dict for ``date_str``.
 
-    Returns {date, deadlines_today, deadlines_soon, urgent_mails,
-    weather, news}. Reads only — it never writes rows or notifications.
-    ``weather_fn`` / ``news_fn`` are test seams (see _get_weather /
-    _get_news); live callers leave them None.
-    """
+    Legacy keys kept: {date, deadlines_today (overdue+today),
+    deadlines_soon, urgent_mails, weather, news}. DEMO-EVE adds
+    {user_name, sections{blc,email,deadlines,weather,news}, summary,
+    empty_sections, body_bn, body_en, voice_text_bn, voice_text_en,
+    notification{kind,title_bn,title_en,body_bn,body_en,link,
+    ref_token,voice_text_bn,voice_text_en,payload}}. Reads only —
+    never writes rows or notifications. Empty sources stay honest
+    empty sections; nothing is invented."""
     day = _date.fromisoformat(clean_date(date_str, required=True))
     user_id = _user_id(user)
     lang = _lang(user)
-    deadlines_today, deadlines_soon = _deadlines(conn, user_id, day)
+    buckets = list_deadlines(conn, user, day)
+    urgent = _urgent_mails(conn, user_id)
+    weather = _get_weather(lang, weather_fn=weather_fn)
+    news = _get_news(news_fn=news_fn)
+    blc = _blc_section(conn, user_id, day)
+    email = _email_section(conn, user_id, urgent)
+    name = _first_name(user)
+    voice_bn, voice_en, body_bn, body_en = _briefing_voice_and_body(
+        name, day, blc, email, buckets, weather, news)
+    deadlines_sec = {
+        "overdue": buckets["overdue"], "today": buckets["today"],
+        "soon": buckets["soon"], "later": buckets["later"],
+        "empty": not (buckets["overdue"] or buckets["today"]
+                      or buckets["soon"]),
+    }
+    if deadlines_sec["empty"]:
+        deadlines_sec["empty_text_en"] = \
+            "No deadlines today or in the next 7 days."
+        deadlines_sec["empty_text_bn"] = \
+            "আজ বা আগামী ৭ দিনে কোনো ডেডলাইন নেই।"
+    weather_sec = {"weather": weather, "empty": weather is None}
+    if weather is None:
+        weather_sec["empty_text_en"] = "Weather is unavailable right now."
+        weather_sec["empty_text_bn"] = \
+            "এই মুহূর্তে আবহাওয়ার তথ্য পাওয়া যাচ্ছে না।"
+    news_sec = {"items": news, "empty": not news}
+    if not news:
+        news_sec["empty_text_en"] = \
+            "No headlines available right now."
+        news_sec["empty_text_bn"] = \
+            "এই মুহূর্তে কোনো শিরোনাম পাওয়া যাচ্ছে না।"
+    sections = {"blc": blc, "email": email, "deadlines": deadlines_sec,
+                "weather": weather_sec, "news": news_sec}
+    summary = {
+        "overdue": len(buckets["overdue"]),
+        "due_today": len(buckets["today"]),
+        "due_soon": len(buckets["soon"]),
+        "blc_upcoming": len(blc["deadlines_upcoming"]),
+        "blc_exams": len(blc["exams"]),
+        "blc_notices": len(blc["notices"]),
+        "urgent_mails": len(urgent),
+        "unread_mails": email["unread_count"],
+        "pending_approvals": len(email["pending_approvals"]),
+        "teacher_tasks": len(email["teacher_tasks"]),
+        "news": len(news),
+        "weather_available": weather is not None,
+    }
+    payload = {"type": "daily_briefing", "date": day.isoformat(),
+               "link": BRIEFING_LINK, "summary": summary,
+               "voice_text_bn": voice_bn, "voice_text_en": voice_en}
     return {
         "date": day.isoformat(),
-        "deadlines_today": deadlines_today,
-        "deadlines_soon": deadlines_soon,
-        "urgent_mails": _urgent_mails(conn, user_id),
-        "weather": _get_weather(lang, weather_fn=weather_fn),
-        "news": _get_news(news_fn=news_fn),
+        "user_name": name,
+        "deadlines_today": buckets["overdue"] + buckets["today"],
+        "deadlines_soon": buckets["soon"],
+        "urgent_mails": urgent,
+        "weather": weather,
+        "news": news,
+        "sections": sections,
+        "summary": summary,
+        "empty_sections": [k for k, v in sections.items()
+                           if v.get("empty")],
+        "body_bn": body_bn, "body_en": body_en,
+        "voice_text_bn": voice_bn, "voice_text_en": voice_en,
+        "notification": {
+            "kind": "zt_briefing",
+            "title_bn": "আপনার দৈনিক ব্রিফিং তৈরি",
+            "title_en": "Your daily briefing is ready",
+            "body_bn": body_bn, "body_en": body_en,
+            "link": BRIEFING_LINK,
+            "ref_token": "briefing:%s" % day.isoformat(),
+            "voice_text_bn": voice_bn, "voice_text_en": voice_en,
+            "payload": payload,
+        },
     }
 
 
@@ -1135,27 +1676,151 @@ def load_briefing(conn, user_id, date_str):
 
 # ---------------------------------------------------------------- notification
 
-def _briefing_notification(conn, user, briefing):
-    """One deduplicated 'briefing ready' notification (ref_token
-    briefing:<date>). Returns the notification id or None."""
-    lang = _lang(user)
-    date_str = briefing.get("date") or zt_common.dhaka_today_str()
-    n_dead = len(briefing.get("deadlines_today") or [])
-    n_mail = len(briefing.get("urgent_mails") or [])
-    if lang == "bn":
-        title = "আপনার সকালের ব্রিফিং তৈরি"
-        body = ("%s-এর ব্রিফিং তৈরি: আজ %dটি ডেডলাইন, %dটি জরুরি মেইল।"
-                % (date_str, n_dead, n_mail))
-    else:
-        title = "Your morning briefing is ready"
-        body = ("Briefing for %s is ready: %d deadline(s) today, "
-                "%d urgent mail(s)." % (date_str, n_dead, n_mail))
+def _ensure_notification_voice_cols(conn):
+    """Add nullable voice/payload columns to notifications if absent
+    (additive migration owned by this module; existing writers keep
+    working). Returns True when all three columns exist."""
+    if not _table_exists(conn, "notifications"):
+        return False
+    cols = _cols(conn, "notifications")
     try:
-        return zt_common.notify_user(
-            conn, _user_id(user), "zt_briefing", title, body,
-            "#/v2/zerotouch", ref_token="briefing:%s" % date_str)
+        for col in ("voice_text_bn", "voice_text_en", "payload"):
+            if col not in cols:
+                conn.execute(
+                    "ALTER TABLE notifications ADD COLUMN %s TEXT" % col)
+        conn.commit()
     except Exception:
-        return None
+        try:
+            conn.rollback()
+        except Exception:
+            pass
+    return {"voice_text_bn", "voice_text_en", "payload"} <= \
+        _cols(conn, "notifications")
+
+
+def _stamp_notification_voice(conn, nid, voice_bn, voice_en, payload):
+    """Write voice/payload onto an existing notification row (used
+    after writers this module does not own insert the row)."""
+    if nid is None or not _ensure_notification_voice_cols(conn):
+        return False
+    try:
+        conn.execute(
+            "UPDATE notifications SET voice_text_bn=?, voice_text_en=?, "
+            "payload=? WHERE id=?",
+            (voice_bn, voice_en,
+             json.dumps(payload, ensure_ascii=False), nid))
+        conn.commit()
+        return True
+    except Exception:
+        try:
+            conn.rollback()
+        except Exception:
+            pass
+        return False
+
+
+def _briefing_notification(conn, user, briefing):
+    """Exactly ONE briefing notification per user per Dhaka day.
+
+    Policy (DEMO-EVE): the zt_briefing_notices UNIQUE(user_id, date)
+    guard is checked first; a repeat refresh / the 07:00 job after a
+    manual refresh NEVER inserts a second row (even if the first was
+    read or deleted) — it only refreshes the existing row's detailed
+    body + voice fields in place. Returns a dict
+    {id, created, deduped, kind, title, body, link, ref_token,
+    voice_text_bn, voice_text_en, payload}; id is None only when the
+    insert itself failed (no guard row is written then, so the next
+    refresh retries)."""
+    lang = _lang(user)
+    user_id = _user_id(user)
+    date_str = briefing.get("date") or zt_common.dhaka_today_str()
+    notif = briefing.get("notification") or {}
+    title = notif.get("title_bn" if lang == "bn" else "title_en") or (
+        "আপনার দৈনিক ব্রিফিং তৈরি" if lang == "bn"
+        else "Your daily briefing is ready")
+    body = notif.get("body_bn" if lang == "bn" else "body_en") or \
+        briefing.get("body_bn" if lang == "bn" else "body_en") or ""
+    voice_bn = briefing.get("voice_text_bn") or ""
+    voice_en = briefing.get("voice_text_en") or ""
+    payload = notif.get("payload") or {
+        "type": "daily_briefing", "date": date_str,
+        "link": BRIEFING_LINK,
+        "voice_text_bn": voice_bn, "voice_text_en": voice_en}
+    ref_token = "briefing:%s" % date_str
+    out = {"id": None, "created": False, "deduped": False,
+           "kind": "zt_briefing", "title": title, "body": body,
+           "link": BRIEFING_LINK, "ref_token": ref_token,
+           "voice_text_bn": voice_bn, "voice_text_en": voice_en,
+           "payload": payload}
+    try:
+        conn.execute(TABLES[9])
+        conn.commit()
+    except Exception:
+        try:
+            conn.rollback()
+        except Exception:
+            pass
+    guard = None
+    try:
+        guard = conn.execute(
+            "SELECT notification_id FROM zt_briefing_notices "
+            "WHERE user_id=? AND date=?", (user_id, date_str)).fetchone()
+    except Exception:
+        guard = None
+    if guard is not None:
+        out["deduped"] = True
+        out["id"] = dict(guard).get("notification_id")
+        if out["id"] is not None:
+            # Refresh content in place; is_read is left untouched and
+            # no second row ever appears for this day.
+            try:
+                conn.execute(
+                    "UPDATE notifications SET title=?, body=?, link=? "
+                    "WHERE id=? AND user_id=?",
+                    (title, body, BRIEFING_LINK, out["id"], user_id))
+                conn.commit()
+            except Exception:
+                try:
+                    conn.rollback()
+                except Exception:
+                    pass
+            _stamp_notification_voice(conn, out["id"], voice_bn,
+                                      voice_en, payload)
+        return out
+    pre_existing = False
+    try:
+        pre_existing = conn.execute(
+            "SELECT 1 FROM notifications WHERE user_id=? "
+            "AND kind='zt_briefing' AND ref_token=? AND is_read=0",
+            (user_id, ref_token)).fetchone() is not None
+    except Exception:
+        pass
+    nid = None
+    try:
+        nid = zt_common.notify_user(
+            conn, user_id, "zt_briefing", title, body, BRIEFING_LINK,
+            ref_token=ref_token)
+    except Exception:
+        nid = None
+    if nid is None:
+        return out
+    _stamp_notification_voice(conn, nid, voice_bn, voice_en, payload)
+    try:
+        conn.execute(
+            "INSERT OR IGNORE INTO zt_briefing_notices "
+            "(user_id, date, notification_id) VALUES (?, ?, ?)",
+            (user_id, date_str, nid))
+        conn.commit()
+    except Exception:
+        try:
+            conn.rollback()
+        except Exception:
+            pass
+    out["id"] = nid
+    out["created"] = not pre_existing
+    out["deduped"] = pre_existing
+    return out
+
 
 
 # ---------------------------------------------------------------- jobs
@@ -1233,11 +1898,13 @@ def run_morning_briefing(conn, user, payload):
         date_str = zt_common.dhaka_today_str()
         briefing = compose_briefing(conn, user, date_str)
         store_briefing(conn, _user_id(user), date_str, briefing)
-        _briefing_notification(conn, user, briefing)
+        notif = _briefing_notification(conn, user, briefing)
         return {"briefing_date": date_str,
                 "deadlines": len(briefing["deadlines_today"]),
                 "urgent_mails": len(briefing["urgent_mails"]),
-                "news": len(briefing["news"])}
+                "news": len(briefing["news"]),
+                "notification_id": notif.get("id"),
+                "notification_created": bool(notif.get("created"))}
     except Exception:
         return None
 
@@ -1270,6 +1937,42 @@ def _format_due_date(iso_date, lang):
     return "%d %s %d" % (d.day, _EN_MONTH_ABBR[d.month - 1], d.year)
 
 
+def _deadline_voice(user, item, window):
+    """Topic-specific (voice_bn, voice_en, payload) for one deadline
+    warning: exam vs assignment vs generic deadline, due today /
+    tomorrow / in 3 days, addressed by first name or {name}."""
+    name = _first_name(user)
+    title = item.get("title") or ""
+    source = item.get("source") or ""
+    is_exam = source == "exam" or _is_exam_item(title, source)
+    topic_en = "exam" if is_exam else (
+        "assignment" if source in ("blc", "mail") else "deadline")
+    topic_bn = "পরীক্ষা" if is_exam else (
+        "অ্যাসাইনমেন্ট" if source in ("blc", "mail") else "ডেডলাইন")
+    when_en = {"today": "is due today", "1d": "is due tomorrow",
+               "3d": "is due in 3 days"}[window]
+    when_bn = {"today": "আজই জমা দিতে হবে",
+               "1d": "আগামীকাল জমা দিতে হবে",
+               "3d": "৩ দিন পর জমা দিতে হবে"}[window]
+    if is_exam:
+        when_en = {"today": "is today", "1d": "is tomorrow",
+                   "3d": "is in 3 days"}[window]
+        when_bn = {"today": "আজই", "1d": "আগামীকাল",
+                   "3d": "৩ দিন পর"}[window]
+    voice_en = "%s, your %s %s %s (%s)." % (
+        name, topic_en, title, when_en,
+        _format_due_date(item["due"], "en"))
+    voice_bn = "%s, আপনার %s %s %s (%s)।" % (
+        name, topic_bn, title, when_bn,
+        _format_due_date(item["due"], "bn"))
+    payload = {"type": "deadline_warning", "topic": topic_en,
+               "title": title, "due": item.get("due"),
+               "source": source, "window": window,
+               "link": "#/v2/zerotouch",
+               "voice_text_bn": voice_bn, "voice_text_en": voice_en}
+    return voice_bn, voice_en, payload
+
+
 def check_deadline_warnings(conn, user, create_notification_fn,
                             ref_date=None):
     """Shared due-checker entry point for the deadline watcher
@@ -1277,7 +1980,13 @@ def check_deadline_warnings(conn, user, create_notification_fn,
     run_deadline_watch; there is no scheduled kind any more).
 
     Warn once per deadline per window — due in exactly 3 days
-    ("3d") and exactly 1 day ("1d"). For each such deadline, if no
+    ("3d"), exactly 1 day ("1d"), and (DEMO-EVE) due TODAY
+    ("today") for exam / BLC / mail-assignment deadlines, which
+    have no other at-due checker; reminders and bills keep their
+    own at-due checkers and are not double-warned today. Every
+    warning carries topic-specific voice_text_bn/en + payload on
+    the notification row and in the fired item, so the frontend
+    can speak e.g. "Shuvro, your assignment X is due today." For each such deadline, if no
     zt_deadline_notices row exists for (user, deadline_key, window),
     write ONE notification via ``create_notification_fn`` — the
     caller injects its writer (server.py passes its bound
@@ -1286,10 +1995,9 @@ def check_deadline_warnings(conn, user, create_notification_fn,
     window + due date + source, link "#/v2/zerotouch", ref_token
     "deadline:<key>:<window>" — and then insert the notices row.
 
-    Overdue deadlines are NOT notified here: they show in the list,
-    and at-due firing belongs to the shared due-checker. Deadlines
-    due in 2 or 4+ days are not notified either — only the 3-day and
-    1-day windows fire.
+    Overdue deadlines are NOT notified here: they show in the list
+    and in the briefing. Deadlines due in 2 or 4+ days are not
+    notified either — only the today/1-day/3-day windows fire.
 
     ``ref_date`` is a test seam (None = today Dhaka). Returns the
     fired list [{id (source row id), title, due_at (YYYY-MM-DD),
@@ -1304,7 +2012,8 @@ def check_deadline_warnings(conn, user, create_notification_fn,
         lang = _lang(user)
         _ensure_zt_deadline_tables(conn)
         deadlines = list_deadlines(conn, user, day)
-        targets = {"3d": (day + timedelta(days=3)).isoformat(),
+        targets = {"today": day.isoformat(),
+                   "3d": (day + timedelta(days=3)).isoformat(),
                    "1d": (day + timedelta(days=1)).isoformat()}
         fired = []
         for bucket in deadlines.values():
@@ -1315,6 +2024,9 @@ def check_deadline_warnings(conn, user, create_notification_fn,
                         window = w
                         break
                 if window is None:
+                    continue
+                if window == "today" and item.get("source") not in \
+                        ("exam", "blc", "mail"):
                     continue
                 key = _deadline_key(item)
                 try:
@@ -1331,13 +2043,17 @@ def check_deadline_warnings(conn, user, create_notification_fn,
                 due_fmt = _format_due_date(item["due"], lang)
                 if lang == "bn":
                     src_label = _BN_SOURCE_LABELS.get(source, source)
-                    window_text = ("৩ দিন পর" if window == "3d"
-                                   else "আগামীকাল")
+                    window_text = {"today": "আজই জমা দিতে হবে",
+                                   "3d": "৩ দিন পর",
+                                   "1d": "আগামীকাল"}[window]
                 else:
                     src_label = source
-                    window_text = ("Due in 3 days" if window == "3d"
-                                   else "Due tomorrow")
+                    window_text = {"today": "Due today",
+                                   "3d": "Due in 3 days",
+                                   "1d": "Due tomorrow"}[window]
                 body = "%s — %s (%s)" % (window_text, due_fmt, src_label)
+                voice_bn, voice_en, payload = _deadline_voice(
+                    user, item, window)
                 try:
                     nid = create_notification_fn(
                         conn, user_id, "deadline_due", title, body,
@@ -1348,6 +2064,8 @@ def check_deadline_warnings(conn, user, create_notification_fn,
                     nid = None
                 if nid is None:
                     continue
+                _stamp_notification_voice(conn, nid, voice_bn,
+                                          voice_en, payload)
                 try:
                     conn.execute(
                         "INSERT OR IGNORE INTO zt_deadline_notices "
@@ -1362,7 +2080,12 @@ def check_deadline_warnings(conn, user, create_notification_fn,
                     continue
                 fired.append({"id": item.get("ref"), "title": title,
                               "due_at": item["due"], "notification_id": nid,
-                              "source": source})
+                              "source": source, "window": window,
+                              "kind": "deadline_due",
+                              "body": body, "link": "#/v2/zerotouch",
+                              "voice_text_bn": voice_bn,
+                              "voice_text_en": voice_en,
+                              "payload": payload})
         return fired
     except Exception:
         return None
@@ -1387,6 +2110,8 @@ def get_briefing(h, user, body, query, params):
         except ValueError as e:
             return err(str(e), 400)
         briefing = load_briefing(conn, user["id"], date_str)
+        if briefing is not None and "sections" not in briefing:
+            briefing = None  # pre-DEMO-EVE stored shape: recompose
         if briefing is None:
             briefing = compose_briefing(conn, user, date_str)
             store_briefing(conn, user["id"], date_str, briefing)
@@ -1397,16 +2122,22 @@ def get_briefing(h, user, body, query, params):
 
 
 def refresh_briefing(h, user, body, query, params):
-    """POST /api/v2/zerotouch-daily/briefing/refresh.
-    Recompose today, store (replace), write the one notification."""
+    """POST /api/v2/zerotouch-daily/briefing/refresh — on demand at
+    any hour (demo path, not only 07:00). Recompose today, store
+    (replace), and create the day's ONE briefing notification
+    (repeat refreshes dedupe: notification_created False, existing
+    row's body/voice refreshed in place). Response carries
+    {briefing, notification, notification_created} so the frontend
+    can voice notification.voice_text_bn/en immediately."""
     conn = db.get_conn()
     try:
         date_str = zt_common.dhaka_today_str()
         briefing = compose_briefing(conn, user, date_str)
         store_briefing(conn, user["id"], date_str, briefing)
-        _briefing_notification(conn, user, briefing)
+        notif = _briefing_notification(conn, user, briefing)
         ensure_zt_jobs(conn, user)
-        return ok({"briefing": briefing})
+        return ok({"briefing": briefing, "notification": notif,
+                   "notification_created": bool(notif.get("created"))})
     finally:
         conn.close()
 

@@ -1,0 +1,22 @@
+# GPU training requirements — Personal Life AI Agent, Phase 2
+# Install ONLY on the GPU machine. The shipped Phase 1 app needs NONE of
+# these packages; it runs on the local rule + retrieval engine.
+#
+# Install:
+#     pip install -r requirements-gpu.txt
+# For CUDA 12.1 wheels (recommended), install torch first from the
+# PyTorch CUDA index, then the rest:
+#     pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cu121
+#     pip install -r requirements-gpu.txt
+#
+# Versions are pinned to a mutually compatible set (late-2024 stack:
+# transformers 4.46 + trl 0.12 + peft 0.13). If pip reports a conflict,
+# install in the order above and re-check with `pip check`.
+
+torch==2.5.1
+transformers==4.46.2
+peft==0.13.2
+trl==0.12.1
+accelerate==1.1.1
+bitsandbytes==0.44.1
+datasets==3.1.0

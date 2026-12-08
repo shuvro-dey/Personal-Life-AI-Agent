@@ -1,0 +1,750 @@
+{"text": "ei mashe khoroch koto holo?", "label": "expense_total", "lang": "bg"}
+{"text": "সাবিহ খাঁন সম্পর্কে বলো", "label": "wiki", "lang": "bn"}
+{"text": "আমার রিমাইন্ডারের তালিকা দাও", "label": "reminder_list", "lang": "bn"}
+{"text": "বাংলাদেশের অর্থনীতি নিয়ে অ্যাসাইনমেন্ট বানাও", "label": "assignment", "lang": "bn"}
+{"text": "অ্যাসাইনমেন্ট লিখে দাও বাংলাদেশের অর্থনীতি নিয়ে", "label": "assignment", "lang": "bn"}
+{"text": "Tell me about St Helens", "label": "wiki", "lang": "en"}
+{"text": "ঢাকা সম্পর্কে বলো", "label": "wiki", "lang": "bn"}
+{"text": "ami schoole jai english e onubad koro", "label": "translate", "lang": "bg"}
+{"text": "Translate: I go to school", "label": "translate", "lang": "en"}
+{"text": "show my reminder list", "label": "reminder_list", "lang": "en"}
+{"text": "What is Sundarbans?", "label": "wiki", "lang": "en"}
+{"text": "হাই, কেমন আছেন?", "label": "greeting", "lang": "bn"}
+{"text": "আজ খুলনার বৃষ্টি হবে?", "label": "weather", "lang": "bn"}
+{"text": "শেখ মুজিবুর রহমান সম্পর্কে বলো", "label": "wiki", "lang": "bn"}
+{"text": "25 + 340 koto?", "label": "calc", "lang": "bg"}
+{"text": "valo acho to?", "label": "greeting", "lang": "bg"}
+{"text": "onubad koro: dhonnobad", "label": "translate", "lang": "bg"}
+{"text": "my expenses please", "label": "expense_list", "lang": "en"}
+{"text": "ফায়ার সার্ভিস নম্বরটা দাও", "label": "number", "lang": "bn"}
+{"text": "আজকের তারিখটা কী?", "label": "datetime", "lang": "bn"}
+{"text": "আমি ভালো আছি বাংলায় অনুবাদ করো", "label": "translate", "lang": "bn"}
+{"text": "show my expenses", "label": "expense_list", "lang": "en"}
+{"text": "খরচের তালিকাটা দেখাও", "label": "expense_list", "lang": "bn"}
+{"text": "khoroch er talika ta dekhao", "label": "expense_list", "lang": "bg"}
+{"text": "সিলেটের তাপমাত্রা কত?", "label": "weather", "lang": "bn"}
+{"text": "fire service er number dao", "label": "number", "lang": "bg"}
+{"text": "কাল সকাল ৮টায় ক্লাসে যাওয়া মনে করিয়ে দিও", "label": "reminder_create", "lang": "bn"}
+{"text": "ami valo achi banglay onubad koro", "label": "translate", "lang": "bg"}
+{"text": "আজ ১০০০ টাকা বাজারে খরচ করলাম", "label": "expense_add", "lang": "bn"}
+{"text": "Homework: computers", "label": "assignment", "lang": "en"}
+{"text": "১২৫০ + ৭ কত?", "label": "calc", "lang": "bn"}
+{"text": "Spent 200 taka on shopping today", "label": "expense_add", "lang": "en"}
+{"text": "রিমাইন্ডারটা শেষ করো", "label": "reminder_done", "lang": "bn"}
+{"text": "homework: Bangladesh er orthoniti", "label": "assignment", "lang": "bg"}
+{"text": "Spent 1000 taka on transport today", "label": "expense_add", "lang": "en"}
+{"text": "reminder 2 done koro", "label": "reminder_done", "lang": "bg"}
+{"text": "পাসপোর্ট অফিস নম্বর কত?", "label": "number", "lang": "bn"}
+{"text": "What is the fire service phone number?", "label": "number", "lang": "en"}
+{"text": "sob reminder gulo dekhao", "label": "reminder_list", "lang": "bg"}
+{"text": "What is the address of Lalbagh Fort?", "label": "place", "lang": "en"}
+{"text": "reminder list dekhao", "label": "reminder_list", "lang": "bg"}
+{"text": "Will it rain in Khulna today?", "label": "weather", "lang": "en"}
+{"text": "Will it rain in Barisal today?", "label": "weather", "lang": "en"}
+{"text": "hello, apni kemon achen?", "label": "greeting", "lang": "bg"}
+{"text": "Give me the ambulance number", "label": "number", "lang": "en"}
+{"text": "সুন্দরবন সম্পর্কে বলো", "label": "wiki", "lang": "bn"}
+{"text": "কম্পিউটার উপর রচনা লেখো", "label": "assignment", "lang": "bn"}
+{"text": "show me the expense list", "label": "expense_list", "lang": "en"}
+{"text": "amar khoroch er hisab dekhao", "label": "expense_list", "lang": "bg"}
+{"text": "assignment: jalbayu poriborton", "label": "assignment", "lang": "bg"}
+{"text": "3 number reminder sesh", "label": "reminder_done", "lang": "bg"}
+{"text": "amake guide koro", "label": "help", "lang": "bg"}
+{"text": "Where is Sundarbans?", "label": "place", "lang": "en"}
+{"text": "what is today's date?", "label": "datetime", "lang": "en"}
+{"text": "list all my expenses", "label": "expense_list", "lang": "en"}
+{"text": "what can you do?", "label": "help", "lang": "en"}
+{"text": "এই মাসে খরচ কত হলো?", "label": "expense_total", "lang": "bn"}
+{"text": "what are my expenses?", "label": "expense_list", "lang": "en"}
+{"text": "What is the total amount I spent?", "label": "expense_total", "lang": "en"}
+{"text": "আজ ১৫০ টাকা বই কিনতে খরচ করলাম", "label": "expense_add", "lang": "bn"}
+{"text": "Sundarban ki?", "label": "wiki", "lang": "bg"}
+{"text": "Coxs Bazar er thikana ki?", "label": "place", "lang": "bg"}
+{"text": "আজ ২০০ টাকা বাজারে খরচ করলাম", "label": "expense_add", "lang": "bn"}
+{"text": "ekhon koyta baje?", "label": "datetime", "lang": "bg"}
+{"text": "aj Chittagong brishti hobe?", "label": "weather", "lang": "bg"}
+{"text": "আজ ১৫০ টাকা খাবারে খরচ করলাম", "label": "expense_add", "lang": "bn"}
+{"text": "reminder 2 sesh hoyeche", "label": "reminder_done", "lang": "bg"}
+{"text": "Remind me tomorrow at 8am to take medicine", "label": "reminder_create", "lang": "en"}
+{"text": "khoroch er hisab dao", "label": "expense_total", "lang": "bg"}
+{"text": "সিলেট কোথায়?", "label": "place", "lang": "bn"}
+{"text": "tumi ki jano?", "label": "help", "lang": "bg"}
+{"text": "aj 150 taka bazare khoroch korlam", "label": "expense_add", "lang": "bg"}
+{"text": "Dhaka er abhawa kemon?", "label": "weather", "lang": "bg"}
+{"text": "অনুবাদ: আমি ভালো আছি", "label": "translate", "lang": "bn"}
+{"text": "What is the weather in Sylhet?", "label": "weather", "lang": "en"}
+{"text": "amar reminder dekhao to", "label": "reminder_list", "lang": "bg"}
+{"text": "পাসপোর্ট অফিস নম্বরটা দাও", "label": "number", "lang": "bn"}
+{"text": "আজ সিলেটের বৃষ্টি হবে?", "label": "weather", "lang": "bn"}
+{"text": "hello, how are you?", "label": "greeting", "lang": "en"}
+{"text": "sob khoroch er talika dao", "label": "expense_list", "lang": "bg"}
+{"text": "reminder gulo ekbar dekhao", "label": "reminder_list", "lang": "bg"}
+{"text": "show my reminders", "label": "reminder_list", "lang": "en"}
+{"text": "What is the temperature in Khulna?", "label": "weather", "lang": "en"}
+{"text": "good morning", "label": "greeting", "lang": "en"}
+{"text": "reminder sesh hoyeche", "label": "reminder_done", "lang": "bg"}
+{"text": "1 number reminder sesh", "label": "reminder_done", "lang": "bg"}
+{"text": "কক্সবাজার সমুদ্র সৈকত কোথায় অবস্থিত?", "label": "place", "lang": "bn"}
+{"text": "কয়টা বাজে এখন?", "label": "datetime", "lang": "bn"}
+{"text": "বরিশালের তাপমাত্রা কত?", "label": "weather", "lang": "bn"}
+{"text": "Ahsan Manzil kothay?", "label": "place", "lang": "bg"}
+{"text": "Where is Sylhet?", "label": "place", "lang": "en"}
+{"text": "ambulance er number dao", "label": "number", "lang": "bg"}
+{"text": "mot khoroch koto?", "label": "expense_total", "lang": "bg"}
+{"text": "aj ki bar?", "label": "datetime", "lang": "bg"}
+{"text": "What is my total expense?", "label": "expense_total", "lang": "en"}
+{"text": "Spent 150 taka on food today", "label": "expense_add", "lang": "en"}
+{"text": "গত মাসের মোট খরচ কত?", "label": "expense_total", "lang": "bn"}
+{"text": "hey", "label": "greeting", "lang": "bg"}
+{"text": "hello friend", "label": "greeting", "lang": "en"}
+{"text": "1250 + 340 koto?", "label": "calc", "lang": "bg"}
+{"text": "কাল সকাল ৯টায় ওষুধ খাওয়া মনে করিয়ে দিও", "label": "reminder_create", "lang": "bn"}
+{"text": "Calculate 100 * 7", "label": "calc", "lang": "en"}
+{"text": "Will it rain in Dhaka today?", "label": "weather", "lang": "en"}
+{"text": "What is Albert Einstein?", "label": "wiki", "lang": "en"}
+{"text": "গত ৭ দিনে কত খরচ করেছি?", "label": "expense_total", "lang": "bn"}
+{"text": "fire service er phone number ki?", "label": "number", "lang": "bg"}
+{"text": "salam", "label": "greeting", "lang": "bg"}
+{"text": "hi, how are you doing?", "label": "greeting", "lang": "en"}
+{"text": "assignment likhe dao jalbayu poriborton niye", "label": "assignment", "lang": "bg"}
+{"text": "Translate I am fine to Bengali", "label": "translate", "lang": "en"}
+{"text": "I need help", "label": "help", "lang": "en"}
+{"text": "আমার খরচ কী কী?", "label": "expense_list", "lang": "bn"}
+{"text": "What is the number for fire service?", "label": "number", "lang": "en"}
+{"text": "নমস্কার, কেমন আছেন?", "label": "greeting", "lang": "bn"}
+{"text": "assalamu alaikum", "label": "greeting", "lang": "bg"}
+{"text": "আজ কী বার বলো", "label": "datetime", "lang": "bn"}
+{"text": "tell me today's date", "label": "datetime", "lang": "en"}
+{"text": "amar khoroch ki ki?", "label": "expense_list", "lang": "bg"}
+{"text": "ajker tarikh ta ki?", "label": "datetime", "lang": "bg"}
+{"text": "aj 1000 taka bazare khoroch korlam", "label": "expense_add", "lang": "bg"}
+{"text": "reminder 2 done", "label": "reminder_done", "lang": "en"}
+{"text": "Where is University of Dhaka located?", "label": "place", "lang": "en"}
+{"text": "রিমাইন্ডার ৩ শেষ", "label": "reminder_done", "lang": "bn"}
+{"text": "kal sokal 8tay oshudh khawa mone koriye dio", "label": "reminder_create", "lang": "bg"}
+{"text": "কাল সকাল ৭টায় ক্লাসে যাওয়া মনে করিয়ে দিও", "label": "reminder_create", "lang": "bn"}
+{"text": "aj 500 taka bazare khoroch korlam", "label": "expense_add", "lang": "bg"}
+{"text": "Dhaka University kothay?", "label": "place", "lang": "bg"}
+{"text": "তারিখ কত আজ?", "label": "datetime", "lang": "bn"}
+{"text": "পুলিশ নম্বরটা দাও", "label": "number", "lang": "bn"}
+{"text": "Assignment: pollution", "label": "assignment", "lang": "en"}
+{"text": "কাল সকাল ৮টায় বিল দেওয়া মনে করিয়ে দিও", "label": "reminder_create", "lang": "bn"}
+{"text": "Spent 500 taka on transport today", "label": "expense_add", "lang": "en"}
+{"text": "Write an assignment on climate change", "label": "assignment", "lang": "en"}
+{"text": "hospital er number koto?", "label": "number", "lang": "bg"}
+{"text": "Tell me about Albert Einstein", "label": "wiki", "lang": "en"}
+{"text": "What is Liberation War?", "label": "wiki", "lang": "en"}
+{"text": "মুক্তিযুদ্ধ সম্পর্কে বলো", "label": "wiki", "lang": "bn"}
+{"text": "amake oshudh khawa mone koriye dao", "label": "reminder_create", "lang": "bg"}
+{"text": "জরুরি নম্বর ১৬২৬৩ কার?", "label": "number", "lang": "bn"}
+{"text": "Translation of how are you", "label": "translate", "lang": "en"}
+{"text": "hello", "label": "greeting", "lang": "en"}
+{"text": "What is the number for police?", "label": "number", "lang": "en"}
+{"text": "amar khoroch er mot koto?", "label": "expense_total", "lang": "bg"}
+{"text": "Chittagong er temperature koto?", "label": "weather", "lang": "bg"}
+{"text": "ঢাকার তাপমাত্রা কত?", "label": "weather", "lang": "bn"}
+{"text": "reminder er list dekhao", "label": "reminder_list", "lang": "bg"}
+{"text": "১০০ যোগ ৪ কত হয়?", "label": "calc", "lang": "bn"}
+{"text": "Where is Ahsan Manzil?", "label": "place", "lang": "en"}
+{"text": "What is the temperature in Chittagong?", "label": "weather", "lang": "en"}
+{"text": "আমার সব খরচ দেখাও", "label": "expense_list", "lang": "bn"}
+{"text": "Where is University of Dhaka?", "label": "place", "lang": "en"}
+{"text": "What is the address of Sundarbans?", "label": "place", "lang": "en"}
+{"text": "Write an assignment on computers", "label": "assignment", "lang": "en"}
+{"text": "আমার রিমাইন্ডারগুলো দেখাও", "label": "reminder_list", "lang": "bn"}
+{"text": "Spent 200 taka on books today", "label": "expense_add", "lang": "en"}
+{"text": "হাই, আছো?", "label": "greeting", "lang": "bn"}
+{"text": "what are you able to do?", "label": "help", "lang": "en"}
+{"text": "list all my reminders", "label": "reminder_list", "lang": "en"}
+{"text": "আমার খরচের তালিকা দেখাও", "label": "expense_list", "lang": "bn"}
+{"text": "Assignment: computers", "label": "assignment", "lang": "en"}
+{"text": "কী কী করতে পারো বলো", "label": "help", "lang": "bn"}
+{"text": "mark reminder 2 as done", "label": "reminder_done", "lang": "en"}
+{"text": "aj 200 taka khabare khoroch korlam", "label": "expense_add", "lang": "bg"}
+{"text": "Remind me to pay the bill", "label": "reminder_create", "lang": "en"}
+{"text": "reminder ta done", "label": "reminder_done", "lang": "bg"}
+{"text": "রিমাইন্ডার ২ শেষ হয়েছে", "label": "reminder_done", "lang": "bn"}
+{"text": "command gulo dekhao", "label": "help", "lang": "bg"}
+{"text": "What is 1250 + 340?", "label": "calc", "lang": "en"}
+{"text": "hi", "label": "greeting", "lang": "bg"}
+{"text": "aj koto tarikh?", "label": "datetime", "lang": "bg"}
+{"text": "সিলেট কোথায় অবস্থিত?", "label": "place", "lang": "bn"}
+{"text": "আদাব", "label": "greeting", "lang": "bn"}
+{"text": "goto 30 dine koto khoroch korechi?", "label": "expense_total", "lang": "bg"}
+{"text": "চট্টগ্রামের আবহাওয়া কেমন?", "label": "weather", "lang": "bn"}
+{"text": "what are my pending reminders?", "label": "reminder_list", "lang": "en"}
+{"text": "khoroch er list dekhao", "label": "expense_list", "lang": "bg"}
+{"text": "সব মিলিয়ে কত খরচ হয়েছে?", "label": "expense_total", "lang": "bn"}
+{"text": "ভর বি সম্পর্কে বলো", "label": "wiki", "lang": "bn"}
+{"text": "sob khoroch dekhao", "label": "expense_list", "lang": "bg"}
+{"text": "আজ ২০০ টাকা বই কিনতে খরচ করলাম", "label": "expense_add", "lang": "bn"}
+{"text": "তুমি কী কী জানো?", "label": "help", "lang": "bn"}
+{"text": "amake maa ke call kora mone koriye dao", "label": "reminder_create", "lang": "bg"}
+{"text": "Whose number is 109?", "label": "number", "lang": "en"}
+{"text": "Homework: pollution", "label": "assignment", "lang": "en"}
+{"text": "1250 jog 7 koto hoy?", "label": "calc", "lang": "bg"}
+{"text": "What is the weather in Khulna?", "label": "weather", "lang": "en"}
+{"text": "মোট খরচের হিসাব দাও", "label": "expense_total", "lang": "bn"}
+{"text": "how do I use you?", "label": "help", "lang": "en"}
+{"text": "Bangladesh somporke bolo", "label": "wiki", "lang": "bg"}
+{"text": "আমার মোট খরচ কত?", "label": "expense_total", "lang": "bn"}
+{"text": "goto 7 dine koto khoroch korechi?", "label": "expense_total", "lang": "bg"}
+{"text": "অ্যাম্বুলেন্স নম্বর কত?", "label": "number", "lang": "bn"}
+{"text": "Remind me tomorrow at 9am to submit the assignment", "label": "reminder_create", "lang": "en"}
+{"text": "Translate: I am fine", "label": "translate", "lang": "en"}
+{"text": "What is 25 + 340?", "label": "calc", "lang": "en"}
+{"text": "সব রিমাইন্ডারগুলো দেখাও", "label": "reminder_list", "lang": "bn"}
+{"text": "hospital er number dao", "label": "number", "lang": "bg"}
+{"text": "হাসপাতাল নম্বর কত?", "label": "number", "lang": "bn"}
+{"text": "ami schoole jai banglay onubad koro", "label": "translate", "lang": "bg"}
+{"text": "Lalbagh Kella kothay?", "label": "place", "lang": "bg"}
+{"text": "পাসপোর্ট অফিস-এর ফোন নম্বর কী?", "label": "number", "lang": "bn"}
+{"text": "খরচের হিসাব দাও", "label": "expense_total", "lang": "bn"}
+{"text": "tumi kemon acho english e onubad koro", "label": "translate", "lang": "bg"}
+{"text": "গত ৭ দিনের মোট খরচ কত?", "label": "expense_total", "lang": "bn"}
+{"text": "What is Rabindranath Tagore?", "label": "wiki", "lang": "en"}
+{"text": "1250 + 4 koto?", "label": "calc", "lang": "bg"}
+{"text": "Bangladesh er orthoniti niye assignment banao", "label": "assignment", "lang": "bg"}
+{"text": "Homework: Bangladesh economy", "label": "assignment", "lang": "en"}
+{"text": "complete reminder 1", "label": "reminder_done", "lang": "en"}
+{"text": "25 jog 340 koto hoy?", "label": "calc", "lang": "bg"}
+{"text": "Make an assignment outline about pollution", "label": "assignment", "lang": "en"}
+{"text": "emergency number 109 ki?", "label": "number", "lang": "bg"}
+{"text": "onubad: dhonnobad", "label": "translate", "lang": "bg"}
+{"text": "Spent 500 taka on books today", "label": "expense_add", "lang": "en"}
+{"text": "হেল্প করো", "label": "help", "lang": "bn"}
+{"text": "ধন্যবাদ বাংলায় অনুবাদ করো", "label": "translate", "lang": "bn"}
+{"text": "খুলনার তাপমাত্রা কত?", "label": "weather", "lang": "bn"}
+{"text": "What is 1250 + 7?", "label": "calc", "lang": "en"}
+{"text": "Translate thank you to Bengali", "label": "translate", "lang": "en"}
+{"text": "আজ ১৫০ টাকা বাজারে খরচ করলাম", "label": "expense_add", "lang": "bn"}
+{"text": "today's date please", "label": "datetime", "lang": "en"}
+{"text": "মুক্তিযুদ্ধ কী?", "label": "wiki", "lang": "bn"}
+{"text": "জরুরি নম্বর ১০৯ কার?", "label": "number", "lang": "bn"}
+{"text": "aj 150 taka bharay khoroch korlam", "label": "expense_add", "lang": "bg"}
+{"text": "সব খরচের তালিকা দাও", "label": "expense_list", "lang": "bn"}
+{"text": "ঢাকা বিশ্ববিদ্যালয় কোথায়?", "label": "place", "lang": "bn"}
+{"text": "hey there", "label": "greeting", "lang": "en"}
+{"text": "Remind me to go to class", "label": "reminder_create", "lang": "en"}
+{"text": "Translate: thank you", "label": "translate", "lang": "en"}
+{"text": "onubad koro: ami schoole jai", "label": "translate", "lang": "bg"}
+{"text": "sahajjo lagbe amar", "label": "help", "lang": "bg"}
+{"text": "Muktijuddho somporke bolo", "label": "wiki", "lang": "bg"}
+{"text": "Khulna er temperature koto?", "label": "weather", "lang": "bg"}
+{"text": "mark reminder 1 as done", "label": "reminder_done", "lang": "en"}
+{"text": "kivabe use korbo?", "label": "help", "lang": "bg"}
+{"text": "amar reminder gulo dekhao", "label": "reminder_list", "lang": "bg"}
+{"text": "1250 + 7 koto?", "label": "calc", "lang": "bg"}
+{"text": "শেখ মুজিবুর রহমান কী?", "label": "wiki", "lang": "bn"}
+{"text": "নমস্কার", "label": "greeting", "lang": "bn"}
+{"text": "what is the date today?", "label": "datetime", "lang": "en"}
+{"text": "amar khoroch gulo dekhao", "label": "expense_list", "lang": "bg"}
+{"text": "পুলিশ নম্বর কত?", "label": "number", "lang": "bn"}
+{"text": "reminder 3 done koro", "label": "reminder_done", "lang": "bg"}
+{"text": "aj 500 taka bharay khoroch korlam", "label": "expense_add", "lang": "bg"}
+{"text": "reminder done 1", "label": "reminder_done", "lang": "en"}
+{"text": "Write an assignment on pollution", "label": "assignment", "lang": "en"}
+{"text": "tumi ki korte paro?", "label": "help", "lang": "bg"}
+{"text": "Remind me to submit the assignment", "label": "reminder_create", "lang": "en"}
+{"text": "can you list my reminders?", "label": "reminder_list", "lang": "en"}
+{"text": "complete reminder 2", "label": "reminder_done", "lang": "en"}
+{"text": "এই সপ্তাহে কত খরচ হলো?", "label": "expense_total", "lang": "bn"}
+{"text": "emergency number 16263 ki?", "label": "number", "lang": "bg"}
+{"text": "Give me the hospital number", "label": "number", "lang": "en"}
+{"text": "aj 1000 taka khabare khoroch korlam", "label": "expense_add", "lang": "bg"}
+{"text": "khoroch er talika ekbar dekhao", "label": "expense_list", "lang": "bg"}
+{"text": "amake bill dewa mone koriye dao", "label": "reminder_create", "lang": "bg"}
+{"text": "what are my reminders?", "label": "reminder_list", "lang": "en"}
+{"text": "kal sokal 7tay bill dewa mone koriye dio", "label": "reminder_create", "lang": "bg"}
+{"text": "Assignment: climate change", "label": "assignment", "lang": "en"}
+{"text": "aj 150 taka boi kinte khoroch korlam", "label": "expense_add", "lang": "bg"}
+{"text": "goto 7 diner mot khoroch koto?", "label": "expense_total", "lang": "bg"}
+{"text": "রিমাইন্ডারগুলো বলো", "label": "reminder_list", "lang": "bn"}
+{"text": "আজ ২০০ টাকা খাবারে খরচ করলাম", "label": "expense_add", "lang": "bn"}
+{"text": "আজ ৫০০ টাকা বই কিনতে খরচ করলাম", "label": "expense_add", "lang": "bn"}
+{"text": "what time is it right now?", "label": "datetime", "lang": "en"}
+{"text": "aj 200 taka bazare khoroch korlam", "label": "expense_add", "lang": "bg"}
+{"text": "পরিবেশ দূষণ উপর রচনা লেখো", "label": "assignment", "lang": "bn"}
+{"text": "Sundarban er thikana ki?", "label": "place", "lang": "bg"}
+{"text": "আমার খরচ দেখাও তো", "label": "expense_list", "lang": "bn"}
+{"text": "অনুবাদ করো: ধন্যবাদ", "label": "translate", "lang": "bn"}
+{"text": "Translation of I am fine", "label": "translate", "lang": "en"}
+{"text": "রিমাইন্ডারগুলো একবার দেখাও", "label": "reminder_list", "lang": "bn"}
+{"text": "onubad koro: tumi kemon acho", "label": "translate", "lang": "bg"}
+{"text": "list what you can do", "label": "help", "lang": "en"}
+{"text": "খুলনার আবহাওয়া কেমন?", "label": "weather", "lang": "bn"}
+{"text": "How much money did I spend altogether?", "label": "expense_total", "lang": "en"}
+{"text": "Spent 1000 taka on shopping today", "label": "expense_add", "lang": "en"}
+{"text": "salam, kemon achen?", "label": "greeting", "lang": "bg"}
+{"text": "১২৫০ যোগ ৩৪০ কত হয়?", "label": "calc", "lang": "bn"}
+{"text": "আমাকে গাইড করো", "label": "help", "lang": "bn"}
+{"text": "হ্যালো, কেমন আছো?", "label": "greeting", "lang": "bn"}
+{"text": "hey, ki khobor?", "label": "greeting", "lang": "bg"}
+{"text": "Spent 150 taka on shopping today", "label": "expense_add", "lang": "en"}
+{"text": "tumi kemon acho banglay onubad koro", "label": "translate", "lang": "bg"}
+{"text": "Calculate 25 * 7", "label": "calc", "lang": "en"}
+{"text": "লালবাগ কেল্লা কোথায় অবস্থিত?", "label": "place", "lang": "bn"}
+{"text": "aj Sylhet brishti hobe?", "label": "weather", "lang": "bg"}
+{"text": "tumar feature gulo ki?", "label": "help", "lang": "bg"}
+{"text": "Remind me to take medicine", "label": "reminder_create", "lang": "en"}
+{"text": "সুপ্রভাত", "label": "greeting", "lang": "bn"}
+{"text": "How much did I spend this week?", "label": "expense_total", "lang": "en"}
+{"text": "আজকের তারিখ কত?", "label": "datetime", "lang": "bn"}
+{"text": "Barisal er temperature koto?", "label": "weather", "lang": "bg"}
+{"text": "Where is Lalbagh Fort located?", "label": "place", "lang": "en"}
+{"text": "tell me the date", "label": "datetime", "lang": "en"}
+{"text": "What is the number for hospital?", "label": "number", "lang": "en"}
+{"text": "What is the weather in Chittagong?", "label": "weather", "lang": "en"}
+{"text": "অনুবাদ: আমি স্কুলে যাই", "label": "translate", "lang": "bn"}
+{"text": "aj 200 taka boi kinte khoroch korlam", "label": "expense_add", "lang": "bg"}
+{"text": "Sundarban kothay ache?", "label": "place", "lang": "bg"}
+{"text": "খরচের তালিকা একবার দেখাও", "label": "expense_list", "lang": "bn"}
+{"text": "good evening", "label": "greeting", "lang": "en"}
+{"text": "আসসালামু আলাইকুম, কেমন আছেন?", "label": "greeting", "lang": "bn"}
+{"text": "তুমি কেমন আছো বাংলায় অনুবাদ করো", "label": "translate", "lang": "bn"}
+{"text": "my reminders please", "label": "reminder_list", "lang": "en"}
+{"text": "amar reminder gulo ki?", "label": "reminder_list", "lang": "bg"}
+{"text": "what day of the week is it?", "label": "datetime", "lang": "en"}
+{"text": "জরুরি নম্বর 999 কার?", "label": "number", "lang": "bn"}
+{"text": "Translate I go to school into English", "label": "translate", "lang": "en"}
+{"text": "25 + 7 koto?", "label": "calc", "lang": "bg"}
+{"text": "আমাকে অ্যাসাইনমেন্ট জমা দেওয়া মনে করিয়ে দাও", "label": "reminder_create", "lang": "bn"}
+{"text": "কী কী খরচ করেছি দেখাও", "label": "expense_list", "lang": "bn"}
+{"text": "ajker din ta ki?", "label": "datetime", "lang": "bg"}
+{"text": "109 number ta kar?", "label": "number", "lang": "bg"}
+{"text": "হ্যালো বন্ধু", "label": "greeting", "lang": "bn"}
+{"text": "Rabindranath ki?", "label": "wiki", "lang": "bg"}
+{"text": "amar reminder ache?", "label": "reminder_list", "lang": "bg"}
+{"text": "অনুবাদ করো: আমি ভালো আছি", "label": "translate", "lang": "bn"}
+{"text": "অ্যাসাইনমেন্ট: পরিবেশ দূষণ", "label": "assignment", "lang": "bn"}
+{"text": "ফায়ার সার্ভিস-এর ফোন নম্বর কী?", "label": "number", "lang": "bn"}
+{"text": "Write an assignment on Bangladesh economy", "label": "assignment", "lang": "en"}
+{"text": "What is the number for passport office?", "label": "number", "lang": "en"}
+{"text": "complete reminder 3", "label": "reminder_done", "lang": "en"}
+{"text": "Spent 1000 taka on food today", "label": "expense_add", "lang": "en"}
+{"text": "সব রিমাইন্ডার দেখাও", "label": "reminder_list", "lang": "bn"}
+{"text": "amar sob reminder dekhao", "label": "reminder_list", "lang": "bg"}
+{"text": "১০০ + ৪ কত?", "label": "calc", "lang": "bn"}
+{"text": "অনুবাদ করো: আমি স্কুলে যাই", "label": "translate", "lang": "bn"}
+{"text": "Where is Lalbagh Fort?", "label": "place", "lang": "en"}
+{"text": "Where is Cox's Bazar beach?", "label": "place", "lang": "en"}
+{"text": "Sylhet kothay?", "label": "place", "lang": "bg"}
+{"text": "homework: jalbayu poriborton", "label": "assignment", "lang": "bg"}
+{"text": "Sylhet er temperature koto?", "label": "weather", "lang": "bg"}
+{"text": "Where is Cox's Bazar beach located?", "label": "place", "lang": "en"}
+{"text": "মোট খরচ কত?", "label": "expense_total", "lang": "bn"}
+{"text": "homework: computer", "label": "assignment", "lang": "bg"}
+{"text": "show all my expenses", "label": "expense_list", "lang": "en"}
+{"text": "আজ ১৫০ টাকা ভাড়ায় খরচ করলাম", "label": "expense_add", "lang": "bn"}
+{"text": "Bangladesh ki?", "label": "wiki", "lang": "bg"}
+{"text": "reminder gulo bolo", "label": "reminder_list", "lang": "bg"}
+{"text": "আজ বরিশালের বৃষ্টি হবে?", "label": "weather", "lang": "bn"}
+{"text": "আজ ৫০০ টাকা ভাড়ায় খরচ করলাম", "label": "expense_add", "lang": "bn"}
+{"text": "আমার রিমাইন্ডার দেখাও তো", "label": "reminder_list", "lang": "bn"}
+{"text": "amake class e jawa mone koriye dao", "label": "reminder_create", "lang": "bg"}
+{"text": "তোমার সুবিধাগুলো কী?", "label": "help", "lang": "bn"}
+{"text": "Tell me about Bangladesh", "label": "wiki", "lang": "en"}
+{"text": "Barisal er abhawa kemon?", "label": "weather", "lang": "bg"}
+{"text": "অনুবাদ: তুমি কেমন আছো", "label": "translate", "lang": "bn"}
+{"text": "আমি ভালো আছি ইংরেজিতে অনুবাদ করো", "label": "translate", "lang": "bn"}
+{"text": "What is 100 + 4?", "label": "calc", "lang": "en"}
+{"text": "প্রজেক্ট ২০২৫ সম্পর্কে বলো", "label": "wiki", "lang": "bn"}
+{"text": "কীভাবে ব্যবহার করব?", "label": "help", "lang": "bn"}
+{"text": "100 jog 4 koto hoy?", "label": "calc", "lang": "bg"}
+{"text": "what did I spend on?", "label": "expense_list", "lang": "en"}
+{"text": "assignment: computer", "label": "assignment", "lang": "bg"}
+{"text": "আজ ১০০০ টাকা খাবারে খরচ করলাম", "label": "expense_add", "lang": "bn"}
+{"text": "goto 30 diner mot khoroch koto?", "label": "expense_total", "lang": "bg"}
+{"text": "Translate how are you to Bengali", "label": "translate", "lang": "en"}
+{"text": "ekhon somoy koto?", "label": "datetime", "lang": "bg"}
+{"text": "২৫ + ৩৪০ কত?", "label": "calc", "lang": "bn"}
+{"text": "কক্সবাজার সমুদ্র সৈকত-এর ঠিকানা কী?", "label": "place", "lang": "bn"}
+{"text": "অ্যাসাইনমেন্ট লিখে দাও কম্পিউটার নিয়ে", "label": "assignment", "lang": "bn"}
+{"text": "আমাকে বিল দেওয়া মনে করিয়ে দাও", "label": "reminder_create", "lang": "bn"}
+{"text": "Give me the fire service number", "label": "number", "lang": "en"}
+{"text": "আমি কী করতে পারি জানি না", "label": "help", "lang": "bn"}
+{"text": "16263 number ta kar?", "label": "number", "lang": "bg"}
+{"text": "greetings", "label": "greeting", "lang": "en"}
+{"text": "amake assignment joma dewa mone koriye dao", "label": "reminder_create", "lang": "bg"}
+{"text": "Remind me tomorrow at 8am to submit the assignment", "label": "reminder_create", "lang": "en"}
+{"text": "aj Barisal brishti hobe?", "label": "weather", "lang": "bg"}
+{"text": "আজ ২০০ টাকা ভাড়ায় খরচ করলাম", "label": "expense_add", "lang": "bn"}
+{"text": "সুন্দরবন-এর ঠিকানা কী?", "label": "place", "lang": "bn"}
+{"text": "reminder 3 sesh", "label": "reminder_done", "lang": "bg"}
+{"text": "hi bhai", "label": "greeting", "lang": "bg"}
+{"text": "Calculate 100 * 340", "label": "calc", "lang": "en"}
+{"text": "poribesh dushon niye assignment banao", "label": "assignment", "lang": "bg"}
+{"text": "what commands are available?", "label": "help", "lang": "en"}
+{"text": "Spent 200 taka on transport today", "label": "expense_add", "lang": "en"}
+{"text": "amar sob khoroch dekhao", "label": "expense_list", "lang": "bg"}
+{"text": "সময়টা জানাও", "label": "datetime", "lang": "bn"}
+{"text": "list my reminders", "label": "reminder_list", "lang": "en"}
+{"text": "what reminders do I have?", "label": "reminder_list", "lang": "en"}
+{"text": "এখন কটা?", "label": "datetime", "lang": "bn"}
+{"text": "kemon acho?", "label": "greeting", "lang": "bg"}
+{"text": "reminder done 3", "label": "reminder_done", "lang": "en"}
+{"text": "my reminders", "label": "reminder_list", "lang": "en"}
+{"text": "assignment likhe dao Bangladesh er orthoniti niye", "label": "assignment", "lang": "bg"}
+{"text": "হ্যালো", "label": "greeting", "lang": "bn"}
+{"text": "ধন্যবাদ ইংরেজিতে অনুবাদ করো", "label": "translate", "lang": "bn"}
+{"text": "What is 25 + 7?", "label": "calc", "lang": "en"}
+{"text": "dhonnobad english e onubad koro", "label": "translate", "lang": "bg"}
+{"text": "aj 150 taka khabare khoroch korlam", "label": "expense_add", "lang": "bg"}
+{"text": "100 + 340 koto?", "label": "calc", "lang": "bg"}
+{"text": "ঢাকা বিশ্ববিদ্যালয় কোথায় অবস্থিত?", "label": "place", "lang": "bn"}
+{"text": "অ্যাসাইনমেন্ট: কম্পিউটার", "label": "assignment", "lang": "bn"}
+{"text": "is it morning or evening?", "label": "datetime", "lang": "en"}
+{"text": "Spent 500 taka on shopping today", "label": "expense_add", "lang": "en"}
+{"text": "good afternoon", "label": "greeting", "lang": "en"}
+{"text": "khoroch er talika dao", "label": "expense_list", "lang": "bg"}
+{"text": "1250 jog 4 koto hoy?", "label": "calc", "lang": "bg"}
+{"text": "Coxs Bazar kothay?", "label": "place", "lang": "bg"}
+{"text": "রিমাইন্ডার ১ শেষ", "label": "reminder_done", "lang": "bn"}
+{"text": "সাহায্য লাগবে", "label": "help", "lang": "bn"}
+{"text": "আজ কত তারিখ?", "label": "datetime", "lang": "bn"}
+{"text": "Sylhet er abhawa kemon?", "label": "weather", "lang": "bg"}
+{"text": "Translate: how are you", "label": "translate", "lang": "en"}
+{"text": "আমার খরচগুলো দেখাও", "label": "expense_list", "lang": "bn"}
+{"text": "Sundarban kothay?", "label": "place", "lang": "bg"}
+{"text": "Translate how are you into English", "label": "translate", "lang": "en"}
+{"text": "রিমাইন্ডার দেখাও", "label": "reminder_list", "lang": "bn"}
+{"text": "ambulance er number koto?", "label": "number", "lang": "bg"}
+{"text": "kal sokal 7tay oshudh khawa mone koriye dio", "label": "reminder_create", "lang": "bg"}
+{"text": "aj 1000 taka boi kinte khoroch korlam", "label": "expense_add", "lang": "bg"}
+{"text": "assignment likhe dao computer niye", "label": "assignment", "lang": "bg"}
+{"text": "ami valo achi english e onubad koro", "label": "translate", "lang": "bg"}
+{"text": "onubad: ami valo achi", "label": "translate", "lang": "bg"}
+{"text": "Sylhet kothay ache?", "label": "place", "lang": "bg"}
+{"text": "তারিখটা বলো", "label": "datetime", "lang": "bn"}
+{"text": "অ্যাসাইনমেন্ট লিখে দাও পরিবেশ দূষণ নিয়ে", "label": "assignment", "lang": "bn"}
+{"text": "aj Khulna brishti hobe?", "label": "weather", "lang": "bg"}
+{"text": "সিলেটের আবহাওয়া কেমন?", "label": "weather", "lang": "bn"}
+{"text": "Einstein somporke bolo", "label": "wiki", "lang": "bg"}
+{"text": "চট্টগ্রামের তাপমাত্রা কত?", "label": "weather", "lang": "bn"}
+{"text": "আমার রিমাইন্ডারগুলো কী?", "label": "reminder_list", "lang": "bn"}
+{"text": "computer niye assignment banao", "label": "assignment", "lang": "bg"}
+{"text": "সাহায্য করো", "label": "help", "lang": "bn"}
+{"text": "আজ ঢাকার বৃষ্টি হবে?", "label": "weather", "lang": "bn"}
+{"text": "100 + 7 koto?", "label": "calc", "lang": "bg"}
+{"text": "কাল সকাল ৯টায় ক্লাসে যাওয়া মনে করিয়ে দিও", "label": "reminder_create", "lang": "bn"}
+{"text": "guide me", "label": "help", "lang": "en"}
+{"text": "tumi ki ki paro?", "label": "help", "lang": "bg"}
+{"text": "How much have I spent this month?", "label": "expense_total", "lang": "en"}
+{"text": "amar reminder ki ki?", "label": "reminder_list", "lang": "bg"}
+{"text": "আজ চট্টগ্রামের বৃষ্টি হবে?", "label": "weather", "lang": "bn"}
+{"text": "কাল সকাল ৮টায় ওষুধ খাওয়া মনে করিয়ে দিও", "label": "reminder_create", "lang": "bn"}
+{"text": "khoroch gulo dekhao", "label": "expense_list", "lang": "bg"}
+{"text": "Einstein ki?", "label": "wiki", "lang": "bg"}
+{"text": "পরিবেশ দূষণ নিয়ে অ্যাসাইনমেন্ট বানাও", "label": "assignment", "lang": "bn"}
+{"text": "Einstein somporke jante chai", "label": "wiki", "lang": "bg"}
+{"text": "list my expenses", "label": "expense_list", "lang": "en"}
+{"text": "খরচগুলো দেখাও", "label": "expense_list", "lang": "bn"}
+{"text": "মোট কত খরচ হয়েছে?", "label": "expense_total", "lang": "bn"}
+{"text": "show me the reminder list", "label": "reminder_list", "lang": "en"}
+{"text": "police er number dao", "label": "number", "lang": "bg"}
+{"text": "25 + 4 koto?", "label": "calc", "lang": "bg"}
+{"text": "আজকের দিনটা কী?", "label": "datetime", "lang": "bn"}
+{"text": "mark reminder 3 as done", "label": "reminder_done", "lang": "en"}
+{"text": "my expenses", "label": "expense_list", "lang": "en"}
+{"text": "amar sahajjo lagbe", "label": "help", "lang": "bg"}
+{"text": "কী কী রিমাইন্ডার আছে?", "label": "reminder_list", "lang": "bn"}
+{"text": "রিমাইন্ডার শেষ হয়েছে", "label": "reminder_done", "lang": "bn"}
+{"text": "ekhon koyta baje bolo", "label": "datetime", "lang": "bg"}
+{"text": "তুমি কী করতে পারো?", "label": "help", "lang": "bn"}
+{"text": "show reminders", "label": "reminder_list", "lang": "en"}
+{"text": "What is the temperature in Barisal?", "label": "weather", "lang": "en"}
+{"text": "time koto ekhon?", "label": "datetime", "lang": "bg"}
+{"text": "what day is it today?", "label": "datetime", "lang": "en"}
+{"text": "Translate I am fine into English", "label": "translate", "lang": "en"}
+{"text": "১০০ + ৩৪০ কত?", "label": "calc", "lang": "bn"}
+{"text": "২৫ + ৪ কত?", "label": "calc", "lang": "bn"}
+{"text": "রিমাইন্ডার ১ সম্পন্ন করো", "label": "reminder_done", "lang": "bn"}
+{"text": "Give me the police number", "label": "number", "lang": "en"}
+{"text": "সব খরচ দেখাও", "label": "expense_list", "lang": "bn"}
+{"text": "What is the number for ambulance?", "label": "number", "lang": "en"}
+{"text": "reminder 2 is done", "label": "reminder_done", "lang": "en"}
+{"text": "এই মাসে মোট কত খরচ হয়েছে?", "label": "expense_total", "lang": "bn"}
+{"text": "২৫ + ৭ কত?", "label": "calc", "lang": "bn"}
+{"text": "Assignment: Bangladesh economy", "label": "assignment", "lang": "en"}
+{"text": "তোমার ফিচারগুলো বলো", "label": "help", "lang": "bn"}
+{"text": "help chai", "label": "help", "lang": "bg"}
+{"text": "aj 500 taka boi kinte khoroch korlam", "label": "expense_add", "lang": "bg"}
+{"text": "২ নম্বর রিমাইন্ডার শেষ", "label": "reminder_done", "lang": "bn"}
+{"text": "সাংহাই ম্যাগলেভ সম্পর্কে বলো", "label": "wiki", "lang": "bn"}
+{"text": "Tell me about Dhaka", "label": "wiki", "lang": "en"}
+{"text": "salam bhai", "label": "greeting", "lang": "bg"}
+{"text": "ki ki reminder ache?", "label": "reminder_list", "lang": "bg"}
+{"text": "হাসপাতাল নম্বরটা দাও", "label": "number", "lang": "bn"}
+{"text": "খরচের তালিকা দাও", "label": "expense_list", "lang": "bn"}
+{"text": "How much did I spend in the last 30 days?", "label": "expense_total", "lang": "en"}
+{"text": "amar khoroch er list dekhao", "label": "expense_list", "lang": "bg"}
+{"text": "display my reminders", "label": "reminder_list", "lang": "en"}
+{"text": "আজ ১০০০ টাকা ভাড়ায় খরচ করলাম", "label": "expense_add", "lang": "bn"}
+{"text": "সুন্দরবন কোথায়?", "label": "place", "lang": "bn"}
+{"text": "kal sokal 7tay assignment joma dewa mone koriye dio", "label": "reminder_create", "lang": "bg"}
+{"text": "Remind me tomorrow at 7am to take medicine", "label": "reminder_create", "lang": "en"}
+{"text": "আমার খরচ আছে?", "label": "expense_list", "lang": "bn"}
+{"text": "Dhaka somporke bolo", "label": "wiki", "lang": "bg"}
+{"text": "অ্যাসাইনমেন্ট: জলবায়ু পরিবর্তন", "label": "assignment", "lang": "bn"}
+{"text": "I don't know what to ask", "label": "help", "lang": "en"}
+{"text": "Calculate 1250 * 4", "label": "calc", "lang": "en"}
+{"text": "kal sokal 8tay maa ke call kora mone koriye dio", "label": "reminder_create", "lang": "bg"}
+{"text": "আমার সব রিমাইন্ডার দেখাও", "label": "reminder_list", "lang": "bn"}
+{"text": "রবীন্দ্রনাথ ঠাকুর সম্পর্কে বলো", "label": "wiki", "lang": "bn"}
+{"text": "can you tell me the time?", "label": "datetime", "lang": "en"}
+{"text": "কাল সকাল ৮টায় মায়ের জন্মদিন মনে করিয়ে দিও", "label": "reminder_create", "lang": "bn"}
+{"text": "আজ ১০০০ টাকা বই কিনতে খরচ করলাম", "label": "expense_add", "lang": "bn"}
+{"text": "sob miliye koto khoroch hoyeche?", "label": "expense_total", "lang": "bg"}
+{"text": "Coxs Bazar kothay ache?", "label": "place", "lang": "bg"}
+{"text": "sob reminder dekhao", "label": "reminder_list", "lang": "bg"}
+{"text": "reminder 2 sesh", "label": "reminder_done", "lang": "bg"}
+{"text": "অ্যাসাইনমেন্ট: বাংলাদেশের অর্থনীতি", "label": "assignment", "lang": "bn"}
+{"text": "show me the commands", "label": "help", "lang": "en"}
+{"text": "আমার খরচের হিসাব দেখাও", "label": "expense_list", "lang": "bn"}
+{"text": "Rabindranath somporke bolo", "label": "wiki", "lang": "bg"}
+{"text": "Where is Sundarbans located?", "label": "place", "lang": "en"}
+{"text": "লালবাগ কেল্লা-এর ঠিকানা কী?", "label": "place", "lang": "bn"}
+{"text": "১০০ + ৭ কত?", "label": "calc", "lang": "bn"}
+{"text": "বাংলাদেশ কী?", "label": "wiki", "lang": "bn"}
+{"text": "amar khoroch ache?", "label": "expense_list", "lang": "bg"}
+{"text": "সাহায্য চাই", "label": "help", "lang": "bn"}
+{"text": "আমাকে মায়ের জন্মদিন মনে করিয়ে দাও", "label": "reminder_create", "lang": "bn"}
+{"text": "25 jog 7 koto hoy?", "label": "calc", "lang": "bg"}
+{"text": "বাংলাদেশ সম্পর্কে বলো", "label": "wiki", "lang": "bn"}
+{"text": "Remind me tomorrow at 7am to pay the bill", "label": "reminder_create", "lang": "en"}
+{"text": "what time is it now?", "label": "datetime", "lang": "en"}
+{"text": "emergency number 999 ki?", "label": "number", "lang": "bg"}
+{"text": "aj Dhaka brishti hobe?", "label": "weather", "lang": "bg"}
+{"text": "aj 200 taka bharay khoroch korlam", "label": "expense_add", "lang": "bg"}
+{"text": "১২৫০ + ৩৪০ কত?", "label": "calc", "lang": "bn"}
+{"text": "can you list my expenses?", "label": "expense_list", "lang": "en"}
+{"text": "অনুবাদ করো: তুমি কেমন আছো", "label": "translate", "lang": "bn"}
+{"text": "Spent 1000 taka on books today", "label": "expense_add", "lang": "en"}
+{"text": "কাল সকাল ৯টায় মায়ের জন্মদিন মনে করিয়ে দিও", "label": "reminder_create", "lang": "bn"}
+{"text": "assignment: poribesh dushon", "label": "assignment", "lang": "bg"}
+{"text": "Make an assignment outline about climate change", "label": "assignment", "lang": "en"}
+{"text": "what is the current time?", "label": "datetime", "lang": "en"}
+{"text": "koyta baje ekhon?", "label": "datetime", "lang": "bg"}
+{"text": "লালবাগ কেল্লা কোথায়?", "label": "place", "lang": "bn"}
+{"text": "আমার রিমাইন্ডার শেষ হয়েছে", "label": "reminder_done", "lang": "bn"}
+{"text": "tarikh ta bolo", "label": "datetime", "lang": "bg"}
+{"text": "Dhaka er temperature koto?", "label": "weather", "lang": "bg"}
+{"text": "show all my reminders", "label": "reminder_list", "lang": "en"}
+{"text": "reminder done 2", "label": "reminder_done", "lang": "en"}
+{"text": "assignment: Bangladesh er orthoniti", "label": "assignment", "lang": "bg"}
+{"text": "ajker tarikh koto?", "label": "datetime", "lang": "bg"}
+{"text": "৩ নম্বর রিমাইন্ডার শেষ", "label": "reminder_done", "lang": "bn"}
+{"text": "Remind me to call mother", "label": "reminder_create", "lang": "en"}
+{"text": "আমার রিমাইন্ডারটা সম্পন্ন হয়েছে", "label": "reminder_done", "lang": "bn"}
+{"text": "আমাকে ওষুধ খাওয়া মনে করিয়ে দাও", "label": "reminder_create", "lang": "bn"}
+{"text": "display my expenses", "label": "expense_list", "lang": "en"}
+{"text": "১০০ যোগ ৭ কত হয়?", "label": "calc", "lang": "bn"}
+{"text": "Muktijuddho ki?", "label": "wiki", "lang": "bg"}
+{"text": "What was my total expense last month?", "label": "expense_total", "lang": "en"}
+{"text": "Remind me tomorrow at 9am to go to class", "label": "reminder_create", "lang": "en"}
+{"text": "ei soptahe koto khoroch holo?", "label": "expense_total", "lang": "bg"}
+{"text": "2 number reminder sesh", "label": "reminder_done", "lang": "bg"}
+{"text": "রিমাইন্ডার লিস্ট দেখাও", "label": "reminder_list", "lang": "bn"}
+{"text": "hi there", "label": "greeting", "lang": "en"}
+{"text": "ki ki khoroch korechi dekhao", "label": "expense_list", "lang": "bg"}
+{"text": "কক্সবাজার সমুদ্র সৈকত কোথায়?", "label": "place", "lang": "bn"}
+{"text": "Give me my expense total", "label": "expense_total", "lang": "en"}
+{"text": "আমি স্কুলে যাই বাংলায় অনুবাদ করো", "label": "translate", "lang": "bn"}
+{"text": "ki ki korte paro bolo", "label": "help", "lang": "bg"}
+{"text": "হ্যালো, শুভেচ্ছা", "label": "greeting", "lang": "bn"}
+{"text": "amar reminder er list dao", "label": "reminder_list", "lang": "bg"}
+{"text": "What was my total expense last week?", "label": "expense_total", "lang": "en"}
+{"text": "show all my expenses please", "label": "expense_list", "lang": "en"}
+{"text": "ei reminder ta sesh", "label": "reminder_done", "lang": "bg"}
+{"text": "What is 100 + 7?", "label": "calc", "lang": "en"}
+{"text": "kal sokal 8tay assignment joma dewa mone koriye dio", "label": "reminder_create", "lang": "bg"}
+{"text": "amar reminder sesh hoyeche", "label": "reminder_done", "lang": "bg"}
+{"text": "Tell me about Sundarbans", "label": "wiki", "lang": "en"}
+{"text": "কম্পিউটার নিয়ে অ্যাসাইনমেন্ট বানাও", "label": "assignment", "lang": "bn"}
+{"text": "১২৫০ + ৪ কত?", "label": "calc", "lang": "bn"}
+{"text": "আসসালামু আলাইকুম", "label": "greeting", "lang": "bn"}
+{"text": "What is 25 + 4?", "label": "calc", "lang": "en"}
+{"text": "Translate thank you into English", "label": "translate", "lang": "en"}
+{"text": "What is the address of University of Dhaka?", "label": "place", "lang": "en"}
+{"text": "Remind me tomorrow at 9am to take medicine", "label": "reminder_create", "lang": "en"}
+{"text": "আমার খরচের মোট কত?", "label": "expense_total", "lang": "bn"}
+{"text": "রিমাইন্ডার ৩ সম্পন্ন করো", "label": "reminder_done", "lang": "bn"}
+{"text": "show expenses", "label": "expense_list", "lang": "en"}
+{"text": "kal sokal 9tay bill dewa mone koriye dio", "label": "reminder_create", "lang": "bg"}
+{"text": "Calculate 1250 * 7", "label": "calc", "lang": "en"}
+{"text": "Whose number is 999?", "label": "number", "lang": "en"}
+{"text": "what time is it?", "label": "datetime", "lang": "en"}
+{"text": "Remind me tomorrow at 8am to go to class", "label": "reminder_create", "lang": "en"}
+{"text": "রিমাইন্ডার ২ সম্পন্ন করো", "label": "reminder_done", "lang": "bn"}
+{"text": "Where is Ahsan Manzil located?", "label": "place", "lang": "en"}
+{"text": "তোমার কাজ কী?", "label": "help", "lang": "bn"}
+{"text": "কমান্ডগুলো দেখাও", "label": "help", "lang": "bn"}
+{"text": "tarikh koto aj?", "label": "datetime", "lang": "bg"}
+{"text": "kal sokal 8tay bill dewa mone koriye dio", "label": "reminder_create", "lang": "bg"}
+{"text": "Spent 150 taka on books today", "label": "expense_add", "lang": "en"}
+{"text": "আমাকে সাহায্য করো", "label": "help", "lang": "bn"}
+{"text": "aj 500 taka khabare khoroch korlam", "label": "expense_add", "lang": "bg"}
+{"text": "Dhaka University kothay ache?", "label": "place", "lang": "bg"}
+{"text": "reminder dekhao", "label": "reminder_list", "lang": "bg"}
+{"text": "Tell me about Rabindranath Tagore", "label": "wiki", "lang": "en"}
+{"text": "What is the temperature in Sylhet?", "label": "weather", "lang": "en"}
+{"text": "এখন সময় কত?", "label": "datetime", "lang": "bn"}
+{"text": "please guide me", "label": "help", "lang": "en"}
+{"text": "reminder 1 done", "label": "reminder_done", "lang": "en"}
+{"text": "Remind me tomorrow at 7am to go to class", "label": "reminder_create", "lang": "en"}
+{"text": "সালাম", "label": "greeting", "lang": "bn"}
+{"text": "Where is Sylhet located?", "label": "place", "lang": "en"}
+{"text": "reminder 3 done", "label": "reminder_done", "lang": "en"}
+{"text": "হাই", "label": "greeting", "lang": "bn"}
+{"text": "Khulna er abhawa kemon?", "label": "weather", "lang": "bg"}
+{"text": "help me", "label": "help", "lang": "en"}
+{"text": "Will it rain in Sylhet today?", "label": "weather", "lang": "en"}
+{"text": "এই রিমাইন্ডারটা শেষ", "label": "reminder_done", "lang": "bn"}
+{"text": "amar mot khoroch koto?", "label": "expense_total", "lang": "bg"}
+{"text": "আমার রিমাইন্ডার কী কী?", "label": "reminder_list", "lang": "bn"}
+{"text": "Tell me about Charles II", "label": "wiki", "lang": "en"}
+{"text": "sahajjo koro", "label": "help", "lang": "bg"}
+{"text": "Translate I go to school to Bengali", "label": "translate", "lang": "en"}
+{"text": "রিমাইন্ডারের তালিকা দেখাও", "label": "reminder_list", "lang": "bn"}
+{"text": "100 + 4 koto?", "label": "calc", "lang": "bg"}
+{"text": "আমার রিমাইন্ডার আছে?", "label": "reminder_list", "lang": "bn"}
+{"text": "আমাকে ক্লাসে যাওয়া মনে করিয়ে দাও", "label": "reminder_create", "lang": "bn"}
+{"text": "Lalbagh Kella er thikana ki?", "label": "place", "lang": "bg"}
+{"text": "Dhaka ki?", "label": "wiki", "lang": "bg"}
+{"text": "reminder 1 done koro", "label": "reminder_done", "lang": "bg"}
+{"text": "What is the weather in Dhaka?", "label": "weather", "lang": "en"}
+{"text": "How much did I spend this month?", "label": "expense_total", "lang": "en"}
+{"text": "অ্যাসাইনমেন্ট লিখে দাও জলবায়ু পরিবর্তন নিয়ে", "label": "assignment", "lang": "bn"}
+{"text": "dhonnobad banglay onubad koro", "label": "translate", "lang": "bg"}
+{"text": "Lalbagh Kella kothay ache?", "label": "place", "lang": "bg"}
+{"text": "What is the total expense?", "label": "expense_total", "lang": "en"}
+{"text": "What is the weather in Barisal?", "label": "weather", "lang": "en"}
+{"text": "police er number koto?", "label": "number", "lang": "bg"}
+{"text": "What is Bangladesh?", "label": "wiki", "lang": "en"}
+{"text": "১২৫০ যোগ ৪ কত হয়?", "label": "calc", "lang": "bn"}
+{"text": "ei mashe mot koto khoroch hoyeche?", "label": "expense_total", "lang": "bg"}
+{"text": "reminder 1 sesh", "label": "reminder_done", "lang": "bg"}
+{"text": "How much have I spent in total?", "label": "expense_total", "lang": "en"}
+{"text": "আজ ৫০০ টাকা খাবারে খরচ করলাম", "label": "expense_add", "lang": "bn"}
+{"text": "Chittagong er abhawa kemon?", "label": "weather", "lang": "bg"}
+{"text": "tomar kaj ki?", "label": "help", "lang": "bg"}
+{"text": "Muktijuddho somporke jante chai", "label": "wiki", "lang": "bg"}
+{"text": "Remind me tomorrow at 7am to submit the assignment", "label": "reminder_create", "lang": "en"}
+{"text": "আহসান মঞ্জিল কোথায়?", "label": "place", "lang": "bn"}
+{"text": "ফায়ার সার্ভিস নম্বর কত?", "label": "number", "lang": "bn"}
+{"text": "এখন কয়টা বাজে বলো", "label": "datetime", "lang": "bn"}
+{"text": "this reminder is done", "label": "reminder_done", "lang": "en"}
+{"text": "জেফ্রি ক্লার্ক সম্পর্কে বলো", "label": "wiki", "lang": "bn"}
+{"text": "অ্যাম্বুলেন্স নম্বরটা দাও", "label": "number", "lang": "bn"}
+{"text": "help koro", "label": "help", "lang": "bg"}
+{"text": "খরচের লিস্ট দেখাও", "label": "expense_list", "lang": "bn"}
+{"text": "what expenses do I have?", "label": "expense_list", "lang": "en"}
+{"text": "Translation of I go to school", "label": "translate", "lang": "en"}
+{"text": "hey buddy", "label": "greeting", "lang": "en"}
+{"text": "kal sokal 9tay class e jawa mone koriye dio", "label": "reminder_create", "lang": "bg"}
+{"text": "valo acho?", "label": "greeting", "lang": "bg"}
+{"text": "jalbayu poriborton niye assignment banao", "label": "assignment", "lang": "bg"}
+{"text": "what is the time now?", "label": "datetime", "lang": "en"}
+{"text": "এখন কয়টা?", "label": "datetime", "lang": "bn"}
+{"text": "Will it rain in Chittagong today?", "label": "weather", "lang": "en"}
+{"text": "Give me the total of my expenses", "label": "expense_total", "lang": "en"}
+{"text": "Tell me about Liberation War", "label": "wiki", "lang": "en"}
+{"text": "What is Dhaka?", "label": "wiki", "lang": "en"}
+{"text": "এখন কয়টা বাজে?", "label": "datetime", "lang": "bn"}
+{"text": "বরিশালের আবহাওয়া কেমন?", "label": "weather", "lang": "bn"}
+{"text": "Tell me about May Sophie", "label": "wiki", "lang": "en"}
+{"text": "ekhon koyta?", "label": "datetime", "lang": "bg"}
+{"text": "What is my total spending?", "label": "expense_total", "lang": "en"}
+{"text": "সুন্দরবন কোথায় অবস্থিত?", "label": "place", "lang": "bn"}
+{"text": "গত ৩০ দিনের মোট খরচ কত?", "label": "expense_total", "lang": "bn"}
+{"text": "assignment likhe dao poribesh dushon niye", "label": "assignment", "lang": "bg"}
+{"text": "somoy ta janao", "label": "datetime", "lang": "bg"}
+{"text": "How much did I spend in the last 7 days?", "label": "expense_total", "lang": "en"}
+{"text": "amar reminder ta complete hoyeche", "label": "reminder_done", "lang": "bg"}
+{"text": "What is the temperature in Dhaka?", "label": "weather", "lang": "en"}
+{"text": "which day is today?", "label": "datetime", "lang": "en"}
+{"text": "show all reminders", "label": "reminder_list", "lang": "en"}
+{"text": "can you help me?", "label": "help", "lang": "en"}
+{"text": "100 jog 340 koto hoy?", "label": "calc", "lang": "bg"}
+{"text": "kal sokal 9tay oshudh khawa mone koriye dio", "label": "reminder_create", "lang": "bg"}
+{"text": "ঢাকার আবহাওয়া কেমন?", "label": "weather", "lang": "bn"}
+{"text": "What is 100 + 340?", "label": "calc", "lang": "en"}
+{"text": "show my expense list", "label": "expense_list", "lang": "en"}
+{"text": "hi, kemon acho?", "label": "greeting", "lang": "bg"}
+{"text": "গত ৩০ দিনে কত খরচ করেছি?", "label": "expense_total", "lang": "bn"}
+{"text": "fire service er number koto?", "label": "number", "lang": "bg"}
+{"text": "ঢাকা কী?", "label": "wiki", "lang": "bn"}
+{"text": "goto masher mot khoroch koto?", "label": "expense_total", "lang": "bg"}
+{"text": "তুমি কেমন আছো ইংরেজিতে অনুবাদ করো", "label": "translate", "lang": "bn"}
+{"text": "Spent 500 taka on food today", "label": "expense_add", "lang": "en"}
+{"text": "আহসান মঞ্জিল কোথায় অবস্থিত?", "label": "place", "lang": "bn"}
+{"text": "What is the hospital phone number?", "label": "number", "lang": "en"}
+{"text": "Calculate 100 * 4", "label": "calc", "lang": "en"}
+{"text": "Spent 200 taka on food today", "label": "expense_add", "lang": "en"}
+{"text": "aj ki bar bolo", "label": "datetime", "lang": "bg"}
+{"text": "onubad koro: ami valo achi", "label": "translate", "lang": "bg"}
+{"text": "২৫ যোগ ৩৪০ কত হয়?", "label": "calc", "lang": "bn"}
+{"text": "Sundarban somporke jante chai", "label": "wiki", "lang": "bg"}
+{"text": "রিমাইন্ডার ২ শেষ", "label": "reminder_done", "lang": "bn"}
+{"text": "আজকে কি বার?", "label": "datetime", "lang": "bn"}
+{"text": "what are your features?", "label": "help", "lang": "en"}
+{"text": "কাল সকাল ৭টায় ওষুধ খাওয়া মনে করিয়ে দিও", "label": "reminder_create", "lang": "bn"}
+{"text": "১২৫০ যোগ ৭ কত হয়?", "label": "calc", "lang": "bn"}
+{"text": "good morning, how are you?", "label": "greeting", "lang": "en"}
+{"text": "ami ki korte pari jani na", "label": "help", "lang": "bg"}
+{"text": "কাল সকাল ৭টায় বিল দেওয়া মনে করিয়ে দিও", "label": "reminder_create", "lang": "bn"}
+{"text": "amar khoroch dekhao to", "label": "expense_list", "lang": "bg"}
+{"text": "mot koto khoroch hoyeche?", "label": "expense_total", "lang": "bg"}
+{"text": "বাংলাদেশের অর্থনীতি উপর রচনা লেখো", "label": "assignment", "lang": "bn"}
+{"text": "onubad: ami schoole jai", "label": "translate", "lang": "bg"}
+{"text": "my reminder is done", "label": "reminder_done", "lang": "en"}
+{"text": "999 number ta kar?", "label": "number", "lang": "bg"}
+{"text": "আমি স্কুলে যাই ইংরেজিতে অনুবাদ করো", "label": "translate", "lang": "bn"}
+{"text": "Ahsan Manzil kothay ache?", "label": "place", "lang": "bg"}
+{"text": "Make an assignment outline about Bangladesh economy", "label": "assignment", "lang": "en"}
+{"text": "জলবায়ু পরিবর্তন নিয়ে অ্যাসাইনমেন্ট বানাও", "label": "assignment", "lang": "bn"}
+{"text": "show me what you can do", "label": "help", "lang": "en"}
+{"text": "mot khoroch er hisab dao", "label": "expense_total", "lang": "bg"}
+{"text": "Sundarban somporke bolo", "label": "wiki", "lang": "bg"}
+{"text": "১ নম্বর রিমাইন্ডার শেষ", "label": "reminder_done", "lang": "bn"}
+{"text": "help", "label": "help", "lang": "en"}
+{"text": "What is 1250 + 4?", "label": "calc", "lang": "en"}
+{"text": "Give me the passport office number", "label": "number", "lang": "en"}
+{"text": "Make an assignment outline about computers", "label": "assignment", "lang": "en"}
+{"text": "Whose number is 16263?", "label": "number", "lang": "en"}
+{"text": "শুভ সকাল", "label": "greeting", "lang": "bn"}
+{"text": "কছিম উদ্দিন সম্পর্কে বলো", "label": "wiki", "lang": "bn"}
+{"text": "অগ্নিভ লাহিড়ী সম্পর্কে বলো", "label": "wiki", "lang": "bn"}
+{"text": "অদ্বৈত আশ্রম সম্পর্কে বলো", "label": "wiki", "lang": "bn"}
+{"text": "অভিজিৎ বন্দ্যোপাধ্যায় সম্পর্কে বলো", "label": "wiki", "lang": "bn"}
+{"text": "সেলাঙ্গর সম্পর্কে বলো", "label": "wiki", "lang": "bn"}
+{"text": "লল্লেশ্বরী সম্পর্কে বলো", "label": "wiki", "lang": "bn"}
+{"text": "স্যাভয়ের রাজকন্যা মারিয়া সম্পর্কে বলো", "label": "wiki", "lang": "bn"}
+{"text": "আলী বিলাল সম্পর্কে বলো", "label": "wiki", "lang": "bn"}
+{"text": "জোসেফ পিটস সম্পর্কে বলো", "label": "wiki", "lang": "bn"}
+{"text": "তেহরান সম্পর্কে বলো", "label": "wiki", "lang": "bn"}
+{"text": "কক্সবাজার সমুদ্র সৈকত সম্পর্কে বলো", "label": "wiki", "lang": "bn"}
+{"text": "পুরুলিয়া সদর মহকুমা সম্পর্কে বলো", "label": "wiki", "lang": "bn"}
+{"text": "সুইডেন মুসলিম কাউন্সিল সম্পর্কে বলো", "label": "wiki", "lang": "bn"}
+{"text": "স্পোর্ট ক্লাব লিউবলিয়ানা সম্পর্কে বলো", "label": "wiki", "lang": "bn"}
+{"text": "মৃণাল পাণ্ডে সম্পর্কে বলো", "label": "wiki", "lang": "bn"}
+{"text": "ফেদেরিকো গারসিয়া লোরকা সম্পর্কে বলো", "label": "wiki", "lang": "bn"}
+{"text": "উমেশচন্দ্র বিদ্যালঙ্কার বটব্যাল সম্পর্কে বলো", "label": "wiki", "lang": "bn"}
+{"text": "মুহাম্মাদ সম্পর্কে বলো", "label": "wiki", "lang": "bn"}
+{"text": "Tell me about Ayresome", "label": "wiki", "lang": "en"}
+{"text": "Tell me about Elizabeth Audrey Gordon", "label": "wiki", "lang": "en"}
+{"text": "Tell me about Ter Doest Abbey", "label": "wiki", "lang": "en"}
+{"text": "Tell me about Sam Gellaitry", "label": "wiki", "lang": "en"}
+{"text": "Tell me about Huw Price", "label": "wiki", "lang": "en"}
+{"text": "Tell me about Bouli", "label": "wiki", "lang": "en"}
+{"text": "Tell me about Aksa", "label": "wiki", "lang": "en"}
+{"text": "Tell me about The Action Party", "label": "wiki", "lang": "en"}
+{"text": "Tell me about The Official Gazette", "label": "wiki", "lang": "en"}
+{"text": "Tell me about Hauterive Abbey", "label": "wiki", "lang": "en"}
+{"text": "Tell me about Kate Bassett", "label": "wiki", "lang": "en"}
+{"text": "Tell me about Kelsey Wang", "label": "wiki", "lang": "en"}
+{"text": "Tell me about Michael Colalillo", "label": "wiki", "lang": "en"}
+{"text": "Tell me about Raymond Bernard Allen", "label": "wiki", "lang": "en"}
+{"text": "Tell me about Soo Joo Park", "label": "wiki", "lang": "en"}
+{"text": "Tell me about George Thorngate Weston", "label": "wiki", "lang": "en"}
+{"text": "Tell me about Happiness Continues", "label": "wiki", "lang": "en"}

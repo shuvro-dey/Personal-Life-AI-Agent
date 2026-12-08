@@ -1,41 +1,15 @@
-# Python
-__pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
-env/
-venv/
-ENV/
-env.bak/
-venv.bak/
-
-# Environment secrets and credentials
-.env
-*.env.local
-
-# SQLite Database
-app.db
-*.sqlite
-*.sqlite3
-
-# Uploads and temporary files
+# Privacy audit 2026-12-08: NEVER share/commit these. data/app.db holds
+# every user's data plus encrypted email/BLC passwords, and
+# data/email.key is the key that decrypts them — together they reveal
+# the plain App Password / BLC password. Share only a ZIP built by
+# build_final_zip.sh (which excludes all of these), never this folder
+# as-is after the app has been run.
+data/app.db
+data/app.db-*
+data/email.key
 uploads/
-scratch/
-.pytest_cache/
-
-# Additional database files
-*.db
-*.db-journal
-
-# Python coverage
-.coverage
-htmlcov/
-
-# Build artifacts
-build/
-dist/
-*.egg-info/
-
-# Logs
-*.log
+__pycache__/
+*.pyc
+*.bak
+*.orig
+.env

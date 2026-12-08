@@ -1,0 +1,162 @@
+/* ============================================================
+   FEATURES (Feature Blueprint) — god-level premium treatment
+   Scoped to .feat-hero / .feat-search / #feat-list / .feat-partial.
+   White glass cards, blue accent used sparingly (hero stat,
+   search focus, jump-chip hover). All colours are design-system
+   vars, so dark mode inherits. No copy changed, no behaviour
+   changed — pure presentation + anchor jump chips.
+   ============================================================ */
+
+/* --- Hero card: gradient border, soft blue wash, stat row + bar --- */
+.feat-hero {
+  border: 1px solid transparent;
+  background:
+    linear-gradient(var(--surface), var(--surface)) padding-box,
+    linear-gradient(135deg, var(--accent-bright), var(--accent) 55%, var(--accent-deep)) border-box;
+  box-shadow: var(--shadow-glow);
+  border-radius: var(--radius-xl);
+}
+.feat-hero .crd-head {
+  background: linear-gradient(180deg, var(--accent-pale), transparent 90%);
+  padding-bottom: 14px;
+}
+.feat-hero .crd-stats { margin: 14px 0 6px; }
+/* .crd-stat span is 12px by default — the number span inside <b> needs the big size. */
+.feat-hero .crd-stat b span { font-size: 23px; font-weight: 800; }
+.feat-hero .crd-stat:first-child b { color: var(--accent-text); }
+.feat-hero .crd-stat:first-child {
+  border: 1px solid transparent;
+  background:
+    linear-gradient(var(--surface), var(--surface)) padding-box,
+    linear-gradient(135deg, var(--accent-bright), var(--accent) 55%, var(--accent-deep)) border-box;
+  box-shadow: var(--shadow-glow);
+}
+.feat-hero .crd-bar { height: 10px; margin-top: 10px; }
+.feat-hero .crd-bar > i {
+  background: linear-gradient(90deg, var(--accent-bright), var(--accent) 60%, var(--ok));
+}
+.feat-bar-label { margin: 10px 0 0; font-size: 13px; font-weight: 700; }
+.feat-bar-label b { color: var(--accent-text); font-variant-numeric: tabular-nums; }
+
+/* --- Search card: sticky, pill input, quick-jump chips --- */
+.feat-search {
+  position: sticky;
+  top: calc(var(--topbar-h) + 12px);
+  z-index: 20;
+  box-shadow: var(--shadow-md);
+}
+.feat-search #feat-q {
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  padding: 12px 18px;
+  font-size: 15px;
+  box-shadow: var(--shadow-xs);
+  transition: border-color .2s var(--ease), box-shadow .2s var(--ease);
+}
+.feat-search #feat-q:focus {
+  border-color: var(--accent);
+  box-shadow: var(--ring);
+  outline: none;
+}
+.feat-search #feat-q::placeholder { color: var(--faint); }
+.feat-search #feat-count {
+  display: inline-flex;
+  padding: 5px 13px;
+  border-radius: 999px;
+  background: var(--surface-muted);
+  border: 1px solid var(--border);
+  font-weight: 700;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+.feat-jumps {
+  display: flex; gap: 8px; flex-wrap: wrap;
+  margin-top: 12px;
+}
+.feat-jump {
+  appearance: none;
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--text);
+  border-radius: 999px;
+  padding: 7px 14px;
+  font-size: 13px;
+  font-weight: 700;
+  font-family: inherit;
+  cursor: pointer;
+  box-shadow: var(--shadow-xs);
+  transition: all .18s var(--ease);
+}
+.feat-jump:hover {
+  border-color: var(--accent);
+  color: var(--accent-text);
+  background: var(--accent-soft);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-sm);
+}
+.feat-jump:active { transform: scale(.97); }
+
+/* --- Category cards: lift on hover, tinted count badge --- */
+#feat-list .feature-cat {
+  border-radius: var(--radius-xl);
+  transition: transform .22s var(--ease), box-shadow .22s var(--ease);
+}
+#feat-list .feature-cat:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+#feat-list .feature-cat .crd-head { padding-bottom: 14px; }
+#feat-list .feature-cat .crd-head-side .badge {
+  background: var(--accent-soft);
+  color: var(--accent-text);
+  border-color: transparent;
+  font-size: 13px;
+  padding: 4px 12px;
+}
+#feat-list .feature-cat .crd-body > h3 { margin: 14px 0 6px; }
+#feat-list .feature-cat .crd-body > h3:first-child { margin-top: 2px; }
+
+/* --- Feature rows: roomier, tile grows on hover --- */
+#feat-list .feat-row {
+  margin: 1px -8px;
+  padding: 11px 12px;
+  border-radius: 12px;
+  transition: background .15s var(--ease), transform .15s var(--ease);
+}
+#feat-list .feat-row:hover { background: var(--surface-muted); }
+#feat-list .feat-row:hover .crd-tile { transform: scale(1.08); }
+#feat-list .feat-row .crd-tile { transition: transform .15s var(--ease); }
+#feat-list .feat-row .crd-row-t { font-size: 14.5px; }
+
+/* --- Future-idea rows: dashed rail + muted text, colour returns on hover --- */
+#feat-list .phase2-row .feat-row {
+  border-left: 3px dashed var(--border-strong);
+  border-radius: 0 12px 12px 0;
+  margin-left: -4px;
+  padding-left: 14px;
+}
+#feat-list .phase2-row .feat-row .crd-row-t { color: var(--muted); }
+#feat-list .phase2-row .feat-row:hover .crd-row-t { color: var(--text); }
+#feat-list .phase2-row .feat-row .crd-tile { opacity: .75; }
+#feat-list .phase2-row .feat-row:hover .crd-tile { opacity: 1; }
+
+/* --- Partial-features card: warm wash, keeps amber identity --- */
+.feat-partial {
+  border-radius: var(--radius-xl);
+  background: linear-gradient(180deg, var(--phase2-soft), var(--surface) 55%);
+}
+.feat-partial .row-actions .btn {
+  border-radius: 999px;
+  box-shadow: var(--shadow-xs);
+}
+
+/* --- Elevated empty state when a search matches nothing --- */
+#feat-none .crd-empty {
+  padding: 46px 18px 40px;
+  background: linear-gradient(180deg, var(--accent-pale), var(--surface-2) 70%);
+}
+#feat-none .crd-empty-ico { width: 60px; height: 60px; }
+
+@media (max-width: 640px) {
+  .feat-search { top: calc(var(--topbar-h) + 8px); }
+}

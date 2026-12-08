@@ -1,14 +1,5 @@
-fastapi>=0.115.0
-uvicorn>=0.30.0
-sqlalchemy>=2.0.30
-pydantic>=2.8.0
-pydantic-settings>=2.4.0
-email-validator>=2.2.0
-bcrypt>=4.2.0
-pyjwt>=2.9.0
-python-multipart>=0.0.9
-google-genai>=0.1.1
-apscheduler>=3.10.4
-pypdf>=4.3.0
-python-dotenv>=1.0.1
-aiofiles>=24.1.0
+# Personal Life AI Agent — Phase 1 MVP
+# No third-party dependencies. Python 3.12 standard library only.
+# Run:  python3 server.py   (PORT env, default 8000)
+# (empty by design — everything used is stdlib: http.server, sqlite3,
+#  hashlib, secrets, urllib, json, re, ast)

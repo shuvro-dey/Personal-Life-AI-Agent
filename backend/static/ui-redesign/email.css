@@ -1,0 +1,422 @@
+/* ============================================================
+   Email — god-level premium (2026-12-03 UI redesign)
+   Covers BOTH email surfaces, each scoped so nothing leaks:
+     #/email     -> #email-root (connect form, accounts, pending
+                    approvals, inbox, message view, compose, rules)
+     #/v2/mail   -> .mail-page  (in-app Mail: stats, folder tabs,
+                    search, rows, follow-ups, priority, scam check)
+   White glass cards + blue accent (accent only, never a fill).
+   All ids / endpoints / behaviour unchanged.
+   ============================================================ */
+
+/* ============ shared: section cards ============ */
+#email-root > .crd{
+  border-radius:22px;
+  box-shadow:var(--shadow-md);
+  overflow:hidden;
+  position:relative;
+}
+#email-root > .crd::before{
+  content:"";
+  position:absolute;
+  top:0; left:0; right:0; height:3px;
+  background:linear-gradient(90deg,var(--accent-bright),var(--accent) 55%,var(--accent-deep));
+  opacity:.7;
+  pointer-events:none;
+}
+#email-root > .crd .crd-head{padding:20px 20px 12px}
+#email-root > .crd .crd-body{padding:2px 20px 20px}
+#email-root > .crd .crd-ico{width:46px;height:46px;border-radius:14px}
+#email-root > .crd .crd-ico svg{width:23px;height:23px}
+
+/* Inputs on this page: taller, softer, clearer focus */
+#email-root .field input,
+#email-root .field select,
+#email-root .field textarea{
+  min-height:48px;
+  border-radius:14px;
+  background:var(--surface-2);
+  box-shadow:inset 0 2px 6px rgba(16,26,23,.04);
+}
+#email-root .field input:focus,
+#email-root .field select:focus,
+#email-root .field textarea:focus{
+  background:var(--surface);
+  border-color:var(--accent);
+  box-shadow:var(--ring),inset 0 2px 6px rgba(16,26,23,.03);
+}
+#email-root .field label{font-size:13.5px;letter-spacing:.02em}
+
+/* ============ #/email — connect card (hero) ============ */
+#email-root .em-connect{
+  background:linear-gradient(180deg,var(--surface) 0%,var(--surface-2) 100%);
+}
+#email-root .em-connect .crd-head-text .crd-title{font-size:18px}
+#email-root .em-connect .btn-primary{
+  padding:12px 26px;
+  font-size:15.5px;
+  border-radius:14px;
+  transition:transform .18s var(--ease),box-shadow .18s var(--ease),filter .18s var(--ease);
+}
+#email-root .em-connect .btn-primary:hover{
+  transform:translateY(-1px);
+  filter:brightness(1.07);
+  box-shadow:0 14px 28px -10px rgba(37,99,235,.65);
+}
+#email-root .em-connect .btn-primary:disabled{transform:none;filter:none}
+#email-root .em-provider-help{margin-bottom:16px}
+/* Numbered App-Password steps: elevated instruction card */
+#email-root .em-steps{
+  border:1.5px solid var(--border) !important;
+  border-radius:16px !important;
+  padding:16px 18px !important;
+  background:linear-gradient(135deg,var(--accent-pale),var(--surface-2)) !important;
+  box-shadow:var(--shadow-sm);
+  margin-bottom:16px !important;
+}
+#email-root .em-steps .btn-outline{border-radius:999px;font-weight:700}
+
+/* ============ #/email — connected accounts ============ */
+#email-root .em-accounts .crd-row{
+  margin:0 -6px;
+  padding:14px 12px;
+  border-radius:16px;
+  border:1px solid transparent;
+  transition:background .18s var(--ease),box-shadow .18s var(--ease),border-color .18s var(--ease),transform .18s var(--ease);
+}
+#email-root .em-accounts .crd-row:hover{
+  background:var(--surface-2);
+  border-color:var(--border);
+  box-shadow:var(--shadow-sm);
+  transform:translateY(-1px);
+}
+#email-root .em-accounts .crd-row .btn{border-radius:999px}
+
+/* ============ #/email — pending approvals (amber hero) ============ */
+#email-root .em-pending::before{
+  background:linear-gradient(90deg,#F59E0B,#D97706 60%,#B45309);
+}
+#email-root .em-pending .crd-empty{
+  background:linear-gradient(180deg,var(--surface),var(--warn-soft));
+  box-shadow:var(--shadow-sm);
+}
+#email-root .em-pending .preview-card,
+#email-root .em-compose .preview-card,
+#em-c-preview .preview-card{
+  border:1px solid rgba(217,119,6,.35);
+  border-radius:18px;
+  padding:18px 20px;
+  margin-bottom:12px;
+  background:linear-gradient(180deg,var(--surface),var(--warn-soft));
+  box-shadow:var(--shadow-md);
+}
+#email-root .em-pending .preview-card h4,
+#em-c-preview .preview-card h4{
+  font-size:15.5px;
+  display:flex;align-items:center;gap:8px;
+}
+#email-root .em-pending .preview-card h4::before,
+#em-c-preview .preview-card h4::before{
+  content:"";
+  width:10px;height:10px;border-radius:50%;
+  background:linear-gradient(135deg,#FBBF24,#D97706);
+  box-shadow:0 0 0 4px rgba(217,119,6,.18);
+  flex-shrink:0;
+}
+#email-root .em-pending .preview-actions,
+#em-c-preview .preview-actions{
+  display:flex;gap:8px;flex-wrap:wrap;margin-top:14px;
+}
+#email-root .em-pending .preview-actions .btn,
+#em-c-preview .preview-actions .btn{border-radius:999px}
+#email-root .em-pending .preview-actions .btn-primary:hover{
+  transform:translateY(-1px);
+  box-shadow:0 12px 26px -8px rgba(37,99,235,.6);
+}
+
+/* ============ #/email — inbox list ============ */
+#email-root .em-inbox .crd-row{
+  position:relative;
+  margin:0 -6px;
+  padding:14px 14px 14px 18px;
+  border-radius:16px;
+  border:1px solid transparent;
+  transition:background .18s var(--ease),box-shadow .18s var(--ease),border-color .18s var(--ease),transform .18s var(--ease);
+}
+#email-root .em-inbox .crd-row:hover{
+  background:var(--surface-2);
+  border-color:var(--border);
+  box-shadow:var(--shadow);
+  transform:translateY(-1px);
+}
+#email-root .em-inbox .crd-row::before{
+  content:"";
+  position:absolute;
+  left:0;top:14px;bottom:14px;width:4px;border-radius:99px;
+  background:linear-gradient(180deg,var(--accent-bright),var(--accent));
+  opacity:0;
+  transition:opacity .18s var(--ease);
+}
+#email-root .em-inbox .crd-row:hover::before{opacity:1}
+#email-root .em-inbox .crd-row-t a{color:var(--text);font-size:15px}
+#email-root .em-inbox .crd-row-t a:hover{color:var(--accent-text);text-decoration:none}
+#email-root .em-inbox .crd-row .crd-tile{width:44px;height:44px;border-radius:13px}
+#email-root .em-inbox .crd-chips .chip{font-size:11.5px}
+#email-root .em-inbox .crd-empty{
+  background:linear-gradient(180deg,var(--surface),var(--surface-2));
+  box-shadow:var(--shadow-sm);
+}
+/* Sync / Compose toolbar */
+#email-root .em-inbox .btn-sm{border-radius:999px;padding:8px 16px}
+#email-root .em-inbox #em-sync-btn{transition:transform .18s var(--ease),box-shadow .18s var(--ease)}
+#email-root .em-inbox #em-sync-btn:hover{transform:translateY(-1px);box-shadow:0 12px 26px -8px rgba(37,99,235,.6)}
+
+/* ============ #/email — open message view ============ */
+#email-root .em-view h3{font-size:20px;letter-spacing:-.01em}
+#email-root .em-view .btn{border-radius:999px}
+#email-root .em-view .em-body{
+  background:var(--surface-2);
+  border:1px solid var(--border);
+  border-radius:16px;
+  padding:18px 20px;
+  margin-top:14px;
+  box-shadow:inset 0 2px 8px rgba(16,26,23,.03);
+  line-height:1.7;
+}
+#email-root .em-view .crd-chips{margin:10px 0 2px}
+
+/* ============ #/email — compose form ============ */
+#email-root .em-compose{
+  background:linear-gradient(180deg,var(--surface-2),var(--surface));
+  border:1px solid var(--border);
+  border-radius:18px;
+  padding:18px 18px 16px;
+  margin-top:14px;
+  box-shadow:var(--shadow-sm);
+}
+#email-root .em-compose .field input,
+#email-root .em-compose .field textarea{background:var(--surface)}
+#email-root .em-compose .btn-primary{border-radius:12px;padding:11px 22px}
+#email-root .em-compose .btn-primary:hover{
+  transform:translateY(-1px);
+  box-shadow:0 12px 26px -8px rgba(37,99,235,.6);
+}
+
+/* ============ #/email — automation rules ============ */
+#email-root .em-rules .crd-body{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:0 14px;
+}
+#email-root .em-rules #em-rules{grid-column:1 / -1}
+#email-root .em-rules .field{margin-bottom:14px}
+#email-root .em-rules #em-rule-err{grid-column:1 / -1}
+#email-root .em-rules #em-rule-add{
+  grid-column:1 / -1;
+  justify-self:start;
+  border-radius:12px;
+  padding:11px 22px;
+  transition:transform .18s var(--ease),box-shadow .18s var(--ease);
+}
+#email-root .em-rules #em-rule-add:hover{
+  transform:translateY(-1px);
+  box-shadow:0 12px 26px -8px rgba(37,99,235,.6);
+}
+#email-root .em-rules #em-rules .crd-row{
+  margin:0 -6px 4px;
+  padding:13px 12px;
+  border-radius:14px;
+  border:1px solid transparent;
+  transition:background .18s var(--ease),box-shadow .18s var(--ease),border-color .18s var(--ease);
+}
+#email-root .em-rules #em-rules .crd-row:hover{
+  background:var(--surface-2);
+  border-color:var(--border);
+  box-shadow:var(--shadow-sm);
+}
+#email-root .em-rules #em-rules .crd-row .btn-ghost{
+  border-radius:50%;
+  width:30px;height:30px;
+  display:grid;place-items:center;
+}
+#email-root .em-rules #em-rules .crd-row .btn-ghost:hover{
+  background:var(--danger-soft);color:var(--danger);
+}
+#email-root .em-rules .crd-empty{
+  grid-column:1 / -1;
+  background:linear-gradient(180deg,var(--surface),var(--surface-2));
+  box-shadow:var(--shadow-sm);
+}
+@media (max-width:700px){
+  #email-root .em-rules .crd-body{grid-template-columns:1fr}
+}
+
+/* ============================================================
+   #/v2/mail — in-app Mail
+   ============================================================ */
+.mail-page > h1{letter-spacing:-.02em}
+.mail-page .crd-stats{grid-template-columns:repeat(4,minmax(0,1fr))}
+.mail-page .crd-stat{
+  border-radius:18px;
+  padding:16px 16px 14px;
+  box-shadow:var(--shadow-md);
+  position:relative;
+  overflow:hidden;
+  transition:transform .2s var(--ease),box-shadow .2s var(--ease);
+}
+.mail-page .crd-stat::before{
+  content:"";
+  position:absolute;top:0;left:0;right:0;height:3px;
+  background:linear-gradient(90deg,var(--accent-bright),var(--accent));
+  opacity:.75;
+}
+.mail-page .crd-stat:hover{transform:translateY(-2px);box-shadow:var(--shadow-lg)}
+.mail-page .crd-stat b{font-size:26px;color:var(--accent-text)}
+.mail-page .crd-stat span{font-size:12.5px}
+
+/* Folder tabs: pill group with glowing active tab */
+.mail-page .tabs{
+  padding:5px;
+  border-radius:999px;
+  box-shadow:var(--shadow-sm);
+  background:var(--surface);
+  border:1px solid var(--border);
+  margin-bottom:16px;
+}
+.mail-page .tabs .btn{
+  border-radius:999px;
+  padding:9px 18px;
+  font-weight:700;
+  border:1px solid transparent;
+  background:transparent;
+  transition:all .2s var(--ease);
+}
+.mail-page .tabs .btn:hover{color:var(--accent-text);background:var(--surface-muted)}
+.mail-page .tabs .btn-primary{
+  background:linear-gradient(135deg,var(--accent-bright),var(--accent));
+  color:#fff;
+  box-shadow:var(--shadow-accent);
+}
+.mail-page .tabs .btn-primary:hover{color:#fff;filter:brightness(1.07)}
+
+/* Search + compose row */
+.mail-page .form-row > div:first-child{
+  box-shadow:var(--shadow-sm);
+  transition:border-color .2s var(--ease),box-shadow .2s var(--ease);
+}
+.mail-page .form-row > div:first-child:focus-within{
+  border-color:var(--accent);
+  box-shadow:var(--ring);
+}
+.mail-page .form-row #mail-compose{
+  border-radius:999px;
+  padding:0 22px;
+  transition:transform .18s var(--ease),box-shadow .18s var(--ease);
+}
+.mail-page .form-row #mail-compose:hover{
+  transform:translateY(-1px);
+  box-shadow:0 12px 26px -8px rgba(37,99,235,.6);
+}
+
+/* Mail list card + rows */
+.mail-page > .crd{
+  border-radius:22px;
+  box-shadow:var(--shadow-md);
+}
+.mail-page > .crd .crd-head{padding:18px 20px 10px}
+.mail-page > .crd .crd-body{padding:2px 20px 20px}
+.mail-page #mail-list .crd-row{
+  position:relative;
+  margin:0 -8px;
+  padding:14px 14px 14px 18px;
+  border-radius:16px;
+  border:1px solid transparent;
+  transition:background .18s var(--ease),box-shadow .18s var(--ease),border-color .18s var(--ease),transform .18s var(--ease);
+}
+.mail-page #mail-list .crd-row:hover{
+  background:var(--surface-2);
+  border-color:var(--border);
+  box-shadow:var(--shadow);
+  transform:translateY(-1px);
+}
+.mail-page #mail-list .crd-row::before{
+  content:"";
+  position:absolute;
+  left:0;top:14px;bottom:14px;width:4px;border-radius:99px;
+  background:linear-gradient(180deg,var(--accent-bright),var(--accent));
+  opacity:0;
+  transition:opacity .18s var(--ease);
+}
+.mail-page #mail-list .crd-row:hover::before{opacity:1}
+.mail-page #mail-list .crd-row .crd-tile{width:44px;height:44px;border-radius:13px}
+.mail-page #mail-list .crd-row-t{font-size:15px}
+.mail-page #mail-list .crd-row .btn{border-radius:999px}
+.mail-page #mail-list .crd-empty{
+  background:linear-gradient(180deg,var(--surface),var(--surface-2));
+  box-shadow:var(--shadow-sm);
+  padding:38px 18px 32px;
+}
+.mail-page #mail-list .crd-empty-ico{width:62px;height:62px}
+.mail-page #mail-list .crd-empty-ico svg{width:28px;height:28px}
+/* Unread chip: gentle pulse so unread mail stands out */
+.mail-page #mail-list .chip-info{box-shadow:0 0 0 0 rgba(37,99,235,.25);animation:mailChipPulse 2.4s ease-in-out infinite}
+@keyframes mailChipPulse{
+  0%,100%{box-shadow:0 0 0 0 rgba(37,99,235,.22)}
+  50%{box-shadow:0 0 0 5px rgba(37,99,235,0)}
+}
+
+/* Side cards: follow-ups / priority / scam check */
+.mail-page .crd-grid .crd{
+  border-radius:20px;
+  box-shadow:var(--shadow-md);
+  transition:box-shadow .2s var(--ease),transform .2s var(--ease);
+}
+.mail-page .crd-grid .crd:hover{box-shadow:var(--shadow-lg);transform:translateY(-2px)}
+.mail-page .crd-grid .crd-row{
+  margin:0 -6px;
+  padding:11px 10px;
+  border-radius:12px;
+  border:1px solid transparent;
+  transition:background .15s var(--ease),border-color .15s var(--ease);
+}
+.mail-page .crd-grid .crd-row:hover{background:var(--surface-2);border-color:var(--border)}
+.mail-page .crd-grid .crd-empty{padding:24px 14px 20px}
+.mail-page .crd-grid .btn{border-radius:999px}
+.mail-page .crd-grid .form-row .field input{min-height:44px;border-radius:12px}
+.mail-page .crd-grid #scam-text,
+.mail-page > .crd #scam-text{
+  border-radius:14px;
+  background:var(--surface-2);
+}
+.mail-page .crd-grid #scam-text:focus,
+.mail-page > .crd #scam-text:focus{
+  background:var(--surface);
+  border-color:var(--accent);
+  box-shadow:var(--ring);
+}
+/* Scam-check card (last .crd on the page) */
+.mail-page > .crd:last-child{
+  border-radius:22px;
+  box-shadow:var(--shadow-md);
+  background:linear-gradient(180deg,var(--surface),var(--surface-2));
+}
+.mail-page > .crd:last-child #scam-check{
+  border-radius:12px;
+  padding:11px 22px;
+  transition:transform .18s var(--ease),box-shadow .18s var(--ease);
+}
+.mail-page > .crd:last-child #scam-check:hover{
+  transform:translateY(-1px);
+  box-shadow:0 12px 26px -8px rgba(37,99,235,.6);
+}
+/* v3 banner card (prepended above .mail-page): keep calm, just lift it */
+#view > #v3-nav{
+  border-radius:18px;
+  box-shadow:var(--shadow-sm);
+  margin-bottom:16px;
+}
+
+@media (max-width:700px){
+  .mail-page .crd-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .mail-page .tabs .btn{padding:8px 13px}
+}

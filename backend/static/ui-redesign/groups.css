@@ -1,0 +1,189 @@
+/* ============================================================
+   Groups page — god-level premium layer (UI redesign, Dec 2026)
+   Scoped to #view.page-groups only. No other page is touched.
+   Design language: white glass cards, blue accent used sparingly
+   (hero stat, gradient bars, monogram tiles, joined indicator).
+   All colours come from the design-system variables, so light and
+   dark themes both work. No behaviour changes — classes only.
+   ============================================================ */
+
+/* ---------- hero page head: glass panel, not a bare title ---------- */
+#view.page-groups .page-head{
+  background:linear-gradient(135deg,var(--accent-pale) 0%,var(--surface) 58%,var(--surface) 100%);
+  border:1px solid var(--border);
+  border-radius:var(--radius-xl);
+  padding:22px 24px 20px;
+  box-shadow:var(--shadow-md);
+  position:relative;
+  overflow:hidden;
+}
+#view.page-groups .page-head::after{
+  content:"";position:absolute;right:-46px;top:-46px;width:150px;height:150px;border-radius:50%;
+  background:radial-gradient(circle,rgba(37,99,235,.16) 0%,rgba(37,99,235,0) 70%);
+  pointer-events:none;
+}
+#view.page-groups .page-head h1{font-size:29px;letter-spacing:-.02em}
+#view.page-groups .page-head p{font-size:15px;line-height:1.55}
+
+/* ---------- hero stat strip ---------- */
+#view.page-groups .grp-hero{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;
+  margin-bottom:var(--space-2);
+}
+#view.page-groups .grp-stat{
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:18px;
+  padding:15px 16px 13px;
+  box-shadow:var(--shadow-sm);
+  transition:transform .25s var(--ease),box-shadow .25s var(--ease),border-color .25s var(--ease);
+  position:relative;overflow:hidden;
+}
+#view.page-groups .grp-stat:hover{transform:translateY(-2px);box-shadow:var(--shadow-md);border-color:var(--border-strong)}
+#view.page-groups .grp-stat b{
+  display:block;font-size:27px;font-weight:800;line-height:1.1;letter-spacing:-.02em;
+  font-variant-numeric:tabular-nums;
+}
+#view.page-groups .grp-stat span{display:block;font-size:12.5px;color:var(--muted);margin-top:3px;line-height:1.4}
+#view.page-groups .grp-stat-hero{
+  background:linear-gradient(135deg,var(--accent-bright) 0%,var(--accent) 55%,var(--accent-strong) 100%);
+  border-color:transparent;
+  box-shadow:var(--shadow-accent);
+}
+#view.page-groups .grp-stat-hero b,#view.page-groups .grp-stat-hero span{color:#fff}
+#view.page-groups .grp-stat-hero span{opacity:.92}
+
+/* ---------- cards: deeper glass, lift on hover ---------- */
+#view.page-groups .crd{
+  position:relative;
+  border-radius:22px;
+  box-shadow:var(--shadow-md);
+}
+#view.page-groups .crd:hover{box-shadow:var(--shadow-lg);transform:translateY(-1px)}
+#view.page-groups .crd-ico{
+  width:48px;height:48px;border-radius:15px;
+  box-shadow:var(--shadow-sm),inset 0 0 0 1px color-mix(in srgb,var(--tint,#64748B) 22%,transparent);
+}
+#view.page-groups .crd-ico svg{width:23px;height:23px}
+#view.page-groups .crd-title{font-size:17px}
+#view.page-groups .crd-head-side .badge{
+  background:var(--accent-soft);color:var(--accent-text);border-color:transparent;
+  font-size:13px;padding:4px 12px;
+}
+
+/* ---------- AI whitelist card: the hero card of this page ---------- */
+#view.page-groups .grp-ai{
+  background:linear-gradient(135deg,var(--accent-pale) 0%,var(--surface) 62%);
+  border-color:color-mix(in srgb,var(--accent) 30%,var(--border));
+  box-shadow:var(--shadow-glow);
+}
+#view.page-groups .grp-ai .crd-body p{
+  font-size:15px;line-height:1.65;margin:0;
+}
+#view.page-groups .grp-ai .crd-ico{
+  background:linear-gradient(135deg,var(--accent-bright),var(--accent));
+  color:#fff;
+  box-shadow:var(--shadow-accent);
+}
+
+/* ---------- create-group card: accent bar + polished form ---------- */
+#view.page-groups .grp-create::before{
+  content:"";display:block;height:4px;border-radius:22px 22px 0 0;
+  background:linear-gradient(90deg,var(--accent-bright),var(--accent) 60%,var(--accent-strong));
+}
+#view.page-groups .grp-create .field input{
+  padding-top:13px;padding-bottom:13px;
+  box-shadow:var(--shadow-xs);
+}
+#view.page-groups .grp-create .field input:focus{box-shadow:var(--ring),var(--shadow-sm)}
+#view.page-groups .grp-create .switch{
+  background:var(--surface-2);
+  border:1px solid var(--border);
+  border-radius:14px;
+  padding:12px 14px;
+  transition:border-color .2s var(--ease),box-shadow .2s var(--ease);
+}
+#view.page-groups .grp-create .switch:has(input:checked){
+  border-color:color-mix(in srgb,var(--accent) 40%,var(--border));
+  background:linear-gradient(135deg,var(--accent-pale),var(--surface-2));
+}
+#view.page-groups .grp-create .switch:focus-within{box-shadow:var(--ring)}
+
+/* ---------- group rows become premium cards ---------- */
+#view.page-groups .grp-row{
+  align-items:flex-start;
+  gap:14px;
+  margin:9px 0;
+  padding:16px;
+  background:var(--surface-2);
+  border:1px solid var(--border);
+  border-top:1px solid var(--border);
+  border-radius:18px;
+  box-shadow:var(--shadow-sm);
+  transition:transform .22s var(--ease),box-shadow .22s var(--ease),border-color .22s var(--ease),background .22s var(--ease);
+}
+#view.page-groups .grp-row:first-child{border-top:1px solid var(--border)}
+#view.page-groups .grp-row:hover{
+  background:var(--surface);
+  transform:translateY(-2px);
+  box-shadow:var(--shadow-md);
+  border-color:var(--border-strong);
+}
+/* joined groups carry a quiet blue inset bar; discoverable ones stay neutral */
+#view.page-groups .grp-row.grp-joined{box-shadow:var(--shadow-sm),inset 3px 0 0 var(--accent)}
+#view.page-groups .grp-row.grp-joined:hover{box-shadow:var(--shadow-md),inset 3px 0 0 var(--accent)}
+#view.page-groups .grp-row .crd-row-t{font-size:16.5px;letter-spacing:-.01em}
+#view.page-groups .grp-row .crd-row-s{font-size:13.5px}
+#view.page-groups .grp-row .btn-sm{box-shadow:var(--shadow-xs)}
+#view.page-groups .grp-row .btn-sm:hover{transform:translateY(-1px)}
+
+/* monogram tile: bigger, gradient, ringed */
+#view.page-groups .grp-row .crd-tile{
+  width:54px;height:54px;border-radius:17px;font-size:20px;
+  background:linear-gradient(135deg,var(--accent-soft),var(--surface-muted));
+  color:var(--accent-text);
+  box-shadow:var(--shadow-sm),inset 0 0 0 1px color-mix(in srgb,var(--accent) 24%,transparent);
+}
+
+/* ---------- group detail: composer + post cards ---------- */
+#view.page-groups #group-detail .field textarea{
+  box-shadow:var(--shadow-xs);
+}
+#view.page-groups #group-detail .field textarea:focus{box-shadow:var(--ring),var(--shadow-sm)}
+#view.page-groups #group-detail article.card.crd{
+  border-radius:18px;
+  box-shadow:var(--shadow-sm);
+}
+#view.page-groups #group-detail article.card.crd:hover{box-shadow:var(--shadow-md);transform:none}
+#view.page-groups #group-detail .person-ava{
+  width:46px;height:46px;
+  box-shadow:0 0 0 2px var(--surface),0 0 0 4px var(--accent-soft);
+}
+
+/* ---------- empty states: elevated, airy ---------- */
+#view.page-groups .crd-empty{
+  padding:38px 20px 32px;
+  border-radius:18px;
+  background:linear-gradient(180deg,var(--surface-2),var(--surface));
+  box-shadow:inset 0 0 0 1px var(--border);
+}
+#view.page-groups .crd-empty-ico{
+  width:64px;height:64px;
+  background:linear-gradient(135deg,var(--accent-soft),var(--surface));
+  box-shadow:var(--shadow-sm),inset 0 0 0 1px color-mix(in srgb,var(--tint,#64748B) 22%,transparent);
+}
+#view.page-groups .crd-empty-ico svg{width:30px;height:30px}
+#view.page-groups .crd-empty p{font-size:15px}
+
+/* ---------- small screens ---------- */
+@media (max-width:640px){
+  #view.page-groups .page-head{padding:18px 18px 16px}
+  #view.page-groups .page-head h1{font-size:25px}
+  #view.page-groups .grp-hero{gap:8px}
+  #view.page-groups .grp-stat{padding:12px 10px 10px}
+  #view.page-groups .grp-stat b{font-size:22px}
+  #view.page-groups .grp-stat span{font-size:11.5px}
+  #view.page-groups .grp-row{padding:13px 14px}
+  #view.page-groups .grp-row .crd-row-side{width:100%}
+  #view.page-groups .grp-row .crd-row-side span{justify-content:flex-start !important}
+}

@@ -1630,7 +1630,7 @@
       "domain": "api.openalex.org",
       "category": "API endpoint",
       "verdict": "NOT USED",
-      "reason": "This URL is the OpenAlex API endpoint itself; the OpenAlex website is the usable source, but this URL is an API, and APIs are not to be used under Shuvro's rules."
+      "reason": "This URL is the OpenAlex API endpoint itself; the OpenAlex website is the usable source, but this URL is an API, and APIs are not to be used under the project rules."
     },
     {
       "n": 204,
@@ -1646,7 +1646,7 @@
       "domain": "api.crossref.org",
       "category": "API endpoint",
       "verdict": "NOT USED",
-      "reason": "This URL is the Crossref API endpoint itself; the Crossref website is the usable source, but this URL is an API, and APIs are not to be used under Shuvro's rules."
+      "reason": "This URL is the Crossref API endpoint itself; the Crossref website is the usable source, but this URL is an API, and APIs are not to be used under the project rules."
     },
     {
       "n": 206,
@@ -1662,7 +1662,7 @@
       "domain": "api.semanticscholar.org",
       "category": "API endpoint",
       "verdict": "NOT USED",
-      "reason": "This URL is the Semantic Scholar API endpoint itself; the Semantic Scholar website is the usable source, but this URL is an API, and APIs are not to be used under Shuvro's rules."
+      "reason": "This URL is the Semantic Scholar API endpoint itself; the Semantic Scholar website is the usable source, but this URL is an API, and APIs are not to be used under the project rules."
     },
     {
       "n": 208,
@@ -1686,7 +1686,7 @@
       "domain": "zenodo.org",
       "category": "dataset repo",
       "verdict": "NOT USED",
-      "reason": "Zenodo is an open repository hosting other people's deposited datasets and papers; taking its datasets would mean using someone else's pre-made dataset, which Shuvro forbids."
+      "reason": "Zenodo is an open repository hosting other people's deposited datasets and papers; taking its datasets would mean using someone else's pre-made dataset, which the project rules forbid."
     },
     {
       "n": 211,
@@ -1694,7 +1694,7 @@
       "domain": "figshare.com",
       "category": "dataset repo",
       "verdict": "NOT USED",
-      "reason": "Figshare is a repository hosting other people's deposited datasets; taking its datasets would mean using someone else's pre-made dataset, which Shuvro forbids."
+      "reason": "Figshare is a repository hosting other people's deposited datasets; taking its datasets would mean using someone else's pre-made dataset, which the project rules forbid."
     },
     {
       "n": 212,
@@ -1702,7 +1702,7 @@
       "domain": "dataverse.harvard.edu",
       "category": "dataset repo",
       "verdict": "NOT USED",
-      "reason": "Harvard Dataverse is a repository hosting other researchers' deposited datasets; taking its datasets would mean using someone else's pre-made dataset, which Shuvro forbids."
+      "reason": "Harvard Dataverse is a repository hosting other researchers' deposited datasets; taking its datasets would mean using someone else's pre-made dataset, which the project rules forbid."
     },
     {
       "n": 213,
@@ -1710,7 +1710,7 @@
       "domain": "datadryad.org",
       "category": "dataset repo",
       "verdict": "NOT USED",
-      "reason": "Dryad is a repository hosting other researchers' deposited datasets; taking its datasets would mean using someone else's pre-made dataset, which Shuvro forbids."
+      "reason": "Dryad is a repository hosting other researchers' deposited datasets; taking its datasets would mean using someone else's pre-made dataset, which the project rules forbid."
     },
     {
       "n": 214,
@@ -1718,7 +1718,7 @@
       "domain": "osf.io",
       "category": "dataset repo",
       "verdict": "NOT USED",
-      "reason": "Open Science Framework is a platform hosting other researchers' deposited projects and datasets; taking its datasets would mean using someone else's pre-made dataset, which Shuvro forbids."
+      "reason": "Open Science Framework is a platform hosting other researchers' deposited projects and datasets; taking its datasets would mean using someone else's pre-made dataset, which the project rules forbid."
     },
     {
       "n": 215,
@@ -2001,5 +2001,5 @@
       "reason": "SIAM journals are paywalled by subscription, so this is not a freely usable data source."
     }
   ],
-  "notes": "CONSISTENT USED RULE (applied 2026-12-06 fix pass; one rule for every entry). USED = the source is usable under Shuvro's rules: free, no API key, no payment, no paywall, and NOT someone else's pre-made dataset. That covers: government / public open-data portals (data.gov, data.gov.bd, national statistics portals — public records published as downloadable files); free public reference pages and literature/preprint archives (Wikipedia/Wikidata/Wikimedia, arXiv, bioRxiv, SSRN, PubMed, Europe PMC, Crossref); free public media/imagery libraries (Wikimedia Commons, OpenAerialMap); and raw open-web source material (Common Crawl WARC/WET dumps — raw material, not a curated dataset). NOT USED = repositories of researchers' deposited or curated datasets (Zenodo, Figshare, Dataverse, Dryad, Kaggle, Hugging Face Datasets, OpenML, UCI ML Repository, Papers With Code datasets, NCBI GEO, MetaboLights, BioStudies, PhysioNet, WorldPop gridded population datasets); someone else's API (any api.* endpoint, dictionaryapi.dev); paywalled sites; dead sites. 'USED' is a usability verdict, not a claim the site contributed data to v1 — only a small minority of USED sites contributed fact entries. Dedupe: the 500 raw entries held 3 www/non-www duplicate pairs (eol.org, europepmc.org, wordnet.princeton.edu); the second copy of each was removed, so the list now holds 497 unique normalised URLs."
+  "notes": "CONSISTENT USED RULE (applied 2026-12-06 fix pass; one rule for every entry). USED = the source is usable under the project rules: free, no API key, no payment, no paywall, and NOT someone else's pre-made dataset. That covers: government / public open-data portals (data.gov, data.gov.bd, national statistics portals — public records published as downloadable files); free public reference pages and literature/preprint archives (Wikipedia/Wikidata/Wikimedia, arXiv, bioRxiv, SSRN, PubMed, Europe PMC, Crossref); free public media/imagery libraries (Wikimedia Commons, OpenAerialMap); and raw open-web source material (Common Crawl WARC/WET dumps — raw material, not a curated dataset). NOT USED = repositories of researchers' deposited or curated datasets (Zenodo, Figshare, Dataverse, Dryad, Kaggle, Hugging Face Datasets, OpenML, UCI ML Repository, Papers With Code datasets, NCBI GEO, MetaboLights, BioStudies, PhysioNet, WorldPop gridded population datasets); someone else's API (any api.* endpoint, dictionaryapi.dev); paywalled sites; dead sites. 'USED' is a usability verdict, not a claim the site contributed data to v1 — only a small minority of USED sites contributed fact entries. Dedupe: the 500 raw entries held 3 www/non-www duplicate pairs (eol.org, europepmc.org, wordnet.princeton.edu); the second copy of each was removed, so the list now holds 497 unique normalised URLs."
 }

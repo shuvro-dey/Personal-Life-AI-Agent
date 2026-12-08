@@ -22,8 +22,11 @@ from urllib.parse import parse_qs, unquote, urlparse
 
 import ai_engine
 import captcha
+import identity_validation
 import db
 import modules
+import picture_password
+import verification
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 STATIC_DIR = os.path.join(BASE_DIR, "static")
@@ -137,6 +140,50 @@ def clean_int(v, name="field"):
 
 def valid_email(email):
     return re.fullmatch(r"[^@\s]+@[^@\s]+\.[^@\s]+", email or "") is not None
+
+
+# AIVERSE auth (2026-12-08): registration / verification / picture
+# password. Contract: hidden_files/demo-eve/auth-backend/CONTRACT.md.
+AUTH_MODES = ("password", "picture", "both")  # both = either logs in
+GENDERS = ("male", "female", "other")
+AGE_MIN, AGE_MAX = 5, 120
+# Public POST auth endpoints (no session, no CSRF): register, login,
+# verification and picture login — the caller has no session yet.
+PUBLIC_AUTH_POSTS = ("/api/auth/register", "/api/auth/login",
+                     "/api/auth/verify", "/api/auth/verify/resend",
+                     "/api/auth/login-picture")
+
+
+def normalize_phone(value):
+    """Normalise a phone number or return None if invalid.
+    BD local 01XXXXXXXXX -> +8801XXXXXXXXX; 8801... -> +8801...;
+    other international +<7-15 digits> kept as-is."""
+    if not isinstance(value, str):
+        return None
+    s = re.sub(r"[\s\-()]+", "", value.strip())
+    if re.fullmatch(r"01\d{9}", s):
+        s = "+880" + s[1:]
+    elif re.fullmatch(r"8801\d{9}", s):
+        s = "+" + s
+    elif re.fullmatch(r"\d{7,15}", s):
+        s = "+" + s
+    if re.fullmatch(r"\+[1-9]\d{6,14}", s):
+        return s
+    return None
+
+
+def identifier_from_body(body):
+    """Login/verify identifier: explicit identifier, else email,
+    else phone. Returns (kind, normalised_value) or (None, None).
+    kind is 'email' or 'phone'."""
+    raw = body.get("identifier") or body.get("email") or body.get("phone")
+    if not isinstance(raw, str) or not raw.strip():
+        return None, None
+    raw = raw.strip()
+    if "@" in raw:
+        return "email", raw.lower()
+    phone = normalize_phone(raw)
+    return ("phone", phone) if phone else (None, None)
 
 
 # ------------------------------------------------------- file validation
@@ -343,7 +390,9 @@ class Handler(BaseHTTPRequestHandler):
                 conn.commit()
                 return None, None
             row = conn.execute(
-                "SELECT id, name, email, bio, photo_url, cover_url, cover_urls, hometown, "
+                "SELECT id, name, first_name, middle_name, last_name, "
+                "email, phone, age, gender, is_verified, auth_mode, "
+                "bio, photo_url, cover_url, cover_urls, hometown, "
                 "current_city, school, college, university, workplace, "
                 "relationship_status, hobbies, lang, "
                 "location_enabled, theme, created_at FROM users WHERE id=?",
@@ -462,7 +511,11 @@ class Handler(BaseHTTPRequestHandler):
     def _serve_static_file(self, rel, fallback_json=False, head_only=False):
         base = os.path.abspath(STATIC_DIR)
         target = os.path.abspath(os.path.join(base, rel))
-        if not target.startswith(base) or not os.path.isfile(target):
+        # Privacy audit 2026-12-08: require a separator boundary so a
+        # sibling dir sharing the "static" prefix can never be served
+        # (../data/app.db and ../data/email.key already 404'd).
+        if not (target == base or target.startswith(base + os.sep)) \
+                or not os.path.isfile(target):
             if fallback_json:
                 return self._send_json(200, {"ok": True, "app": "Personal Life AI Agent",
                                              "version": "1.0 MVP",
@@ -506,14 +559,14 @@ class Handler(BaseHTTPRequestHandler):
                          "replaced with a real id", 400), None)
         user, sess = (None, None)
         needs_auth = not (
-            (method == "POST" and path in ("/api/auth/register", "/api/auth/login"))
+            (method == "POST" and path in PUBLIC_AUTH_POSTS)
             or (method == "GET" and path == "/api/csrf")
         )
         if needs_auth or path.startswith("/api/"):
             user, sess = self._current_user()
         # mutating calls (except login/register) require auth + CSRF
         if method in ("POST", "PUT", "PATCH", "DELETE") and path.startswith("/api/") \
-                and path not in ("/api/auth/register", "/api/auth/login"):
+                and path not in PUBLIC_AUTH_POSTS:
             if user is None:
                 return (*err("unauthenticated", 401), None)
             csrf_err = self._require_csrf(sess)
@@ -544,6 +597,24 @@ class Handler(BaseHTTPRequestHandler):
             return (*ok(captcha.create_challenge(ctype)), None)
         if path == "/api/auth/login" and method == "POST":
             return (*self._login(), None)
+        if path == "/api/auth/verify" and method == "POST":
+            return (*self._verify_code(), None)
+        if path == "/api/auth/verify/resend" and method == "POST":
+            return (*self._resend_code(), None)
+        if path == "/api/auth/login-picture" and method == "POST":
+            return (*self._login_picture(), None)
+        if path == "/api/auth/picture-password" and method in ("GET", "POST", "DELETE"):
+            if user is None:
+                return (*err("unauthenticated", 401), None)
+            return (*self._picture_password(user, method), None)
+        if path == "/api/auth/smtp-sender" and method in ("GET", "PUT", "DELETE"):
+            if user is None:
+                return (*err("unauthenticated", 401), None)
+            return (*self._smtp_sender(user, method), None)
+        if path == "/api/auth/smtp-sender/test" and method == "POST":
+            if user is None:
+                return (*err("unauthenticated", 401), None)
+            return (*self._smtp_sender_test(user), None)
         if path == "/api/auth/logout" and method == "POST":
             return (*self._logout(user), None)
         if path == "/api/auth/me" and method == "GET":
@@ -741,26 +812,133 @@ class Handler(BaseHTTPRequestHandler):
         return (*err("not found", 404), None)
 
     # ============================================================ auth
+    # ---- AIVERSE auth helpers ----
+    def _start_session(self, conn, uid):
+        """Create a session, set the cookie, return the CSRF token.
+        Caller commits."""
+        token = secrets.token_urlsafe(32)
+        csrf = secrets.token_urlsafe(32)
+        conn.execute(
+            "INSERT INTO sessions (token_hash, user_id, csrf_token, expires_at) "
+            "VALUES (?, ?, ?, ?)",
+            (db.hash_token(token), uid, csrf, iso(utcnow() + SESSION_TTL)))
+        self._set_session_cookie(token)
+        return csrf
+
+    def _user_by_identifier(self, conn, body):
+        kind, value = identifier_from_body(body)
+        if kind is None:
+            return None, None, None
+        row = conn.execute(
+            "SELECT * FROM users WHERE %s=?" % kind, (value,)).fetchone()
+        if row is None and kind == "email":
+            _norm = identity_validation.normalize_email(value)
+            if _norm.endswith("@gmail.com"):
+                for _r in conn.execute(
+                        "SELECT * FROM users WHERE email IS NOT NULL"):
+                    if identity_validation.normalize_email(
+                            _r["email"]) == _norm:
+                        row = _r
+                        break
+        return row, kind, value
+
+    def _unverified_error(self, row, identifier):
+        return 403, {"ok": False,
+                     "error": "account not verified yet — enter the "
+                              "verification code to activate it",
+                     "needs_verification": True,
+                     "identifier": identifier}
+
+    def _login_rate_limited(self, conn, key):
+        fails = conn.execute(
+            "SELECT COUNT(*) AS n FROM login_attempts WHERE email=? AND success=0 "
+            "AND created_at >= datetime('now', '-15 minutes')", (key,)).fetchone()["n"]
+        return fails >= 5
+
+    def _record_login(self, conn, key, row, success):
+        conn.execute(
+            "INSERT INTO login_attempts (email, ip, success) VALUES (?, ?, ?)",
+            (key, self._client_ip(), 1 if success else 0))
+        if row is not None:
+            conn.execute(
+                "INSERT INTO login_history (user_id, ip, user_agent, success) "
+                "VALUES (?, ?, ?, ?)",
+                (row["id"], self._client_ip(),
+                 (self.headers.get("User-Agent") or "")[:300],
+                 1 if success else 0))
+
     def _register(self):
         body = self._json_body()
-        name = clean_str(body.get("name"), 100, required=True, name="name")
-        email = clean_str(body.get("email"), 200, required=True, name="email").lower()
-        password = body.get("password")
+        # Legacy test shape {name,email,password}: accepted ONLY in
+        # CAPTCHA_TEST_MODE so the existing suites keep working
+        # (same precedent as the captcha bypass). Production always
+        # requires the full AIVERSE shape + verification.
+        legacy = captcha.TEST_MODE and "first_name" not in body \
+            and "last_name" not in body
+        if legacy:
+            name = clean_str(body.get("name"), 100, required=True, name="name")
+            parts = name.split()
+            first_name = parts[0]
+            middle_name = ""
+            last_name = " ".join(parts[1:]) or parts[0]
+            email = clean_str(body.get("email"), 200, required=True,
+                              name="email").lower()
+            phone = None
+            age = gender = None
+        else:
+            first_name = clean_str(body.get("first_name"), 60, required=True,
+                                   name="first_name")
+            middle_name = clean_str(body.get("middle_name"), 60,
+                                    name="middle_name") or ""
+            last_name = clean_str(body.get("last_name"), 60, required=True,
+                                  name="last_name")
+            name = " ".join(p for p in (first_name, middle_name, last_name) if p)
+            email_raw = clean_str(body.get("email"), 200, name="email")
+            email = email_raw.lower() if email_raw else None
+            phone_raw = clean_str(body.get("phone"), 32, name="phone")
+            phone = normalize_phone(phone_raw) if phone_raw else None
+            if phone_raw and phone is None:
+                raise ValueError("invalid phone number")
+            if not email and not phone:
+                raise ValueError("email or phone is required")
+            _lang0 = body.get("lang") or "bn"
+            _name_ok, _name_err = identity_validation.validate_real_name(
+                first_name, middle_name, last_name, _lang0)
+            if not _name_ok:
+                raise ValueError(_name_err)
+            if email:
+                _em_ok, _em_err = \
+                    identity_validation.validate_registration_email(
+                        email, _lang0)
+                if not _em_ok:
+                    raise ValueError(_em_err)
+            if body.get("age") is None:
+                raise ValueError("age is required")
+            age = clean_int(body.get("age"), name="age")
+            if not (AGE_MIN <= age <= AGE_MAX):
+                raise ValueError("age must be between %d and %d"
+                                 % (AGE_MIN, AGE_MAX))
+            gender = body.get("gender")
+            if gender not in GENDERS:
+                raise ValueError("gender must be male, female or other")
         lang = body.get("lang") or "bn"
-        if not isinstance(password, str) or len(password) < 8:
-            raise ValueError("password must be at least 8 characters")
-        if len(password) > 200:
-            raise ValueError("password is too long")
-        if not valid_email(email):
-            raise ValueError("invalid email")
         if lang not in ALLOWED_LANGS:
             raise ValueError("lang must be 'bn' or 'en'")
-        # Self-hosted signup CAPTCHA (captcha.py): the account cannot be
-        # created without a solved challenge. In test mode
-        # (CAPTCHA_TEST_MODE=1) a register call with no captcha fields is
-        # accepted so the existing suites keep working unchanged; when
-        # captcha fields ARE supplied in test mode they are verified
-        # normally. Production has no bypass.
+        if legacy and not valid_email(email):
+            raise ValueError("invalid email")
+        auth_mode = body.get("auth_mode") or "password"
+        if auth_mode not in AUTH_MODES:
+            raise ValueError("auth_mode must be password, picture or both")
+        password = body.get("password")
+        if auth_mode in ("password", "both"):
+            if not isinstance(password, str) or len(password) < 8:
+                raise ValueError("password must be at least 8 characters")
+            if len(password) > 200:
+                raise ValueError("password is too long")
+        fingerprints = None
+        if auth_mode in ("picture", "both"):
+            fingerprints = picture_password.analyse_all(body.get("pictures"))
+        # Self-hosted signup CAPTCHA (captcha.py): unchanged rules.
         cap_id = body.get("captcha_id")
         cap_ans = body.get("captcha_answer")
         if not (captcha.TEST_MODE and not cap_id and not cap_ans):
@@ -769,74 +947,275 @@ class Handler(BaseHTTPRequestHandler):
                 return err(cap_err, 400)
         conn = db.get_conn()
         try:
-            if conn.execute("SELECT 1 FROM users WHERE email=?", (email,)).fetchone():
-                return err("email already registered", 409)
-            phash, salt = db.hash_password(password)
+            if email:
+                _norm = identity_validation.normalize_email(email)
+                _dup = conn.execute(
+                    "SELECT 1 FROM users WHERE email=?", (email,)).fetchone()
+                if not _dup and _norm.endswith("@gmail.com"):
+                    for _r in conn.execute(
+                            "SELECT email FROM users WHERE email IS NOT NULL"):
+                        if identity_validation.normalize_email(
+                                _r["email"]) == _norm:
+                            _dup = _r
+                            break
+                if _dup:
+                    return err("email already registered", 409)
+            if phone and conn.execute(
+                    "SELECT 1 FROM users WHERE phone=?", (phone,)).fetchone():
+                return err("phone already registered", 409)
+            phash = salt = None
+            if auth_mode in ("password", "both"):
+                phash, salt = db.hash_password(password)
             cur = conn.execute(
-                "INSERT INTO users (name, email, password_hash, salt, lang) "
-                "VALUES (?, ?, ?, ?, ?)", (name, email, phash, salt, lang))
-            conn.commit()
+                "INSERT INTO users (name, first_name, middle_name, last_name, "
+                "email, phone, age, gender, is_verified, verified_at, "
+                "auth_mode, password_hash, salt, lang) "
+                "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+                (name, first_name, middle_name, last_name, email, phone,
+                 age, gender, 1 if legacy else 0,
+                 iso(utcnow()) if legacy else None,
+                 auth_mode, phash, salt, lang))
             uid = cur.lastrowid
-            row = conn.execute("SELECT * FROM users WHERE id=?", (uid,)).fetchone()
+            if fingerprints:
+                picture_password.store(conn, uid, fingerprints)
             db.audit(conn, uid, "register", "account created")
-            # Finding #2: register logs the user in, exactly like login —
-            # create a session, set the cookie, and return its CSRF token
-            # so the frontend (which assumes a logged-in user) works.
-            token = secrets.token_urlsafe(32)
-            csrf = secrets.token_urlsafe(32)
-            conn.execute(
-                "INSERT INTO sessions (token_hash, user_id, csrf_token, expires_at) "
-                "VALUES (?, ?, ?, ?)",
-                (db.hash_token(token), uid, csrf, iso(utcnow() + SESSION_TTL)))
+            row = conn.execute("SELECT * FROM users WHERE id=?", (uid,)).fetchone()
+            if legacy:
+                # Test-mode legacy path: logged in immediately, as before.
+                csrf = self._start_session(conn, uid)
+                conn.commit()
+                return ok({"user": db.full_user(row), "csrf_token": csrf}, 201)
+            delivery = verification.issue(conn, uid, email)
             conn.commit()
-            self._set_session_cookie(token)
-            return ok({"user": db.full_user(row), "csrf_token": csrf}, 201)
+            payload = {"user": db.full_user(row),
+                       "needs_verification": True,
+                       "identifier": email or phone}
+            payload.update(delivery)
+            return ok(payload, 201)
+        finally:
+            conn.close()
+
+    def _verify_code(self):
+        body = self._json_body()
+        conn = db.get_conn()
+        try:
+            row, kind, value = self._user_by_identifier(conn, body)
+            if row is None:
+                return err("no account found for that email or phone", 404)
+            if row["is_verified"]:
+                return err("account is already verified", 409)
+            status, attempts_left = verification.check(
+                conn, row["id"], body.get("code"))
+            if status == "ok":
+                conn.execute(
+                    "UPDATE users SET is_verified=1, verified_at=? WHERE id=?",
+                    (iso(utcnow()), row["id"]))
+                db.audit(conn, row["id"], "verify", "account verified")
+                csrf = self._start_session(conn, row["id"])
+                conn.commit()
+                fresh = conn.execute("SELECT * FROM users WHERE id=?",
+                                     (row["id"],)).fetchone()
+                return ok({"user": db.full_user(fresh), "csrf_token": csrf})
+            conn.commit()
+            if status == "expired":
+                return 410, {"ok": False,
+                             "error": "verification code expired — "
+                                      "request a new one",
+                             "needs_verification": True, "identifier": value}
+            if status == "too_many":
+                return 429, {"ok": False,
+                             "error": "too many wrong codes — request a "
+                                      "new verification code",
+                             "needs_verification": True, "identifier": value}
+            if status == "none":
+                return 410, {"ok": False,
+                             "error": "no active verification code — "
+                                      "request a new one",
+                             "needs_verification": True, "identifier": value}
+            return 400, {"ok": False, "error": "wrong verification code",
+                         "attempts_left": attempts_left,
+                         "needs_verification": True, "identifier": value}
+        finally:
+            conn.close()
+
+    def _resend_code(self):
+        body = self._json_body()
+        conn = db.get_conn()
+        try:
+            row, kind, value = self._user_by_identifier(conn, body)
+            if row is None:
+                return err("no account found for that email or phone", 404)
+            if row["is_verified"]:
+                return err("account is already verified", 409)
+            cooldown = verification.resend_cooldown_left(conn, row["id"])
+            if cooldown > 0:
+                return 429, {"ok": False,
+                             "error": "please wait before requesting "
+                                      "another code",
+                             "retry_after": cooldown}
+            delivery = verification.issue(conn, row["id"], row["email"])
+            conn.commit()
+            payload = {"needs_verification": True, "identifier": value}
+            payload.update(delivery)
+            return ok(payload)
         finally:
             conn.close()
 
     def _login(self):
         body = self._json_body()
-        email = clean_str(body.get("email"), 200, required=True, name="email").lower()
         password = body.get("password") or ""
-        ip = self._client_ip()
-        ua = (self.headers.get("User-Agent") or "")[:300]
+        if not isinstance(password, str):
+            password = ""
         conn = db.get_conn()
         try:
-            # v3: persistent (SQLite-backed) rate limiting — survives restarts.
-            fails = conn.execute(
-                "SELECT COUNT(*) AS n FROM login_attempts WHERE email=? AND success=0 "
-                "AND created_at >= datetime('now', '-15 minutes')", (email,)).fetchone()["n"]
-            if fails >= 5:
+            row, kind, value = self._user_by_identifier(conn, body)
+            if kind is None:
+                raise ValueError("email or phone is required")
+            # v3: persistent (SQLite-backed) rate limiting.
+            if self._login_rate_limited(conn, value):
                 return err("too many failed login attempts, try again later", 429)
-            row = conn.execute("SELECT * FROM users WHERE email=?", (email,)).fetchone()
-            if row is None or not db.verify_password(password, row["password_hash"], row["salt"]):
-                conn.execute(
-                    "INSERT INTO login_attempts (email, ip, success) VALUES (?, ?, 0)",
-                    (email, ip))
-                if row is not None:
-                    conn.execute(
-                        "INSERT INTO login_history (user_id, ip, user_agent, success) "
-                        "VALUES (?, ?, ?, 0)", (row["id"], ip, ua))
+            if row is None or not db.verify_password(
+                    password, row["password_hash"], row["salt"]):
+                self._record_login(conn, value, row, False)
                 conn.commit()
-                return err("invalid email or password", 401)
-            conn.execute(
-                "INSERT INTO login_attempts (email, ip, success) VALUES (?, ?, 1)",
-                (email, ip))
-            conn.execute(
-                "INSERT INTO login_history (user_id, ip, user_agent, success) "
-                "VALUES (?, ?, ?, 1)", (row["id"], ip, ua))
-            token = secrets.token_urlsafe(32)
-            csrf = secrets.token_urlsafe(32)
-            conn.execute(
-                "INSERT INTO sessions (token_hash, user_id, csrf_token, expires_at) "
-                "VALUES (?, ?, ?, ?)",
-                (db.hash_token(token), row["id"], csrf, iso(utcnow() + SESSION_TTL)))
+                if row is not None and row["auth_mode"] == "picture":
+                    return 401, {"ok": False,
+                                 "error": "this account uses a picture "
+                                          "password — log in with your pictures",
+                                 "auth_mode": "picture"}
+                return err("invalid email/phone or password", 401)
+            if not row["is_verified"]:
+                return self._unverified_error(row, value)
+            self._record_login(conn, value, row, True)
+            csrf = self._start_session(conn, row["id"])
             db.audit(conn, row["id"], "login", "")
             conn.commit()
-            self._set_session_cookie(token)
             return ok({"user": db.full_user(row), "csrf_token": csrf})
         finally:
             conn.close()
+
+    def _login_picture(self):
+        body = self._json_body()
+        fingerprints = picture_password.analyse_all(body.get("pictures"))
+        conn = db.get_conn()
+        try:
+            row, kind, value = self._user_by_identifier(conn, body)
+            if kind is None:
+                raise ValueError("email or phone is required")
+            key = "pic:" + value
+            ip_fails = conn.execute(
+                "SELECT COUNT(*) AS n FROM login_attempts WHERE ip=? "
+                "AND email LIKE 'pic:%' AND success=0 "
+                "AND created_at >= datetime('now', '-15 minutes')",
+                (self._client_ip(),)).fetchone()["n"]
+            if self._login_rate_limited(conn, key) or ip_fails >= 20:
+                return err("too many failed picture login attempts, "
+                           "try again later", 429)
+            stored = picture_password.load(conn, row["id"]) if row else []
+            if row is None or not picture_password.matches(fingerprints, stored):
+                self._record_login(conn, key, row, False)
+                conn.commit()
+                return err("pictures do not match this account", 401)
+            if not row["is_verified"]:
+                return self._unverified_error(row, value)
+            self._record_login(conn, key, row, True)
+            csrf = self._start_session(conn, row["id"])
+            db.audit(conn, row["id"], "login_picture", "")
+            conn.commit()
+            return ok({"user": db.full_user(row), "csrf_token": csrf})
+        finally:
+            conn.close()
+
+    def _picture_password(self, user, method):
+        conn = db.get_conn()
+        try:
+            row = conn.execute(
+                "SELECT auth_mode, password_hash FROM users WHERE id=?",
+                (user["id"],)).fetchone()
+            if method == "GET":
+                return ok(picture_password.public_status(
+                    conn, user["id"], row["auth_mode"]))
+            if method == "DELETE":
+                if not row["password_hash"]:
+                    return err("picture-only account: set a password "
+                               "before removing your pictures")
+                conn.execute("DELETE FROM picture_passwords WHERE user_id=?",
+                             (user["id"],))
+                conn.execute(
+                    "UPDATE users SET auth_mode='password' WHERE id=?",
+                    (user["id"],))
+                db.audit(conn, user["id"], "picture_password_remove", "")
+                conn.commit()
+                return ok({"auth_mode": "password", "picture_count": 0})
+            body = self._json_body()
+            fingerprints = picture_password.analyse_all(body.get("pictures"))
+            picture_password.store(conn, user["id"], fingerprints)
+            mode = "both" if row["password_hash"] else "picture"
+            conn.execute("UPDATE users SET auth_mode=? WHERE id=?",
+                         (mode, user["id"]))
+            db.audit(conn, user["id"], "picture_password_set",
+                     "%d picture(s)" % len(fingerprints))
+            conn.commit()
+            return ok({"auth_mode": mode,
+                       "picture_count": len(fingerprints)})
+        finally:
+            conn.close()
+
+    def _smtp_sender(self, user, method):
+        """Operator SMTP sender for verification email. The password
+        is stored encrypted and NEVER returned (write-only)."""
+        conn = db.get_conn()
+        try:
+            if method == "GET":
+                return ok(verification.public_sender_status(conn))
+            if method == "DELETE":
+                verification.clear_sender_config(conn)
+                conn.commit()
+                return ok(verification.public_sender_status(conn))
+            body = self._json_body()
+            host = clean_str(body.get("host"), 200, required=True, name="host")
+            sender = clean_str(body.get("from"), 200, required=True, name="from")
+            if not valid_email(sender):
+                raise ValueError("from must be a valid email")
+            smtp_user = clean_str(body.get("user"), 200, name="user") or ""
+            port = clean_int(body.get("port") or 587, name="port")
+            if not (1 <= port <= 65535):
+                raise ValueError("port out of range")
+            password = body.get("password")
+            if password is not None and not isinstance(password, str):
+                raise ValueError("password must be a string")
+            tls = body.get("tls", True)
+            if not isinstance(tls, bool):
+                raise ValueError("tls must be true/false")
+            verification.save_sender_config(
+                conn, host, port, smtp_user, password or None, sender, tls)
+            db.audit(conn, user["id"], "smtp_sender_config",
+                     "host=%s from=%s" % (host, sender))
+            conn.commit()
+            return ok(verification.public_sender_status(conn))
+        finally:
+            conn.close()
+
+    def _smtp_sender_test(self, user):
+        body = self._json_body()
+        to_addr = clean_str(body.get("to"), 200, required=True, name="to")
+        if not valid_email(to_addr):
+            raise ValueError("to must be a valid email")
+        conn = db.get_conn()
+        try:
+            cfg = verification.sender_config(conn)
+        finally:
+            conn.close()
+        if cfg is None:
+            return err("no SMTP sender configured yet", 400)
+        try:
+            verification.send_email(
+                cfg, to_addr, "AIVERSE test email",
+                "This is a test email from AIVERSE. Your verification-code "
+                "sender is working.\n")
+        except Exception as e:
+            return err("test email failed: %s" % type(e).__name__, 502)
+        return ok({"sent": True, "to": to_addr})
 
     def _logout(self, user):
         token = self._cookies().get("session")
@@ -2070,13 +2449,18 @@ class Handler(BaseHTTPRequestHandler):
             # ever posted to BLC.
             import blc_connect
             return blc_connect.execute_forum_reply_preview(conn, user, payload)
-        if kind == "blc_assignment":
-            # BLC assignment draft: files are built, nothing is sent or
-            # submitted anywhere. The user downloads the files and
-            # uploads them to BLC himself.
+        if kind in ("blc_assignment", "blc_presentation",
+                    "blc_assessment", "blc_text_task"):
+            # BLC document draft (assignment/presentation/assessment/
+            # text task): files are built, nothing is sent or submitted
+            # anywhere. The user downloads the files and uploads them
+            # to BLC himself. Listed here (not only via blc_connect's
+            # PREVIEW_EXECUTORS registration) so approval works after a
+            # restart before any /api/blc/* route has been hit.
             return {"topic": payload.get("topic"),
                     "docx_url": payload.get("docx_url"),
                     "pdf_url": payload.get("pdf_url"),
+                    "outline": payload.get("outline"),
                     "note": "Draft ready — download the files and upload them to BLC yourself."}
         if kind == "assignment":
             return {"topic": payload.get("topic"), "outline": payload.get("outline"),
@@ -2205,9 +2589,21 @@ class Handler(BaseHTTPRequestHandler):
         signed-in user)."""
         conn = db.get_conn()
         try:
+            # voice_text_bn/en + payload are added by the briefing
+            # module (and db._migrate_notifications); select them
+            # defensively so a DB where neither has run yet still
+            # answers instead of erroring (DEMO-EVE integration).
+            cols = {r[1] for r in conn.execute(
+                "PRAGMA table_info(notifications)").fetchall()}
+            extra = "".join(
+                ", %s" % c if c in cols else ", NULL AS %s" % c
+                for c in ("voice_text_bn", "voice_text_en", "payload",
+                          "ref_message_id"))
             rows = conn.execute(
-                "SELECT id, kind, title, body, link, ref_token, is_read, created_at "
-                "FROM notifications WHERE user_id=? ORDER BY id DESC LIMIT 50",
+                "SELECT id, kind, title, body, link, ref_token, is_read, "
+                "created_at" + extra +
+                " FROM notifications WHERE user_id=? "
+                "ORDER BY id DESC LIMIT 50",
                 (user["id"],)).fetchall()
             unread = conn.execute(
                 "SELECT COUNT(*) AS c FROM notifications "
@@ -2216,6 +2612,11 @@ class Handler(BaseHTTPRequestHandler):
             for r in rows:
                 d = dict(r)
                 d["is_read"] = bool(d["is_read"])
+                if isinstance(d.get("payload"), str):
+                    try:
+                        d["payload"] = json.loads(d["payload"])
+                    except ValueError:
+                        pass  # keep raw text; never break the feed
                 items.append(d)
             return ok({"notifications": items, "unread_count": unread})
         finally:

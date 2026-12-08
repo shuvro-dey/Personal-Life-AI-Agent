@@ -1,0 +1,268 @@
+/* ============================================================
+   Storage — god-level premium skin (feature 632)
+   UI-only overlay. Loaded after styles.css; every rule is scoped
+   under .st-page (the Storage shell) or #modal-root so it can never
+   restyle another page. Blue is the accent only (active nav, hero
+   stat, primary actions, focus rings) — never a page fill.
+   It beats the injected #st-style block on specificity by scoping
+   under .st-page (0,2,0 vs 0,1,0). No behaviour changes.
+   ============================================================ */
+
+/* ---------- hero header ---------- */
+.st-page .page-head{
+  background:
+    radial-gradient(420px 160px at 12% 0%, var(--accent-pale), transparent 70%),
+    linear-gradient(180deg, var(--surface) 0%, var(--surface-2) 100%);
+  border:1px solid var(--border);
+  border-radius:22px;
+  padding:22px 24px 20px;
+  box-shadow:var(--shadow-sm);
+  margin-bottom:14px;
+}
+.st-page .page-head h1{font-size:32px;letter-spacing:-.02em}
+.st-page .page-head p{margin-bottom:0;max-width:640px}
+
+/* local-device note — soft info strip, not a plain paragraph */
+.st-page .st-local-note{
+  display:flex;gap:10px;align-items:flex-start;
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-left:3px solid var(--accent);
+  border-radius:14px;
+  padding:12px 16px;
+  box-shadow:var(--shadow-xs);
+  margin:0 0 18px;
+  font-size:14px;
+}
+
+/* ---------- sidebar: glass nav card ---------- */
+.st-page .st-side .st-nav{
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:18px;
+  padding:8px;
+  box-shadow:var(--shadow-sm);
+  margin:0 0 14px;
+  gap:4px;
+}
+.st-page .st-side .st-nav button{
+  display:flex;align-items:center;gap:11px;
+  padding:10px 12px;border-radius:12px;
+  font-weight:600;color:var(--text);
+  transition:background .18s var(--ease),transform .18s var(--ease),box-shadow .18s var(--ease);
+}
+.st-page .st-side .st-nav button:hover{background:var(--surface-hover);transform:translateX(2px)}
+.st-page .st-side .st-nav button.active{
+  background:var(--accent-soft);
+  color:var(--accent-text);
+  font-weight:800;
+  box-shadow:inset 3px 0 0 var(--accent), var(--shadow-xs);
+}
+.st-page .st-nav-ico{
+  flex:0 0 auto;width:30px;height:30px;border-radius:9px;
+  display:inline-grid;place-items:center;
+  background:var(--surface-muted);font-size:15px;
+  box-shadow:inset 0 0 0 1px var(--border);
+}
+.st-page .st-side .st-nav button.active .st-nav-ico{background:var(--surface);box-shadow:var(--shadow-xs)}
+
+/* ---------- usage card ---------- */
+.st-page .st-usage{
+  border-radius:18px;
+  box-shadow:var(--shadow-md);
+  padding:16px;
+  position:relative;overflow:hidden;
+}
+.st-page .st-usage::before{
+  content:"";position:absolute;left:0;right:0;top:0;height:4px;
+  background:linear-gradient(90deg,var(--accent-bright),var(--accent),var(--accent-strong));
+}
+.st-page .st-usage-head{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.st-page .st-usage-pct{
+  font-weight:800;color:var(--accent-text);
+  background:var(--accent-soft);border-radius:999px;padding:2px 10px;font-size:12.5px;
+}
+.st-page .st-bar{height:10px;box-shadow:inset 0 1px 2px rgba(16,26,23,.08);margin:10px 0 8px}
+.st-page .st-bar i{background:linear-gradient(90deg,var(--accent-bright),var(--accent) 55%,var(--accent-strong))}
+
+/* ---------- toolbar: one glass bar ---------- */
+.st-page .st-toolbar{
+  display:flex;flex-wrap:wrap;gap:10px;align-items:center;
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:18px;
+  padding:12px;
+  box-shadow:var(--shadow-sm);
+  margin-bottom:12px;
+}
+.st-page .st-toolbar .btn{box-shadow:var(--shadow-xs)}
+.st-page .st-toolbar .btn-primary{box-shadow:var(--shadow-accent)}
+
+/* search pill */
+.st-page .st-search-wrap{position:relative;flex:1 1 220px;min-width:180px;display:flex}
+.st-page .st-search-ico{position:absolute;left:14px;top:50%;transform:translateY(-50%);color:var(--faint);pointer-events:none}
+.st-page .st-search{
+  width:100%;height:44px;border:1.5px solid var(--border);
+  border-radius:999px;padding:0 16px 0 42px;
+  background:var(--surface-muted);outline:none;
+  transition:border-color .2s var(--ease),background .2s var(--ease),box-shadow .2s var(--ease);
+}
+.st-page .st-search::placeholder{color:var(--faint)}
+.st-page .st-search:focus{border-color:var(--accent);background:var(--surface);box-shadow:var(--ring)}
+
+/* sort select pill */
+.st-page .st-sort{
+  height:44px;border:1.5px solid var(--border);border-radius:999px;
+  padding:0 12px;background:var(--surface);font-weight:600;cursor:pointer;outline:none;
+  transition:border-color .2s var(--ease),box-shadow .2s var(--ease);
+}
+.st-page .st-sort:focus{border-color:var(--accent);box-shadow:var(--ring)}
+
+/* grid/list segmented control */
+.st-page .st-seg{
+  display:inline-flex;border:1px solid var(--border);border-radius:999px;
+  padding:3px;background:var(--surface-muted);gap:2px;
+}
+.st-page .st-seg-btn{
+  border:0;background:transparent;padding:8px 16px;border-radius:999px;
+  font:inherit;font-weight:600;color:var(--muted);cursor:pointer;
+  transition:background .2s var(--ease),color .2s var(--ease),box-shadow .2s var(--ease);
+}
+.st-page .st-seg-btn:hover{color:var(--text)}
+.st-page .st-seg-btn.active{
+  background:linear-gradient(135deg,var(--accent-bright),var(--accent) 55%,var(--accent-strong));
+  color:#fff;font-weight:700;box-shadow:var(--shadow-accent);
+}
+
+/* ---------- hero drop zone ---------- */
+.st-page .st-drop{
+  min-height:132px;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;
+  border:2px dashed var(--border-strong);
+  border-radius:20px;
+  padding:20px 16px;margin:12px 0 6px;
+  background:
+    radial-gradient(360px 120px at 50% 0%, var(--accent-pale), transparent 75%),
+    var(--surface);
+  color:var(--muted);font-weight:600;font-size:15px;text-align:center;
+  box-shadow:var(--shadow-xs);
+  transition:border-color .2s var(--ease),background .2s var(--ease),transform .2s var(--ease),box-shadow .2s var(--ease);
+  cursor:pointer;
+}
+.st-page .st-drop:hover{border-color:var(--accent);transform:translateY(-1px);box-shadow:var(--shadow-sm)}
+.st-page .st-drop-ico{
+  width:52px;height:52px;border-radius:50%;
+  display:grid;place-items:center;
+  background:var(--surface);color:var(--accent-text);
+  box-shadow:var(--shadow-md);
+}
+.st-page .st-drop.over{
+  border-color:var(--accent);border-style:solid;
+  background:var(--accent-soft);
+  transform:scale(1.01);
+  box-shadow:var(--shadow-glow);
+}
+
+/* ---------- breadcrumbs ---------- */
+.st-page .st-crumb{
+  display:inline-block;padding:4px 10px;border-radius:999px;
+  font-weight:600;color:var(--muted);
+}
+.st-page .st-crumb:hover{background:var(--surface-hover);color:var(--accent-text);text-decoration:none}
+
+/* ---------- file cards: depth + lift ---------- */
+.st-page .st-grid{gap:16px}
+.st-page .st-card{
+  border-radius:18px;
+  box-shadow:var(--shadow-sm);
+  transition:transform .22s var(--ease),box-shadow .22s var(--ease),border-color .22s var(--ease);
+}
+.st-page .st-card:hover{
+  transform:translateY(-4px);
+  box-shadow:var(--shadow-md);
+  border-color:var(--border-strong);
+}
+.st-page .st-card:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.st-page .st-thumb{height:120px}
+.st-page .st-thumb-ico{
+  width:64px;height:64px;border-radius:18px;
+  background:rgba(255,255,255,.75);
+  box-shadow:var(--shadow-sm);
+}
+.st-page .st-type-chip{
+  backdrop-filter:blur(4px);
+  background:rgba(255,255,255,.92);
+  font-size:.68rem;padding:3px 9px;
+}
+.st-page .st-card .st-meta{padding:12px 13px 13px}
+.st-page .st-card .st-name{font-weight:700}
+.st-page .st-card .st-sub{margin-top:3px}
+
+/* folder ⋯ menu button */
+.st-page .st-menu-btn{
+  float:right;width:28px;height:28px;border-radius:50%;
+  border:1px solid transparent;background:transparent;
+  color:var(--muted);font-size:16px;line-height:1;cursor:pointer;
+  transition:background .15s var(--ease),border-color .15s var(--ease);
+}
+.st-page .st-menu-btn:hover{background:var(--surface-hover);border-color:var(--border);color:var(--text)}
+
+/* ---------- list rows ---------- */
+.st-page .st-row{
+  border-radius:14px;box-shadow:var(--shadow-xs);
+  transition:transform .18s var(--ease),box-shadow .18s var(--ease),border-color .18s var(--ease);
+}
+.st-page .st-row:hover{transform:translateY(-2px);box-shadow:var(--shadow);border-color:var(--border-strong)}
+.st-page .st-ico{box-shadow:inset 0 0 0 1px rgba(16,26,23,.05)}
+
+/* ---------- upload progress ---------- */
+.st-page .st-prog{height:8px;box-shadow:inset 0 1px 2px rgba(16,26,23,.08)}
+.st-page .st-prog i{background:linear-gradient(90deg,var(--accent-bright),var(--accent))}
+.st-page .st-pct{font-weight:700;color:var(--accent-text)}
+
+/* ---------- elevated empty state ---------- */
+.st-page .st-empty{
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;
+  min-height:260px;text-align:center;
+  border:2px dashed var(--border);
+  border-radius:22px;
+  background:
+    radial-gradient(420px 160px at 50% 0%, var(--accent-pale), transparent 75%),
+    var(--surface);
+  padding:36px 24px;
+  box-shadow:var(--shadow-xs);
+}
+.st-page .st-empty-ico{
+  width:72px;height:72px;border-radius:50%;
+  display:grid;place-items:center;
+  background:var(--accent-soft);color:var(--accent-text);
+  box-shadow:var(--shadow-md);
+}
+.st-page .st-empty-ico svg{width:34px;height:34px}
+.st-page .st-empty p{margin:0;font-size:15.5px;font-weight:600;color:var(--muted);max-width:420px}
+
+/* ---------- modals (inputs, selects, share preview) ---------- */
+#modal-root .st-input,#modal-root .st-select{
+  width:100%;border:1.5px solid var(--border-strong);border-radius:12px;
+  padding:11px 14px;margin-top:6px;outline:none;background:var(--input-bg);
+  transition:border-color .2s var(--ease),box-shadow .2s var(--ease);
+}
+#modal-root .st-input:focus,#modal-root .st-select:focus{border-color:var(--accent);box-shadow:var(--ring)}
+#modal-root .st-share-box{
+  background:var(--accent-pale);
+  border:1px solid var(--border);
+  border-radius:14px;padding:14px 16px;
+}
+#modal-root .st-share-box strong{color:var(--text)}
+
+@media (max-width:700px){
+  .st-page .page-head{padding:18px;border-radius:18px}
+  .st-page .page-head h1{font-size:26px}
+  .st-page .st-toolbar{padding:10px}
+  .st-page .st-search-wrap{flex:1 1 100%}
+  .st-page .st-drop{min-height:110px}
+}
+@media (prefers-reduced-motion:reduce){
+  .st-page .st-card,.st-page .st-row,.st-page .st-drop,.st-page .st-side .st-nav button{transition:none!important}
+  .st-page .st-card:hover,.st-page .st-row:hover{transform:none}
+}

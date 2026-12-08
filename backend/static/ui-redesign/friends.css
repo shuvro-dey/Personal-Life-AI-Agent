@@ -1,0 +1,153 @@
+/* ============================================================
+   Friends page — god-level premium layer (UI redesign, Dec 2026)
+   Scoped to #view.page-friends only. No other page is touched.
+   Design language: white glass cards, blue accent used sparingly
+   (hero stat, gradient bars, avatar rings, active states).
+   All colours come from the design-system variables, so light and
+   dark themes both work. No behaviour changes — classes only.
+   ============================================================ */
+
+/* ---------- hero page head: glass panel, not a bare title ---------- */
+#view.page-friends .page-head{
+  background:linear-gradient(135deg,var(--accent-pale) 0%,var(--surface) 58%,var(--surface) 100%);
+  border:1px solid var(--border);
+  border-radius:var(--radius-xl);
+  padding:22px 24px 20px;
+  box-shadow:var(--shadow-md);
+  position:relative;
+  overflow:hidden;
+}
+#view.page-friends .page-head::after{
+  content:"";position:absolute;right:-46px;top:-46px;width:150px;height:150px;border-radius:50%;
+  background:radial-gradient(circle,rgba(37,99,235,.16) 0%,rgba(37,99,235,0) 70%);
+  pointer-events:none;
+}
+#view.page-friends .page-head h1{font-size:29px;letter-spacing:-.02em}
+#view.page-friends .page-head p{font-size:15.5px}
+
+/* ---------- hero stat strip ---------- */
+#view.page-friends .fr-hero{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;
+  margin-bottom:var(--space-2);
+}
+#view.page-friends .fr-stat{
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:18px;
+  padding:15px 16px 13px;
+  box-shadow:var(--shadow-sm);
+  transition:transform .25s var(--ease),box-shadow .25s var(--ease),border-color .25s var(--ease);
+  position:relative;overflow:hidden;
+}
+#view.page-friends .fr-stat:hover{transform:translateY(-2px);box-shadow:var(--shadow-md);border-color:var(--border-strong)}
+#view.page-friends .fr-stat b{
+  display:block;font-size:27px;font-weight:800;line-height:1.1;letter-spacing:-.02em;
+  font-variant-numeric:tabular-nums;
+}
+#view.page-friends .fr-stat span{display:block;font-size:12.5px;color:var(--muted);margin-top:3px;line-height:1.4}
+#view.page-friends .fr-stat-hero{
+  background:linear-gradient(135deg,var(--accent-bright) 0%,var(--accent) 55%,var(--accent-strong) 100%);
+  border-color:transparent;
+  box-shadow:var(--shadow-accent);
+}
+#view.page-friends .fr-stat-hero b,#view.page-friends .fr-stat-hero span{color:#fff}
+#view.page-friends .fr-stat-hero span{opacity:.92}
+
+/* ---------- cards: deeper glass, lift on hover ---------- */
+#view.page-friends .crd{
+  position:relative;
+  border-radius:22px;
+  box-shadow:var(--shadow-md);
+}
+#view.page-friends .crd:hover{box-shadow:var(--shadow-lg);transform:translateY(-1px)}
+#view.page-friends .crd-ico{
+  width:48px;height:48px;border-radius:15px;
+  box-shadow:var(--shadow-sm),inset 0 0 0 1px color-mix(in srgb,var(--tint,#64748B) 22%,transparent);
+}
+#view.page-friends .crd-ico svg{width:23px;height:23px}
+#view.page-friends .crd-title{font-size:17px}
+#view.page-friends .crd-head-side .badge{
+  background:var(--accent-soft);color:var(--accent-text);border-color:transparent;
+  font-size:13px;padding:4px 12px;
+}
+
+/* thin accent bar on top of the search card — the blue accent, sparingly */
+#view.page-friends .fr-search::before{
+  content:"";display:block;height:4px;border-radius:22px 22px 0 0;
+  background:linear-gradient(90deg,var(--accent-bright),var(--accent) 60%,var(--accent-strong));
+}
+
+/* ---------- person rows become premium cards ---------- */
+#view.page-friends .crd-row{
+  align-items:center;
+  gap:14px;
+  margin:9px 0;
+  padding:14px 16px;
+  background:var(--surface-2);
+  border:1px solid var(--border);
+  border-top:1px solid var(--border);
+  border-radius:18px;
+  box-shadow:var(--shadow-sm);
+  transition:transform .22s var(--ease),box-shadow .22s var(--ease),border-color .22s var(--ease),background .22s var(--ease);
+}
+#view.page-friends .crd-row:first-child{border-top:1px solid var(--border)}
+#view.page-friends .crd-row:hover{
+  background:var(--surface);
+  transform:translateY(-2px);
+  box-shadow:var(--shadow-md);
+  border-color:var(--border-strong);
+}
+#view.page-friends .crd-row-t{font-size:16px;letter-spacing:-.01em}
+#view.page-friends .crd-row-s{font-size:13.5px}
+#view.page-friends .crd-row .btn-sm{box-shadow:var(--shadow-xs)}
+#view.page-friends .crd-row .btn-sm:hover{transform:translateY(-1px)}
+
+/* avatar: bigger, ringed, softly shadowed */
+#view.page-friends .person-ava{
+  width:54px;height:54px;font-size:19px;
+  box-shadow:0 0 0 2px var(--surface),0 0 0 4px var(--accent-soft),var(--shadow-sm);
+}
+
+/* ---------- incoming requests: attention tint, not a flat list ---------- */
+#view.page-friends .fr-incoming{border-color:color-mix(in srgb,var(--accent) 32%,var(--border))}
+#view.page-friends .fr-incoming .crd-row{
+  background:linear-gradient(135deg,var(--accent-pale),var(--surface-2) 75%);
+  border-color:color-mix(in srgb,var(--accent) 26%,var(--border));
+}
+#view.page-friends .fr-incoming .crd-row:hover{border-color:color-mix(in srgb,var(--accent) 45%,var(--border))}
+
+/* ---------- search input: soft glow on focus ---------- */
+#view.page-friends #friend-q{
+  padding-top:13px;padding-bottom:13px;
+  box-shadow:var(--shadow-xs);
+  transition:border-color .2s var(--ease),box-shadow .2s var(--ease);
+}
+#view.page-friends #friend-q:focus{box-shadow:var(--ring),var(--shadow-sm)}
+
+/* ---------- empty states: elevated, airy ---------- */
+#view.page-friends .crd-empty{
+  padding:38px 20px 32px;
+  border-radius:18px;
+  background:linear-gradient(180deg,var(--surface-2),var(--surface));
+  box-shadow:inset 0 0 0 1px var(--border);
+}
+#view.page-friends .crd-empty-ico{
+  width:64px;height:64px;
+  background:linear-gradient(135deg,var(--accent-soft),var(--surface));
+  box-shadow:var(--shadow-sm),inset 0 0 0 1px color-mix(in srgb,var(--tint,#64748B) 22%,transparent);
+}
+#view.page-friends .crd-empty-ico svg{width:30px;height:30px}
+#view.page-friends .crd-empty p{font-size:15px}
+
+/* ---------- small screens ---------- */
+@media (max-width:640px){
+  #view.page-friends .page-head{padding:18px 18px 16px}
+  #view.page-friends .page-head h1{font-size:25px}
+  #view.page-friends .fr-hero{gap:8px}
+  #view.page-friends .fr-stat{padding:12px 10px 10px}
+  #view.page-friends .fr-stat b{font-size:22px}
+  #view.page-friends .fr-stat span{font-size:11.5px}
+  #view.page-friends .crd-row{flex-wrap:wrap;padding:13px 14px}
+  #view.page-friends .crd-row-side{width:100%;align-items:flex-start}
+  #view.page-friends .crd-row-side span{justify-content:flex-start !important}
+}

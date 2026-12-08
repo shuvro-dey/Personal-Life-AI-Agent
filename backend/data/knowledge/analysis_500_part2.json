@@ -22,7 +22,7 @@
       "domain": "huggingface.co",
       "category": "dataset repo",
       "verdict": "NOT USED",
-      "reason": "Hugging Face Datasets: someone else's pre-made datasets; Shuvro's rule forbids using any pre-made dataset."
+      "reason": "Hugging Face Datasets: someone else's pre-made datasets; the project rule forbids using any pre-made dataset."
     },
     {
       "n": 252,
@@ -30,7 +30,7 @@
       "domain": "www.kaggle.com",
       "category": "dataset repo",
       "verdict": "NOT USED",
-      "reason": "Kaggle Datasets: someone else's pre-made datasets, account required; forbidden under Shuvro's rule."
+      "reason": "Kaggle Datasets: someone else's pre-made datasets, account required; forbidden under the project rule."
     },
     {
       "n": 253,
@@ -54,7 +54,7 @@
       "domain": "www.tensorflow.org",
       "category": "dataset repo",
       "verdict": "NOT USED",
-      "reason": "TensorFlow Datasets: pre-made datasets from Google/TF; forbidden under Shuvro's rule."
+      "reason": "TensorFlow Datasets: pre-made datasets from Google/TF; forbidden under the project rule."
     },
     {
       "n": 256,
@@ -62,7 +62,7 @@
       "domain": "pytorch.org",
       "category": "dataset repo",
       "verdict": "NOT USED",
-      "reason": "PyTorch vision datasets page: pre-made datasets; forbidden under Shuvro's rule."
+      "reason": "PyTorch vision datasets page: pre-made datasets; forbidden under the project rule."
     },
     {
       "n": 257,
@@ -70,7 +70,7 @@
       "domain": "github.com",
       "category": "dataset repo",
       "verdict": "NOT USED",
-      "reason": "GitHub datasets organisation hosts other people's pre-made datasets; forbidden under Shuvro's rule."
+      "reason": "GitHub datasets organisation hosts other people's pre-made datasets; forbidden under the project rule."
     },
     {
       "n": 258,
@@ -86,7 +86,7 @@
       "domain": "cloud.google.com",
       "category": "dataset repo",
       "verdict": "NOT USED",
-      "reason": "Google Cloud public datasets: Google-hosted pre-made datasets; forbidden under Shuvro's rule."
+      "reason": "Google Cloud public datasets: Google-hosted pre-made datasets; forbidden under the project rule."
     },
     {
       "n": 260,
@@ -94,7 +94,7 @@
       "domain": "learn.microsoft.com",
       "category": "dataset repo",
       "verdict": "NOT USED",
-      "reason": "Microsoft Azure Open Datasets: pre-made datasets hosted by Microsoft; forbidden under Shuvro's rule."
+      "reason": "Microsoft Azure Open Datasets: pre-made datasets hosted by Microsoft; forbidden under the project rule."
     },
     {
       "n": 261,
@@ -102,7 +102,7 @@
       "domain": "www.openml.org",
       "category": "dataset repo",
       "verdict": "NOT USED",
-      "reason": "OpenML is a repository of other people's pre-made ML datasets; forbidden under Shuvro's rule."
+      "reason": "OpenML is a repository of other people's pre-made ML datasets; forbidden under the project rule."
     },
     {
       "n": 262,
@@ -110,7 +110,7 @@
       "domain": "archive.ics.uci.edu",
       "category": "dataset repo",
       "verdict": "NOT USED",
-      "reason": "UCI Machine Learning Repository: a collection of other people's pre-made datasets; forbidden under Shuvro's rule."
+      "reason": "UCI Machine Learning Repository: a collection of other people's pre-made datasets; forbidden under the project rule."
     },
     {
       "n": 263,
@@ -134,7 +134,7 @@
       "domain": "www.cs.toronto.edu",
       "category": "dataset repo",
       "verdict": "NOT USED",
-      "reason": "CIFAR image datasets are someone else's pre-made datasets; forbidden under Shuvro's rule."
+      "reason": "CIFAR image datasets are someone else's pre-made datasets; forbidden under the project rule."
     },
     {
       "n": 266,
@@ -142,7 +142,7 @@
       "domain": "yann.lecun.com",
       "category": "dataset repo",
       "verdict": "NOT USED",
-      "reason": "MNIST is a pre-made dataset; forbidden under Shuvro's rule (also unreachable from the sandbox)."
+      "reason": "MNIST is a pre-made dataset; forbidden under the project rule (also unreachable from the sandbox)."
     },
     {
       "n": 267,
@@ -150,7 +150,7 @@
       "domain": "www.image-net.org",
       "category": "dataset repo",
       "verdict": "NOT USED",
-      "reason": "ImageNet is a pre-made dataset requiring registration/access agreement; forbidden under Shuvro's rule (also unreachable from the sandbox)."
+      "reason": "ImageNet is a pre-made dataset requiring registration/access agreement; forbidden under the project rule (also unreachable from the sandbox)."
     },
     {
       "n": 268,
@@ -158,7 +158,7 @@
       "domain": "cocodataset.org",
       "category": "dataset repo",
       "verdict": "NOT USED",
-      "reason": "COCO is a pre-made dataset; forbidden under Shuvro's rule."
+      "reason": "COCO is a pre-made dataset; forbidden under the project rule."
     },
     {
       "n": 269,
@@ -166,7 +166,7 @@
       "domain": "visualgenome.org",
       "category": "dataset repo",
       "verdict": "NOT USED",
-      "reason": "Visual Genome is a pre-made dataset; forbidden under Shuvro's rule."
+      "reason": "Visual Genome is a pre-made dataset; forbidden under the project rule."
     },
     {
       "n": 270,
@@ -174,7 +174,7 @@
       "domain": "storage.googleapis.com",
       "category": "dataset repo",
       "verdict": "NOT USED",
-      "reason": "Google Open Images is a pre-made dataset; forbidden under Shuvro's rule."
+      "reason": "Google Open Images is a pre-made dataset; forbidden under the project rule."
     },
     {
       "n": 271,
@@ -182,7 +182,7 @@
       "domain": "www.cityscapes-dataset.com",
       "category": "dataset repo",
       "verdict": "NOT USED",
-      "reason": "Cityscapes is a pre-made dataset requiring licence/registration; forbidden under Shuvro's rule."
+      "reason": "Cityscapes is a pre-made dataset requiring licence/registration; forbidden under the project rule."
     },
     {
       "n": 272,
@@ -198,7 +198,7 @@
       "domain": "www.cvlibs.net",
       "category": "dataset repo",
       "verdict": "NOT USED",
-      "reason": "CVLibs hosts pre-made datasets (e.g. KITTI); forbidden under Shuvro's rule (also blocked, 403, from the sandbox)."
+      "reason": "CVLibs hosts pre-made datasets (e.g. KITTI); forbidden under the project rule (also blocked, 403, from the sandbox)."
     },
     {
       "n": 274,
@@ -206,7 +206,7 @@
       "domain": "www.robots.ox.ac.uk",
       "category": "dataset repo",
       "verdict": "NOT USED",
-      "reason": "Oxford VGG data page distributes pre-made datasets; forbidden under Shuvro's rule."
+      "reason": "Oxford VGG data page distributes pre-made datasets; forbidden under the project rule."
     },
     {
       "n": 275,
@@ -214,7 +214,7 @@
       "domain": "laion.ai",
       "category": "dataset repo",
       "verdict": "NOT USED",
-      "reason": "LAION distributes pre-made datasets (e.g. LAION-5B); forbidden under Shuvro's rule."
+      "reason": "LAION distributes pre-made datasets (e.g. LAION-5B); forbidden under the project rule."
     },
     {
       "n": 276,
@@ -246,7 +246,7 @@
       "domain": "allenai.org",
       "category": "dataset repo",
       "verdict": "NOT USED",
-      "reason": "AllenAI data page distributes Allen Institute pre-made datasets; forbidden under Shuvro's rule."
+      "reason": "AllenAI data page distributes Allen Institute pre-made datasets; forbidden under the project rule."
     },
     {
       "n": 280,
@@ -270,7 +270,7 @@
       "domain": "bigscience.huggingface.co",
       "category": "research",
       "verdict": "NOT USED",
-      "reason": "BigScience project distributes pre-made datasets and models (e.g. ROOTS corpus, BLOOM); forbidden under Shuvro's rule (also unreachable from the sandbox)."
+      "reason": "BigScience project distributes pre-made datasets and models (e.g. ROOTS corpus, BLOOM); forbidden under the project rule (also unreachable from the sandbox)."
     },
     {
       "n": 283,
@@ -278,7 +278,7 @@
       "domain": "www.databricks.com",
       "category": "dataset repo",
       "verdict": "NOT USED",
-      "reason": "Databricks datasets page lists pre-made datasets; forbidden under Shuvro's rule (page also returns 404)."
+      "reason": "Databricks datasets page lists pre-made datasets; forbidden under the project rule (page also returns 404)."
     },
     {
       "n": 284,
@@ -294,7 +294,7 @@
       "domain": "ai.google.dev",
       "category": "API endpoint",
       "verdict": "NOT USED",
-      "reason": "Google AI developer portal for the Gemini API; API access requires a key - Shuvro's rule is no one's API."
+      "reason": "Google AI developer portal for the Gemini API; API access requires a key - the project rule is no one's API."
     },
     {
       "n": 286,
@@ -358,7 +358,7 @@
       "domain": "www.kaggle.com",
       "category": "dataset repo",
       "verdict": "NOT USED",
-      "reason": "Kaggle is a dataset/competition platform of other people's pre-made datasets, account required; forbidden under Shuvro's rule."
+      "reason": "Kaggle is a dataset/competition platform of other people's pre-made datasets, account required; forbidden under the project rule."
     },
     {
       "n": 294,
@@ -486,7 +486,7 @@
       "domain": "opus.nlpl.eu",
       "category": "dataset repo",
       "verdict": "NOT USED",
-      "reason": "OPUS is an aggregated collection of parallel corpora repackaged from many sources; a pre-made corpus, forbidden under Shuvro's rule."
+      "reason": "OPUS is an aggregated collection of parallel corpora repackaged from many sources; a pre-made corpus, forbidden under the project rule."
     },
     {
       "n": 310,
@@ -494,7 +494,7 @@
       "domain": "www.openslr.org",
       "category": "dataset repo",
       "verdict": "NOT USED",
-      "reason": "OpenSLR hosts other people's pre-made speech datasets; forbidden under Shuvro's rule."
+      "reason": "OpenSLR hosts other people's pre-made speech datasets; forbidden under the project rule."
     },
     {
       "n": 311,
@@ -502,7 +502,7 @@
       "domain": "commonvoice.mozilla.org",
       "category": "dataset repo",
       "verdict": "NOT USED",
-      "reason": "Mozilla Common Voice is a pre-made crowdsourced voice-recording dataset (audio, not text); a pre-made dataset, forbidden under Shuvro's rule."
+      "reason": "Mozilla Common Voice is a pre-made crowdsourced voice-recording dataset (audio, not text); a pre-made dataset, forbidden under the project rule."
     },
     {
       "n": 312,
@@ -518,7 +518,7 @@
       "domain": "universaldependencies.org",
       "category": "dataset repo",
       "verdict": "NOT USED",
-      "reason": "Universal Dependencies publishes pre-made annotated treebank datasets; forbidden under Shuvro's rule."
+      "reason": "Universal Dependencies publishes pre-made annotated treebank datasets; forbidden under the project rule."
     },
     {
       "n": 314,
@@ -534,7 +534,7 @@
       "domain": "www.lindat.cz",
       "category": "dataset repo",
       "verdict": "NOT USED",
-      "reason": "LINDAT/CLARIN repository hosting language datasets; a dataset repository, forbidden under Shuvro's rule."
+      "reason": "LINDAT/CLARIN repository hosting language datasets; a dataset repository, forbidden under the project rule."
     },
     {
       "n": 316,
@@ -662,7 +662,7 @@
       "domain": "dictionaryapi.dev",
       "category": "API endpoint",
       "verdict": "NOT USED",
-      "reason": "Dictionary API is a free no-key API service, but it is someone else's API, and Shuvro's rule is no one's API."
+      "reason": "Dictionary API is a free no-key API service, but it is someone else's API, and the project rule is no one's API."
     },
     {
       "n": 332,
@@ -670,7 +670,7 @@
       "domain": "api.dictionaryapi.dev",
       "category": "API endpoint",
       "verdict": "NOT USED",
-      "reason": "API endpoint of the Dictionary API; someone else's API, and Shuvro's rule is no one's API. (The endpoint returns HTTP 200 live; the earlier '(also returns 404)' claim was wrong and is removed.)"
+      "reason": "API endpoint of the Dictionary API; someone else's API, and the project rule is no one's API. (The endpoint returns HTTP 200 live; the earlier '(also returns 404)' claim was wrong and is removed.)"
     },
     {
       "n": 333,
@@ -1993,5 +1993,5 @@
       "reason": "GTFS reference: free public transit-feed specification and documentation, no API key."
     }
   ],
-  "notes": "CONSISTENT USED RULE (applied 2026-12-06 fix pass; one rule for every entry). USED = the source is usable under Shuvro's rules: free, no API key, no payment, no paywall, and NOT someone else's pre-made dataset. That covers: government / public open-data portals (data.gov, data.gov.bd, national statistics portals — public records published as downloadable files); free public reference pages and literature/preprint archives (Wikipedia/Wikidata/Wikimedia, arXiv, bioRxiv, SSRN, PubMed, Europe PMC, Crossref); free public media/imagery libraries (Wikimedia Commons, OpenAerialMap); and raw open-web source material (Common Crawl WARC/WET dumps — raw material, not a curated dataset). NOT USED = repositories of researchers' deposited or curated datasets (Zenodo, Figshare, Dataverse, Dryad, Kaggle, Hugging Face Datasets, OpenML, UCI ML Repository, Papers With Code datasets, NCBI GEO, MetaboLights, BioStudies, PhysioNet, WorldPop gridded population datasets); someone else's API (any api.* endpoint, dictionaryapi.dev); paywalled sites; dead sites. 'USED' is a usability verdict, not a claim the site contributed data to v1 — only a small minority of USED sites contributed fact entries. Dedupe: the 500 raw entries held 3 www/non-www duplicate pairs (eol.org, europepmc.org, wordnet.princeton.edu); the second copy of each was removed, so the list now holds 497 unique normalised URLs."
+  "notes": "CONSISTENT USED RULE (applied 2026-12-06 fix pass; one rule for every entry). USED = the source is usable under the project rules: free, no API key, no payment, no paywall, and NOT someone else's pre-made dataset. That covers: government / public open-data portals (data.gov, data.gov.bd, national statistics portals — public records published as downloadable files); free public reference pages and literature/preprint archives (Wikipedia/Wikidata/Wikimedia, arXiv, bioRxiv, SSRN, PubMed, Europe PMC, Crossref); free public media/imagery libraries (Wikimedia Commons, OpenAerialMap); and raw open-web source material (Common Crawl WARC/WET dumps — raw material, not a curated dataset). NOT USED = repositories of researchers' deposited or curated datasets (Zenodo, Figshare, Dataverse, Dryad, Kaggle, Hugging Face Datasets, OpenML, UCI ML Repository, Papers With Code datasets, NCBI GEO, MetaboLights, BioStudies, PhysioNet, WorldPop gridded population datasets); someone else's API (any api.* endpoint, dictionaryapi.dev); paywalled sites; dead sites. 'USED' is a usability verdict, not a claim the site contributed data to v1 — only a small minority of USED sites contributed fact entries. Dedupe: the 500 raw entries held 3 www/non-www duplicate pairs (eol.org, europepmc.org, wordnet.princeton.edu); the second copy of each was removed, so the list now holds 497 unique normalised URLs."
 }

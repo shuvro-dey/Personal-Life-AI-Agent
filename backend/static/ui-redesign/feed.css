@@ -1,0 +1,236 @@
+/* ============================================================
+   FEED (#/feed) — god-level premium pass (UI redesign, Dec 2026)
+   White glass cards + blue accent, elevated: depth, layered
+   shadows, hero composer, polished tabs, hover states, elevated
+   empty state. Feed keeps its own character (airy, social).
+
+   SCOPE: every rule is anchored to #feed-list (exists only on
+   #/feed) or to #view:has(> #feed-list), so NO other section is
+   touched. The six reactions are NOT restyled: only the bar's
+   container and the buttons' hover/active glow are polished —
+   SVG icons, labels, counts, tap animations and the .active
+   blue accent are exactly as in styles.css.
+   Blue stays the accent (hero wash, active tab, Post button,
+   active reaction, focus rings) — never a page fill.
+   All colours come from the design tokens, so light + dark
+   themes both work. Vanilla CSS, no JS/markup changes needed.
+   ============================================================ */
+
+/* ---------- Feed column: a touch roomier on desktop ---------- */
+#view:has(> #feed-list){max-width:780px}
+
+/* ---------- Hero page-head: soft glass band, pale blue wash ---------- */
+#view:has(> #feed-list) > .page-head{
+  position:relative;overflow:hidden;
+  padding:22px 24px 20px;margin-bottom:20px;
+  background:
+    linear-gradient(120deg,color-mix(in srgb,var(--accent) 9%,var(--surface)) 0%,var(--surface) 55%,color-mix(in srgb,var(--accent-bright) 7%,var(--surface)) 100%);
+  border:1px solid var(--border);border-radius:var(--radius-xl);
+  box-shadow:var(--shadow),0 0 0 1px rgba(37,99,235,.04),0 18px 44px -22px rgba(37,99,235,.35);
+}
+#view:has(> #feed-list) > .page-head::before{
+  content:"";position:absolute;right:-46px;top:-46px;width:170px;height:170px;border-radius:50%;
+  background:radial-gradient(circle,color-mix(in srgb,var(--accent) 20%,transparent) 0%,transparent 70%);
+  pointer-events:none;
+}
+#view:has(> #feed-list) > .page-head h1{font-size:32px;margin-bottom:8px;position:relative}
+#view:has(> #feed-list) > .page-head h1::after{width:64px;height:5px}
+#view:has(> #feed-list) > .page-head p{font-size:15.5px;position:relative;margin-bottom:0}
+
+/* ---------- Tabs: elevated segmented control ---------- */
+#view:has(> #feed-list) > .tabs{
+  padding:5px;border-radius:999px;
+  background:var(--surface);
+  border:1px solid var(--border);
+  box-shadow:var(--shadow-sm),inset 0 1px 0 rgba(255,255,255,.6);
+  margin-bottom:20px;
+}
+#view:has(> #feed-list) > .tabs .tab{padding:9px 22px;font-size:14.5px}
+#view:has(> #feed-list) > .tabs .tab.active{
+  box-shadow:var(--shadow-accent),0 2px 8px -2px rgba(37,99,235,.5);
+  transform:translateY(-1px);
+}
+#view:has(> #feed-list) > .tabs .tab:not(.active):hover{
+  background:var(--surface-hover);color:var(--accent-text);
+}
+
+/* ---------- Composer: the hero card ---------- */
+.composer{
+  position:relative;border-radius:var(--radius-xl);
+  box-shadow:var(--shadow-md),0 0 0 1px rgba(37,99,235,.05),0 24px 48px -24px rgba(37,99,235,.35);
+  transition:box-shadow .3s var(--ease),transform .3s var(--ease),border-color .3s var(--ease);
+}
+.composer:hover{
+  box-shadow:var(--shadow-lg),0 0 0 1px rgba(37,99,235,.09),0 28px 54px -24px rgba(37,99,235,.4);
+  border-color:color-mix(in srgb,var(--accent) 22%,var(--border));
+}
+/* gradient top accent bar — the only strong blue on the card */
+.composer::before{
+  content:"";position:absolute;top:0;left:0;right:0;height:4px;z-index:1;
+  background:linear-gradient(90deg,var(--accent-bright),var(--accent) 55%,var(--accent-deep));
+}
+.composer .crd-head{padding:20px 22px 12px}
+.composer .crd-ico{
+  box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--tint,#64748B) 22%,transparent),0 6px 16px -6px rgba(37,99,235,.45);
+}
+.composer .crd-body{padding:2px 22px 22px}
+.composer textarea{
+  min-height:88px;resize:vertical;
+  background:var(--surface-2);
+  border:1.5px solid var(--border);border-radius:18px;
+  padding:15px 17px;font-size:15.5px;line-height:1.6;
+  box-shadow:inset 0 2px 6px rgba(16,26,23,.04);
+  transition:border-color .2s var(--ease),box-shadow .2s var(--ease),background .2s var(--ease);
+}
+.composer textarea:focus{
+  background:var(--surface);border-color:var(--accent);
+  box-shadow:var(--ring),0 8px 22px -10px rgba(37,99,235,.35);
+}
+.composer textarea::placeholder{color:var(--faint)}
+.composer-actions{margin-top:14px;gap:10px}
+.composer-actions select{
+  border:1.5px solid var(--border-strong);background:var(--surface);
+  padding:10px 32px 10px 15px;font-weight:700;
+  box-shadow:var(--shadow-xs);
+  transition:border-color .2s var(--ease),box-shadow .2s var(--ease),transform .2s var(--ease);
+}
+.composer-actions select:hover{border-color:var(--accent);transform:translateY(-1px);box-shadow:var(--shadow-sm)}
+.composer-actions .btn{transition:transform .2s var(--ease),box-shadow .2s var(--ease),background .2s var(--ease),border-color .2s var(--ease)}
+.composer-actions label.btn-outline:hover{
+  border-color:var(--accent);color:var(--accent-text);background:var(--accent-soft);
+  transform:translateY(-1px);box-shadow:var(--shadow-sm);
+}
+.composer-actions #composer-filename{font-size:13px;max-width:220px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.composer-actions button[type="submit"]{
+  padding:11px 28px;
+  box-shadow:var(--shadow-accent),0 4px 14px -4px rgba(37,99,235,.55);
+}
+.composer-actions button[type="submit"]:hover:not(:disabled){transform:translateY(-2px);filter:brightness(1.06)}
+.composer-actions button[type="submit"]:active:not(:disabled){transform:translateY(0)}
+.composer .hint{margin:12px 2px 0;font-size:13px}
+
+/* ---------- Post cards: depth, lift, staggered entrance ---------- */
+#feed-list article.card{
+  border-radius:var(--radius-xl);padding:22px;
+  box-shadow:var(--shadow),0 0 0 1px rgba(37,99,235,.03),0 16px 34px -20px rgba(16,26,23,.28);
+  animation:feedRise .5s var(--ease) both;
+}
+#feed-list article.card:nth-child(2){animation-delay:.06s}
+#feed-list article.card:nth-child(3){animation-delay:.12s}
+#feed-list article.card:nth-child(4){animation-delay:.18s}
+#feed-list article.card:nth-child(5){animation-delay:.24s}
+#feed-list article.card:nth-child(6){animation-delay:.3s}
+#feed-list article.card:nth-child(7){animation-delay:.36s}
+#feed-list article.card:nth-child(8){animation-delay:.42s}
+@keyframes feedRise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+#feed-list article.card:hover{
+  transform:translateY(-3px);
+  border-color:color-mix(in srgb,var(--accent) 20%,var(--border));
+  box-shadow:var(--shadow-md),0 0 0 1px rgba(37,99,235,.06),0 24px 44px -20px rgba(37,99,235,.28);
+}
+
+/* post header: blue-gradient avatar ring, crisper meta */
+#feed-list .post-head{gap:13px;margin-bottom:12px}
+#feed-list .post-head img,#feed-list .post-head .person-ava{
+  width:50px;height:50px;
+  box-shadow:0 0 0 2px var(--surface),0 0 0 4px color-mix(in srgb,var(--accent) 45%,transparent),0 6px 14px -6px rgba(37,99,235,.5);
+}
+#feed-list .post-meta strong{font-size:16px}
+#feed-list .post-meta time,#feed-list .post-meta .audience{font-size:13px}
+#feed-list .post-head .btn{
+  transition:transform .2s var(--ease),border-color .2s var(--ease),color .2s var(--ease),background .2s var(--ease);
+}
+#feed-list .post-head .btn:hover{transform:translateY(-1px);border-color:var(--accent);color:var(--accent-text);background:var(--accent-soft)}
+
+/* post body + photo: airier type, framed photo */
+#feed-list .post-body{font-size:16px;line-height:1.7;margin:8px 0 16px}
+#feed-list .post-img{
+  border-radius:18px;margin-bottom:16px;
+  box-shadow:var(--shadow-md);
+  transition:transform .35s var(--ease),box-shadow .35s var(--ease);
+}
+#feed-list .post-img:hover{transform:scale(1.012);box-shadow:var(--shadow-lg)}
+
+/* ---------- Reaction bar: soft pill tray (icons/labels/animations untouched) ---------- */
+#feed-list .rx-bar{
+  gap:5px;padding:7px 8px;margin-top:12px;
+  background:var(--surface-muted);
+  border:1px solid var(--border);border-radius:16px;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.5);
+}
+#feed-list .rx-btn{padding:6px 11px}
+#feed-list .rx-btn:hover:not(.active){
+  background:var(--surface);color:var(--text);
+  transform:translateY(-2px);
+  box-shadow:var(--shadow-sm);
+}
+#feed-list .rx-btn.active{
+  box-shadow:0 4px 12px -4px rgba(37,99,235,.5),inset 0 0 0 1px rgba(37,99,235,.18);
+}
+#feed-list .rx-total{padding-right:6px}
+
+/* ---------- Post actions: soft glass pills ---------- */
+#feed-list .post-actions{gap:8px;padding-top:14px;border-top:1px solid var(--border)}
+#feed-list .post-actions .btn{
+  flex:1;border-radius:14px;padding:10px 14px;
+  background:var(--surface-muted);border:1px solid var(--border);
+  transition:transform .2s var(--ease),background .2s var(--ease),border-color .2s var(--ease),color .2s var(--ease),box-shadow .2s var(--ease);
+}
+#feed-list .post-actions .btn:hover{
+  background:var(--accent-soft);border-color:color-mix(in srgb,var(--accent) 30%,var(--border));
+  color:var(--accent-text);transform:translateY(-1px);box-shadow:var(--shadow-sm);
+}
+#feed-list .post-actions > span[aria-hidden="true"]{display:none}
+
+/* ---------- Comments: softer bubbles, glowing input ---------- */
+#feed-list .comment{padding:14px 0 2px}
+#feed-list .comment .person-ava{
+  box-shadow:0 0 0 2px var(--surface),0 0 0 3px color-mix(in srgb,var(--accent) 30%,transparent);
+}
+#feed-list .comment-body{
+  border-radius:6px 18px 18px 18px;padding:12px 15px;
+  box-shadow:var(--shadow-xs);
+  border:1px solid var(--border);
+}
+#feed-list .comment-form{margin-top:16px;gap:10px}
+#feed-list .comment-form input{box-shadow:var(--shadow-xs)}
+#feed-list .comment-form input:focus{box-shadow:var(--ring),0 8px 20px -10px rgba(37,99,235,.35)}
+#feed-list .comment-form .btn{box-shadow:var(--shadow-accent)}
+#feed-list .comment-form .btn:hover:not(:disabled){transform:translateY(-1px)}
+
+/* ---------- Empty state: elevated, pale-blue wash ---------- */
+#feed-list .crd-empty{
+  padding:52px 24px 46px;border-radius:var(--radius-xl);
+  background:
+    linear-gradient(160deg,color-mix(in srgb,var(--accent) 7%,var(--surface-2)) 0%,var(--surface-2) 60%);
+  border:1.5px dashed color-mix(in srgb,var(--accent) 38%,var(--border-strong));
+  box-shadow:var(--shadow),0 20px 44px -24px rgba(37,99,235,.35);
+}
+#feed-list .crd-empty-ico{
+  width:66px;height:66px;margin-bottom:16px;
+  box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--tint,#64748B) 22%,transparent),0 10px 24px -8px rgba(37,99,235,.5),0 0 0 8px color-mix(in srgb,var(--accent) 7%,transparent);
+}
+#feed-list .crd-empty-ico svg{width:30px;height:30px}
+#feed-list .crd-empty p{font-size:15.5px;max-width:420px;margin:0 auto 18px}
+#feed-list .crd-empty .btn{box-shadow:var(--shadow-accent)}
+#feed-list .crd-empty .btn:hover{transform:translateY(-1px)}
+
+/* ---------- Reduced motion: no entrance stagger, no lift ---------- */
+@media (prefers-reduced-motion:reduce){
+  #feed-list article.card{animation:none}
+  #feed-list article.card:hover,
+  #feed-list .post-img:hover,
+  #feed-list .rx-btn:hover:not(.active),
+  #feed-list .post-actions .btn:hover,
+  .composer-actions button[type="submit"]:hover:not(:disabled){transform:none}
+}
+
+/* ---------- Small screens: keep the hero tight ---------- */
+@media (max-width:700px){
+  #view:has(> #feed-list) > .page-head{padding:18px 18px 16px}
+  #view:has(> #feed-list) > .page-head h1{font-size:28px}
+  #feed-list article.card{padding:18px}
+  .composer .crd-head{padding:18px 18px 10px}
+  .composer .crd-body{padding:2px 18px 18px}
+  .composer-actions #composer-filename{max-width:140px}
+}
