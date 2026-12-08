@@ -10,6 +10,9 @@
     "study": "Study",
     "storage": "Storage",
     "map": "Map",
+    "ai": "AI Assistant",
+    "profile": "Profile",
+    "audit": "Audit Log",
     "settings": "Settings",
     "logout": "Sign out"
   },
@@ -242,5 +245,41 @@
     "viewFlat": "Flat",
     "view3d": "3D",
     "allDivisions": "All divisions"
+  },
+  "topbar": {
+    "searchPlaceholder": "Search reminders, shopping, study, files, or districts...",
+    "noMatches": "No matching workspace items found.",
+    "notificationsTitle": "Reminder Alerts",
+    "noNotifications": "All caught up — no pending alerts right now."
+  },
+  "aiPage": {
+    "title": "AI Assistant",
+    "subtitle": "Ask in Bangla or English. Create reminders, extract shopping items, analyze attached documents, or ask anything.",
+    "tryAsking": "Try asking",
+    "try1": "Remind me tomorrow at 8 AM to revise my study notes",
+    "try2": "Buy 2 kg rice, 1 liter oil, 1 dozen eggs",
+    "try3": "What are the best places to visit in Sylhet?",
+    "try4": "Summarize key points of my attached document",
+    "restoreSuggestions": "Show suggestions again",
+    "placeholder": "Ask the AI anything... (e.g. \"Remind me tomorrow at 9 AM to submit lab report\")",
+    "send": "Send",
+    "attachHint": "Attach PDF, TXT, or MD (max 10 MB)",
+    "recentActivity": "Recent AI & Workspace Activity"
+  },
+  "auditPage": {
+    "title": "Audit Log",
+    "subtitle": "Complete record of actions executed across your workspace.",
+    "totalRecords": "Total records",
+    "today": "Today",
+    "categories": "Categories",
+    "searchPlaceholder": "Search action or details...",
+    "allCategories": "All categories",
+    "empty": "No matching audit records found."
+  },
+  "profilePage": {
+    "title": "My Profile",
+    "subtitle": "Personal identity, workspace summary, and preferences",
+    "editProfile": "Update profile",
+    "nameUpdated": "Profile updated successfully."
   }
 }

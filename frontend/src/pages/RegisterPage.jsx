@@ -61,10 +61,10 @@ export function RegisterPage({ onNavigateLogin }) {
 
       <div className="sm:mx-auto sm:w-full sm:max-w-md relative z-10">
         <div className="text-center">
-          <div className="inline-flex items-center justify-center w-11 h-11 rounded-card bg-forest-700 text-white mb-4 shadow-subtle">
-            <Compass className="w-5 h-5" />
+          <div className="inline-flex items-center justify-center w-12 h-12 rounded-2xl bg-gradient-to-br from-blue-400 via-blue-600 to-blue-800 text-white font-extrabold text-xl mb-4 shadow-accent">
+            S
           </div>
-          <h2 className="font-display text-3xl font-medium text-ink-primary dark:text-stone-100 tracking-tight">
+          <h2 className="text-2xl sm:text-3xl font-extrabold text-ink-primary dark:text-white tracking-tight">
             {t("app.name")}
           </h2>
           <p className="mt-1.5 text-xs sm:text-sm text-ink-secondary dark:text-stone-400">
