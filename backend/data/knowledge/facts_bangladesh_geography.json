@@ -1,0 +1,1229 @@
+{
+  "version": "1.0",
+  "date": "2026-12-06",
+  "domain": "Bangladesh geography",
+  "language": "bn+en",
+  "counts": {
+    "total": 127
+  },
+  "sources": [
+    "http://img.nsmc.org.cn/PORTAL/NSMC/DOC/CONFERENCE/FYSUF/2019/25_Bangladesh.pdf",
+    "https://bangladesh.gov.bd",
+    "https://data.gov.bd",
+    "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=BD",
+    "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=BD",
+    "https://data.worldbank.org/indicator/SH.STA.MMRT?locations=BD",
+    "https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=BD",
+    "https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=BD",
+    "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=BD",
+    "https://en.banglapedia.org/index.php/Char",
+    "https://en.banglapedia.org/index.php/Fruit",
+    "https://en.banglapedia.org/index.php/Hakaluki_Haor",
+    "https://en.banglapedia.org/index.php/Jackfruit",
+    "https://en.banglapedia.org/index.php/Jute",
+    "https://en.banglapedia.org/index.php/Kaptai_Lake",
+    "https://en.banglapedia.org/index.php/Season",
+    "https://en.banglapedia.org/index.php/Vaisabi",
+    "https://en.banglapedia.org/index.php?title=Bangabandhu_Jamuna_Multipurpose_Bridge",
+    "https://en.banglapedia.org/index.php?title=Bangladesh_Bureau_of_Statistics",
+    "https://en.banglapedia.org/index.php?title=Barind_Tract",
+    "https://en.banglapedia.org/index.php?title=Jamuna_River",
+    "https://en.banglapedia.org/index.php?title=Kaptai_Lake",
+    "https://en.banglapedia.org/index.php?title=Keokradong",
+    "https://en.banglapedia.org/index.php?title=Padma_River",
+    "https://en.banglapedia.org/index.php?title=St_Martin%27s_Island",
+    "https://en.banglapedia.org/index.php?title=Tanguar_Haor",
+    "https://en.banglapedia.org/index.php?title=Wildlife",
+    "https://en.wikipedia.org/wiki/Bangladesh",
+    "https://en.wikipedia.org/wiki/Bangladesh_Standard_Time",
+    "https://en.wikipedia.org/wiki/Beel",
+    "https://en.wikipedia.org/wiki/Bhola_Island",
+    "https://en.wikipedia.org/wiki/Chittagong_Hill_Tracts",
+    "https://en.wikipedia.org/wiki/Cox's_Bazar",
+    "https://en.wikipedia.org/wiki/Foy's_Lake",
+    "https://en.wikipedia.org/wiki/Geography_of_Bangladesh",
+    "https://en.wikipedia.org/wiki/Haor",
+    "https://en.wikipedia.org/wiki/Hardinge_Bridge",
+    "https://en.wikipedia.org/wiki/Jaflong",
+    "https://en.wikipedia.org/wiki/Kaptai_Dam",
+    "https://en.wikipedia.org/wiki/Kuakata",
+    "https://en.wikipedia.org/wiki/Lalakhal",
+    "https://en.wikipedia.org/wiki/Lawachara_National_Park",
+    "https://en.wikipedia.org/wiki/List_of_ports_in_Bangladesh",
+    "https://en.wikipedia.org/wiki/Madhabkunda_Waterfall",
+    "https://en.wikipedia.org/wiki/Maheshkhali_Island",
+    "https://en.wikipedia.org/wiki/Manpura_Island",
+    "https://en.wikipedia.org/wiki/National_symbols_of_Bangladesh",
+    "https://en.wikipedia.org/wiki/Nijhum_Dwip",
+    "https://en.wikipedia.org/wiki/Patenga",
+    "https://en.wikipedia.org/wiki/Rabi_crop",
+    "https://en.wikipedia.org/wiki/Ratargul_Swamp_Forest",
+    "https://en.wikipedia.org/wiki/Rice_production_in_Bangladesh",
+    "https://en.wikipedia.org/wiki/Sajek_Valley",
+    "https://en.wikipedia.org/wiki/Sreemangal",
+    "https://en.wikipedia.org/wiki/Sundarbans",
+    "https://en.wikipedia.org/wiki/Tea_production_in_Bangladesh",
+    "https://otithi.brac.net/blog/mango-tourism-bangladesh",
+    "https://thefinancialexpress.com.bd/economy/bangladesh-has-more-women-than-men",
+    "https://today.thefinancialexpress.com.bd/features-analysis/chittagong-hill-tracts-land-people-and-culture",
+    "https://today.thefinancialexpress.com.bd/print/the-season-of-events-and-entertainment-1545230577",
+    "https://unb.com.bd/category/Lifestyle/discover-bisnakandi-your-ultimate-travel-guide-to-sylhets-tourism-hotspot/136435",
+    "https://www.mediabangladesh.net/season-fruits-bangladesh/",
+    "https://www.nexorabd.org/article/bangladesh-shrimp-white-gold",
+    "https://www.worldbank.org/en/country/bangladesh/overview",
+    "https://en.wikipedia.org/wiki/Divisions_of_Bangladesh",
+    "https://en.wikipedia.org/wiki/Karnaphuli_River",
+    "https://en.wikipedia.org/wiki/Teesta_River",
+    "https://en.wikipedia.org/wiki/Surma_River",
+    "https://en.wikipedia.org/wiki/Nor%27westers",
+    "https://en.banglapedia.org/index.php/Embankment",
+    "https://en.wikipedia.org/wiki/Hilsa",
+    "https://en.wikipedia.org/wiki/Bay_of_Bengal",
+    "https://en.wikipedia.org/wiki/Bengal_Fan"
+  ],
+  "entries": [
+    {
+      "id": "geography-001",
+      "topic": "অবস্থান",
+      "question_bn": "বাংলাদেশ কোথায় অবস্থিত?",
+      "answer_bn": "বাংলাদেশ দক্ষিণ এশিয়ায় অবস্থিত একটি দেশ। এর উত্তরে, পশ্চিমে ও পূর্বে ভারত, দক্ষিণ-পূর্বে মিয়ানমার এবং দক্ষিণে বঙ্গোপসাগর রয়েছে।",
+      "question_en": "Where is Bangladesh located?",
+      "answer_en": "Bangladesh is a country in South Asia. It is bordered by India to the north, west and east, Myanmar to the south-east, and the Bay of Bengal to the south.",
+      "source": "https://en.wikipedia.org/wiki/Bangladesh"
+    },
+    {
+      "id": "geography-002",
+      "topic": "আয়তন",
+      "question_bn": "বাংলাদেশের আয়তন কত?",
+      "answer_bn": "বাংলাদেশের মোট আয়তন ১,৪৮,৪৬০ বর্গকিলোমিটার। এটি বিশ্বের ৯৩তম বৃহত্তম দেশ এবং জনসংখ্যার ঘনত্বের দিক থেকে বিশ্বের অন্যতম ঘনবসতিপূর্ণ দেশ।",
+      "question_en": "What is the area of Bangladesh?",
+      "answer_en": "Bangladesh has a total area of 148,460 square kilometres. It is the 93rd largest country in the world and one of the most densely populated.",
+      "source": "https://en.wikipedia.org/wiki/Bangladesh"
+    },
+    {
+      "id": "geography-003",
+      "topic": "জনসংখ্যা",
+      "question_bn": "বাংলাদেশের জনসংখ্যা কত?",
+      "answer_bn": "২০২২ সালের আদমশুমারি অনুযায়ী বাংলাদেশের জনসংখ্যা প্রায় ১৬ কোটি ৯৮ লাখ। এটি বিশ্বের অষ্টম জনবহুল দেশ।",
+      "question_en": "What is the population of Bangladesh?",
+      "answer_en": "According to the 2022 census, Bangladesh's population is about 169.8 million. It is the eighth-most populous country in the world.",
+      "source": "https://en.wikipedia.org/wiki/Bangladesh"
+    },
+    {
+      "id": "geography-004",
+      "topic": "বিভাগ",
+      "question_bn": "বাংলাদেশে কয়টি বিভাগ আছে?",
+      "answer_bn": "বাংলাদেশে আটটি বিভাগ আছে: ঢাকা, চট্টগ্রাম, খুলনা, রাজশাহী, বরিশাল, সিলেট, রংপুর ও ময়মনসিংহ।",
+      "question_en": "How many divisions are there in Bangladesh?",
+      "answer_en": "Bangladesh has eight divisions: Dhaka, Chattogram, Khulna, Rajshahi, Barisal, Sylhet, Rangpur and Mymensingh.",
+      "source": "https://en.wikipedia.org/wiki/Bangladesh"
+    },
+    {
+      "id": "geography-005",
+      "topic": "জেলা",
+      "question_bn": "বাংলাদেশে কয়টি জেলা আছে?",
+      "answer_bn": "বাংলাদেশে ৬৪টি জেলা আছে। এছাড়া ৪৯৭টি উপজেলা ও ৪,৫৯৯টি ইউনিয়ন পরিষদ রয়েছে।",
+      "question_en": "How many districts are there in Bangladesh?",
+      "answer_en": "Bangladesh has 64 districts. There are also 497 upazilas and 4,599 union councils.",
+      "source": "https://en.wikipedia.org/wiki/Bangladesh"
+    },
+    {
+      "id": "geography-006",
+      "topic": "জেলার সংখ্যা বিভাগ অনুযায়ী",
+      "question_bn": "কোন বিভাগে কয়টি জেলা আছে?",
+      "answer_bn": "ঢাকা বিভাগে ১৩টি, চট্টগ্রামে ১১টি, খুলনায় ১০টি, রাজশাহীতে ৮টি, রংপুরে ৮টি, বরিশালে ৬টি, সিলেটে ৪টি ও ময়মনসিংহে ৪টি জেলা আছে। মোট ৬৪টি জেলা।",
+      "question_en": "How many districts are in each division?",
+      "answer_en": "Dhaka has 13 districts, Chattogram 11, Khulna 10, Rajshahi 8, Rangpur 8, Barisal 6, Sylhet 4 and Mymensingh 4, making 64 districts in total.",
+      "source": "https://en.wikipedia.org/wiki/Divisions_of_Bangladesh"
+    },
+    {
+      "id": "geography-007",
+      "topic": "রাজধানী",
+      "question_bn": "বাংলাদেশের রাজধানী কোনটি?",
+      "answer_bn": "বাংলাদেশের রাজধানী ও বৃহত্তম শহর ঢাকা। এটি দেশের রাজনৈতিক, অর্থনৈতিক ও সাংস্কৃতিক কেন্দ্র।",
+      "question_en": "What is the capital of Bangladesh?",
+      "answer_en": "Dhaka is the capital and largest city of Bangladesh. It is the nation's political, financial and cultural centre.",
+      "source": "https://en.wikipedia.org/wiki/Bangladesh"
+    },
+    {
+      "id": "geography-008",
+      "topic": "দ্বিতীয় শহর",
+      "question_bn": "বাংলাদেশের দ্বিতীয় বৃহত্তম শহর কোনটি?",
+      "answer_bn": "চট্টগ্রাম বাংলাদেশের দ্বিতীয় বৃহত্তম শহর এবং দেশের ব্যস্ততম সমুদ্রবন্দর।",
+      "question_en": "What is the second largest city of Bangladesh?",
+      "answer_en": "Chattogram is the second-largest city of Bangladesh and the country's busiest seaport.",
+      "source": "https://en.wikipedia.org/wiki/Bangladesh"
+    },
+    {
+      "id": "geography-009",
+      "topic": "সীমান্ত ভারত",
+      "question_bn": "ভারতের সঙ্গে বাংলাদেশের সীমান্ত কত দীর্ঘ?",
+      "answer_bn": "ভারতের সঙ্গে বাংলাদেশের স্থল সীমান্ত ৪,০৯৫ কিলোমিটার দীর্ঘ। এটি দেশের পশ্চিম, উত্তর ও পূর্ব দিকে বিস্তৃত।",
+      "question_en": "How long is Bangladesh's border with India?",
+      "answer_en": "Bangladesh shares a 4,095 kilometre land border with India, stretching along the west, north and east of the country.",
+      "source": "https://en.wikipedia.org/wiki/Geography_of_Bangladesh"
+    },
+    {
+      "id": "geography-010",
+      "topic": "সীমান্ত মিয়ানমার",
+      "question_bn": "মিয়ানমারের সঙ্গে বাংলাদেশের সীমান্ত কত দীর্ঘ?",
+      "answer_bn": "মিয়ানমারের সঙ্গে বাংলাদেশের সীমান্ত ১৯৩ কিলোমিটার দীর্ঘ। এটি দেশের দক্ষিণ-পূর্ব দিকে অবস্থিত।",
+      "question_en": "How long is Bangladesh's border with Myanmar?",
+      "answer_en": "Bangladesh shares a 193 kilometre land and water border with Myanmar in the south-east.",
+      "source": "https://en.wikipedia.org/wiki/Geography_of_Bangladesh"
+    },
+    {
+      "id": "geography-011",
+      "topic": "উপকূল",
+      "question_bn": "বাংলাদেশের উপকূল কত দীর্ঘ?",
+      "answer_bn": "বাংলাদেশের বঙ্গোপসাগর উপকূল প্রায় ৫৮০ কিলোমিটার দীর্ঘ। উপকূলটি অনেক নদী ও খাল দিয়ে বিভক্ত।",
+      "question_en": "How long is Bangladesh's coastline?",
+      "answer_en": "Bangladesh has a coastline of about 580 kilometres along the Bay of Bengal, broken up by many rivers and streams.",
+      "source": "https://en.wikipedia.org/wiki/Geography_of_Bangladesh"
+    },
+    {
+      "id": "geography-012",
+      "topic": "ব-দ্বীপ",
+      "question_bn": "বাংলাদেশ কেন ব-দ্বীপ দেশ?",
+      "answer_bn": "বাংলাদেশ গঙ্গা (পদ্মা), ব্রহ্মপুত্র (যমুনা) ও মেঘনা নদীর ব-দ্বীপে গঠিত। দেশের প্রায় ৭৯ শতাংশ এলাকা এই তিন নদীর ব-দ্বীপ সমভূমি।",
+      "question_en": "Why is Bangladesh a delta country?",
+      "answer_en": "Bangladesh is formed by the delta of the Ganges (Padma), Brahmaputra (Jamuna) and Meghna rivers. About 79 percent of the country is the delta plain of these rivers.",
+      "source": "https://en.wikipedia.org/wiki/Geography_of_Bangladesh"
+    },
+    {
+      "id": "geography-013",
+      "topic": "পদ্মা নদী",
+      "question_bn": "পদ্মা নদী কী?",
+      "answer_bn": "পদ্মা গঙ্গা নদীর বাংলাদেশ অংশের নাম। গোয়ালন্দঘাটে গঙ্গা ও যমুনার মিলিত প্রবাহের পর এটি পদ্মা নামে পরিচিত হয়। এটি সুরেশ্বরের কাছে মেঘনার সঙ্গে মিলিত হয় এবং যৌথ প্রবাহ নিম্ন মেঘনা নামে প্রবাহিত হয়।",
+      "question_en": "What is the Padma River?",
+      "answer_en": "The Padma is the name of the Ganges in Bangladesh. It is the combined flow of the Ganges and the Jamuna after their confluence at Goalandaghat. It joins the Meghna near Sureshwar, and the joint flow continues as the Lower Meghna.",
+      "source": "https://en.banglapedia.org/index.php?title=Padma_River"
+    },
+    {
+      "id": "geography-014",
+      "topic": "যমুনা নদী",
+      "question_bn": "যমুনা নদী কী?",
+      "answer_bn": "যমুনা ব্রহ্মপুত্র নদীর বাংলাদেশ অংশের নাম। এটি দেশের দ্বিতীয় বৃহত্তম নদী।",
+      "question_en": "What is the Jamuna River?",
+      "answer_en": "The Jamuna is the name of the Brahmaputra River in Bangladesh. It is the country's second largest river.",
+      "source": "https://en.banglapedia.org/index.php?title=Jamuna_River"
+    },
+    {
+      "id": "geography-015",
+      "topic": "মেঘনা নদী",
+      "question_bn": "মেঘনা নদী কী?",
+      "answer_bn": "মেঘনা বাংলাদেশের অন্যতম প্রধান নদী। এটি চাঁদপুরে পদ্মার সঙ্গে মিলিত হয়ে বঙ্গোপসাগরে পড়ে।",
+      "question_en": "What is the Meghna River?",
+      "answer_en": "The Meghna is one of Bangladesh's main rivers. It meets the Padma at Chandpur and flows into the Bay of Bengal.",
+      "source": "https://en.wikipedia.org/wiki/Geography_of_Bangladesh"
+    },
+    {
+      "id": "geography-016",
+      "topic": "কর্ণফুলী নদী",
+      "question_bn": "কর্ণফুলী নদী কোথায়?",
+      "answer_bn": "কর্ণফুলী নদী চট্টগ্রাম ও পার্বত্য চট্টগ্রাম অঞ্চলের বৃহত্তম ও সবচেয়ে গুরুত্বপূর্ণ নদী। এটি বঙ্গোপসাগরে পড়ে এবং চট্টগ্রাম বন্দর এর মোহনায় অবস্থিত।",
+      "question_en": "Where is the Karnaphuli River?",
+      "answer_en": "The Karnaphuli is the largest and most important river of Chattogram and the Chittagong Hill Tracts. It flows into the Bay of Bengal, and the Port of Chattogram stands at its mouth.",
+      "source": "https://en.wikipedia.org/wiki/Karnaphuli_River"
+    },
+    {
+      "id": "geography-017",
+      "topic": "তিস্তা নদী",
+      "question_bn": "তিস্তা নদী কী?",
+      "answer_bn": "তিস্তা উত্তরবঙ্গের একটি গুরুত্বপূর্ণ নদী। এটি ভারতের সিকিম ও পশ্চিমবঙ্গের মধ্য দিয়ে প্রবাহিত হয়ে রংপুর বিভাগ দিয়ে বাংলাদেশে প্রবেশ করে এবং যমুনা নদীর সঙ্গে মেশে।",
+      "question_en": "What is the Teesta River?",
+      "answer_en": "The Teesta is an important river of northern Bangladesh. It flows through the Indian states of Sikkim and West Bengal, enters Bangladesh through Rangpur division, and merges with the Jamuna River.",
+      "source": "https://en.wikipedia.org/wiki/Teesta_River"
+    },
+    {
+      "id": "geography-018",
+      "topic": "সুরমা নদী",
+      "question_bn": "সুরমা নদী কোথায়?",
+      "answer_bn": "সুরমা সিলেট অঞ্চলের একটি প্রধান নদী। উত্তর-পূর্ব ভারত থেকে আসা বরাক নদী বাংলাদেশ সীমান্তে সুরমা ও কুশিয়ারায় ভাগ হয়ে যায় এবং দুই নদী আবার মিলে মেঘনা তৈরি করে, যা বঙ্গোপসাগরে পড়ে।",
+      "question_en": "Where is the Surma River?",
+      "answer_en": "The Surma is a major river of the Sylhet region. It starts when the Barak River from north-east India divides at the Bangladesh border into the Surma and the Kushiyara, and the two rivers rejoin to form the Meghna, which flows into the Bay of Bengal.",
+      "source": "https://en.wikipedia.org/wiki/Surma_River"
+    },
+    {
+      "id": "geography-019",
+      "topic": "নদীর সংখ্যা",
+      "question_bn": "বাংলাদেশে কয়টি নদী আছে?",
+      "answer_bn": "বাংলাদেশ নদীমাতৃক দেশ। এখানে প্রায় ৭০০টি নদী-উপনদী রয়েছে, যার মধ্যে পদ্মা, যমুনা, মেঘনা, ব্রহ্মপুত্র, কর্ণফুলী, তিস্তা ও সুরমা প্রধান।",
+      "question_en": "How many rivers are there in Bangladesh?",
+      "answer_en": "Bangladesh is a riverine country with about 700 rivers and tributaries. The main ones are the Padma, Jamuna, Meghna, Brahmaputra, Karnaphuli, Teesta and Surma.",
+      "source": "https://en.wikipedia.org/wiki/Geography_of_Bangladesh"
+    },
+    {
+      "id": "geography-020",
+      "topic": "সর্বোচ্চ শৃঙ্গ",
+      "question_bn": "বাংলাদেশের সর্বোচ্চ পর্বতশৃঙ্গ কোনটি?",
+      "answer_bn": "বাংলাদেশের সর্বোচ্চ শৃঙ্গ সাকা হাফং, যার উচ্চতা ১,০৫২ মিটার। এটি চট্টগ্রাম পার্বত্য অঞ্চলের দক্ষিণ-পূর্ব অংশে অবস্থিত।",
+      "question_en": "What is the highest peak in Bangladesh?",
+      "answer_en": "The highest peak in Bangladesh is Saka Haphong, at 1,052 metres above sea level. It is in the south-eastern part of the Chittagong Hill Tracts.",
+      "source": "https://en.wikipedia.org/wiki/Geography_of_Bangladesh"
+    },
+    {
+      "id": "geography-021",
+      "topic": "পার্বত্য চট্টগ্রাম",
+      "question_bn": "পার্বত্য চট্টগ্রাম কী?",
+      "answer_bn": "পার্বত্য চট্টগ্রাম দেশের দক্ষিণ-পূর্বাঞ্চলের একমাত্র উল্লেখযোগ্য পাহাড়ি অঞ্চল। এখানে ৬০০ থেকে ৯০০ মিটার উঁচু পাহাড়শ্রেণি রয়েছে এবং এটি মিয়ানমার ও ভারতের পাহাড়ের পশ্চিম প্রান্ত।",
+      "question_en": "What are the Chittagong Hill Tracts?",
+      "answer_en": "The Chittagong Hill Tracts are the country's only significant hill system, in the south-east. The hills rise 600 to 900 metres and form the western fringe of the mountain ranges of Myanmar and eastern India.",
+      "source": "https://en.wikipedia.org/wiki/Geography_of_Bangladesh"
+    },
+    {
+      "id": "geography-022",
+      "topic": "সুন্দরবন",
+      "question_bn": "সুন্দরবন কী?",
+      "answer_bn": "সুন্দরবন পৃথিবীর বৃহত্তম ম্যানগ্রোভ বন। এটি বাংলাদেশের খুলনা বিভাগে অবস্থিত এবং বেঙ্গল টাইগারের গুরুত্বপূর্ণ আবাসস্থল।",
+      "question_en": "What is the Sundarbans?",
+      "answer_en": "The Sundarbans is the largest mangrove forest in the world. It lies in Bangladesh's Khulna Division and is an important habitat for the Bengal tiger.",
+      "source": "https://en.wikipedia.org/wiki/Sundarbans"
+    },
+    {
+      "id": "geography-023",
+      "topic": "সুন্দরবন ইউনেস্কো",
+      "question_bn": "সুন্দরবন কবে বিশ্ব ঐতিহ্য হয়?",
+      "answer_bn": "সুন্দরবন ১৯৯৭ সালে ইউনেস্কো বিশ্ব ঐতিহ্য স্থান হিসেবে স্বীকৃতি পায়। এটি বিশ্বের বৃহত্তম ম্যানগ্রোভ বন হিসেবে সংরক্ষিত।",
+      "question_en": "When did the Sundarbans become a World Heritage Site?",
+      "answer_en": "The Sundarbans was recognised as a UNESCO World Heritage Site in 1997. It is protected as the world's largest mangrove forest.",
+      "source": "https://en.wikipedia.org/wiki/Sundarbans"
+    },
+    {
+      "id": "geography-024",
+      "topic": "কক্সবাজার",
+      "question_bn": "কক্সবাজার সমুদ্রসৈকত কেন বিখ্যাত?",
+      "answer_bn": "কক্সবাজার দক্ষিণ-পূর্ব এশিয়ার দীর্ঘতম প্রাকৃতিক সমুদ্রসৈকতগুলোর একটি, যা প্রায় ১২০ কিলোমিটার দীর্ঘ। এটি বাংলাদেশের একটি প্রধান পর্যটন আকর্ষণ।",
+      "question_en": "Why is Cox's Bazar beach famous?",
+      "answer_en": "Cox's Bazar is one of the longest natural sea beaches in South East Asia, about 120 kilometres long. It is a major tourist attraction in Bangladesh.",
+      "source": "https://en.wikipedia.org/wiki/Cox's_Bazar"
+    },
+    {
+      "id": "geography-025",
+      "topic": "সেন্টমার্টিন",
+      "question_bn": "সেন্টমার্টিন দ্বীপ কী?",
+      "answer_bn": "সেন্টমার্টিন বাংলাদেশের একমাত্র প্রবাল দ্বীপ। এটি কক্সবাজার জেলার দক্ষিণে বঙ্গোপসাগরে অবস্থিত এবং 'নারিকেল জিঞ্জিরা' নামেও পরিচিত।",
+      "question_en": "What is St. Martin's Island?",
+      "answer_en": "St. Martin's Island is Bangladesh's only coral island. It lies in the Bay of Bengal south of Cox's Bazar district and is also called Narikel Jinjira.",
+      "source": "https://en.banglapedia.org/index.php?title=St_Martin%27s_Island"
+    },
+    {
+      "id": "geography-026",
+      "topic": "হাওর",
+      "question_bn": "হাওর কী?",
+      "answer_bn": "হাওর হলো বর্ষাকালে পানিতে ভরে যাওয়া বিশাল জলাভূমি। সিলেট ও কিশোরগঞ্জ অঞ্চলে অনেক হাওর আছে, যেমন হাকালুকি ও টাঙ্গুয়ার হাওর।",
+      "question_en": "What is a haor?",
+      "answer_en": "A haor is a large wetland that fills with water during the monsoon. Many haors are in the Sylhet and Kishoreganj regions, such as Hakaluki and Tanguar Haor.",
+      "source": "https://en.wikipedia.org/wiki/Haor"
+    },
+    {
+      "id": "geography-027",
+      "topic": "বিল",
+      "question_bn": "বিল কী?",
+      "answer_bn": "বিল হলো নিচু জলাভূমি বা অগভীর হ্রদ। বর্ষায় বিল পানিতে ভরে যায় এবং শুকনো মৌসুমে এতে ধান চাষ হয়। চলন বিল অন্যতম পরিচিত বিল।",
+      "question_en": "What is a beel?",
+      "answer_en": "A beel is a low-lying wetland or shallow lake. It fills with water in the monsoon and is used for paddy cultivation in the dry season. Chalan Beel is one of the best-known.",
+      "source": "https://en.wikipedia.org/wiki/Beel"
+    },
+    {
+      "id": "geography-028",
+      "topic": "চর",
+      "question_bn": "চর কী?",
+      "answer_bn": "চর হলো নদীর বুকে জেগে ওঠা নতুন ভূমি। পদ্মা, যমুনা ও মেঘনা নদীর চরে মানুষ বসতি স্থাপন করে ও চাষাবাদ করে।",
+      "question_en": "What is a char?",
+      "answer_en": "A char is new land that emerges in a riverbed. Chars in the Padma, Jamuna and Meghna rivers offer new land where people settle and farm.",
+      "source": "https://en.banglapedia.org/index.php/Char"
+    },
+    {
+      "id": "geography-029",
+      "topic": "জলবায়ু",
+      "question_bn": "বাংলাদেশের জলবায়ু কেমন?",
+      "answer_bn": "বাংলাদেশের জলবায়ু ক্রান্তীয় মৌসুমি। এখানে ভারী মৌসুমি বৃষ্টি, উচ্চ তাপমাত্রা ও উচ্চ আর্দ্রতা থাকে। দেশের উত্তরাংশে মৌসুমি-প্রভাবিত আর্দ্র উপক্রান্তীয় জলবায়ু এবং দক্ষিণাংশে ক্রান্তীয় মৌসুমি জলবায়ু।",
+      "question_en": "What is Bangladesh's climate like?",
+      "answer_en": "Bangladesh has a tropical monsoon climate with heavy seasonal rainfall, high temperatures and high humidity. The north has a monsoon-influenced humid subtropical climate and the south a tropical monsoon climate.",
+      "source": "https://en.wikipedia.org/wiki/Geography_of_Bangladesh"
+    },
+    {
+      "id": "geography-030",
+      "topic": "ছয় ঋতু",
+      "question_bn": "বাংলাদেশে কয়টি ঋতু?",
+      "answer_bn": "ঐতিহ্যগতভাবে বাংলা পঞ্জিকা অনুযায়ী বাংলাদেশে ছয়টি ঋতু আছে: গ্রীষ্ম, বর্ষা, শরৎ, হেমন্ত, শীত ও বসন্ত।",
+      "question_en": "How many seasons are there in Bangladesh?",
+      "answer_en": "According to the traditional Bengali calendar, Bangladesh has six seasons: summer (Grishmo), monsoon (Borsha), autumn (Shorot), late autumn (Hemonto), winter (Sheet) and spring (Boshonto).",
+      "source": "https://en.banglapedia.org/index.php/Season"
+    },
+    {
+      "id": "geography-031",
+      "topic": "শীতকাল",
+      "question_bn": "বাংলাদেশে শীতকাল কখন?",
+      "answer_bn": "বাংলাদেশে শীতকাল ডিসেম্বর থেকে ফেব্রুয়ারি পর্যন্ত। জানুয়ারি সবচেয়ে ঠান্ডা মাস, তখন দিনের তাপমাত্রা ১৬-২০ ডিগ্রি সেলসিয়াস এবং রাতে প্রায় ১০ ডিগ্রি সেলসিয়াস থাকে।",
+      "question_en": "When is winter in Bangladesh?",
+      "answer_en": "Winter in Bangladesh lasts from December to February. January is the coolest month, with daytime temperatures of 16-20°C and nights around 10°C.",
+      "source": "https://en.wikipedia.org/wiki/Geography_of_Bangladesh"
+    },
+    {
+      "id": "geography-032",
+      "topic": "গ্রীষ্মকাল",
+      "question_bn": "বাংলাদেশে গ্রীষ্মকাল কখন?",
+      "answer_bn": "বাংলাদেশে গ্রীষ্মকাল মার্চ থেকে মে পর্যন্ত। এপ্রিল সবচেয়ে গরম মাস এবং গ্রীষ্মের সর্বোচ্চ তাপমাত্রা ৩৮ থেকে ৪১ ডিগ্রি সেলসিয়াস পর্যন্ত হয়।",
+      "question_en": "When is summer in Bangladesh?",
+      "answer_en": "Summer in Bangladesh lasts from March to May. April is the hottest month, and maximum summer temperatures range between 38 and 41°C.",
+      "source": "https://en.wikipedia.org/wiki/Geography_of_Bangladesh"
+    },
+    {
+      "id": "geography-033",
+      "topic": "বর্ষাকাল",
+      "question_bn": "বাংলাদেশে বর্ষাকাল কখন?",
+      "answer_bn": "বাংলাদেশে বর্ষাকাল জুন থেকে সেপ্টেম্বর পর্যন্ত। দেশের প্রায় ৮০ শতাংশ বৃষ্টি এই মৌসুমে হয়। দক্ষিণ-পশ্চিম মৌসুমি বায়ু ভারত মহাসাগর থেকে আর্দ্র বাতাস বয়ে আনে।",
+      "question_en": "When is the monsoon in Bangladesh?",
+      "answer_en": "The monsoon in Bangladesh lasts from June to September. About 80 percent of the country's rain falls in this season, brought by the south-west monsoon from the Indian Ocean.",
+      "source": "https://en.wikipedia.org/wiki/Geography_of_Bangladesh"
+    },
+    {
+      "id": "geography-034",
+      "topic": "শরৎকাল",
+      "question_bn": "বাংলাদেশে শরৎকাল কখন?",
+      "answer_bn": "বাংলাদেশে শরৎকাল অক্টোবর থেকে নভেম্বর পর্যন্ত। এটি বর্ষার পরের মনোরম ও অপেক্ষাকৃত শীতল ঋতু।",
+      "question_en": "When is autumn in Bangladesh?",
+      "answer_en": "Autumn in Bangladesh lasts from October to November. It is the pleasant, cooler season after the monsoon.",
+      "source": "https://en.wikipedia.org/wiki/Geography_of_Bangladesh"
+    },
+    {
+      "id": "geography-035",
+      "topic": "বৃষ্টিপাত",
+      "question_bn": "বাংলাদেশে বছরে কত বৃষ্টি হয়?",
+      "answer_bn": "রাজশাহী অঞ্চল ছাড়া দেশের অধিকাংশ এলাকায় বছরে কমপক্ষে ২,৩০০ মিলিমিটার বৃষ্টি হয়। সিলেটে সবচেয়ে বেশি বৃষ্টি হয়, বছরে ৩,২৮০ থেকে ৪,৭৮০ মিলিমিটার।",
+      "question_en": "How much rain does Bangladesh get each year?",
+      "answer_en": "Most parts of Bangladesh receive at least 2,300 mm of rain per year, except the drier Rajshahi region with about 1,600 mm. Sylhet gets the most, 3,280 to 4,780 mm a year.",
+      "source": "https://en.wikipedia.org/wiki/Geography_of_Bangladesh"
+    },
+    {
+      "id": "geography-036",
+      "topic": "বন্যা",
+      "question_bn": "বাংলাদেশে বন্যা কেন হয়?",
+      "answer_bn": "বাংলাদেশ নিচু ব-দ্বীপ দেশ বলে প্রতিবছর বর্ষায় নদীগুলো উপচে বন্যা হয়। ১৯৮৮ সালে দেশের ৬৪ জেলার দুই-তৃতীয়াংশ বন্যায় ক্ষতিগ্রস্ত হয় এবং ঢাকার অর্ধেক পানিতে ডুবে যায়।",
+      "question_en": "Why does Bangladesh flood?",
+      "answer_en": "Bangladesh is a low-lying delta, so rivers overflow every monsoon and cause floods. In 1988 two-thirds of the country's 64 districts were flooded and half of Dhaka went under water.",
+      "source": "https://en.wikipedia.org/wiki/Geography_of_Bangladesh"
+    },
+    {
+      "id": "geography-037",
+      "topic": "ঘূর্ণিঝড়",
+      "question_bn": "বাংলাদেশে ঘূর্ণিঝড় কেন হয়?",
+      "answer_bn": "বঙ্গোপসাগরে সৃষ্ট ঘূর্ণিঝড় প্রায় প্রতিবছর বাংলাদেশের উপকূলীয় এলাকায় আঘাত হানে। ১৯৪৭ থেকে ১৯৮৮ সালের মধ্যে ১৩টি ভয়াবহ ঘূর্ণিঝড় বাংলাদেশে আঘাত হানে, যাতে ব্যাপক প্রাণহানি ও সম্পত্তির ক্ষতি হয়। ঘূর্ণিঝড় ও জলোচ্ছ্বাস থেকে রক্ষার উপায় হলো আগাম সতর্কতা ও নিরাপদ সরকারি ভবনে আশ্রয় নেওয়া।",
+      "question_en": "Why do cyclones hit Bangladesh?",
+      "answer_en": "Cyclones forming in the Bay of Bengal ravage Bangladesh's coastal belt almost every year. Between 1947 and 1988, 13 severe cyclones hit Bangladesh, causing enormous loss of life and property. Advance warning and safe public buildings where people may take shelter are the precautions against cyclones and tidal bores.",
+      "source": "https://en.wikipedia.org/wiki/Geography_of_Bangladesh"
+    },
+    {
+      "id": "geography-038",
+      "topic": "কালবৈশাখী",
+      "question_bn": "কালবৈশাখী কী?",
+      "answer_bn": "কালবৈশাখী, যা নরওয়েস্টার নামেও পরিচিত, গ্রীষ্মের মাসগুলোতে বাংলায় হওয়া একটি স্থানীয় বৃষ্টি ও বজ্রঝড়। এতে ঝোড়ো বাতাসের সঙ্গে মুষলধারে বৃষ্টি, প্রায়শই শিলাবৃষ্টি হয়। সাধারণত এপ্রিল থেকে বর্ষা শুরু হওয়া পর্যন্ত এগুলো তৈরি হয়।",
+      "question_en": "What is a Kalbaishakhi storm?",
+      "answer_en": "A Kalbaishakhi, also called a nor'wester, is a localised rainfall and thunderstorm event of the summer months in Bengal. The storms bring gale-speed wind with torrential rain, often with hail. They generally form from April until the monsoon sets in.",
+      "source": "https://en.wikipedia.org/wiki/Nor%27westers"
+    },
+    {
+      "id": "geography-039",
+      "topic": "মাটি",
+      "question_bn": "বাংলাদেশের মাটি কেমন?",
+      "answer_bn": "বাংলাদেশের সমভূমির পলিমাটি সাধারণত উর্বর এবং বর্ষায় নদীর পলি জমে আরও সমৃদ্ধ হয়। এ কারণে দেশে ধানসহ বিভিন্ন ফসল ভালো হয়।",
+      "question_en": "What is Bangladesh's soil like?",
+      "answer_en": "The alluvial soils of the Bangladesh plain are generally fertile and are enriched by silt deposited during the rainy season. This is why rice and other crops grow well.",
+      "source": "https://en.wikipedia.org/wiki/Geography_of_Bangladesh"
+    },
+    {
+      "id": "geography-040",
+      "topic": "ধান চাষ",
+      "question_bn": "বাংলাদেশের প্রধান ফসল কী?",
+      "answer_bn": "ধান বাংলাদেশের প্রধান ফসল। এটি তিনটি মৌসুমে চাষ হয়: আউশ, আমন ও বোরো। দেশের বেশিরভাগ জমিতেই ধান চাষ হয়।",
+      "question_en": "What is the main crop of Bangladesh?",
+      "answer_en": "Rice is the main crop of Bangladesh. It is grown in three seasons: Aus, Aman and Boro. Most of the country's farmland grows rice.",
+      "source": "https://en.wikipedia.org/wiki/Rice_production_in_Bangladesh"
+    },
+    {
+      "id": "geography-041",
+      "topic": "বনভূমি",
+      "question_bn": "বাংলাদেশে বনভূমি কত শতাংশ?",
+      "answer_bn": "বাংলাদেশে বনভূমি মোট ভূমির প্রায় ১৪ শতাংশ। ২০২০ সালে বনভূমি ছিল প্রায় ১৮,৮৩,৪০০ হেক্টর।",
+      "question_en": "How much of Bangladesh is forest?",
+      "answer_en": "Forest covers about 14 percent of Bangladesh's total land area, about 1,883,400 hectares in 2020.",
+      "source": "https://en.wikipedia.org/wiki/Geography_of_Bangladesh"
+    },
+    {
+      "id": "geography-042",
+      "topic": "বন্যপ্রাণী",
+      "question_bn": "বাংলাদেশের বনে কী কী প্রাণী আছে?",
+      "answer_bn": "বাংলাদেশের বনে রয়েল বেঙ্গল টাইগার, হাতি, হরিণ, বানর, বনবিড়ালসহ নানা প্রাণী আছে।",
+      "question_en": "What wildlife lives in Bangladesh's forests?",
+      "answer_en": "Bangladesh's forests have Royal Bengal tigers, elephants, deer, monkeys, wild cats and more.",
+      "source": "https://en.banglapedia.org/index.php?title=Wildlife"
+    },
+    {
+      "id": "geography-043",
+      "topic": "কর্কটক্রান্তি",
+      "question_bn": "কর্কটক্রান্তি রেখা বাংলাদেশের কোথা দিয়ে গেছে?",
+      "answer_bn": "কর্কটক্রান্তি রেখা বাংলাদেশের মাঝখান দিয়ে গেছে। এ কারণে দেশের জলবায়ু ক্রান্তীয় মৌসুমি ধরনের।",
+      "question_en": "Where does the Tropic of Cancer pass through Bangladesh?",
+      "answer_en": "The Tropic of Cancer passes through the middle of Bangladesh, which is why the country has a tropical monsoon climate.",
+      "source": "https://en.wikipedia.org/wiki/Geography_of_Bangladesh"
+    },
+    {
+      "id": "geography-044",
+      "topic": "সময় অঞ্চল",
+      "question_bn": "বাংলাদেশের সময় অঞ্চল কী?",
+      "answer_bn": "বাংলাদেশের সময় অঞ্চল বিএসটি (বাংলাদেশ স্ট্যান্ডার্ড টাইম), যা ইউটিসি+৬। অর্থাৎ বাংলাদেশের সময় সমন্বিত সার্বজনীন সময়ের চেয়ে ৬ ঘণ্টা এগিয়ে।",
+      "question_en": "What is Bangladesh's time zone?",
+      "answer_en": "Bangladesh's time zone is BST (Bangladesh Standard Time), UTC+6, six hours ahead of Coordinated Universal Time.",
+      "source": "https://en.wikipedia.org/wiki/Bangladesh_Standard_Time"
+    },
+    {
+      "id": "geography-045",
+      "topic": "মধুপুর গড়",
+      "question_bn": "মধুপুর গড় কী?",
+      "answer_bn": "মধুপুর গড় দেশের মধ্যাঞ্চলের একটি উঁচু ভূমি। দেশের প্রায় ৯ শতাংশ এলাকা মধুপুর ও বরেন্দ্র ভূমির মতো উঁচু ভূমি।",
+      "question_en": "What is the Madhupur Tract?",
+      "answer_en": "The Madhupur Tract is an uplifted block of land in central Bangladesh. About 9 percent of the country is made up of uplifted tracts like Madhupur and Barind.",
+      "source": "https://en.wikipedia.org/wiki/Geography_of_Bangladesh"
+    },
+    {
+      "id": "geography-046",
+      "topic": "বরেন্দ্র ভূমি",
+      "question_bn": "বরেন্দ্র ভূমি কোথায়?",
+      "answer_bn": "বরেন্দ্র ভূমি উত্তর-পশ্চিম বাংলাদেশের, রাজশাহী ও রংপুর অঞ্চলের একটি পুরোনো পলল ভূমি, যা বৃহত্তর দিনাজপুর, রংপুর, পাবনা, রাজশাহী, বগুড়া, জয়পুরহাট ও নওগাঁ জেলা জুড়ে বিস্তৃত। এটি আশপাশের প্লাবনভূমি থেকে উঁচু।",
+      "question_en": "Where is the Barind Tract?",
+      "answer_en": "The Barind Tract is an old-alluvium tract in north-west Bangladesh, in the Rajshahi and Rangpur regions, covering most of greater Dinajpur, Rangpur, Pabna, Rajshahi, Bogra, Joypurhat and Naogaon districts. It stands higher than the surrounding floodplains.",
+      "source": "https://en.banglapedia.org/index.php?title=Barind_Tract"
+    },
+    {
+      "id": "geography-047",
+      "topic": "পাট",
+      "question_bn": "পাটকে কেন সোনালি আঁশ বলা হয়?",
+      "answer_bn": "পাটকে 'সোনালি আঁশ' বলা হয় কারণ এটি বাংলাদেশের একটি প্রধান অর্থকরী ফসল ও রপ্তানি পণ্য।",
+      "question_en": "Why is jute called the golden fibre?",
+      "answer_en": "Jute is called the 'golden fibre' because it is a major cash crop and export of Bangladesh.",
+      "source": "https://en.banglapedia.org/index.php/Jute"
+    },
+    {
+      "id": "geography-048",
+      "topic": "চা বাগান",
+      "question_bn": "বাংলাদেশে চা কোথায় চাষ হয়?",
+      "answer_bn": "বাংলাদেশে চা প্রধানত সিলেট, মৌলভীবাজার, হবিগঞ্জ ও চট্টগ্রাম অঞ্চলে চাষ হয়। দেশে ১৬৬টি বাণিজ্যিক চা বাগান আছে।",
+      "question_en": "Where is tea grown in Bangladesh?",
+      "answer_en": "Tea in Bangladesh is mainly grown in Sylhet, Moulvibazar, Habiganj and Chattogram regions. There are 166 commercial tea estates in the country.",
+      "source": "https://en.wikipedia.org/wiki/Tea_production_in_Bangladesh"
+    },
+    {
+      "id": "geography-049",
+      "topic": "কাপ্তাই হ্রদ",
+      "question_bn": "কাপ্তাই হ্রদ কীভাবে তৈরি হয়?",
+      "answer_bn": "কাপ্তাই হ্রদ কর্ণফুলী নদীতে বাঁধ দিয়ে তৈরি বাংলাদেশের বৃহত্তম কৃত্রিম হ্রদ। এটি রাঙ্গামাটিতে অবস্থিত এবং এখানে জলবিদ্যুৎ উৎপাদন হয়।",
+      "question_en": "How was Kaptai Lake formed?",
+      "answer_en": "Kaptai Lake is Bangladesh's largest artificial lake, formed by damming the Karnaphuli River. It is in Rangamati and generates hydroelectric power.",
+      "source": "https://en.banglapedia.org/index.php?title=Kaptai_Lake"
+    },
+    {
+      "id": "geography-050",
+      "topic": "জলবিদ্যুৎ",
+      "question_bn": "বাংলাদেশে জলবিদ্যুৎ কোথায় উৎপাদিত হয়?",
+      "answer_bn": "বাংলাদেশের একমাত্র বড় জলবিদ্যুৎ কেন্দ্র কাপ্তাইয়ে অবস্থিত। কর্ণফুলী নদীর পানির স্রোত থেকে এখানে বিদ্যুৎ উৎপাদন হয়।",
+      "question_en": "Where is hydroelectric power produced in Bangladesh?",
+      "answer_en": "Bangladesh's only large hydroelectric plant is at Kaptai. It generates electricity from the flow of the Karnaphuli River.",
+      "source": "https://en.wikipedia.org/wiki/Kaptai_Dam"
+    },
+    {
+      "id": "geography-051",
+      "topic": "সাজেক",
+      "question_bn": "সাজেক ভ্যালি কোথায়?",
+      "answer_bn": "সাজেক ভ্যালি রাঙ্গামাটি জেলার বাঘাইছড়ি উপজেলায় অবস্থিত একটি পাহাড়ি উপত্যকা। এটি 'কুইন অব হিলস' নামে পরিচিত এবং পর্যটকদের কাছে জনপ্রিয়।",
+      "question_en": "Where is Sajek Valley?",
+      "answer_en": "Sajek Valley is a hilly valley in Baghaichhari upazila of Rangamati district. It is known as the 'Queen of Hills' and is popular with tourists.",
+      "source": "https://en.wikipedia.org/wiki/Sajek_Valley"
+    },
+    {
+      "id": "geography-052",
+      "topic": "কেওক্রাডং",
+      "question_bn": "কেওক্রাডং কী?",
+      "answer_bn": "কেওক্রাডং বান্দরবান জেলার একটি পর্বতশৃঙ্গ। এটি দীর্ঘদিন বাংলাদেশের সর্বোচ্চ শৃঙ্গ বলে দাবি করা হতো, তবে সেই দাবি ভুল ছিল; এখন সাকা হাফং সর্বোচ্চ শৃঙ্গ হিসেবে স্বীকৃত।",
+      "question_en": "What is Keokradong?",
+      "answer_en": "Keokradong is a mountain peak in Bandarban district. It was long claimed to be Bangladesh's highest peak, but that claim was mistaken; Saka Haphong is now recognised as the highest.",
+      "source": "https://en.banglapedia.org/index.php?title=Keokradong"
+    },
+    {
+      "id": "geography-053",
+      "topic": "মাধবকুণ্ড জলপ্রপাত",
+      "question_bn": "মাধবকুণ্ড জলপ্রপাত কোথায়?",
+      "answer_bn": "মাধবকুণ্ড জলপ্রপাত মৌলভীবাজার জেলার বড়লেখায় অবস্থিত। এটি বাংলাদেশের অন্যতম বৃহৎ ও বিখ্যাত জলপ্রপাত।",
+      "question_en": "Where is Madhabkunda Waterfall?",
+      "answer_en": "Madhabkunda Waterfall is in Barlekha, Moulvibazar district. It is one of Bangladesh's largest and most famous waterfalls.",
+      "source": "https://en.wikipedia.org/wiki/Madhabkunda_Waterfall"
+    },
+    {
+      "id": "geography-054",
+      "topic": "রাতারগুল",
+      "question_bn": "রাতারগুল কী?",
+      "answer_bn": "রাতারগুল সিলেটের গোয়াইনঘাটে অবস্থিত একটি মিঠাপানির জলাবন (সোয়াম্প ফরেস্ট)। বর্ষায় এটি পানিতে ডুবে যায় এবং নৌকায় ঘোরা যায়।",
+      "question_en": "What is Ratargul?",
+      "answer_en": "Ratargul is a freshwater swamp forest in Gowainghat, Sylhet. In the monsoon it floods and can be explored by boat.",
+      "source": "https://en.wikipedia.org/wiki/Ratargul_Swamp_Forest"
+    },
+    {
+      "id": "geography-055",
+      "topic": "টাঙ্গুয়ার হাওর",
+      "question_bn": "টাঙ্গুয়ার হাওর কোথায়?",
+      "answer_bn": "টাঙ্গুয়ার হাওর সুনামগঞ্জ জেলায় অবস্থিত। এটি একটি গুরুত্বপূর্ণ জলাভূমি, যেখানে অনেক পরিযায়ী পাখি আসে এবং এটি রামসার তালিকাভুক্ত।",
+      "question_en": "Where is Tanguar Haor?",
+      "answer_en": "Tanguar Haor is in Sunamganj district. It is an important wetland where many migratory birds come, and it is listed under the Ramsar Convention.",
+      "source": "https://en.banglapedia.org/index.php?title=Tanguar_Haor"
+    },
+    {
+      "id": "geography-056",
+      "topic": "কুয়াকাটা",
+      "question_bn": "কুয়াকাটা কেন বিখ্যাত?",
+      "answer_bn": "কুয়াকাটা পটুয়াখালী জেলার একটি সমুদ্রসৈকত, যেখান থেকে বঙ্গোপসাগরের উপর সূর্যোদয় ও সূর্যাস্ত দুটোই দেখা যায়।",
+      "question_en": "Why is Kuakata famous?",
+      "answer_en": "Kuakata is a beach in Patuakhali district where both sunrise and sunset can be seen over the Bay of Bengal.",
+      "source": "https://en.wikipedia.org/wiki/Kuakata"
+    },
+    {
+      "id": "geography-057",
+      "topic": "নিঝুম দ্বীপ",
+      "question_bn": "নিঝুম দ্বীপ কোথায়?",
+      "answer_bn": "নিঝুম দ্বীপ নোয়াখালী জেলার হাতিয়ার কাছে বঙ্গোপসাগরে অবস্থিত একটি দ্বীপ। এটি ম্যানগ্রোভ বন ও হরিণের জন্য পরিচিত।",
+      "question_en": "Where is Nijhum Dwip?",
+      "answer_en": "Nijhum Dwip is an island in the Bay of Bengal near Hatiya in Noakhali district. It is known for its mangrove forest and deer.",
+      "source": "https://en.wikipedia.org/wiki/Nijhum_Dwip"
+    },
+    {
+      "id": "geography-058",
+      "topic": "মহেশখালী",
+      "question_bn": "মহেশখালী দ্বীপ কী?",
+      "answer_bn": "মহেশখালী কক্সবাজার উপকূলে অবস্থিত বাংলাদেশের একমাত্র পাহাড়ি দ্বীপ। এখানে লবণ উৎপাদন ও পান চাষ হয় এবং আদিনাথ মন্দির রয়েছে।",
+      "question_en": "What is Moheshkhali Island?",
+      "answer_en": "Moheshkhali is Bangladesh's only hilly island, off the Cox's Bazar coast. Salt is produced and betel leaf grown there, and the Adinath Temple stands on it.",
+      "source": "https://en.wikipedia.org/wiki/Maheshkhali_Island"
+    },
+    {
+      "id": "geography-059",
+      "topic": "জলবায়ু পরিবর্তন",
+      "question_bn": "জলবায়ু পরিবর্তন বাংলাদেশকে কীভাবে প্রভাবিত করে?",
+      "answer_bn": "জলবায়ু পরিবর্তনে বাংলাদেশে বর্ধিত বৃষ্টিপাত, সমুদ্রপৃষ্ঠের উচ্চতা বৃদ্ধি ও গ্রীষ্মমণ্ডলীয় ঘূর্ণিঝড় থেকে প্রাকৃতিক দুর্যোগ বাড়বে বলে আশা করা হচ্ছে। বাংলাদেশ জলবায়ু পরিবর্তনের সবচেয়ে ঝুঁকিপূর্ণ দেশগুলোর একটি হিসেবে স্বীকৃত।",
+      "question_en": "How does climate change affect Bangladesh?",
+      "answer_en": "Climate change is expected to increase natural hazards in Bangladesh from increased rainfall, rising sea levels and tropical cyclones. Bangladesh is recognised to be one of the countries most vulnerable to climate change.",
+      "source": "https://en.wikipedia.org/wiki/Bangladesh"
+    },
+    {
+      "id": "geography-060",
+      "topic": "লবণাক্ততা",
+      "question_bn": "উপকূলে লবণাক্ততা কেন বাড়ছে?",
+      "answer_bn": "উপকূলীয় এলাকায়, বিশেষত দক্ষিণ-পশ্চিমে, পানি ও মাটির লবণাক্ততা বাড়ছে, কারণ উজানে নদী ও ভূগর্ভস্থ পানি তোলা হচ্ছে।",
+      "question_en": "Why is salinity rising on the coast?",
+      "answer_en": "Water and soil salinity is increasing in coastal areas, especially in the south-west, because river and groundwater are being drawn off upstream.",
+      "source": "https://en.wikipedia.org/wiki/Geography_of_Bangladesh"
+    },
+    {
+      "id": "geography-061",
+      "topic": "আর্সেনিক",
+      "question_bn": "বাংলাদেশে আর্সেনিক সমস্যা কী?",
+      "answer_bn": "বাংলাদেশের কিছু প্লাবনভূমি এলাকায় পানীয় জল ও সেচের জন্য ব্যবহৃত ভূগর্ভস্থ পানিতে প্রাকৃতিক আর্সেনিক ব্যাপকভাবে মিশে আছে।",
+      "question_en": "What is the arsenic problem in Bangladesh?",
+      "answer_en": "Groundwater used for drinking water and irrigation in Bangladesh is widely contaminated with naturally occurring arsenic in some floodplain areas.",
+      "source": "https://en.wikipedia.org/wiki/Geography_of_Bangladesh"
+    },
+    {
+      "id": "geography-062",
+      "topic": "বাঁধ",
+      "question_bn": "বাংলাদেশে বাঁধ কেন গুরুত্বপূর্ণ?",
+      "answer_bn": "বাংলাদেশে নদীর তীরে ও উপকূলীয় এলাকায় বন্যা নিয়ন্ত্রণের জন্য বাঁধ তৈরি করা হয়। এগুলো কৃষি ও অন্যান্য অর্থনৈতিক কর্মকাণ্ডের জন্য সুরক্ষিত পরিবেশ দেয়, আর বন্যা নিয়ন্ত্রণ কর্মসূচিতে তীর স্থিতিশীলকরণ ও ক্ষয়রোধী ব্যবস্থা নেওয়া হয়েছে।",
+      "question_en": "Why are embankments important in Bangladesh?",
+      "answer_en": "Embankments in Bangladesh are built along rivers and in coastal areas to control flooding. They provide a protected environment for agriculture and other economic activities, and the flood-control programme has used bank stabilisation and anti-erosive measures.",
+      "source": "https://en.banglapedia.org/index.php/Embankment"
+    },
+    {
+      "id": "geography-063",
+      "topic": "নদী ভাঙন",
+      "question_bn": "নদী ভাঙন কী?",
+      "answer_bn": "নদী ভাঙন হলো নদীর স্রোতে তীরের মাটি ক্ষয়ে যাওয়া। বাংলাদেশের অনেক মানুষ বন্যা, নদী ভাঙন ও ঘূর্ণিঝড়ের ঝুঁকিতে থাকা জমিতে বাস করে ও চাষাবাদ করে।",
+      "question_en": "What is river erosion?",
+      "answer_en": "River erosion is the washing away of riverbanks by the current. Many people in Bangladesh live and farm on land exposed to floods, riverbank erosion and cyclones.",
+      "source": "https://en.wikipedia.org/wiki/Geography_of_Bangladesh"
+    },
+    {
+      "id": "geography-064",
+      "topic": "মাছ চাষ",
+      "question_bn": "বাংলাদেশে মাছ কেন গুরুত্বপূর্ণ?",
+      "answer_bn": "মাছ বাংলাদেশের মানুষের প্রধান আমিষের উৎস, যা নদী থেকে পাওয়া যায়। পোশাকের পাশাপাশি চিংড়ি দেশের অন্যতম প্রধান রপ্তানি আয়ের উৎস।",
+      "question_en": "Why is fish important in Bangladesh?",
+      "answer_en": "Fish is an important source of protein for people in Bangladesh, provided by the rivers. Shrimp is one of the country's main export earners, along with garments.",
+      "source": "https://en.wikipedia.org/wiki/Geography_of_Bangladesh"
+    },
+    {
+      "id": "geography-065",
+      "topic": "ইলিশের আবাস",
+      "question_bn": "ইলিশ মাছ কোথায় পাওয়া যায়?",
+      "answer_bn": "ইলিশ বঙ্গোপসাগর ও মেঘনা-যমুনা নদীতে পাওয়া যায়। বর্ষায় ইলিশ ডিম পাড়তে নদীতে উঠে আসে। ইলিশ বাংলাদেশের জাতীয় মাছ।",
+      "question_en": "Where is hilsa fish found?",
+      "answer_en": "Hilsa is found in the Bay of Bengal and the Meghna-Jamuna rivers. In the monsoon hilsa swim upriver to spawn. Hilsa is the national fish of Bangladesh.",
+      "source": "https://en.wikipedia.org/wiki/Hilsa"
+    },
+    {
+      "id": "geography-066",
+      "topic": "চিংড়ি চাষ",
+      "question_bn": "বাংলাদেশে চিংড়ি চাষ কোথায় হয়?",
+      "answer_bn": "বাংলাদেশে চিংড়ি প্রধানত খুলনা, সাতক্ষীরা ও বাগেরহাটের উপকূলীয় এলাকায় ঘেরে চাষ হয়। 'সাদা সোনা' নামে পরিচিত চিংড়ি একসময় পোশাকের পর দেশের দ্বিতীয় বৃহত্তম রপ্তানি পণ্য ছিল।",
+      "question_en": "Where is shrimp farmed in Bangladesh?",
+      "answer_en": "Shrimp in Bangladesh is mainly farmed in ghers in the coastal areas of Khulna, Satkhira and Bagerhat. Shrimp, known as 'white gold', was once the country's second-biggest export earner after garments.",
+      "source": "https://www.nexorabd.org/article/bangladesh-shrimp-white-gold"
+    },
+    {
+      "id": "geography-067",
+      "topic": "আমের মৌসুম",
+      "question_bn": "বাংলাদেশে আম কখন পাকে?",
+      "answer_bn": "বাংলাদেশে আম গ্রীষ্মকালে, মে থেকে জুলাই মাসে পাকে। রাজশাহী ও চাঁপাইনবাবগঞ্জ আমের জন্য সবচেয়ে বিখ্যাত।",
+      "question_en": "When do mangoes ripen in Bangladesh?",
+      "answer_en": "Mangoes in Bangladesh ripen in summer, from May to July. Rajshahi and Chapainawabganj are the most famous mango-growing areas.",
+      "source": "https://otithi.brac.net/blog/mango-tourism-bangladesh"
+    },
+    {
+      "id": "geography-068",
+      "topic": "লিচু",
+      "question_bn": "বাংলাদেশে লিচু কোথায় বিখ্যাত?",
+      "answer_bn": "দিনাজপুর, রাজশাহী, যশোর ও খুলনা অঞ্চলে ভালো মানের লিচু হয়। এটি জুন ও জুলাই মাসে পাকে।",
+      "question_en": "Where is litchi famous in Bangladesh?",
+      "answer_en": "Good quality litchi is grown in Dinajpur, Rajshahi, Jessore and Khulna regions. It is harvested in June and July.",
+      "source": "https://en.banglapedia.org/index.php/Fruit"
+    },
+    {
+      "id": "geography-069",
+      "topic": "কাঁঠাল",
+      "question_bn": "কাঁঠাল সম্পর্কে কী জানা যায়?",
+      "answer_bn": "কাঁঠাল বাংলাদেশের জাতীয় ফল। এর ফল মে থেকে আগস্ট মাসে পাকে।",
+      "question_en": "What is known about jackfruit?",
+      "answer_en": "Jackfruit is the national fruit of Bangladesh. Its fruit ripens from May to August.",
+      "source": "https://en.banglapedia.org/index.php/Jackfruit"
+    },
+    {
+      "id": "geography-070",
+      "topic": "সুন্দরবনের প্রাণী",
+      "question_bn": "সুন্দরবনে কী কী প্রাণী আছে?",
+      "answer_bn": "সুন্দরবনে রয়েল বেঙ্গল টাইগার, চিত্রা হরিণ, বানর, কুমির, ডলফিন ও নানা পাখি আছে। এখানে সুন্দরী, গেওয়া ও গরান গাছ জন্মে।",
+      "question_en": "What animals live in the Sundarbans?",
+      "answer_en": "The Sundarbans has Royal Bengal tigers, spotted deer, monkeys, crocodiles, dolphins and many birds. Sundari, gewa and goran trees grow there.",
+      "source": "https://en.wikipedia.org/wiki/Sundarbans"
+    },
+    {
+      "id": "geography-071",
+      "topic": "রয়েল বেঙ্গল টাইগার",
+      "question_bn": "রয়েল বেঙ্গল টাইগার কোথায় থাকে?",
+      "answer_bn": "রয়েল বেঙ্গল টাইগার প্রধানত সুন্দরবনে থাকে। এটি বাংলাদেশের জাতীয় পশু।",
+      "question_en": "Where does the Royal Bengal tiger live?",
+      "answer_en": "The Royal Bengal tiger lives mainly in the Sundarbans. It is the national animal of Bangladesh.",
+      "source": "https://en.wikipedia.org/wiki/National_symbols_of_Bangladesh"
+    },
+    {
+      "id": "geography-072",
+      "topic": "জাতীয় পাখি",
+      "question_bn": "বাংলাদেশের জাতীয় পাখি কোনটি?",
+      "answer_bn": "বাংলাদেশের জাতীয় পাখি দোয়েল। এটি ছোট ও সুরেলা পাখি, যা দেশের সর্বত্র দেখা যায়।",
+      "question_en": "What is the national bird of Bangladesh?",
+      "answer_en": "The national bird of Bangladesh is the magpie robin, called doyel. It is a small melodious bird found all over the country.",
+      "source": "https://en.wikipedia.org/wiki/National_symbols_of_Bangladesh"
+    },
+    {
+      "id": "geography-073",
+      "topic": "জাতীয় ফুল",
+      "question_bn": "বাংলাদেশের জাতীয় ফুল কোনটি?",
+      "answer_bn": "বাংলাদেশের জাতীয় ফুল শাপলা। এটি জাতীয় প্রতীকেও আছে এবং দেশের অনেক নদীর প্রতীক।",
+      "question_en": "What is the national flower of Bangladesh?",
+      "answer_en": "The national flower of Bangladesh is the water lily, shapla. It appears in the national emblem and represents the many rivers of Bangladesh.",
+      "source": "https://en.wikipedia.org/wiki/National_symbols_of_Bangladesh"
+    },
+    {
+      "id": "geography-074",
+      "topic": "জাতীয় গাছ",
+      "question_bn": "বাংলাদেশের জাতীয় গাছ কোনটি?",
+      "answer_bn": "বাংলাদেশের জাতীয় গাছ আম গাছ (Mangifera indica)।",
+      "question_en": "What is the national tree of Bangladesh?",
+      "answer_en": "The national tree of Bangladesh is the mango tree (Mangifera indica).",
+      "source": "https://en.wikipedia.org/wiki/National_symbols_of_Bangladesh"
+    },
+    {
+      "id": "geography-075",
+      "topic": "পাহাড়ি জনগোষ্ঠী",
+      "question_bn": "পার্বত্য চট্টগ্রামে কারা বাস করে?",
+      "answer_bn": "পার্বত্য চট্টগ্রামে চাকমা, মারমা, ত্রিপুরা, ম্রো, তঞ্চঙ্গ্যা, লুসাইসহ বিভিন্ন আদিবাসী জনগোষ্ঠী বাস করে। তাদের নিজস্ব ভাষা ও সংস্কৃতি আছে।",
+      "question_en": "Who lives in the Chittagong Hill Tracts?",
+      "answer_en": "The Chittagong Hill Tracts are home to indigenous peoples including the Chakma, Marma, Tripura, Mro, Tanchangya and Lushai, each with their own language and culture.",
+      "source": "https://en.wikipedia.org/wiki/Chittagong_Hill_Tracts"
+    },
+    {
+      "id": "geography-076",
+      "topic": "বৈসাবি",
+      "question_bn": "বৈসাবি উৎসব কী?",
+      "answer_bn": "বৈসাবি হলো পার্বত্য চট্টগ্রামের আদিবাসী জনগোষ্ঠীর প্রধান উৎসব। চাকমাদের বিজু, মারমাদের সাংগ্রাই ও ত্রিপুরাদের বৈসুক মিলে বৈসাবি নামে পরিচিত এবং বাংলা নববর্ষের সময় পালিত হয়।",
+      "question_en": "What is the Boisabi festival?",
+      "answer_en": "Boisabi is the main festival of the indigenous peoples of the Chittagong Hill Tracts. The Chakma Bijhu, Marma Sangrai and Tripura Boisuk together form Boisabi, observed around the Bengali New Year.",
+      "source": "https://en.banglapedia.org/index.php/Vaisabi"
+    },
+    {
+      "id": "geography-077",
+      "topic": "জাফলং",
+      "question_bn": "জাফলং কোথায়?",
+      "answer_bn": "জাফলং সিলেট জেলার গোয়াইনঘাটে অবস্থিত। এটি পাথর, পাহাড় ও নদীর জন্য পর্যটকদের কাছে জনপ্রিয় পর্যটনস্থান।",
+      "question_en": "Where is Jaflong?",
+      "answer_en": "Jaflong is in Gowainghat, Sylhet district. It is a popular tourist destination known for its stone collections, hills and rivers.",
+      "source": "https://en.wikipedia.org/wiki/Jaflong"
+    },
+    {
+      "id": "geography-078",
+      "topic": "লালাখাল",
+      "question_bn": "লালাখাল কেন বিখ্যাত?",
+      "answer_bn": "লালাখাল সিলেটের জৈন্তাপুরে অবস্থিত। এর নীল-সবুজ স্বচ্ছ পানির জন্য এটি বিখ্যাত।",
+      "question_en": "Why is Lalakhal famous?",
+      "answer_en": "Lalakhal is in Jaintiapur, Sylhet. It is famous for its blue-green clear water.",
+      "source": "https://en.wikipedia.org/wiki/Lalakhal"
+    },
+    {
+      "id": "geography-079",
+      "topic": "বিছানাকান্দি",
+      "question_bn": "বিছানাকান্দি কোথায়?",
+      "answer_bn": "বিছানাকান্দি সিলেটের গোয়াইনঘাটে অবস্থিত। এখানে পাহাড়ি ঝরনার স্বচ্ছ পানি ও পাথরের উপর দিয়ে হাঁটা যায়।",
+      "question_en": "Where is Bichanakandi?",
+      "answer_en": "Bichanakandi is in Gowainghat, Sylhet. Visitors can walk over stones in the clear water of hill streams there.",
+      "source": "https://unb.com.bd/category/Lifestyle/discover-bisnakandi-your-ultimate-travel-guide-to-sylhets-tourism-hotspot/136435"
+    },
+    {
+      "id": "geography-080",
+      "topic": "শ্রীমঙ্গল",
+      "question_bn": "শ্রীমঙ্গল কেন বিখ্যাত?",
+      "answer_bn": "শ্রীমঙ্গল মৌলভীবাজার জেলায় অবস্থিত এবং 'চায়ের রাজধানী' নামে পরিচিত। এখানে অনেক চা বাগান আছে এবং এটি চা ক্ষেতের জন্য সবচেয়ে বিখ্যাত।",
+      "question_en": "Why is Srimangal famous?",
+      "answer_en": "Srimangal in Moulvibazar district is known as the 'tea capital' of Bangladesh. It has many tea gardens and is most famous for its tea fields.",
+      "source": "https://en.wikipedia.org/wiki/Sreemangal"
+    },
+    {
+      "id": "geography-081",
+      "topic": "লাউয়াছড়া",
+      "question_bn": "লাউয়াছড়া জাতীয় উদ্যান কোথায়?",
+      "answer_bn": "লাউয়াছড়া জাতীয় উদ্যান মৌলভীবাজার জেলার কমলগঞ্জে অবস্থিত। এটি উল্লুকসহ নানা বন্যপ্রাণীর আবাসস্থল।",
+      "question_en": "Where is Lawachara National Park?",
+      "answer_en": "Lawachara National Park is in Kamalganj, Moulvibazar district. It is home to hoolock gibbons and other wildlife.",
+      "source": "https://en.wikipedia.org/wiki/Lawachara_National_Park"
+    },
+    {
+      "id": "geography-082",
+      "topic": "বঙ্গোপসাগর",
+      "question_bn": "বঙ্গোপসাগর কোথায়?",
+      "answer_bn": "বঙ্গোপসাগর ভারত মহাসাগরের উত্তর-পূর্ব অংশে অবস্থিত একটি উপসাগর। বাংলাদেশের দক্ষিণ উপকূল এই উপসাগরের তীরে।",
+      "question_en": "Where is the Bay of Bengal?",
+      "answer_en": "The Bay of Bengal is a bay in the north-eastern part of the Indian Ocean. Bangladesh's southern coast lies on this bay.",
+      "source": "https://en.wikipedia.org/wiki/Bay_of_Bengal"
+    },
+    {
+      "id": "geography-083",
+      "topic": "সোয়াচ অব নো গ্রাউন্ড",
+      "question_bn": "সোয়াচ অব নো গ্রাউন্ড কী?",
+      "answer_bn": "সোয়াচ অব নো গ্রাউন্ড সুন্দরবনের দক্ষিণে বঙ্গোপসাগরে অবস্থিত একটি গভীর সমুদ্রখাদ। এটি ডলফিন ও ব্রাইডস তিমির গুরুত্বপূর্ণ আবাসস্থল।",
+      "question_en": "What is the Swatch of No Ground?",
+      "answer_en": "The Swatch of No Ground is a deep sea canyon south of the Sundarbans, in the Bay of Bengal. It is an important habitat for dolphins and Bryde's whales.",
+      "source": "https://en.wikipedia.org/wiki/Bengal_Fan"
+    },
+    {
+      "id": "geography-084",
+      "topic": "ভোলা দ্বীপ",
+      "question_bn": "ভোলা দ্বীপ কী?",
+      "answer_bn": "ভোলা বাংলাদেশের বৃহত্তম দ্বীপ। এটি বরিশাল বিভাগে মেঘনা নদীর মোহনায় অবস্থিত।",
+      "question_en": "What is Bhola Island?",
+      "answer_en": "Bhola is the largest island of Bangladesh. It lies in Barisal division at the mouth of the Meghna River.",
+      "source": "https://en.wikipedia.org/wiki/Bhola_Island"
+    },
+    {
+      "id": "geography-085",
+      "topic": "মনপুরা",
+      "question_bn": "মনপুরা দ্বীপ কোথায়?",
+      "answer_bn": "মনপুরা ভোলা জেলার একটি দ্বীপ। এটি বঙ্গোপসাগরের উত্তরাংশে মেঘনা নদীর মোহনায় অবস্থিত।",
+      "question_en": "Where is Manpura Island?",
+      "answer_en": "Manpura is an island in Bhola district, in the northern Bay of Bengal, at the mouth of the Meghna River.",
+      "source": "https://en.wikipedia.org/wiki/Manpura_Island"
+    },
+    {
+      "id": "geography-086",
+      "topic": "পতেঙ্গা",
+      "question_bn": "পতেঙ্গা সমুদ্রসৈকত কোথায়?",
+      "answer_bn": "পতেঙ্গা বঙ্গোপসাগরের একটি সমুদ্রসৈকত, চট্টগ্রাম শহর থেকে ১৪ কিলোমিটার দক্ষিণে কর্ণফুলী নদীর মোহনার কাছে অবস্থিত।",
+      "question_en": "Where is Patenga beach?",
+      "answer_en": "Patenga is a sea beach on the Bay of Bengal, 14 kilometres south of Chattogram city, near the mouth of the Karnaphuli River.",
+      "source": "https://en.wikipedia.org/wiki/Patenga"
+    },
+    {
+      "id": "geography-087",
+      "topic": "ফয়েজ লেক",
+      "question_bn": "ফয়েজ লেক কোথায়?",
+      "answer_bn": "ফয়েজ লেক চট্টগ্রাম শহরে অবস্থিত একটি কৃত্রিম হ্রদ। এটি ১৯২৪ সালে রেলওয়ে কলোনির পানির জন্য তৈরি করা হয় এবং রেলওয়ে প্রকৌশলী ফয়ের নামে এর নামকরণ হয়।",
+      "question_en": "Where is Foy's Lake?",
+      "answer_en": "Foy's Lake is an artificial lake in Chattogram city. It was created in 1924 for the railway colony, and named after railway engineer Foy.",
+      "source": "https://en.wikipedia.org/wiki/Foy's_Lake"
+    },
+    {
+      "id": "geography-088",
+      "topic": "বঙ্গবন্ধু সেতু",
+      "question_bn": "বঙ্গবন্ধু সেতু কোথায়?",
+      "answer_bn": "বঙ্গবন্ধু সেতু (যমুনা সেতু) যমুনা নদীর উপর অবস্থিত। এটি ১৯৯৮ সালে চালু হয় এবং উত্তরবঙ্গকে ঢাকার সঙ্গে যুক্ত করে।",
+      "question_en": "Where is the Bangabandhu Bridge?",
+      "answer_en": "The Bangabandhu Bridge (Jamuna Bridge) crosses the Jamuna River. It opened in 1998 and connects northern Bangladesh with Dhaka.",
+      "source": "https://en.banglapedia.org/index.php?title=Bangabandhu_Jamuna_Multipurpose_Bridge"
+    },
+    {
+      "id": "geography-089",
+      "topic": "হার্ডিঞ্জ সেতু",
+      "question_bn": "হার্ডিঞ্জ সেতু কোথায়?",
+      "answer_bn": "হার্ডিঞ্জ সেতু পাবনা জেলার ঈশ্বরদীতে পদ্মা নদীর উপর অবস্থিত একটি রেল সেতু। এটি ১৯১৫ সালে চালু হয়।",
+      "question_en": "Where is the Hardinge Bridge?",
+      "answer_en": "The Hardinge Bridge is a railway bridge over the Padma River at Ishwardi in Pabna district. It opened in 1915.",
+      "source": "https://en.wikipedia.org/wiki/Hardinge_Bridge"
+    },
+    {
+      "id": "geography-090",
+      "topic": "কৃষি মৌসুম",
+      "question_bn": "বাংলাদেশে ধানের তিন মৌসুম কী কী?",
+      "answer_bn": "বাংলাদেশে ধানের তিন মৌসুম হলো আউশ, আমন ও বোরো। আউশ গ্রীষ্মে, আমন বর্ষায় ও বোরো শীতকালে চাষ হয়।",
+      "question_en": "What are the three rice seasons in Bangladesh?",
+      "answer_en": "The three rice seasons in Bangladesh are Aus, Aman and Boro. Aus is grown in summer, Aman in the monsoon and Boro in winter.",
+      "source": "https://en.wikipedia.org/wiki/Rice_production_in_Bangladesh"
+    },
+    {
+      "id": "geography-091",
+      "topic": "সবজি চাষ",
+      "question_bn": "বাংলাদেশে শীতকালে কী কী সবজি হয়?",
+      "answer_bn": "বাংলাদেশে শীতকালে ফুলকপি, বাঁধাকপি, গাজর, টমেটো, শিম ও মুলা বেশি হয়। এগুলো রবি ফসল, যা শীতকালীন ফসল নামেও পরিচিত।",
+      "question_en": "Which vegetables grow in winter in Bangladesh?",
+      "answer_en": "In winter Bangladesh grows cauliflower, cabbage, carrots, tomatoes, beans and radish. These are rabi crops, also known as winter crops.",
+      "source": "https://en.wikipedia.org/wiki/Rabi_crop"
+    },
+    {
+      "id": "geography-092",
+      "topic": "পাট চাষ",
+      "question_bn": "বাংলাদেশে পাট কোথায় চাষ হয়?",
+      "answer_bn": "বাংলাদেশে পাট প্রধানত ফরিদপুর, টাঙ্গাইল ও যশোর অঞ্চলে চাষ হয়। পাট বর্ষার আগে বোনা হয় এবং বর্ষায় কাটা হয়।",
+      "question_en": "Where is jute grown in Bangladesh?",
+      "answer_en": "Jute in Bangladesh is mainly grown in Faridpur, Tangail and Jashore regions. It is sown before the monsoon and harvested during it.",
+      "source": "https://en.banglapedia.org/index.php/Jute"
+    },
+    {
+      "id": "geography-093",
+      "topic": "গরমের ফল",
+      "question_bn": "বাংলাদেশে গ্রীষ্মের ফল কী কী?",
+      "answer_bn": "বাংলাদেশে গ্রীষ্মে আম, কাঁঠাল, লিচু, জাম, তরমুজ ও আনারস পাওয়া যায়। আম ও কাঁঠাল সবচেয়ে জনপ্রিয় গ্রীষ্মের ফল।",
+      "question_en": "What are the summer fruits of Bangladesh?",
+      "answer_en": "In summer Bangladesh has mangoes, jackfruit, litchi, jamun, watermelon and pineapple. Mango and jackfruit are the most popular summer fruits.",
+      "source": "https://www.mediabangladesh.net/season-fruits-bangladesh/"
+    },
+    {
+      "id": "geography-094",
+      "topic": "শীতের ফল",
+      "question_bn": "বাংলাদেশে শীতে কী কী ফল পাওয়া যায়?",
+      "answer_bn": "বাংলাদেশে শীতে কমলা, বরই, জাম্বুরা ও আমড়া পাওয়া যায়। এছাড়া শীতে খেজুরের রস ও পিঠা খুব জনপ্রিয়।",
+      "question_en": "Which fruits are available in winter in Bangladesh?",
+      "answer_en": "In winter Bangladesh has oranges, jujube, pomelo and hog-plums. Date palm sap and pitha (rice cakes) are also very popular in winter.",
+      "source": "https://today.thefinancialexpress.com.bd/print/the-season-of-events-and-entertainment-1545230577"
+    },
+    {
+      "id": "geography-095",
+      "topic": "নদীবন্দর",
+      "question_bn": "বাংলাদেশের প্রধান নদীবন্দর কোনটি?",
+      "answer_bn": "নারায়ণগঞ্জ বাংলাদেশের একটি নদীবন্দর, যা শীতলক্ষ্যা নদীর তীরে অবস্থিত। এছাড়া বরিশাল, চাঁদপুর ও খুলনাও নদীবন্দর।",
+      "question_en": "What is the main river port of Bangladesh?",
+      "answer_en": "Narayanganj is an inland river port of Bangladesh, on the Shitalakshya river. Barisal, Chandpur and Khulna are also inland river ports.",
+      "source": "https://en.wikipedia.org/wiki/List_of_ports_in_Bangladesh"
+    },
+    {
+      "id": "geography-096",
+      "topic": "সমুদ্রবন্দর",
+      "question_bn": "বাংলাদেশে কয়টি সমুদ্রবন্দর আছে?",
+      "answer_bn": "বাংলাদেশের প্রধান সমুদ্রবন্দর চট্টগ্রাম ও মংলা এবং পায়রা একটি ছোট সমুদ্রবন্দর।",
+      "question_en": "How many seaports are there in Bangladesh?",
+      "answer_en": "Bangladesh's major seaports are Chattogram and Mongla, and Payra is a minor seaport.",
+      "source": "https://en.wikipedia.org/wiki/List_of_ports_in_Bangladesh"
+    },
+    {
+      "id": "geography-097",
+      "topic": "আবহাওয়া অধিদপ্তর",
+      "question_bn": "বাংলাদেশ আবহাওয়া অধিদপ্তর কী করে?",
+      "answer_bn": "বাংলাদেশ আবহাওয়া অধিদপ্তর আবহাওয়ার পূর্বাভাস দেয়, ঘূর্ণিঝড়ের সতর্কতা জারি করে এবং ভূমিকম্প ও সুনামির সতর্কতা দেয়।",
+      "question_en": "What does the Bangladesh Meteorological Department do?",
+      "answer_en": "The Bangladesh Meteorological Department gives weather forecasts, issues cyclone warnings, and warns about earthquakes and tsunamis.",
+      "source": "http://img.nsmc.org.cn/PORTAL/NSMC/DOC/CONFERENCE/FYSUF/2019/25_Bangladesh.pdf"
+    },
+    {
+      "id": "geography-098",
+      "topic": "ছয় ঋতু",
+      "question_bn": "বাংলাদেশের ছয়টি ঐতিহ্যবাহী ঋতু কী কী?",
+      "answer_bn": "ঐতিহ্যগতভাবে বাংলা পঞ্জিকা অনুযায়ী বাংলাদেশে ছয়টি ঋতু আছে: গ্রীষ্ম (বৈশাখ-জ্যৈষ্ঠ), বর্ষা (আষাঢ়-শ্রাবণ), শরৎ (ভাদ্র-আশ্বিন), হেমন্ত (কার্তিক-অগ্রহায়ণ), শীত (পৌষ-মাঘ) ও বসন্ত (ফাল্গুন-চৈত্র)।",
+      "question_en": "What are the six traditional seasons of Bangladesh?",
+      "answer_en": "Traditionally, the Bengali calendar divides the year in Bangladesh into six seasons: Grishmo/summer (Boishakh-Joishtho), Borsha/monsoon (Asharh-Shrabon), Shorot/autumn (Bhadro-Ashwin), Hemonto/late autumn (Kartik-Agrahayan), Sheet/winter (Poush-Magh) and Boshonto/spring (Falgun-Chaitra).",
+      "source": "https://en.banglapedia.org/index.php/Season"
+    },
+    {
+      "id": "geography-099",
+      "topic": "জলবায়ু সহনশীলতা",
+      "question_bn": "বিশ্বব্যাংক বাংলাদেশের জলবায়ু সহনশীলতায় কী সহায়তা দেয়?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী দুর্যোগ ও জলবায়ু ঝুঁকি মোকাবিলায় ১.৪ বিলিয়ন মার্কিন ডলার সহায়তায় আশ্রয়কেন্দ্র, রাস্তা, বাঁধ ও বনায়নের মাধ্যমে প্রায় ৬৭ লাখ মানুষের সহনশীলতা বেড়েছে।",
+      "question_en": "How does the World Bank help Bangladesh's climate resilience?",
+      "answer_en": "According to the World Bank, $1.4 billion has strengthened resilience for about 6.7 million people through shelters, roads, embankments and afforestation.",
+      "source": "https://www.worldbank.org/en/country/bangladesh/overview"
+    },
+    {
+      "id": "geography-100",
+      "topic": "সৌরবিদ্যুৎ",
+      "question_bn": "বাংলাদেশে সৌরবিদ্যুৎ কেমন ব্যবহৃত হয়?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী আইডিএ সহায়তায় সৌর হোম সিস্টেম, সৌর সেচ পাম্প ও সৌর মিনি-গ্রিডসহ নবায়নযোগ্য উৎস থেকে ১৮৫ মেগাওয়াট বিদ্যুৎ যুক্ত হয়েছে।",
+      "question_en": "How is solar power used in Bangladesh?",
+      "answer_en": "According to the World Bank, IDA support has added 185 MW through renewables, including solar home systems, solar irrigation pumps and solar mini-grids.",
+      "source": "https://www.worldbank.org/en/country/bangladesh/overview"
+    },
+    {
+      "id": "geography-101",
+      "topic": "বন সংরক্ষণ",
+      "question_bn": "বাংলাদেশে বন সংরক্ষণে কী করা হচ্ছে?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী পরিবেশ উদ্যোগে ২,৫৫,০০০ হেক্টর বন উন্নত হয়েছে এবং ৩৪টি জেলায় ২৪ লাখ বননির্ভর মানুষ উপকৃত হয়েছে।",
+      "question_en": "What is being done for forest conservation in Bangladesh?",
+      "answer_en": "According to the World Bank, environmental initiatives have improved 255,000 hectares of forest and supported 2.4 million forest-dependent people across 34 districts.",
+      "source": "https://www.worldbank.org/en/country/bangladesh/overview"
+    },
+    {
+      "id": "geography-102",
+      "topic": "নিরাপদ পানি",
+      "question_bn": "বাংলাদেশে নিরাপদ পানির ব্যবস্থা কেমন?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী পানি ও স্যানিটেশন প্রকল্পে ১২ লাখের বেশি মানুষ নিরাপদ পানি পেয়েছে এবং ৩৩ লাখ মানুষের স্যানিটেশন উন্নত হয়েছে।",
+      "question_en": "How is safe water provided in Bangladesh?",
+      "answer_en": "According to the World Bank, water and sanitation projects have provided safe water to over 1.2 million people and improved sanitation for 3.3 million.",
+      "source": "https://www.worldbank.org/en/country/bangladesh/overview"
+    },
+    {
+      "id": "geography-103",
+      "topic": "কৃষি কর্মসংস্থান",
+      "question_bn": "বাংলাদেশে কৃষিতে কত মানুষ কাজ করে?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী বাংলাদেশের জনসংখ্যার প্রায় অর্ধেক কৃষিতে কাজ করে। বিশ্বব্যাংক প্রকল্পে ২০ লাখ খামার পরিবারকে সহায়তা দেওয়া হচ্ছে।",
+      "question_en": "How many people work in agriculture in Bangladesh?",
+      "answer_en": "According to the World Bank, agriculture employs nearly half the population of Bangladesh. World Bank projects support two million farm households.",
+      "source": "https://www.worldbank.org/en/country/bangladesh/overview"
+    },
+    {
+      "id": "geography-104",
+      "topic": "পরিসংখ্যান ব্যুরো",
+      "question_bn": "বাংলাদেশ পরিসংখ্যান ব্যুরো (বিবিএস) কী করে?",
+      "answer_bn": "বাংলাদেশ পরিসংখ্যান ব্যুরো দেশের জাতীয় পরিসংখ্যান সংস্থা। এটি জনশুমারি ও বিভিন্ন জরিপ পরিচালনা করে এবং জনসংখ্যা ও জাতীয় আয়সহ অর্থনীতির সব খাতের পরিসংখ্যান সংগ্রহ, সংকলন, বিশ্লেষণ ও প্রকাশ করে।",
+      "question_en": "What does the Bangladesh Bureau of Statistics (BBS) do?",
+      "answer_en": "The Bangladesh Bureau of Statistics is the national statistics agency. It conducts the population census and surveys, and collects, compiles, analyses and publishes statistics of all sectors of the economy, including population and national income.",
+      "source": "https://en.banglapedia.org/index.php?title=Bangladesh_Bureau_of_Statistics"
+    },
+    {
+      "id": "geography-105",
+      "topic": "খোলা তথ্য",
+      "question_bn": "data.gov.bd কী?",
+      "answer_bn": "data.gov.bd হলো বাংলাদেশের খোলা তথ্য (ওপেন ডেটা) পোর্টাল। এখানে কৃষি, স্বাস্থ্য, শিক্ষা, অর্থনীতি ও জনসংখ্যাসহ নানা বিষয়ের সরকারি ডেটাসেট পাওয়া যায়।",
+      "question_en": "What is data.gov.bd?",
+      "answer_en": "data.gov.bd is Bangladesh's open data portal, where government datasets on agriculture, health, education, the economy, population and more are available.",
+      "source": "https://data.gov.bd"
+    },
+    {
+      "id": "geography-106",
+      "topic": "জাতীয় তথ্য বাতায়ন সেবা",
+      "question_bn": "জাতীয় তথ্য বাতায়ন থেকে কী সেবা পাওয়া যায়?",
+      "answer_bn": "জাতীয় তথ্য বাতায়ন (bangladesh.gov.bd) থেকে ইউটিলিটি বিল, অনলাইন আবেদন, পাসপোর্ট ও ভিসা, জমি সেবা, পরীক্ষার ফল, চাকরির তথ্য ও আয়করসহ নানা সরকারি সেবার তথ্য পাওয়া যায়।",
+      "question_en": "What services are available through the National Portal?",
+      "answer_en": "The National Portal (bangladesh.gov.bd) provides information on utility bills, online applications, passport and visa services, land services, exam results, job information, income tax and more.",
+      "source": "https://bangladesh.gov.bd"
+    },
+    {
+      "id": "geography-107",
+      "topic": "সুন্দরবন বিশ্ব ঐতিহ্য এলাকা",
+      "question_bn": "সুন্দরবনের বিশ্ব ঐতিহ্য এলাকা কত বড়?",
+      "answer_bn": "ইউনেস্কোর তালিকায় সুন্দরবনের বিশ্ব ঐতিহ্য এলাকা ১,৩৯,৫০০ হেক্টর। ১৯৯৭ সালে এটি প্রাকৃতিক স্থান হিসেবে তালিকাভুক্ত হয়।",
+      "question_en": "How large is the Sundarbans World Heritage property?",
+      "answer_en": "The Sundarbans World Heritage property covers 139,500 hectares. It was listed in 1997 as a natural site.",
+      "source": "https://en.wikipedia.org/wiki/Sundarbans"
+    },
+    {
+      "id": "geography-108",
+      "topic": "হাকালুকি হাওর",
+      "question_bn": "বাংলাদেশের সবচেয়ে বড় হাওর কোনটি?",
+      "answer_bn": "হাকালুকি হাওর বাংলাদেশের সবচেয়ে বড় হাওর। এর আয়তন প্রায় ১৮১.১৫ বর্গকিলোমিটার এবং এখানে ২৩৮টির বেশি ছোট-বড় বিল আছে।",
+      "question_en": "What is the largest haor in Bangladesh?",
+      "answer_en": "Hakaluki Haor is the largest haor in Bangladesh. It covers about 181.15 square kilometres and has more than 238 small, medium and large interconnecting beels.",
+      "source": "https://en.banglapedia.org/index.php/Hakaluki_Haor"
+    },
+    {
+      "id": "geography-109",
+      "topic": "হাকালুকি হাওরের বন্যা",
+      "question_bn": "বর্ষায় হাকালুকি হাওর কতটা প্লাবিত হয়?",
+      "answer_bn": "বর্ষায় হাকালুকি হাওরের পুরো এলাকা প্লাবিত হয়ে প্রায় ১৮,৩৮৩ হেক্টরে পরিণত হয় এবং পাঁচ মাস পর্যন্ত পানির নিচে থাকে।",
+      "question_en": "How much does Hakaluki Haor flood in the monsoon?",
+      "answer_en": "With the rains the whole Hakaluki Haor floods to about 18,383 hectares and stays under water for up to five months.",
+      "source": "https://en.banglapedia.org/index.php/Hakaluki_Haor"
+    },
+    {
+      "id": "geography-110",
+      "topic": "হাকালুকি হাওরের পাখি",
+      "question_bn": "হাকালুকি হাওরে কত প্রজাতির পাখি দেখা যায়?",
+      "answer_bn": "হাকালুকি হাওরে ৪১৭ প্রজাতির পাখি দেখা গেছে। এর মধ্যে ২৬টি প্রজাতি সম্পূর্ণভাবে বিপন্ন, ১০টি বিপন্ন ও ১৪টি চরম বিপন্ন।",
+      "question_en": "How many bird species are found in Hakaluki Haor?",
+      "answer_en": "417 species of birds have been spotted in Hakaluki Haor, of which 26 are totally threatened, 10 are endangered and 14 are critically endangered.",
+      "source": "https://en.banglapedia.org/index.php/Hakaluki_Haor"
+    },
+    {
+      "id": "geography-111",
+      "topic": "হাকালুকি হাওর সংরক্ষণ",
+      "question_bn": "হাকালুকি হাওরকে কখন সংকটাপন্ন এলাকা ঘোষণা করা হয়?",
+      "answer_bn": "১৯৯৯ সালে সরকার হাকালুকি হাওরকে পরিবেশ সংরক্ষণ আইনের অধীনে 'পরিবেশগত সংকটাপন্ন এলাকা' ঘোষণা করে। হাওরের আশেপাশে প্রায় দুই লাখ মানুষ বাস করে।",
+      "question_en": "When was Hakaluki Haor declared an Ecologically Critical Area?",
+      "answer_en": "In 1999 the Government of Bangladesh declared Hakaluki Haor an Ecologically Critical Area under the Bangladesh Environment Conservation Act. About 200,000 people live around the haor.",
+      "source": "https://en.banglapedia.org/index.php/Hakaluki_Haor"
+    },
+    {
+      "id": "geography-112",
+      "topic": "কাপ্তাই হ্রদ",
+      "question_bn": "বাংলাদেশের সবচেয়ে বড় কৃত্রিম হ্রদ কোনটি?",
+      "answer_bn": "কাপ্তাই হ্রদ বাংলাদেশের সবচেয়ে বড় কৃত্রিম মিঠাপানির জলাশয়। কর্ণফুলী নদীতে বাঁধ দিয়ে এটি তৈরি করা হয়েছে।",
+      "question_en": "What is the largest man-made lake in Bangladesh?",
+      "answer_en": "Kaptai Lake is the largest man-made freshwater body in Bangladesh. It was created by damming the Karnaphuli River.",
+      "source": "https://en.banglapedia.org/index.php/Kaptai_Lake"
+    },
+    {
+      "id": "geography-113",
+      "topic": "কাপ্তাই হ্রদের আয়তন",
+      "question_bn": "কাপ্তাই হ্রদ কত বড় ও কত গভীর?",
+      "answer_bn": "কাপ্তাই হ্রদের পৃষ্ঠের আয়তন ৫৮,৩০০ হেক্টর। এর গড় গভীরতা ৯ মিটার এবং সর্বোচ্চ গভীরতা ৩২ মিটার।",
+      "question_en": "How big and deep is Kaptai Lake?",
+      "answer_en": "Kaptai Lake has a surface area of 58,300 hectares. Its mean depth is 9 metres and its maximum depth is 32 metres.",
+      "source": "https://en.banglapedia.org/index.php/Kaptai_Lake"
+    },
+    {
+      "id": "geography-114",
+      "topic": "কাপ্তাই হ্রদের মাছ",
+      "question_bn": "কাপ্তাই হ্রদে বছরে কত মাছ উৎপাদিত হয়?",
+      "answer_bn": "কাপ্তাই হ্রদে বছরে গড়ে ৭,০০০ টনের বেশি মাছ উৎপাদিত হয়। এই মাছ স্থানীয় চাহিদা মেটায় এবং ঢাকাসহ দেশের অন্যান্য স্থানেও পাঠানো হয়।",
+      "question_en": "How much fish does Kaptai Lake produce each year?",
+      "answer_en": "Kaptai Lake produces on average more than 7,000 tons of fish a year. The fish meets local demand and is also supplied to Dhaka and other parts of the country.",
+      "source": "https://en.banglapedia.org/index.php/Kaptai_Lake"
+    },
+    {
+      "id": "geography-115",
+      "topic": "কাপ্তাই হ্রদের আকৃতি",
+      "question_bn": "কাপ্তাই হ্রদের আকৃতি কেমন?",
+      "answer_bn": "কাপ্তাই হ্রদ ইংরেজি 'H' অক্ষরের মতো আকৃতির। এর দুটি বাহু শুভলংয়ের কাছে একটি সরু গিরিপথে মিলিত হয়েছে।",
+      "question_en": "What shape is Kaptai Lake?",
+      "answer_en": "Kaptai Lake is H-shaped, with two arms joined by a narrow gorge near Shubalong.",
+      "source": "https://en.banglapedia.org/index.php/Kaptai_Lake"
+    },
+    {
+      "id": "geography-116",
+      "topic": "জনসংখ্যা বিশ্বে অবস্থান",
+      "question_bn": "জনসংখ্যায় বাংলাদেশ বিশ্বে কততম?",
+      "answer_bn": "বাংলাদেশ বিশ্বের অষ্টম জনবহুল দেশ, জনসংখ্যা প্রায় ১৮০ মিলিয়ন।",
+      "question_en": "What is Bangladesh's rank in world population?",
+      "answer_en": "Bangladesh is the eighth-most populous country in the world, with a population of almost 180 million.",
+      "source": "https://en.wikipedia.org/wiki/Bangladesh"
+    },
+    {
+      "id": "geography-117",
+      "topic": "জনঘনত্ব আদমশুমারি",
+      "question_bn": "২০২২ সালের আদমশুমারি অনুযায়ী বাংলাদেশের জনঘনত্ব কত?",
+      "answer_bn": "২০২২ সালের আদমশুমারি অনুযায়ী বাংলাদেশের জনঘনত্ব প্রতি বর্গকিলোমিটারে ১,১১৯ জন। ২০১১ সালে এটি ছিল ৯৭৬ জন।",
+      "question_en": "What is Bangladesh's population density according to the 2022 census?",
+      "answer_en": "According to the 2022 census, Bangladesh's population density is 1,119 people per square kilometre, up from 976 in 2011.",
+      "source": "https://thefinancialexpress.com.bd/economy/bangladesh-has-more-women-than-men"
+    },
+    {
+      "id": "geography-118",
+      "topic": "নারী-পুরুষ সংখ্যা",
+      "question_bn": "২০২২ সালের আদমশুমারিতে নারী ও পুরুষের সংখ্যা কেমন ছিল?",
+      "answer_bn": "২০২২ সালের আদমশুমারিতে নারীর সংখ্যা পুরুষের চেয়ে বেশি পাওয়া যায়। নারী ৮৫.৬৮ মিলিয়ন এবং পুরুষ ৮৪.১৩ মিলিয়ন।",
+      "question_en": "What did the 2022 census show about women and men?",
+      "answer_en": "The 2022 census counted more women than men: 85.68 million women and 84.13 million men.",
+      "source": "https://thefinancialexpress.com.bd/economy/bangladesh-has-more-women-than-men"
+    },
+    {
+      "id": "geography-119",
+      "topic": "শহর জনসংখ্যা",
+      "question_bn": "বাংলাদেশের কত শতাংশ মানুষ শহরে বাস করে?",
+      "answer_bn": "২০২৪ সালে বিশ্বব্যাংকের হিসাবে বাংলাদেশের প্রায় ৩২.৭ শতাংশ মানুষ শহরে বাস করে।",
+      "question_en": "What share of Bangladesh's people live in towns and cities?",
+      "answer_en": "According to the World Bank, about 32.7 per cent of Bangladesh's people lived in urban areas in 2024.",
+      "source": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=BD"
+    },
+    {
+      "id": "geography-120",
+      "topic": "জন্মহার",
+      "question_bn": "বাংলাদেশের প্রজনন হার কত?",
+      "answer_bn": "২০২৪ সালে বিশ্বব্যাংকের হিসাবে বাংলাদেশের প্রজনন হার প্রতি নারীতে ২.১৪টি সন্তান।",
+      "question_en": "What is Bangladesh's fertility rate?",
+      "answer_en": "According to the World Bank, Bangladesh's total fertility rate was 2.14 births per woman in 2024.",
+      "source": "https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=BD"
+    },
+    {
+      "id": "geography-121",
+      "topic": "মোট দেশজ উৎপাদন",
+      "question_bn": "বাংলাদেশের অর্থনীতি কত বড়?",
+      "answer_bn": "২০২৪ সালে বিশ্বব্যাংকের হিসাবে বাংলাদেশের মোট দেশজ উৎপাদন (জিডিপি) ছিল ৪৫০.১ বিলিয়ন ডলার।",
+      "question_en": "How big is Bangladesh's economy?",
+      "answer_en": "According to the World Bank, Bangladesh's GDP was 450.1 billion US dollars in 2024.",
+      "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=BD"
+    },
+    {
+      "id": "geography-122",
+      "topic": "মাথাপিছু আয়",
+      "question_bn": "বাংলাদেশের মাথাপিছু আয় কত?",
+      "answer_bn": "২০২৪ সালে বিশ্বব্যাংকের হিসাবে বাংলাদেশের মাথাপিছু আয় ছিল ২,৫৯৩ ডলার।",
+      "question_en": "What is Bangladesh's GDP per capita?",
+      "answer_en": "According to the World Bank, Bangladesh's GDP per capita was 2,593 US dollars in 2024.",
+      "source": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=BD"
+    },
+    {
+      "id": "geography-123",
+      "topic": "শিশুমৃত্যু হার",
+      "question_bn": "বাংলাদেশে শিশুমৃত্যুর হার কত?",
+      "answer_bn": "২০২৪ সালে বিশ্বব্যাংকের হিসাবে বাংলাদেশে প্রতি ১,০০০ জীবিত জন্মে শিশুমৃত্যুর হার ২৪.৪।",
+      "question_en": "What is the infant mortality rate in Bangladesh?",
+      "answer_en": "According to the World Bank, the infant mortality rate in Bangladesh was 24.4 per 1,000 live births in 2024.",
+      "source": "https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=BD"
+    },
+    {
+      "id": "geography-124",
+      "topic": "মাতৃমৃত্যু হার",
+      "question_bn": "বাংলাদেশে মাতৃমৃত্যুর হার কত?",
+      "answer_bn": "২০২৩ সালে বিশ্বব্যাংকের হিসাবে বাংলাদেশে প্রতি ১,০০,০০০ জীবিত জন্মে মাতৃমৃত্যুর হার ১১৫।",
+      "question_en": "What is the maternal mortality ratio in Bangladesh?",
+      "answer_en": "According to the World Bank, the maternal mortality ratio in Bangladesh was 115 per 100,000 live births in 2023.",
+      "source": "https://data.worldbank.org/indicator/SH.STA.MMRT?locations=BD"
+    },
+    {
+      "id": "geography-125",
+      "topic": "পার্বত্য চট্টগ্রাম আয়তন",
+      "question_bn": "পার্বত্য চট্টগ্রাম কত বড়?",
+      "answer_bn": "পার্বত্য চট্টগ্রামের আয়তন ১৩,২৯৫ বর্গকিলোমিটার। এখানে রাঙামাটি, খাগড়াছড়ি ও বান্দরবান — এই তিন পার্বত্য জেলা আছে।",
+      "question_en": "How large is the Chittagong Hill Tracts?",
+      "answer_en": "The Chittagong Hill Tracts cover 13,295 square kilometres in south-eastern Bangladesh. They comprise the three hill districts of Rangamati, Khagrachhari and Bandarban.",
+      "source": "https://today.thefinancialexpress.com.bd/features-analysis/chittagong-hill-tracts-land-people-and-culture"
+    },
+    {
+      "id": "geography-126",
+      "topic": "পার্বত্য চট্টগ্রাম জেলা বিভাজন",
+      "question_bn": "পার্বত্য চট্টগ্রাম কখন তিন জেলায় ভাগ হয়?",
+      "answer_bn": "পার্বত্য চট্টগ্রাম দীর্ঘদিন একটি জেলা ছিল। ১৯৮৪ সালে এটি রাঙামাটি, খাগড়াছড়ি ও বান্দরবান — এই তিন জেলায় ভাগ করা হয়।",
+      "question_en": "When was the Chittagong Hill Tracts divided into three districts?",
+      "answer_en": "The Chittagong Hill Tracts formed a single district until 1984, when they were divided into three districts: Rangamati, Khagrachhari and Bandarban.",
+      "source": "https://today.thefinancialexpress.com.bd/features-analysis/chittagong-hill-tracts-land-people-and-culture"
+    },
+    {
+      "id": "geography-127",
+      "topic": "বর্ষা বৃষ্টিপাত",
+      "question_bn": "বাংলাদেশের বৃষ্টির কতটা বর্ষাকালে হয়?",
+      "answer_bn": "বাংলাদেশের বৃষ্টির প্রায় ৮০ শতাংশ বর্ষাকালে হয়। ভারত মহাসাগর থেকে আর্দ্র বাতাস বয়ে আনা দক্ষিণ-পশ্চিম মৌসুমি বায়ু জুন থেকে সেপ্টেম্বর পর্যন্ত চলে।",
+      "question_en": "How much of Bangladesh's rain falls in the monsoon?",
+      "answer_en": "About 80 per cent of Bangladesh's rain falls during the monsoon season. The south-west monsoon, bringing moisture-bearing winds from the Indian Ocean, runs from June to September.",
+      "source": "https://en.wikipedia.org/wiki/Geography_of_Bangladesh"
+    }
+  ]
+}

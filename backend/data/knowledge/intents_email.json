@@ -1,0 +1,894 @@
+{
+  "version": "1.0",
+  "date": "2026-12-06",
+  "domain": "email reading, composing, sending, teacher mail, inbox organizing",
+  "language": "bn+en",
+  "counts": {
+    "total": 110
+  },
+  "sources": [
+    "630-feature registry: hidden_files/features-part-A..G.json (his agent's own feature list)"
+  ],
+  "entries": [
+    {
+      "id": "email-001",
+      "feature_id": "1",
+      "feature": "Smart Inbox Triage & Auto-Sort",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "আমার ইনবক্সটা গুছিয়ে দাও",
+      "text_en": "Tidy up my inbox for me"
+    },
+    {
+      "id": "email-002",
+      "feature_id": "1",
+      "feature": "Smart Inbox Triage & Auto-Sort",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "নতুন মেইলগুলো জরুরি আর সাধারণ আলাদা করে সাজাও",
+      "text_en": "Sort the new emails into urgent and normal"
+    },
+    {
+      "id": "email-003",
+      "feature_id": "1",
+      "feature": "Smart Inbox Triage & Auto-Sort",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "অপঠিত মেইলগুলো দেখাও",
+      "text_en": "Show me the unread emails"
+    },
+    {
+      "id": "email-004",
+      "feature_id": "1",
+      "feature": "Smart Inbox Triage & Auto-Sort",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "স্প্যাম মেইলগুলো আলাদা ফোল্ডারে সরাও",
+      "text_en": "Move the spam emails to a separate folder"
+    },
+    {
+      "id": "email-005",
+      "feature_id": "1",
+      "feature": "Smart Inbox Triage & Auto-Sort",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "বিলের মেইলগুলো এক জায়গায় রাখো",
+      "text_en": "Keep the bill emails together in one place"
+    },
+    {
+      "id": "email-006",
+      "feature_id": "2",
+      "feature": "Smart Reply Drafting",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "এই মেইলের উত্তর লিখে দাও",
+      "text_en": "Write a reply to this email"
+    },
+    {
+      "id": "email-007",
+      "feature_id": "2",
+      "feature": "Smart Reply Drafting",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "স্যারের মেইলের জবাবটা ড্রাফট করে দাও",
+      "text_en": "Draft a reply to sir's email"
+    },
+    {
+      "id": "email-008",
+      "feature_id": "2",
+      "feature": "Smart Reply Drafting",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "ক্লায়েন্টকে কী উত্তর দেব, লিখে দাও",
+      "text_en": "Write what I should reply to the client"
+    },
+    {
+      "id": "email-009",
+      "feature_id": "2",
+      "feature": "Smart Reply Drafting",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "এই মেইলের সংক্ষিপ্ত উত্তর বানিয়ে দাও",
+      "text_en": "Make a short reply to this email"
+    },
+    {
+      "id": "email-010",
+      "feature_id": "2",
+      "feature": "Smart Reply Drafting",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "ভদ্রভাবে না বলার একটা উত্তর লিখে দাও",
+      "text_en": "Write a polite reply saying no"
+    },
+    {
+      "id": "email-011",
+      "feature_id": "3",
+      "feature": "Email-to-Calendar Draft",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "মেইলের মিটিংয়ের তারিখটা ক্যালেন্ডারে যোগ করো",
+      "text_en": "Add the meeting date from the email to my calendar"
+    },
+    {
+      "id": "email-012",
+      "feature_id": "3",
+      "feature": "Email-to-Calendar Draft",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "এই মেইলে দেওয়া সময় অনুযায়ী ক্যালেন্ডারে একটা ইভেন্ট বানাও",
+      "text_en": "Create a calendar event based on the time given in this email"
+    },
+    {
+      "id": "email-013",
+      "feature_id": "3",
+      "feature": "Email-to-Calendar Draft",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "ইমেইল থেকে পরীক্ষার তারিখটা ক্যালেন্ডারে বসাও",
+      "text_en": "Put the exam date from the email onto the calendar"
+    },
+    {
+      "id": "email-014",
+      "feature_id": "4",
+      "feature": "WhatsApp Unread Message Summary",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "হোয়াটসঅ্যাপে না পড়া মেসেজগুলোর সারাংশ দাও",
+      "text_en": "Give me a summary of the unread WhatsApp messages"
+    },
+    {
+      "id": "email-015",
+      "feature_id": "4",
+      "feature": "WhatsApp Unread Message Summary",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "গ্রুপে কী কী আলোচনা হয়েছে, সংক্ষেপে বলো",
+      "text_en": "Tell me briefly what was discussed in the group"
+    },
+    {
+      "id": "email-016",
+      "feature_id": "4",
+      "feature": "WhatsApp Unread Message Summary",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "আজ সকালে হোয়াটসঅ্যাপে কী এসেছে?",
+      "text_en": "What came on WhatsApp this morning?"
+    },
+    {
+      "id": "email-017",
+      "feature_id": "5",
+      "feature": "Phishing & Scam Shield",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "এই মেইলটা কি প্রতারণামূলক? যাচাই করে দাও",
+      "text_en": "Is this email a scam? Check it for me"
+    },
+    {
+      "id": "email-018",
+      "feature_id": "5",
+      "feature": "Phishing & Scam Shield",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "সন্দেহজনক মেইলটা আসল কি না দেখো",
+      "text_en": "Check whether the suspicious email is genuine"
+    },
+    {
+      "id": "email-019",
+      "feature_id": "5",
+      "feature": "Phishing & Scam Shield",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "এই লিংকে ক্লিক করা নিরাপদ হবে?",
+      "text_en": "Is it safe to click this link?"
+    },
+    {
+      "id": "email-020",
+      "feature_id": "6",
+      "feature": "Newsletter Digest",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "এই সপ্তাহের নিউজলেটারগুলোর সারাংশ দাও",
+      "text_en": "Give me a summary of this week's newsletters"
+    },
+    {
+      "id": "email-021",
+      "feature_id": "6",
+      "feature": "Newsletter Digest",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "নিউজলেটার থেকে গুরুত্বপূর্ণ খবরগুলো বের করো",
+      "text_en": "Pull out the important news from the newsletters"
+    },
+    {
+      "id": "email-022",
+      "feature_id": "6",
+      "feature": "Newsletter Digest",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "আমার পছন্দের নিউজলেটারগুলো একসঙ্গে পড়ে শোনাও",
+      "text_en": "Read my favourite newsletters together for me"
+    },
+    {
+      "id": "email-023",
+      "feature_id": "7",
+      "feature": "Attachment Organizer",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "মেইলের অ্যাটাচমেন্টগুলো গুছিয়ে রাখো",
+      "text_en": "Organise the email attachments"
+    },
+    {
+      "id": "email-024",
+      "feature_id": "7",
+      "feature": "Attachment Organizer",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "স্যারের পাঠানো ফাইলগুলো এক ফোল্ডারে রাখো",
+      "text_en": "Keep the files sir sent in one folder"
+    },
+    {
+      "id": "email-025",
+      "feature_id": "7",
+      "feature": "Attachment Organizer",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "গত মাসের সব অ্যাটাচমেন্ট দেখাও",
+      "text_en": "Show me all of last month's attachments"
+    },
+    {
+      "id": "email-026",
+      "feature_id": "8",
+      "feature": "Follow-up Nudge",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "যে মেইলের উত্তর এখনো আসেনি, সেগুলো মনে করিয়ে দাও",
+      "text_en": "Remind me of the emails whose replies have not come yet"
+    },
+    {
+      "id": "email-027",
+      "feature_id": "8",
+      "feature": "Follow-up Nudge",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "তিন দিন হয়ে গেল উত্তর নেই, ফলো-আপ মেইল লিখে দাও",
+      "text_en": "It has been three days with no reply, write a follow-up email"
+    },
+    {
+      "id": "email-028",
+      "feature_id": "8",
+      "feature": "Follow-up Nudge",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "ক্লায়েন্টকে আবার মেইল করার সময় হয়েছে কি?",
+      "text_en": "Is it time to email the client again?"
+    },
+    {
+      "id": "email-029",
+      "feature_id": "9",
+      "feature": "Auto Out-of-Office & Leave Reply",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "ছুটিতে থাকার সময় অটো রিপ্লাই চালু করে দাও",
+      "text_en": "Turn on the auto-reply while I am on leave"
+    },
+    {
+      "id": "email-030",
+      "feature_id": "9",
+      "feature": "Auto Out-of-Office & Leave Reply",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "আমি আগামী সপ্তাহে ছুটিতে থাকব, অটো উত্তর লিখে দাও",
+      "text_en": "I will be on leave next week, write an auto reply"
+    },
+    {
+      "id": "email-031",
+      "feature_id": "9",
+      "feature": "Auto Out-of-Office & Leave Reply",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "অফিসের বাইরে থাকার মেসেজটা সাজিয়ে দাও",
+      "text_en": "Arrange the out-of-office message"
+    },
+    {
+      "id": "email-032",
+      "feature_id": "10",
+      "feature": "Smart Email Search in Natural Language",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "গত সপ্তাহে স্যারের পাঠানো মেইলটা খুঁজে দাও",
+      "text_en": "Find the email sir sent last week"
+    },
+    {
+      "id": "email-033",
+      "feature_id": "10",
+      "feature": "Smart Email Search in Natural Language",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "বিল সংক্রান্ত সব মেইল খুঁজে বের করো",
+      "text_en": "Find all the emails about bills"
+    },
+    {
+      "id": "email-034",
+      "feature_id": "10",
+      "feature": "Smart Email Search in Natural Language",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "গত মাসে রহিমের কাছ থেকে আসা মেইলগুলো দেখাও",
+      "text_en": "Show me the emails that came from Rahim last month"
+    },
+    {
+      "id": "email-035",
+      "feature_id": "10",
+      "feature": "Smart Email Search in Natural Language",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "অ্যাডমিশন সংক্রান্ত মেইলটা কোথায় আছে?",
+      "text_en": "Where is the email about admission?"
+    },
+    {
+      "id": "email-036",
+      "feature_id": "11",
+      "feature": "Voice Note to Email Draft",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "আমার ভয়েস নোট থেকে একটা মেইল লিখে দাও",
+      "text_en": "Write an email from my voice note"
+    },
+    {
+      "id": "email-037",
+      "feature_id": "11",
+      "feature": "Voice Note to Email Draft",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "ভয়েসে যা বললাম, সেটা দিয়ে স্যারকে মেইল করার খসড়া বানাও",
+      "text_en": "Make a draft email to sir from what I said in voice"
+    },
+    {
+      "id": "email-038",
+      "feature_id": "11",
+      "feature": "Voice Note to Email Draft",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "মুখে বলে মেইল লিখতে চাই",
+      "text_en": "I want to write an email by speaking"
+    },
+    {
+      "id": "email-039",
+      "feature_id": "12",
+      "feature": "Contact Auto-Update",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "স্যারের নতুন ফোন নম্বরটা সংরক্ষণ করো",
+      "text_en": "Save sir's new phone number"
+    },
+    {
+      "id": "email-040",
+      "feature_id": "12",
+      "feature": "Contact Auto-Update",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "ক্লায়েন্টের ইমেইল ঠিকানাটা আপডেট করো",
+      "text_en": "Update the client's email address"
+    },
+    {
+      "id": "email-041",
+      "feature_id": "12",
+      "feature": "Contact Auto-Update",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "আমার কন্টাক্ট তালিকাটা হালনাগাদ করো",
+      "text_en": "Update my contact list"
+    },
+    {
+      "id": "email-042",
+      "feature_id": "13",
+      "feature": "Priority Sender Alert",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "স্যারের মেইল এলেই আমাকে জানিও",
+      "text_en": "Let me know as soon as sir's email arrives"
+    },
+    {
+      "id": "email-043",
+      "feature_id": "13",
+      "feature": "Priority Sender Alert",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "বসের মেইল এলে সঙ্গে সঙ্গে সতর্ক করো",
+      "text_en": "Alert me immediately when my boss's email arrives"
+    },
+    {
+      "id": "email-044",
+      "feature_id": "13",
+      "feature": "Priority Sender Alert",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "গুরুত্বপূর্ণ কারও মেইল এলে আলাদা করে বলো",
+      "text_en": "Tell me separately when an important person's email arrives"
+    },
+    {
+      "id": "email-045",
+      "feature_id": "14",
+      "feature": "Bulk Unsubscribe Manager",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "অপ্রয়োজনীয় নিউজলেটার থেকে আনসাবস্ক্রাইব করো",
+      "text_en": "Unsubscribe me from the newsletters I don't need"
+    },
+    {
+      "id": "email-046",
+      "feature_id": "14",
+      "feature": "Bulk Unsubscribe Manager",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "যেসব মেইল আমি পড়ি না, সেগুলো থেকে সরে আসতে সাহায্য করো",
+      "text_en": "Help me unsubscribe from the emails I never read"
+    },
+    {
+      "id": "email-047",
+      "feature_id": "14",
+      "feature": "Bulk Unsubscribe Manager",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "স্প্যাম মেইল পাঠানো সাইটগুলো বন্ধ করে দাও",
+      "text_en": "Stop the sites that send spam emails"
+    },
+    {
+      "id": "email-048",
+      "feature_id": "15",
+      "feature": "Bill & Invoice Extractor",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "মেইল থেকে বিলের তথ্য বের করে দাও",
+      "text_en": "Extract the bill information from the email"
+    },
+    {
+      "id": "email-049",
+      "feature_id": "15",
+      "feature": "Bill & Invoice Extractor",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "ইনভয়েসের টাকার অঙ্ক আর শেষ তারিখটা দেখাও",
+      "text_en": "Show me the invoice amount and the last date"
+    },
+    {
+      "id": "email-050",
+      "feature_id": "15",
+      "feature": "Bill & Invoice Extractor",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "বিদ্যুৎ বিলের মেইলটা খুঁজে টাকাটা বলো",
+      "text_en": "Find the electricity bill email and tell me the amount"
+    },
+    {
+      "id": "email-051",
+      "feature_id": "16",
+      "feature": "Travel Booking Email Parser",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "ফ্লাইট বুকিংয়ের মেইলটা পড়ে তথ্যগুলো বের করো",
+      "text_en": "Read the flight booking email and pull out the details"
+    },
+    {
+      "id": "email-052",
+      "feature_id": "16",
+      "feature": "Travel Booking Email Parser",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "হোটেল বুকিংয়ের মেইল থেকে চেক-ইনের তারিখটা বলো",
+      "text_en": "Tell me the check-in date from the hotel booking email"
+    },
+    {
+      "id": "email-053",
+      "feature_id": "16",
+      "feature": "Travel Booking Email Parser",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "টিকিটের মেইলটা দেখে যাত্রার সময় জানাও",
+      "text_en": "Check the ticket email and tell me the journey time"
+    },
+    {
+      "id": "email-054",
+      "feature_id": "17",
+      "feature": "Job Application Tracker",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "আমি কয়টা চাকরিতে আবেদন করেছি, দেখাও",
+      "text_en": "Show me how many jobs I have applied for"
+    },
+    {
+      "id": "email-055",
+      "feature_id": "17",
+      "feature": "Job Application Tracker",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "কোন কোন চাকরির উত্তর এসেছে?",
+      "text_en": "Which jobs have replied?"
+    },
+    {
+      "id": "email-056",
+      "feature_id": "17",
+      "feature": "Job Application Tracker",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "আবেদন করা চাকরিগুলোর অবস্থা জানাও",
+      "text_en": "Tell me the status of the jobs I applied for"
+    },
+    {
+      "id": "email-057",
+      "feature_id": "18",
+      "feature": "Bengali-English Translation Reply",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "বাংলা মেইলের উত্তর ইংরেজিতে লিখে দাও",
+      "text_en": "Write the reply to the Bengali email in English"
+    },
+    {
+      "id": "email-058",
+      "feature_id": "18",
+      "feature": "Bengali-English Translation Reply",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "ইংরেজি মেইলটার উত্তর বাংলায় লিখো",
+      "text_en": "Write the reply to the English email in Bengali"
+    },
+    {
+      "id": "email-059",
+      "feature_id": "18",
+      "feature": "Bengali-English Translation Reply",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "এই মেইলটা বাংলায় অনুবাদ করে উত্তর লিখে দাও",
+      "text_en": "Translate this email into Bengali and write a reply"
+    },
+    {
+      "id": "email-060",
+      "feature_id": "19",
+      "feature": "Email Tone Fixer",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "মেইলটা আরও ভদ্র করে লিখে দাও",
+      "text_en": "Rewrite the email more politely"
+    },
+    {
+      "id": "email-061",
+      "feature_id": "19",
+      "feature": "Email Tone Fixer",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "এই মেইলের ভাষাটা আরও পেশাদার করো",
+      "text_en": "Make the language of this email more professional"
+    },
+    {
+      "id": "email-062",
+      "feature_id": "19",
+      "feature": "Email Tone Fixer",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "মেইলটা বন্ধুসুলভভাবে লিখে দাও",
+      "text_en": "Write the email in a friendly tone"
+    },
+    {
+      "id": "email-063",
+      "feature_id": "20",
+      "feature": "Scheduled Send Preview",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "মেইলটা আগামীকাল সকালে পাঠানোর ব্যবস্থা করো",
+      "text_en": "Arrange to send the email tomorrow morning"
+    },
+    {
+      "id": "email-064",
+      "feature_id": "20",
+      "feature": "Scheduled Send Preview",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "মেইল পাঠানোর আগে একবার দেখিয়ে দাও",
+      "text_en": "Show me the email once before sending it"
+    },
+    {
+      "id": "email-065",
+      "feature_id": "20",
+      "feature": "Scheduled Send Preview",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "সোমবার সকাল ৯টায় এই মেইলটা পাঠিয়ে দিও",
+      "text_en": "Send this email on Monday at 9am"
+    },
+    {
+      "id": "email-066",
+      "feature_id": "21",
+      "feature": "Duplicate Thread Merger",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "একই বিষয়ের মেইলগুলো একসঙ্গে করে দাও",
+      "text_en": "Merge the emails on the same topic together"
+    },
+    {
+      "id": "email-067",
+      "feature_id": "21",
+      "feature": "Duplicate Thread Merger",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "ডুপ্লিকেট মেইলগুলো সরিয়ে ফেলো",
+      "text_en": "Remove the duplicate emails"
+    },
+    {
+      "id": "email-068",
+      "feature_id": "21",
+      "feature": "Duplicate Thread Merger",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "একই মেইল দুইবার এসেছে, একটা মুছে দাও",
+      "text_en": "The same email came twice, delete one"
+    },
+    {
+      "id": "email-069",
+      "feature_id": "22",
+      "feature": "Document Expiry Alert from Email",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "মেইলে পাসপোর্টের মেয়াদ শেষের কোনো সতর্কবার্তা এসেছে কি?",
+      "text_en": "Has any passport expiry alert come in the email?"
+    },
+    {
+      "id": "email-070",
+      "feature_id": "22",
+      "feature": "Document Expiry Alert from Email",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "মেইল থেকে কাগজপত্রের মেয়াদের তথ্য বের করো",
+      "text_en": "Extract the document expiry information from the email"
+    },
+    {
+      "id": "email-071",
+      "feature_id": "23",
+      "feature": "Unified Social Media DM Inbox",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "সব সোশ্যাল মিডিয়ার মেসেজ এক জায়গায় দেখাও",
+      "text_en": "Show me all the social media messages in one place"
+    },
+    {
+      "id": "email-072",
+      "feature_id": "23",
+      "feature": "Unified Social Media DM Inbox",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "ফেসবুক আর ইনস্টাগ্রামের মেসেজ একসঙ্গে দেখতে চাই",
+      "text_en": "I want to see Facebook and Instagram messages together"
+    },
+    {
+      "id": "email-073",
+      "feature_id": "23",
+      "feature": "Unified Social Media DM Inbox",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "কে কে আমাকে মেসেজ পাঠিয়েছে, দেখাও",
+      "text_en": "Show me who has messaged me"
+    },
+    {
+      "id": "email-074",
+      "feature_id": "24",
+      "feature": "Voicemail & Missed Call Summary",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "মিসড কলের তালিকা দেখাও",
+      "text_en": "Show me the missed calls list"
+    },
+    {
+      "id": "email-075",
+      "feature_id": "24",
+      "feature": "Voicemail & Missed Call Summary",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "ভয়েসমেইলে কী বলা হয়েছে, সংক্ষেপে বলো",
+      "text_en": "Tell me briefly what was said in the voicemail"
+    },
+    {
+      "id": "email-076",
+      "feature_id": "24",
+      "feature": "Voicemail & Missed Call Summary",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "আজ কে কে ফোন করেছিল?",
+      "text_en": "Who called today?"
+    },
+    {
+      "id": "email-077",
+      "feature_id": "25",
+      "feature": "Emergency Contact Auto-Notify",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "জরুরি অবস্থায় পরিবারকে জানানোর ব্যবস্থা করো",
+      "text_en": "Arrange to notify my family in an emergency"
+    },
+    {
+      "id": "email-078",
+      "feature_id": "25",
+      "feature": "Emergency Contact Auto-Notify",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "বিপদে পড়লে বাবাকে স্বয়ংক্রিয়ভাবে জানিয়ে দিও",
+      "text_en": "If I am in danger, automatically let my father know"
+    },
+    {
+      "id": "email-079",
+      "feature_id": "226",
+      "feature": "Email Drafting & Auto-Reply Draft",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "একটা ফরমাল মেইল লিখে দাও",
+      "text_en": "Write a formal email for me"
+    },
+    {
+      "id": "email-080",
+      "feature_id": "226",
+      "feature": "Email Drafting & Auto-Reply Draft",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "অফিসের কাজের জন্য মেইলের খসড়া বানাও",
+      "text_en": "Make an email draft for office work"
+    },
+    {
+      "id": "email-081",
+      "feature_id": "226",
+      "feature": "Email Drafting & Auto-Reply Draft",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "মেইলের অটো রিপ্লাই লিখে দাও",
+      "text_en": "Write an auto-reply for the email"
+    },
+    {
+      "id": "email-082",
+      "feature_id": "416",
+      "feature": "Professional Email Drafting",
+      "section": "17. Career, Job & Business",
+      "text_bn": "বসকে পাঠানোর জন্য পেশাদার মেইল লিখে দাও",
+      "text_en": "Write a professional email to send to my boss"
+    },
+    {
+      "id": "email-083",
+      "feature_id": "416",
+      "feature": "Professional Email Drafting",
+      "section": "17. Career, Job & Business",
+      "text_bn": "ক্লায়েন্টকে ধন্যবাদ জানিয়ে মেইল লিখো",
+      "text_en": "Write an email thanking the client"
+    },
+    {
+      "id": "email-084",
+      "feature_id": "416",
+      "feature": "Professional Email Drafting",
+      "section": "17. Career, Job & Business",
+      "text_bn": "মিটিংয়ের সময় পরিবর্তনের মেইলটা লিখে দাও",
+      "text_en": "Write the email about changing the meeting time"
+    },
+    {
+      "id": "email-085",
+      "feature_id": "458",
+      "feature": "Email Summarising",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "আজকের সব মেইলের সারাংশ দাও",
+      "text_en": "Give me a summary of all of today's emails"
+    },
+    {
+      "id": "email-086",
+      "feature_id": "458",
+      "feature": "Email Summarising",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "এই লম্বা মেইলটা সংক্ষেপে বুঝিয়ে দাও",
+      "text_en": "Explain this long email briefly"
+    },
+    {
+      "id": "email-087",
+      "feature_id": "458",
+      "feature": "Email Summarising",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "ইনবক্সের গুরুত্বপূর্ণ মেইলগুলোর সারাংশ বলো",
+      "text_en": "Summarise the important emails in my inbox"
+    },
+    {
+      "id": "email-088",
+      "feature_id": "460",
+      "feature": "Draft Replies in Your Tone",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "আমার মতো করে এই মেইলের উত্তর লিখে দাও",
+      "text_en": "Write a reply to this email in my own style"
+    },
+    {
+      "id": "email-089",
+      "feature_id": "460",
+      "feature": "Draft Replies in Your Tone",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "আমার লেখার ধাঁচে উত্তরটা সাজিয়ে দাও",
+      "text_en": "Arrange the reply in my writing style"
+    },
+    {
+      "id": "email-090",
+      "feature_id": "460",
+      "feature": "Draft Replies in Your Tone",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "যেভাবে আমি সাধারণত লিখি, সেভাবে উত্তর লিখো",
+      "text_en": "Write the reply the way I usually write"
+    },
+    {
+      "id": "email-091",
+      "feature_id": "477",
+      "feature": "Gmail Integration and Auto Drafts",
+      "section": "20. Automation, Integrations & Control Center",
+      "text_bn": "জিমেইলে নতুন মেইল এলে খসড়া উত্তর বানিয়ে রেখো",
+      "text_en": "When a new email arrives in Gmail, prepare a draft reply"
+    },
+    {
+      "id": "email-092",
+      "feature_id": "477",
+      "feature": "Gmail Integration and Auto Drafts",
+      "section": "20. Automation, Integrations & Control Center",
+      "text_bn": "জিমেইলটা আমার অ্যাকাউন্টের সঙ্গে যুক্ত করো",
+      "text_en": "Connect Gmail to my account"
+    },
+    {
+      "id": "email-093",
+      "feature_id": "477",
+      "feature": "Gmail Integration and Auto Drafts",
+      "section": "20. Automation, Integrations & Control Center",
+      "text_bn": "জিমেইলের মেইলগুলো এখান থেকে পড়তে চাই",
+      "text_en": "I want to read my Gmail emails from here"
+    },
+    {
+      "id": "email-094",
+      "feature_id": "588",
+      "feature": "Teacher Communication Draft",
+      "section": "21. Students — ছাত্রজীবন, টাকা ও সুস্থতা",
+      "text_bn": "শিক্ষককে মেইল লেখার খসড়া বানিয়ে দাও",
+      "text_en": "Make a draft email to my teacher"
+    },
+    {
+      "id": "email-095",
+      "feature_id": "588",
+      "feature": "Teacher Communication Draft",
+      "section": "21. Students — ছাত্রজীবন, টাকা ও সুস্থতা",
+      "text_bn": "স্যারকে ছুটির জন্য মেইল লিখে দাও",
+      "text_en": "Write an email to sir asking for leave"
+    },
+    {
+      "id": "email-096",
+      "feature_id": "588",
+      "feature": "Teacher Communication Draft",
+      "section": "21. Students — ছাত্রজীবন, টাকা ও সুস্থতা",
+      "text_bn": "ম্যাডামকে অ্যাসাইনমেন্ট জমা দেওয়ার কথা মেইলে জানাও",
+      "text_en": "Let madam know by email that I am submitting the assignment"
+    },
+    {
+      "id": "email-097",
+      "feature_id": "420",
+      "feature": "Job Application Tracking",
+      "section": "17. Career, Job & Business",
+      "text_bn": "আমার চাকরির আবেদনগুলোর অগ্রগতি দেখাও",
+      "text_en": "Show me the progress of my job applications"
+    },
+    {
+      "id": "email-098",
+      "feature_id": "420",
+      "feature": "Job Application Tracking",
+      "section": "17. Career, Job & Business",
+      "text_bn": "কোন চাকরির ইন্টারভিউয়ের ডাক এসেছে?",
+      "text_en": "Which job has called me for an interview?"
+    },
+    {
+      "id": "email-099",
+      "feature_id": "420",
+      "feature": "Job Application Tracking",
+      "section": "17. Career, Job & Business",
+      "text_bn": "আবেদন করা চাকরির তালিকাটা দেখাও",
+      "text_en": "Show me the list of jobs I applied for"
+    },
+    {
+      "id": "email-100",
+      "feature_id": "407",
+      "feature": "Freelance Invoicing & Payment Follow-Up",
+      "section": "17. Career, Job & Business",
+      "text_bn": "ক্লায়েন্টের পেমেন্টের জন্য মেইল লিখে দাও",
+      "text_en": "Write an email for the client's payment"
+    },
+    {
+      "id": "email-101",
+      "feature_id": "407",
+      "feature": "Freelance Invoicing & Payment Follow-Up",
+      "section": "17. Career, Job & Business",
+      "text_bn": "ফ্রিল্যান্স কাজের বিলের কথা মনে করিয়ে মেইল পাঠাও",
+      "text_en": "Send an email reminding about the freelance work bill"
+    },
+    {
+      "id": "email-102",
+      "feature_id": "407",
+      "feature": "Freelance Invoicing & Payment Follow-Up",
+      "section": "17. Career, Job & Business",
+      "text_bn": "পেমেন্ট এখনো আসেনি, ফলো-আপ মেইল লিখে দাও",
+      "text_en": "The payment has not come yet, write a follow-up email"
+    },
+    {
+      "id": "email-103",
+      "feature_id": "311",
+      "feature": "Child School & Teacher Communication",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "সন্তানের শিক্ষককে মেইল লিখে দাও",
+      "text_en": "Write an email to my child's teacher"
+    },
+    {
+      "id": "email-104",
+      "feature_id": "311",
+      "feature": "Child School & Teacher Communication",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "স্কুলে ছুটির আবেদন মেইলে পাঠাতে সাহায্য করো",
+      "text_en": "Help me send a leave application to the school by email"
+    },
+    {
+      "id": "email-105",
+      "feature_id": "311",
+      "feature": "Child School & Teacher Communication",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "শিক্ষকের সঙ্গে কথা বলার জন্য মেইলের খসড়া বানাও",
+      "text_en": "Make an email draft to talk to the teacher"
+    },
+    {
+      "id": "email-106",
+      "feature_id": "578",
+      "feature": "Mess Rules & Landlord Communication Draft",
+      "section": "21. Students — ছাত্রজীবন, টাকা ও সুস্থতা",
+      "text_bn": "বাড়িওয়ালাকে মেইল লিখে দাও",
+      "text_en": "Write an email to the landlord"
+    },
+    {
+      "id": "email-107",
+      "feature_id": "578",
+      "feature": "Mess Rules & Landlord Communication Draft",
+      "section": "21. Students — ছাত্রজীবন, টাকা ও সুস্থতা",
+      "text_bn": "মেসের নিয়ম নিয়ে একটা মেসেজ লিখো",
+      "text_en": "Write a message about the mess rules"
+    },
+    {
+      "id": "email-108",
+      "feature_id": "327",
+      "feature": "Scam & Phishing Message Detection",
+      "section": "14. Personal Safety, Security & Privacy",
+      "text_bn": "এই মেসেজটা কি প্রতারণা? দেখে দাও",
+      "text_en": "Is this message a scam? Check it for me"
+    },
+    {
+      "id": "email-109",
+      "feature_id": "327",
+      "feature": "Scam & Phishing Message Detection",
+      "section": "14. Personal Safety, Security & Privacy",
+      "text_bn": "সন্দেহজনক মেসেজটা যাচাই করো",
+      "text_en": "Verify the suspicious message"
+    },
+    {
+      "id": "email-110",
+      "feature_id": "327",
+      "feature": "Scam & Phishing Message Detection",
+      "section": "14. Personal Safety, Security & Privacy",
+      "text_bn": "অজানা নম্বর থেকে আসা মেসেজটা নিরাপদ কি না বলো",
+      "text_en": "Tell me whether the message from the unknown number is safe"
+    }
+  ]
+}

@@ -1,0 +1,1264 @@
+{
+  "version": "1.0",
+  "date": "2026-12-06",
+  "domain": "Bangladesh culture",
+  "language": "bn+en",
+  "counts": {
+    "total": 128
+  },
+  "sources": [
+    "http://whc.unesco.org/en/statesparties/BD",
+    "https://bangladeshexplore.com/bangladesh-cultural-etiquette/",
+    "https://en.banglapedia.org/index.php/Bangladesh_National_Museum",
+    "https://en.banglapedia.org/index.php/Charyapada",
+    "https://en.banglapedia.org/index.php/Chhayanaut",
+    "https://en.banglapedia.org/index.php/Jamdani",
+    "https://en.banglapedia.org/index.php?title=Abedin%2C_Zainul",
+    "https://en.banglapedia.org/index.php?title=Ahmed%2C_Humayun",
+    "https://en.banglapedia.org/index.php?title=Bali_Khela",
+    "https://en.banglapedia.org/index.php?title=Bandyopadhyay%2C_Bibhutibhushan",
+    "https://en.banglapedia.org/index.php?title=Bangladesh_Shilpakala_Academy",
+    "https://en.banglapedia.org/index.php?title=Bhawaiya",
+    "https://en.banglapedia.org/index.php?title=Buddha_Purnima",
+    "https://en.banglapedia.org/index.php?title=Charyapada",
+    "https://en.banglapedia.org/index.php?title=Christmas",
+    "https://en.banglapedia.org/index.php?title=Durga_Puja",
+    "https://en.banglapedia.org/index.php?title=Dutt%2C_Michael_Madhusudan",
+    "https://en.banglapedia.org/index.php?title=Eid-ul_Fitr",
+    "https://en.banglapedia.org/index.php?title=Islam%2C_Kazi_Nazrul",
+    "https://en.banglapedia.org/index.php?title=Jasimuddin",
+    "https://en.banglapedia.org/index.php?title=Jatra",
+    "https://en.banglapedia.org/index.php?title=Mangal_Shovajatra",
+    "https://en.banglapedia.org/index.php?title=Masud%2C_Tareque",
+    "https://en.banglapedia.org/index.php?title=Murta",
+    "https://en.banglapedia.org/index.php?title=Nakshi_Kantha",
+    "https://en.banglapedia.org/index.php?title=National_Library",
+    "https://en.banglapedia.org/index.php?title=Rahman%2C_Shamsur",
+    "https://en.banglapedia.org/index.php?title=Raihan%2C_Zahir",
+    "https://en.banglapedia.org/index.php?title=Sofa%2C_Ahmed",
+    "https://en.banglapedia.org/index.php?title=Tagore%2C_Rabindranath",
+    "https://en.wikipedia.org/wiki/Al_Mahmud",
+    "https://en.wikipedia.org/wiki/Architecture_of_Bangladesh",
+    "https://en.wikipedia.org/wiki/Bangla_Academy_Literary_Award",
+    "https://en.wikipedia.org/wiki/Bangladesh_National_Museum",
+    "https://en.wikipedia.org/wiki/Bangladesh_national_cricket_team",
+    "https://en.wikipedia.org/wiki/Bankim_Chandra_Chatterjee",
+    "https://en.wikipedia.org/wiki/Bengali_alphabet",
+    "https://en.wikipedia.org/wiki/Bengali_dialects",
+    "https://en.wikipedia.org/wiki/Bengali_language",
+    "https://en.wikipedia.org/wiki/Bengali_literature",
+    "https://en.wikipedia.org/wiki/Bengali_numerals",
+    "https://en.wikipedia.org/wiki/Bhatiali",
+    "https://en.wikipedia.org/wiki/Culture_of_Bangladesh",
+    "https://en.wikipedia.org/wiki/Curd_of_Bogra",
+    "https://en.wikipedia.org/wiki/Dried_fish",
+    "https://en.wikipedia.org/wiki/Ektara",
+    "https://en.wikipedia.org/wiki/Football_in_Bangladesh",
+    "https://en.wikipedia.org/wiki/Hasan_Azizul_Huq",
+    "https://en.wikipedia.org/wiki/Jarigan",
+    "https://en.wikipedia.org/wiki/Kabaddi",
+    "https://en.wikipedia.org/wiki/Lungi",
+    "https://en.wikipedia.org/wiki/Manipuri_dance",
+    "https://en.wikipedia.org/wiki/Mehndi",
+    "https://en.wikipedia.org/wiki/Muslin",
+    "https://en.wikipedia.org/wiki/Nabanna",
+    "https://en.wikipedia.org/wiki/National_Film_Awards_(Bangladesh)",
+    "https://en.wikipedia.org/wiki/Nazrul_Sangeet",
+    "https://en.wikipedia.org/wiki/Nirmalendu_Goon",
+    "https://en.wikipedia.org/wiki/Paan",
+    "https://en.wikipedia.org/wiki/Panipuri",
+    "https://en.wikipedia.org/wiki/Panta_bhat",
+    "https://en.wikipedia.org/wiki/Pohela_Boishakh",
+    "https://en.wikipedia.org/wiki/Rickshaws_in_Bangladesh",
+    "https://en.wikipedia.org/wiki/Sarat_Chandra_Chattopadhyay",
+    "https://en.wikipedia.org/wiki/Sari",
+    "https://en.wikipedia.org/wiki/Selina_Hossain",
+    "https://en.wikipedia.org/wiki/Shakrain",
+    "https://en.wikipedia.org/wiki/Sukanta_Bhattacharya",
+    "https://en.wikipedia.org/wiki/Syed_Mujtaba_Ali",
+    "https://en.wikipedia.org/wiki/Television_in_Bangladesh",
+    "https://en.wikipedia.org/wiki/Terracotta",
+    "https://en.wikipedia.org/wiki/Thakurmar_Jhuli",
+    "https://en.wikipedia.org/wiki/Varieties_of_biryani",
+    "https://ich.unesco.org/en/RL/baul-songs-00107",
+    "https://ich.unesco.org/en/RL/rickshaws-and-rickshaw-painting-in-dhaka-01589",
+    "https://ich.unesco.org/en/RL/traditional-art-of-jamdani-weaving-00879",
+    "https://ich.unesco.org/en/RL/traditional-art-of-shital-pati-weaving-of-sylhet-01112",
+    "https://ich.unesco.org/en/state/bangladesh-BD?cp=BD&topic=en-state",
+    "https://students.bd/tools/bangla-calendar-encyclopedia/twelve-months/",
+    "https://velocer.io/d/bn/topic/idioms-proverbs",
+    "https://whc.unesco.org/en/list/321/",
+    "https://whc.unesco.org/en/list/322/",
+    "https://www.tbsnews.net/features/panorama/what-has-happened-eid-shongkha-tradition-1101781",
+    "https://www.thedailystar.net/news-detail-69556",
+    "https://www.thedailystar.net/news/one-of-a-kind",
+    "https://whc.unesco.org/document/216536",
+    "https://whc.unesco.org/document/216539",
+    "https://en.banglapedia.org/index.php/Folk_Dances",
+    "https://en.wikipedia.org/wiki/Lalon",
+    "https://en.wikipedia.org/wiki/Pohela_Falgun",
+    "https://en.wikipedia.org/wiki/Pitha",
+    "https://en.wikipedia.org/wiki/Ilish",
+    "https://en.wikipedia.org/wiki/Nouka_Baich",
+    "https://en.wikipedia.org/wiki/Bangladesh_Television",
+    "https://en.wikipedia.org/wiki/Bangladesh_Betar",
+    "https://en.wikipedia.org/wiki/Rabindra_Sangeet",
+    "https://thefinancialexpress.com.bd/lifestyle/culture/bengalis-and-tea-a-long-love-affair",
+    "https://en.wikipedia.org/wiki/Faculty_of_Fine_Arts,_University_of_Dhaka",
+    "https://en.wikipedia.org/wiki/Quamrul_Hassan"
+  ],
+  "entries": [
+    {
+      "id": "culture-001",
+      "topic": "বাংলা ভাষা",
+      "question_bn": "বাংলা ভাষা কী?",
+      "answer_bn": "বাংলা বাংলাদেশের রাষ্ট্রভাষা ও জাতীয় ভাষা। এটি ইন্দো-ইউরোপীয় ভাষা পরিবারের একটি ভাষা এবং বিশ্বের সবচেয়ে বেশি ব্যবহৃত ভাষাগুলোর একটি।",
+      "question_en": "What is the Bengali language?",
+      "answer_en": "Bengali is the official and national language of Bangladesh. It is an Indo-European language and one of the most widely spoken languages in the world.",
+      "source": "https://en.wikipedia.org/wiki/Bengali_language"
+    },
+    {
+      "id": "culture-002",
+      "topic": "বাংলা লিপি",
+      "question_bn": "বাংলা কোন লিপিতে লেখা হয়?",
+      "answer_bn": "বাংলা বাংলা লিপিতে লেখা হয়, যা ব্রাহ্মী লিপি থেকে উদ্ভূত। এটি বাম থেকে ডানে লেখা হয়।",
+      "question_en": "In which script is Bengali written?",
+      "answer_en": "Bengali is written in the Bengali script, which comes from the Brahmi script. It is written from left to right.",
+      "source": "https://en.wikipedia.org/wiki/Bengali_alphabet"
+    },
+    {
+      "id": "culture-003",
+      "topic": "রবীন্দ্রনাথ ঠাকুর",
+      "question_bn": "রবীন্দ্রনাথ ঠাকুর কে ছিলেন?",
+      "answer_bn": "রবীন্দ্রনাথ ঠাকুর ছিলেন বিশ্ববিখ্যাত কবি, লেখক ও চিন্তাবিদ। তিনি ১৯১৩ সালে নোবেল পুরস্কার পান, যা ছিল এশিয়ার প্রথম নোবেল পুরস্কার।",
+      "question_en": "Who was Rabindranath Tagore?",
+      "answer_en": "Rabindranath Tagore was a world-famous poet, writer and thinker. He won the Nobel Prize in 1913, the first Nobel Prize for Asia.",
+      "source": "https://en.banglapedia.org/index.php?title=Tagore%2C_Rabindranath"
+    },
+    {
+      "id": "culture-004",
+      "topic": "কাজী নজরুল ইসলাম",
+      "question_bn": "কাজী নজরুল ইসলাম কে ছিলেন?",
+      "answer_bn": "কাজী নজরুল ইসলাম বাংলাদেশের জাতীয় কবি। তিনি বিদ্রোহী কবি নামে পরিচিত এবং অসংখ্য কবিতা ও গান রচনা করেন।",
+      "question_en": "Who was Kazi Nazrul Islam?",
+      "answer_en": "Kazi Nazrul Islam is the national poet of Bangladesh. Known as the Rebel Poet, he wrote countless poems and songs.",
+      "source": "https://en.banglapedia.org/index.php?title=Islam%2C_Kazi_Nazrul"
+    },
+    {
+      "id": "culture-005",
+      "topic": "জসীমউদ্দীন",
+      "question_bn": "জসীমউদ্দীন কে ছিলেন?",
+      "answer_bn": "জসীমউদ্দীন ছিলেন পল্লীকবি নামে পরিচিত কবি। তাঁর 'নকশী কাঁথার মাঠ' ও 'সোজন বাদিয়ার ঘাট' বাংলার গ্রামীণ জীবনের বিখ্যাত কাব্য।",
+      "question_en": "Who was Jasimuddin?",
+      "answer_en": "Jasimuddin was a poet known as 'Palli Kavi' (folk poet). His 'naksi kanthar math' and 'Sojan Badiyar Ghat' are famous poems about rural life in Bengal.",
+      "source": "https://en.banglapedia.org/index.php?title=Jasimuddin"
+    },
+    {
+      "id": "culture-006",
+      "topic": "হুমায়ূন আহমেদ",
+      "question_bn": "হুমায়ূন আহমেদ কে ছিলেন?",
+      "answer_bn": "হুমায়ূন আহমেদ ছিলেন বাংলাদেশের জনপ্রিয় লেখক ও চলচ্চিত্র নির্মাতা। তাঁর উপন্যাস ও নাটক বাংলাদেশের মানুষের কাছে অত্যন্ত জনপ্রিয়।",
+      "question_en": "Who was Humayun Ahmed?",
+      "answer_en": "Humayun Ahmed was a popular writer and filmmaker of Bangladesh. His novels and dramas are hugely popular with Bangladeshi people.",
+      "source": "https://en.banglapedia.org/index.php?title=Ahmed%2C_Humayun"
+    },
+    {
+      "id": "culture-007",
+      "topic": "লালন শাহ",
+      "question_bn": "লালন শাহ কে ছিলেন?",
+      "answer_bn": "লালন শাহ ছিলেন বাউল সাধক ও গীতিকার। তাঁর গানে মানবতাবাদ ও আধ্যাত্মিকতার কথা বলা হয়েছে।",
+      "question_en": "Who was Lalon Shah?",
+      "answer_en": "Lalon Shah was a Baul saint and songwriter. His songs speak of humanism and spirituality.",
+      "source": "https://en.wikipedia.org/wiki/Lalon"
+    },
+    {
+      "id": "culture-008",
+      "topic": "বাউল গান",
+      "question_bn": "বাউল গান কী?",
+      "answer_bn": "বাউল গান বাংলাদেশের লোকসংগীতের একটি ধারা, যাতে আধ্যাত্মিকতা ও মানবতার কথা বলা হয়। একতারা বাউলদের প্রধান বাদ্যযন্ত্র। বাউল গান ২০০৮ সালে ইউনেস্কোর অমূর্ত সাংস্কৃতিক ঐতিহ্যের প্রতিনিধি তালিকায় স্থান পায়।",
+      "question_en": "What is Baul song?",
+      "answer_en": "Baul song is a folk music tradition of Bangladesh speaking of spirituality and humanity. The ektara is the Bauls' main instrument. Baul song was inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity in 2008.",
+      "source": "https://ich.unesco.org/en/RL/baul-songs-00107"
+    },
+    {
+      "id": "culture-009",
+      "topic": "ভাটিয়ালি",
+      "question_bn": "ভাটিয়ালি গান কী?",
+      "answer_bn": "ভাটিয়ালি হলো নদী ও নৌকার মাঝিদের গান। এটি বাংলাদেশের লোকসংগীতের একটি জনপ্রিয় ধারা।",
+      "question_en": "What is Bhatiali song?",
+      "answer_en": "Bhatiali is the song of boatmen on the rivers. It is a popular form of folk music in Bangladesh.",
+      "source": "https://en.wikipedia.org/wiki/Bhatiali"
+    },
+    {
+      "id": "culture-010",
+      "topic": "ভাওয়াইয়া",
+      "question_bn": "ভাওয়াইয়া গান কী?",
+      "answer_bn": "ভাওয়াইয়া হলো উত্তরবঙ্গের লোকগান। এতে জীবন, প্রেম ও বিরহের কথা বলা হয়।",
+      "question_en": "What is Bhawaiya song?",
+      "answer_en": "Bhawaiya is the folk song of northern Bengal, singing of life, love and separation.",
+      "source": "https://en.banglapedia.org/index.php?title=Bhawaiya"
+    },
+    {
+      "id": "culture-011",
+      "topic": "জারি গান",
+      "question_bn": "জারি গান কী?",
+      "answer_bn": "জারিগান হলো কারবালার ঘটনা নিয়ে গাওয়া লোকগান। মহররমের সময় এটি বেশি গাওয়া হয়।",
+      "question_en": "What is Jari song?",
+      "answer_en": "Jarigan is a folk song about the events of Karbala, sung mostly during Muharram.",
+      "source": "https://en.wikipedia.org/wiki/Jarigan"
+    },
+    {
+      "id": "culture-012",
+      "topic": "একতারা",
+      "question_bn": "একতারা কী?",
+      "answer_bn": "একতারা হলো বাউলদের বাজানো এক তারের বাদ্যযন্ত্র। এটি বাউল সংগীতের একটি প্রচলিত বাদ্যযন্ত্র।",
+      "question_en": "What is the ektara?",
+      "answer_en": "The ektara is a one-stringed instrument played by Bauls. It is a common instrument in Baul music.",
+      "source": "https://en.wikipedia.org/wiki/Ektara"
+    },
+    {
+      "id": "culture-013",
+      "topic": "দোতারা",
+      "question_bn": "দোতারা কী?",
+      "answer_bn": "দোতারা হলো চার তারের বাদ্যযন্ত্র, যা বাংলাদেশের লোকসংগীতে ব্যবহৃত হয়।",
+      "question_en": "What is the dotara?",
+      "answer_en": "The dotara is a four-stringed instrument used in Bangladesh's folk music.",
+      "source": "https://en.wikipedia.org/wiki/Culture_of_Bangladesh"
+    },
+    {
+      "id": "culture-014",
+      "topic": "বাঁশি",
+      "question_bn": "বাঁশি কী?",
+      "answer_bn": "বাঁশি হলো বাঁশের তৈরি বাদ্যযন্ত্র, যা বাংলাদেশের লোকসংগীতে ব্যবহৃত হয়।",
+      "question_en": "What is the bashi (flute)?",
+      "answer_en": "The bashi is a bamboo flute used in Bangladesh's folk music.",
+      "source": "https://en.wikipedia.org/wiki/Culture_of_Bangladesh"
+    },
+    {
+      "id": "culture-015",
+      "topic": "ঢোল",
+      "question_bn": "ঢোল কী?",
+      "answer_bn": "ঢোল একটি ঢাকজাতীয় বাদ্যযন্ত্র এবং বাংলাদেশে ব্যবহৃত প্রধান বাদ্যযন্ত্রগুলোর একটি।",
+      "question_en": "What is the dhol?",
+      "answer_en": "The dhol is a drum and one of the major musical instruments used in Bangladesh.",
+      "source": "https://en.wikipedia.org/wiki/Culture_of_Bangladesh"
+    },
+    {
+      "id": "culture-016",
+      "topic": "পহেলা বৈশাখ",
+      "question_bn": "পহেলা বৈশাখ কী?",
+      "answer_bn": "পহেলা বৈশাখ বাংলা নববর্ষের প্রথম দিন, যা ১৪ এপ্রিল পালিত হয়। এদিন মানুষ নতুন জামা পরে, মেলা যায় ও পান্তা-ইলিশ খায়।",
+      "question_en": "What is Pohela Boishakh?",
+      "answer_en": "Pohela Boishakh is the first day of the Bengali New Year, observed on 14 April. People wear new clothes, visit fairs and eat panta bhat with hilsa.",
+      "source": "https://en.wikipedia.org/wiki/Pohela_Boishakh"
+    },
+    {
+      "id": "culture-017",
+      "topic": "মঙ্গল শোভাযাত্রা",
+      "question_bn": "মঙ্গল শোভাযাত্রা কী?",
+      "answer_bn": "মঙ্গল শোভাযাত্রা হলো পহেলা বৈশাখে ঢাকা বিশ্ববিদ্যালয়ের চারুকলা অনুষদের আয়োজনে বর্ণাঢ্য শোভাযাত্রা। এটি ২০১৬ সালে ইউনেস্কোর বিশ্ব ঐতিহ্য তালিকায় স্থান পায়।",
+      "question_en": "What is Mangal Shobhajatra?",
+      "answer_en": "Mangal Shobhajatra is a colourful procession on Pohela Boishakh organised by the Faculty of Fine Arts, University of Dhaka. It was inscribed on UNESCO's heritage list in 2016.",
+      "source": "https://en.banglapedia.org/index.php?title=Mangal_Shovajatra"
+    },
+    {
+      "id": "culture-018",
+      "topic": "পহেলা ফাল্গুন",
+      "question_bn": "পহেলা ফাল্গুন কী?",
+      "answer_bn": "পহেলা ফাল্গুন হলো বসন্তের প্রথম দিন। এদিন মানুষ হলুদ ও লাল জামা পরে বসন্ত উৎসব পালন করে।",
+      "question_en": "What is Pohela Falgun?",
+      "answer_en": "Pohela Falgun is the first day of spring. People wear yellow and red clothes and celebrate the spring festival.",
+      "source": "https://en.wikipedia.org/wiki/Pohela_Falgun"
+    },
+    {
+      "id": "culture-019",
+      "topic": "নবান্ন",
+      "question_bn": "নবান্ন উৎসব কী?",
+      "answer_bn": "নবান্ন হলো নতুন ধান ওঠার উৎসব। অগ্রহায়ণ মাসে এই উৎসব পালন করা হয়।",
+      "question_en": "What is the Nabanna festival?",
+      "answer_en": "Nabanna is the festival of the new rice harvest. It is celebrated in the month of Agrahayan.",
+      "source": "https://en.wikipedia.org/wiki/Nabanna"
+    },
+    {
+      "id": "culture-020",
+      "topic": "পৌষ সংক্রান্তি",
+      "question_bn": "পৌষ সংক্রান্তি কী?",
+      "answer_bn": "পৌষ সংক্রান্তি হলো পৌষ মাসের শেষ দিন। এদিন প্রতিটি বাড়িতে নানা ধরনের পিঠা তৈরি হয়।",
+      "question_en": "What is Poush Sankranti?",
+      "answer_en": "Poush Sankranti is the last day of the month of Poush. On this day every household makes many kinds of pitha, winter rice cakes.",
+      "source": "https://en.wikipedia.org/wiki/Shakrain"
+    },
+    {
+      "id": "culture-021",
+      "topic": "শাকরাইন",
+      "question_bn": "শাকরাইন কী?",
+      "answer_bn": "শাকরাইন হলো পুরান ঢাকার ঘুড়ি উৎসব। পৌষ সংক্রান্তিতে পুরান ঢাকার মানুষ ছাদে উঠে ঘুড়ি ওড়ায় ও আলোকসজ্জা করে।",
+      "question_en": "What is Shakrain?",
+      "answer_en": "Shakrain is the kite festival of Old Dhaka. On Poush Sankranti people fly kites from rooftops and decorate with lights.",
+      "source": "https://en.wikipedia.org/wiki/Shakrain"
+    },
+    {
+      "id": "culture-022",
+      "topic": "ঈদুল ফিতর",
+      "question_bn": "ঈদুল ফিতর কী?",
+      "answer_bn": "ঈদুল ফিতর হলো রমজান মাসের রোজার পরের উৎসব। এদিন ঈদের নামাজ পড়া হয়, আত্মীয়দের বাড়ি যাওয়া হয়। সরকার তিন দিনের ছুটি দেয়।",
+      "question_en": "What is Eid ul-Fitr?",
+      "answer_en": "Eid ul-Fitr is the festival after the fasting month of Ramadan. People pray and visit relatives. The government gives three days of holiday.",
+      "source": "https://en.banglapedia.org/index.php?title=Eid-ul_Fitr"
+    },
+    {
+      "id": "culture-023",
+      "topic": "ঈদুল আজহা",
+      "question_bn": "ঈদুল আজহা কী?",
+      "answer_bn": "ঈদুল আজহা হলো কোরবানির ঈদ। এদিন সামর্থ্যবানরা পশু কোরবানি দেন এবং মাংসের একটি অংশ গরিবদের মধ্যে বিলিয়ে দেওয়া হয়।",
+      "question_en": "What is Eid ul-Adha?",
+      "answer_en": "Eid ul-Adha is the festival of sacrifice. Those who can afford it sacrifice animals, and a share of the meat is given to the poor.",
+      "source": "https://en.wikipedia.org/wiki/Culture_of_Bangladesh"
+    },
+    {
+      "id": "culture-024",
+      "topic": "দুর্গাপূজা",
+      "question_bn": "দুর্গাপূজা কী?",
+      "answer_bn": "দুর্গাপূজা বাঙালি হিন্দুদের সবচেয়ে জনপ্রিয় ধর্মীয় উৎসব। শরৎকালে শারদীয়া পূজায় দেবী দুর্গার পূজা হয়।",
+      "question_en": "What is Durga Puja?",
+      "answer_en": "Durga Puja is the most popular religious festival of Bengali Hindus. In autumn, the Sharadiya Puja celebrates the return of the goddess Durga to her natal home.",
+      "source": "https://en.banglapedia.org/index.php?title=Durga_Puja"
+    },
+    {
+      "id": "culture-025",
+      "topic": "বুদ্ধ পূর্ণিমা",
+      "question_bn": "বুদ্ধ পূর্ণিমা কী?",
+      "answer_bn": "বুদ্ধ পূর্ণিমা হলো বৌদ্ধদের প্রধান উৎসব। এদিন বুদ্ধের জন্ম, বোধিলাভ ও মহাপরিনির্বাণ স্মরণ করা হয়।",
+      "question_en": "What is Buddha Purnima?",
+      "answer_en": "Buddha Purnima is the main festival of Buddhists, marking the birth, enlightenment and passing of the Buddha.",
+      "source": "https://en.banglapedia.org/index.php?title=Buddha_Purnima"
+    },
+    {
+      "id": "culture-026",
+      "topic": "বড়দিন",
+      "question_bn": "বড়দিন কী?",
+      "answer_bn": "বড়দিন হলো খ্রিষ্টানদের উৎসব, যা ২৫ ডিসেম্বর যিশুখ্রিষ্টের জন্মদিন হিসেবে পালিত হয়।",
+      "question_en": "What is Christmas?",
+      "answer_en": "Christmas is the Christian festival observed on 25 December as the birthday of Jesus Christ.",
+      "source": "https://en.banglapedia.org/index.php?title=Christmas"
+    },
+    {
+      "id": "culture-027",
+      "topic": "জামদানি",
+      "question_bn": "জামদানি কী?",
+      "answer_bn": "জামদানি হলো ঢাকার ঐতিহ্যবাহী সূক্ষ্ম হাতে বোনা কাপড়। এটি ২০১৩ সালে ইউনেস্কোর বিশ্ব ঐতিহ্য তালিকায় স্থান পায়।",
+      "question_en": "What is Jamdani?",
+      "answer_en": "Jamdani is the traditional fine handwoven fabric of Dhaka. It was inscribed on UNESCO's heritage list in 2013.",
+      "source": "https://ich.unesco.org/en/RL/traditional-art-of-jamdani-weaving-00879"
+    },
+    {
+      "id": "culture-028",
+      "topic": "নকশী কাঁথা",
+      "question_bn": "নকশী কাঁথা কী?",
+      "answer_bn": "নকশী কাঁথা হলো সূচের কাজ করা ঐতিহ্যবাহী কাঁথা। কাপড়ে নানা নকশা সেলাই করে এটি তৈরি করা হয়।",
+      "question_en": "What is Nakshi Kantha?",
+      "answer_en": "Nakshi Kantha is a traditional embroidered quilt. Various designs are stitched on cloth to make it.",
+      "source": "https://en.banglapedia.org/index.php?title=Nakshi_Kantha"
+    },
+    {
+      "id": "culture-029",
+      "topic": "মসলিন ইতিহাস",
+      "question_bn": "ঢাকাই মসলিন কী ছিল?",
+      "answer_bn": "ঢাকাই মসলিন ছিল বিশ্ববিখ্যাত সূক্ষ্ম সুতি কাপড়। ব্রিটিশ শাসনে এই শিল্পের অবনতি ঘটে। এখন এটি পুনরুজ্জীবিত করার চেষ্টা চলছে।",
+      "question_en": "What was Dhakai muslin?",
+      "answer_en": "Dhakai muslin was a world-famous fine cotton fabric. The industry declined under British rule. Efforts are now under way to revive it.",
+      "source": "https://en.wikipedia.org/wiki/Muslin"
+    },
+    {
+      "id": "culture-030",
+      "topic": "রিকশা চিত্রকলা",
+      "question_bn": "রিকশা চিত্রকলা কী?",
+      "answer_bn": "রিকশা চিত্রকলা হলো রিকশায় আঁকা রঙিন ছবি ও নকশা। এটি ২০২৩ সালে ইউনেস্কোর বিশ্ব ঐতিহ্য তালিকায় স্থান পায়।",
+      "question_en": "What is rickshaw painting?",
+      "answer_en": "Rickshaw painting is the colourful art painted on rickshaws. It was inscribed on UNESCO's heritage list in 2023.",
+      "source": "https://ich.unesco.org/en/RL/rickshaws-and-rickshaw-painting-in-dhaka-01589"
+    },
+    {
+      "id": "culture-031",
+      "topic": "পান্তা ভাত",
+      "question_bn": "পান্তা ভাত কী?",
+      "answer_bn": "পান্তা ভাত হলো পানিতে ভেজানো ভাত, যা পহেলা বৈশাখে ইলিশ মাছের সঙ্গে খাওয়া হয়। এটি বাংলার ঐতিহ্যবাহী খাবার।",
+      "question_en": "What is panta bhat?",
+      "answer_en": "Panta bhat is rice soaked in water, eaten with hilsa fish on Pahela Baishakh. It is a traditional food of Bengal.",
+      "source": "https://en.wikipedia.org/wiki/Panta_bhat"
+    },
+    {
+      "id": "culture-032",
+      "topic": "বিরিয়ানি",
+      "question_bn": "বিরিয়ানি কী?",
+      "answer_bn": "বিরিয়ানি হলো মসলা, মাংস ও চাল দিয়ে তৈরি জনপ্রিয় খাবার। ঢাকার কাচ্চি বিরিয়ানি বিশেষভাবে বিখ্যাত।",
+      "question_en": "What is biryani?",
+      "answer_en": "Biryani is a popular dish of spiced meat and rice. Dhaka's kacchi biryani is especially famous.",
+      "source": "https://en.wikipedia.org/wiki/Varieties_of_biryani"
+    },
+    {
+      "id": "culture-033",
+      "topic": "মিষ্টি",
+      "question_bn": "বাংলাদেশের বিখ্যাত মিষ্টি কী কী?",
+      "answer_bn": "বাংলাদেশের বিখ্যাত মিষ্টির মধ্যে আছে রসগোল্লা, সন্দেশ, চমচম, রসমালাই ও কালোজাম।",
+      "question_en": "What are the famous sweets of Bangladesh?",
+      "answer_en": "Famous sweets of Bangladesh include rosogolla, sandesh, chomchom, rosomalai and kalojam.",
+      "source": "https://en.wikipedia.org/wiki/Culture_of_Bangladesh"
+    },
+    {
+      "id": "culture-034",
+      "topic": "পিঠা",
+      "question_bn": "পিঠা কী?",
+      "answer_bn": "পিঠা হলো চালের গুঁড়া দিয়ে তৈরি ঐতিহ্যবাহী খাবার। শীতকালে ভাপা পিঠা, পাটিসাপটা, চিতই পিঠাসহ নানা পিঠা খাওয়া হয়।",
+      "question_en": "What is pitha?",
+      "answer_en": "Pitha is a traditional food made from rice flour. In winter, people eat bhapa pitha, patishapta, chitoi pitha and many others.",
+      "source": "https://en.wikipedia.org/wiki/Pitha"
+    },
+    {
+      "id": "culture-035",
+      "topic": "ইলিশ ভাত",
+      "question_bn": "ইলিশ ভাত কী?",
+      "answer_bn": "ইলিশ (ইলিশ মাছ) বাংলা অঞ্চলের অত্যন্ত জনপ্রিয় ও চাহিদাসম্পন্ন খাবার এবং বাংলাদেশের জাতীয় মাছ।",
+      "question_en": "What is ilish bhat?",
+      "answer_en": "Ilish (hilsa) is a very popular and sought-after food in Bengal and is the national fish of Bangladesh.",
+      "source": "https://en.wikipedia.org/wiki/Ilish"
+    },
+    {
+      "id": "culture-036",
+      "topic": "শাড়ি",
+      "question_bn": "শাড়ি কী?",
+      "answer_bn": "শাড়ি হলো বাঙালি নারীদের ঐতিহ্যবাহী পোশাক। জামদানি, টাঙ্গাইল শাড়ি ও মনিপুরী শাড়ি বিখ্যাত।",
+      "question_en": "What is a sari?",
+      "answer_en": "A sari is the traditional dress of Bengali women. Jamdani, Tangail sari and Manipuri sari are famous.",
+      "source": "https://en.wikipedia.org/wiki/Sari"
+    },
+    {
+      "id": "culture-037",
+      "topic": "পাঞ্জাবি",
+      "question_bn": "পাঞ্জাবি কী?",
+      "answer_bn": "পাঞ্জাবি হলো বাঙালি পুরুষদের ঐতিহ্যবাহী পোশাক। ঈদ ও পহেলা বৈশাখে পুরুষরা পাঞ্জাবি পরেন।",
+      "question_en": "What is a panjabi?",
+      "answer_en": "A panjabi is the traditional dress of Bengali men, worn on Eid and Pohela Boishakh.",
+      "source": "https://en.wikipedia.org/wiki/Culture_of_Bangladesh"
+    },
+    {
+      "id": "culture-038",
+      "topic": "লুঙ্গি",
+      "question_bn": "লুঙ্গি কী?",
+      "answer_bn": "লুঙ্গি হলো বাংলাদেশের পুরুষদের জনপ্রিয় আরামদায়ক পোশাক। এটি কোমরে বেঁধে পরা হয়।",
+      "question_en": "What is a lungi?",
+      "answer_en": "A lungi is a popular comfortable garment for men in Bangladesh, tied around the waist.",
+      "source": "https://en.wikipedia.org/wiki/Lungi"
+    },
+    {
+      "id": "culture-039",
+      "topic": "কাবাডি",
+      "question_bn": "বাংলাদেশের জাতীয় খেলা কোনটি?",
+      "answer_bn": "কাবাডি বাংলাদেশের জাতীয় খেলা। এটি একটি দলগত খেলা, যাতে একজন খেলোয়াড় প্রতিপক্ষের এলাকায় গিয়ে ছুঁয়ে ফিরে আসে।",
+      "question_en": "What is the national sport of Bangladesh?",
+      "answer_en": "Kabaddi is the national sport of Bangladesh. It is a team game in which a player enters the opponents' area, touches them and returns.",
+      "source": "https://en.wikipedia.org/wiki/Kabaddi"
+    },
+    {
+      "id": "culture-040",
+      "topic": "ক্রিকেট",
+      "question_bn": "বাংলাদেশ কবে টেস্ট ক্রিকেটের মর্যাদা পায়?",
+      "answer_bn": "বাংলাদেশ ২০০০ সালে টেস্ট ক্রিকেটের মর্যাদা পায়। ২০০০ সালের নভেম্বরে ভারতের বিরুদ্ধে ঢাকায় প্রথম টেস্ট খেলে বাংলাদেশ।",
+      "question_en": "When did Bangladesh get Test cricket status?",
+      "answer_en": "Bangladesh gained Test cricket status in 2000. It played its first Test against India in Dhaka in November 2000.",
+      "source": "https://en.wikipedia.org/wiki/Bangladesh_national_cricket_team"
+    },
+    {
+      "id": "culture-041",
+      "topic": "ফুটবল",
+      "question_bn": "বাংলাদেশে ফুটবল কেমন জনপ্রিয়?",
+      "answer_bn": "ফুটবল বাংলাদেশের অন্যতম জনপ্রিয় খেলা। বাংলাদেশ ফুটবল ফেডারেশন দেশের ফুটবল পরিচালনা করে।",
+      "question_en": "How popular is football in Bangladesh?",
+      "answer_en": "Football is one of the most popular sports in Bangladesh. The Bangladesh Football Federation manages football in the country.",
+      "source": "https://en.wikipedia.org/wiki/Football_in_Bangladesh"
+    },
+    {
+      "id": "culture-042",
+      "topic": "হাডুডু",
+      "question_bn": "হাডুডু কী?",
+      "answer_bn": "হাডুডু হলো কাবাডির আরেক নাম। গ্রামবাংলায় হাডুডু খেলা খুব জনপ্রিয়।",
+      "question_en": "What is Ha-du-du?",
+      "answer_en": "Ha-du-du is another name for kabaddi. It is very popular in rural Bengal.",
+      "source": "https://en.wikipedia.org/wiki/Kabaddi"
+    },
+    {
+      "id": "culture-043",
+      "topic": "নৌকা বাইচ",
+      "question_bn": "নৌকা বাইচ কী?",
+      "answer_bn": "নৌকা বাইচ হলো নৌকার দৌড় প্রতিযোগিতা। বর্ষাকালে (জুন থেকে অক্টোবর) নদীতে নৌকা বাইচ হয় এবং এটি বাংলাদেশের ঐতিহ্যবাহী খেলা।",
+      "question_en": "What is Nouka Baich?",
+      "answer_en": "Nouka Baich is a boat race. It is held on rivers during the wet season, from June to October, and is a traditional sport of Bangladesh.",
+      "source": "https://en.wikipedia.org/wiki/Nouka_Baich"
+    },
+    {
+      "id": "culture-044",
+      "topic": "বলী খেলা",
+      "question_bn": "বলী খেলা কী?",
+      "answer_bn": "বলী খেলা হলো চট্টগ্রামের ঐতিহ্যবাহী কুস্তি প্রতিযোগিতা। চৈত্র থেকে বৈশাখ পর্যন্ত চট্টগ্রামে বলী খেলা হয়।",
+      "question_en": "What is Boli Khela?",
+      "answer_en": "Boli Khela is a traditional wrestling competition of Chittagong, organised from Chaitra to Baishakh.",
+      "source": "https://en.banglapedia.org/index.php?title=Bali_Khela"
+    },
+    {
+      "id": "culture-045",
+      "topic": "বাংলাদেশ টেলিভিশন",
+      "question_bn": "বাংলাদেশ টেলিভিশন (বিটিভি) কী?",
+      "answer_bn": "বাংলাদেশ টেলিভিশন হলো রাষ্ট্রীয় টেলিভিশন চ্যানেল। এটি দেশের প্রাচীনতম টেলিভিশন চ্যানেল।",
+      "question_en": "What is Bangladesh Television (BTV)?",
+      "answer_en": "Bangladesh Television is the state-owned television channel and the country's oldest TV channel.",
+      "source": "https://en.wikipedia.org/wiki/Bangladesh_Television"
+    },
+    {
+      "id": "culture-046",
+      "topic": "বাংলাদেশ বেতার",
+      "question_bn": "বাংলাদেশ বেতার কী?",
+      "answer_bn": "বাংলাদেশ বেতার বাংলাদেশের রাষ্ট্রীয় রেডিও সম্প্রচার মাধ্যম। এটি ১৯৩৯ সালে অল ইন্ডিয়া রেডিওর ঢাকা কেন্দ্র হিসেবে প্রতিষ্ঠিত হয় এবং ১৯৯৯ সাল পর্যন্ত দেশের একমাত্র রেডিও সম্প্রচার মাধ্যম ছিল।",
+      "question_en": "What is Bangladesh Betar?",
+      "answer_en": "Bangladesh Betar is the state-owned radio broadcaster of Bangladesh. It was established as the Dhaka station of All India Radio in 1939 and was the sole radio broadcaster in Bangladesh until 1999.",
+      "source": "https://en.wikipedia.org/wiki/Bangladesh_Betar"
+    },
+    {
+      "id": "culture-047",
+      "topic": "বাংলা চলচ্চিত্র",
+      "question_bn": "বাংলাদেশের চলচ্চিত্রের ইতিহাস কী?",
+      "answer_bn": "বাংলাদেশে চলচ্চিত্র ১৮৯৮ সালে ঢাকার ক্রাউন থিয়েটারে প্রদর্শনীর মাধ্যমে শুরু হয়। প্রথম পূর্ণদৈর্ঘ্য চলচ্চিত্র 'দ্য লাস্ট কিস' ১৯৩১ সালে মুক্তি পায় এবং পূর্ব পাকিস্তানের প্রথম চলচ্চিত্র 'মুখ ও মুখোশ' ১৯৫৬ সালে মুক্তি পায়।",
+      "question_en": "What is the history of Bangladeshi cinema?",
+      "answer_en": "Cinema in Bangladesh began with screenings at the Crown Theatre in Dhaka in 1898. The first full-length feature, 'The Last Kiss', was released in 1931, and the first film of East Pakistan, 'Mukh O Mukhosh', in 1956.",
+      "source": "https://en.wikipedia.org/wiki/Culture_of_Bangladesh"
+    },
+    {
+      "id": "culture-048",
+      "topic": "জহির রায়হান",
+      "question_bn": "জহির রায়হান কে ছিলেন?",
+      "answer_bn": "জহির রায়হান ছিলেন বাংলাদেশের প্রখ্যাত চলচ্চিত্র নির্মাতা ও লেখক। তিনি ১৯৭১ সালে নিখোঁজ হন। তাঁর 'জীবন থেকে নেওয়া' চলচ্চিত্রটি বিখ্যাত।",
+      "question_en": "Who was Zahir Raihan?",
+      "answer_en": "Zahir Raihan was a prominent Bangladeshi filmmaker and writer. He disappeared in 1971. His film 'Jiban Theke Neya' is famous.",
+      "source": "https://en.banglapedia.org/index.php?title=Raihan%2C_Zahir"
+    },
+    {
+      "id": "culture-049",
+      "topic": "তারেক মাসুদ",
+      "question_bn": "তারেক মাসুদ কে ছিলেন?",
+      "answer_bn": "তারেক মাসুদ ছিলেন বাংলাদেশের অন্যতম শ্রেষ্ঠ চলচ্চিত্র নির্মাতা। তাঁর 'মাটির ময়না' (দ্য ক্লে বার্ড) ২০০২ সালে কান চলচ্চিত্র উৎসবে শ্রেষ্ঠ সমালোচক পুরস্কার পায়।",
+      "question_en": "Who was Tareque Masud?",
+      "answer_en": "Tareque Masud was one of Bangladesh's finest filmmakers. His film 'Matir Mayna' (The Clay Bird) won the best critic award at the Cannes Film Festival in 2002.",
+      "source": "https://en.banglapedia.org/index.php?title=Masud%2C_Tareque"
+    },
+    {
+      "id": "culture-050",
+      "topic": "বাংলা সন",
+      "question_bn": "বাংলা সনের মাসগুলো কী কী?",
+      "answer_bn": "বাংলা সনের বারো মাস হলো বৈশাখ, জ্যৈষ্ঠ, আষাঢ়, শ্রাবণ, ভাদ্র, আশ্বিন, কার্তিক, অগ্রহায়ণ, পৌষ, মাঘ, ফাল্গুন ও চৈত্র।",
+      "question_en": "What are the months of the Bengali calendar?",
+      "answer_en": "The twelve months of the Bengali calendar are Boishakh, Joishtho, Ashar, Shrabon, Bhadro, Ashwin, Kartik, Agrahayan, Poush, Magh, Falgun and Chaitra.",
+      "source": "https://students.bd/tools/bangla-calendar-encyclopedia/twelve-months/"
+    },
+    {
+      "id": "culture-051",
+      "topic": "বাংলা সংখ্যা",
+      "question_bn": "বাংলা সংখ্যা কেমন?",
+      "answer_bn": "বাংলা সংখ্যা হলো ০, ১, ২, ৩, ৪, ৫, ৬, ৭, ৮, ৯। এগুলো বাংলা লিপির নিজস্ব সংখ্যা।",
+      "question_en": "What are Bengali numerals?",
+      "answer_en": "Bengali numerals are ০, ১, ২, ৩, ৪, ৫, ৬, ৭, ৮, ৯, the script's own digits.",
+      "source": "https://en.wikipedia.org/wiki/Bengali_numerals"
+    },
+    {
+      "id": "culture-052",
+      "topic": "উপভাষা",
+      "question_bn": "বাংলা ভাষার উপভাষা কী কী?",
+      "answer_bn": "বাংলা ভাষার প্রধান উপভাষাগুলোর মধ্যে আছে সিলেটি, চট্টগ্রাম ও রংপুরী, সঙ্গে ঢাকা, বরিশালসহ অন্যান্য অঞ্চলের উপভাষা। প্রতিটি অঞ্চলের মানুষের কথা বলার ধরন আলাদা।",
+      "question_en": "What are the dialects of Bengali?",
+      "answer_en": "The main dialects of Bengali include Sylheti, Chittagonian and Rangpuri, along with the Dacca, Barisal and other regional dialects. Each region has its own way of speaking.",
+      "source": "https://en.wikipedia.org/wiki/Bengali_dialects"
+    },
+    {
+      "id": "culture-053",
+      "topic": "লোকনৃত্য",
+      "question_bn": "বাংলাদেশের লোকনৃত্য কী কী?",
+      "answer_bn": "বাংলাদেশের লোকনৃত্যের মধ্যে আছে বাউল, গম্ভীরা, জারি, ফকির, ঢালি ও লাঠি নৃত্য। বাংলাদেশের লোকনৃত্য প্রধানত তিন ধরনের: ধর্মীয়, সামাজিক ও সাংস্কৃতিক।",
+      "question_en": "What are the folk dances of Bangladesh?",
+      "answer_en": "Bangladesh's folk dances include Baul, Gambhira, Jari, Fakir, Dhali and Lathi dances. Folk dances in Bangladesh are mainly of three kinds: religious, social and cultural.",
+      "source": "https://en.banglapedia.org/index.php/Folk_Dances"
+    },
+    {
+      "id": "culture-054",
+      "topic": "মণিপুরী নৃত্য",
+      "question_bn": "মণিপুরী নৃত্য কী?",
+      "answer_bn": "মণিপুরী নৃত্য হলো মণিপুরী জনগোষ্ঠীর ঐতিহ্যবাহী নৃত্য। এটি সিলেট অঞ্চলে মণিপুরীদের মধ্যে প্রচলিত।",
+      "question_en": "What is Manipuri dance?",
+      "answer_en": "Manipuri dance is the traditional dance of the Manipuri people, practised in the Sylhet region.",
+      "source": "https://en.wikipedia.org/wiki/Manipuri_dance"
+    },
+    {
+      "id": "culture-055",
+      "topic": "যাত্রা",
+      "question_bn": "যাত্রা কী?",
+      "answer_bn": "যাত্রা হলো বাংলার ঐতিহ্যবাহী লোকনাট্য। রাতে খোলা মঞ্চে যাত্রাপালা হয়।",
+      "question_en": "What is Jatra?",
+      "answer_en": "Jatra is the traditional folk drama of Bengal, performed at night on open stages.",
+      "source": "https://en.banglapedia.org/index.php?title=Jatra"
+    },
+    {
+      "id": "culture-056",
+      "topic": "রবীন্দ্রসংগীত",
+      "question_bn": "রবীন্দ্রসংগীত কী?",
+      "answer_bn": "রবীন্দ্রসংগীত হলো রবীন্দ্রনাথ ঠাকুরের রচিত গান। এগুলো বাংলাদেশ ও ভারতের বাঙালিদের কাছে অত্যন্ত প্রিয়।",
+      "question_en": "What is Rabindra Sangeet?",
+      "answer_en": "Rabindra Sangeet is the songs written by Rabindranath Tagore, loved by Bengalis in Bangladesh and India.",
+      "source": "https://en.wikipedia.org/wiki/Rabindra_Sangeet"
+    },
+    {
+      "id": "culture-057",
+      "topic": "নজরুলসংগীত",
+      "question_bn": "নজরুলসংগীত কী?",
+      "answer_bn": "নজরুলসংগীত হলো কাজী নজরুল ইসলামের রচিত গান। তাঁর গানে বিদ্রোহ, প্রেম ও ভক্তির কথা আছে।",
+      "question_en": "What is Nazrul Sangeet?",
+      "answer_en": "Nazrul Sangeet is the songs written by Kazi Nazrul Islam, singing of rebellion, love and devotion.",
+      "source": "https://en.wikipedia.org/wiki/Nazrul_Sangeet"
+    },
+    {
+      "id": "culture-058",
+      "topic": "আধুনিক গান",
+      "question_bn": "বাংলাদেশের আধুনিক সংগীত কেমন?",
+      "answer_bn": "বাংলাদেশের আধুনিক সংগীতে রবীন্দ্র ও নজরুলসংগীতের পাশাপাশি ব্যান্ড সংগীত জনপ্রিয়। ১৯৯০-এর দশক থেকে ঢাকা ও চট্টগ্রামে মানসম্মত রক ব্যান্ড গড়ে ওঠে।",
+      "question_en": "What is modern music in Bangladesh like?",
+      "answer_en": "Modern music in Bangladesh includes Rabindra and Nazrul songs alongside popular band music. Quality rock bands emerged from Dhaka and Chattogram from the 1990s.",
+      "source": "https://en.wikipedia.org/wiki/Culture_of_Bangladesh"
+    },
+    {
+      "id": "culture-059",
+      "topic": "লোককথা",
+      "question_bn": "বাংলার লোককথা কী?",
+      "answer_bn": "বাংলার লোককথা হলো মুখে মুখে প্রচলিত গল্প, যেমন ঠাকুরমার ঝুলি।",
+      "question_en": "What are Bengali folktales?",
+      "answer_en": "Bengali folktales are stories passed down by word of mouth, such as Thakurmar Jhuli.",
+      "source": "https://en.wikipedia.org/wiki/Thakurmar_Jhuli"
+    },
+    {
+      "id": "culture-060",
+      "topic": "প্রবাদ",
+      "question_bn": "বাংলা প্রবাদ কী?",
+      "answer_bn": "বাংলা প্রবাদ হলো সংক্ষিপ্ত জ্ঞানগর্ভ কথা, যেমন 'অতি লোভে তাঁতি নষ্ট'। এগুলো দৈনন্দিন জীবনের শিক্ষা দেয়।",
+      "question_en": "What is a Bengali proverb?",
+      "answer_en": "A Bengali proverb is a short wise saying, such as 'Oti lobhe tati noshto' (too much greed ruins the weaver), teaching lessons for daily life.",
+      "source": "https://velocer.io/d/bn/topic/idioms-proverbs"
+    },
+    {
+      "id": "culture-061",
+      "topic": "বিয়ে",
+      "question_bn": "বাংলাদেশে বিয়ের রীতি কেমন?",
+      "answer_bn": "বাংলাদেশে বিয়েতে গায়ে হলুদ, মেহেদি ও বৌভাত অনুষ্ঠান হয়। হিন্দু বিয়েতে সিঁদুরদান হয়, আর মুসলিম বিয়েতে কাজী বর-কনের সম্মতি নিয়ে বিয়ে পড়ান।",
+      "question_en": "What are wedding customs in Bangladesh?",
+      "answer_en": "Weddings in Bangladesh include gaye holud (turmeric ceremony), mehndi and bou bhat (reception). Hindu weddings include sindoor (shidur daan), and Muslim weddings are conducted by a Kazi who asks the bride and groom for their consent.",
+      "source": "https://en.wikipedia.org/wiki/Culture_of_Bangladesh"
+    },
+    {
+      "id": "culture-062",
+      "topic": "গায়ে হলুদ",
+      "question_bn": "গায়ে হলুদ কী?",
+      "answer_bn": "গায়ে হলুদ হলো বিয়ের আগের অনুষ্ঠান, যাতে বর-কনের গায়ে হলুদ মাখানো হয়। এটি বাংলাদেশের ঐতিহ্যবাহী বিয়ের রীতি।",
+      "question_en": "What is gaye holud?",
+      "answer_en": "Gaye holud is a pre-wedding ceremony in which turmeric is applied to the bride and groom. It is a traditional wedding custom of Bangladesh.",
+      "source": "https://en.wikipedia.org/wiki/Culture_of_Bangladesh"
+    },
+    {
+      "id": "culture-063",
+      "topic": "মেহেদি",
+      "question_bn": "মেহেদি কী?",
+      "answer_bn": "মেহেদি হলো হাতে নকশা আঁকার ঐতিহ্য। বিয়ে ও ঈদে মেয়েরা হাতে মেহেদি পরেন।",
+      "question_en": "What is mehndi?",
+      "answer_en": "Mehndi is the tradition of decorating hands with henna designs. Girls wear it at weddings and on Eid.",
+      "source": "https://en.wikipedia.org/wiki/Mehndi"
+    },
+    {
+      "id": "culture-064",
+      "topic": "শুঁটকি",
+      "question_bn": "শুঁটকি কী?",
+      "answer_bn": "শুঁটকি হলো রোদে শুকানো মাছ। এটি মাছ সংরক্ষণের ঐতিহ্যবাহী উপায়।",
+      "question_en": "What is shutki?",
+      "answer_en": "Shutki is fish dried in the sun, a traditional way of preserving fish.",
+      "source": "https://en.wikipedia.org/wiki/Dried_fish"
+    },
+    {
+      "id": "culture-065",
+      "topic": "ভর্তা",
+      "question_bn": "ভর্তা কী?",
+      "answer_bn": "ভর্তা অর্থ 'মেখে নেওয়া'। ভর্তা ভাতের সঙ্গে খাওয়া একটি প্রচলিত খাবার; ইলিশ ভর্তা, শুঁটকি ভর্তা ও বেগুন ভর্তা এর কিছু ধরন।",
+      "question_en": "What is bhorta?",
+      "answer_en": "Bhorta means 'mashed'. Bhortas are a common type of food eaten with rice; ilish bhorta, shutki bhorta and begun bhorta are some types.",
+      "source": "https://en.wikipedia.org/wiki/Culture_of_Bangladesh"
+    },
+    {
+      "id": "culture-066",
+      "topic": "দই",
+      "question_bn": "বাংলাদেশের দই কেন বিখ্যাত?",
+      "answer_bn": "বগুড়ার দই (মিষ্টি দই) বাংলাদেশের ঐতিহ্যবাহী মিষ্টান্ন, যা সারা দেশে জনপ্রিয়।",
+      "question_en": "Why is Bogra's doi famous?",
+      "answer_en": "Bogra's doi (sweet curd) is a traditional dessert of Bangladesh, popular all over the country.",
+      "source": "https://en.wikipedia.org/wiki/Curd_of_Bogra"
+    },
+    {
+      "id": "culture-067",
+      "topic": "ফুচকা",
+      "question_bn": "ফুচকা কী?",
+      "answer_bn": "ফুচকা হলো মচমচে পুরি, তেঁতুলের পানি ও মসলা দিয়ে খাওয়া জনপ্রিয় স্ট্রিট ফুড।",
+      "question_en": "What is fuchka?",
+      "answer_en": "Phuchka is a popular street food: crispy puris eaten with tamarind water and spices.",
+      "source": "https://en.wikipedia.org/wiki/Panipuri"
+    },
+    {
+      "id": "culture-068",
+      "topic": "চা সংস্কৃতি",
+      "question_bn": "বাংলাদেশে চা কেমন জনপ্রিয়?",
+      "answer_bn": "চা বাংলাদেশের একটি জনপ্রিয় পানীয়, যা বাঙালি সংস্কৃতির সঙ্গে অঙ্গাঙ্গীভাবে জড়িত, এবং আড্ডার সঙ্গে চা খুব ভালো যায়।",
+      "question_en": "How popular is tea in Bangladesh?",
+      "answer_en": "Tea is a popular drink in Bangladesh, inseparable from Bengali cultural life, and it goes extremely well with adda (friendly gatherings).",
+      "source": "https://thefinancialexpress.com.bd/lifestyle/culture/bengalis-and-tea-a-long-love-affair"
+    },
+    {
+      "id": "culture-069",
+      "topic": "পান",
+      "question_bn": "পান কী?",
+      "answer_bn": "পান হলো পান পাতায় সুপারি ও মসলা দিয়ে খাওয়া ঐতিহ্যবাহী খাবার। অতিথি আপ্যায়নে পান দেওয়া হয়।",
+      "question_en": "What is paan?",
+      "answer_en": "Paan is a traditional preparation of betel leaf with areca nut and spices, offered to guests.",
+      "source": "https://en.wikipedia.org/wiki/Paan"
+    },
+    {
+      "id": "culture-070",
+      "topic": "রিকশা",
+      "question_bn": "রিকশা কী?",
+      "answer_bn": "রিকশা হলো তিন চাকার মানবচালিত যান, যা বাংলাদেশের শহরে প্রধান বাহন। ঢাকা বিশ্বের রিকশার রাজধানী নামে পরিচিত।",
+      "question_en": "What is a rickshaw?",
+      "answer_en": "A rickshaw is a three-wheeled human-powered vehicle, the main transport in Bangladesh's cities. Dhaka is known as the rickshaw capital of the world.",
+      "source": "https://en.wikipedia.org/wiki/Rickshaws_in_Bangladesh"
+    },
+    {
+      "id": "culture-071",
+      "topic": "নকশা",
+      "question_bn": "বাংলার স্থাপত্যে টেরাকোটা কী?",
+      "answer_bn": "টেরাকোটা হলো পোড়া ইট ও মাটি খোদাই করে তৈরি শিল্প। বাংলার প্রাচীন মন্দির ও মসজিদে টেরাকোটার নকশা দেখা যায়।",
+      "question_en": "What is terracotta in Bengal's architecture?",
+      "answer_en": "Terracotta is the art of carving fired bricks and clay. It decorates the ancient temples and mosques of Bengal.",
+      "source": "https://en.wikipedia.org/wiki/Terracotta"
+    },
+    {
+      "id": "culture-072",
+      "topic": "মসজিদ স্থাপত্য",
+      "question_bn": "বাংলাদেশের মসজিদ স্থাপত্য কেমন?",
+      "answer_bn": "বাংলাদেশের মসজিদ স্থাপত্যে মুঘল ও সুলতানি ধারা দেখা যায়। ষাট গম্বুজ মসজিদ এর অন্যতম শ্রেষ্ঠ নিদর্শন।",
+      "question_en": "What is mosque architecture in Bangladesh like?",
+      "answer_en": "Mosque architecture in Bangladesh shows Mughal and Sultanate styles. The Shat Gombuj Masjid is one of its finest examples.",
+      "source": "https://en.wikipedia.org/wiki/Architecture_of_Bangladesh"
+    },
+    {
+      "id": "culture-073",
+      "topic": "সাহিত্য",
+      "question_bn": "বাংলা সাহিত্যের ইতিহাস কী?",
+      "answer_bn": "বাংলা সাহিত্যের শুরু চর্যাপদ দিয়ে, যা ৮ম শতাব্দীর বৌদ্ধ গান। পরে মধ্যযুগে আসে মঙ্গলকাব্য ও বৈষ্ণব কবিতা।",
+      "question_en": "What is the history of Bengali literature?",
+      "answer_en": "Bengali literature began with the Charyapada, Buddhist songs from the 8th century. Later came the Mangalkavya and Vaishnav poetry of the medieval period.",
+      "source": "https://en.wikipedia.org/wiki/Bengali_literature"
+    },
+    {
+      "id": "culture-074",
+      "topic": "চর্যাপদ",
+      "question_bn": "চর্যাপদ কী?",
+      "answer_bn": "চর্যাপদ হলো বাংলা ভাষার প্রাচীনতম টিকে থাকা কাব্য। এটি নবম থেকে একাদশ শতাব্দীর বৌদ্ধ সহজিয়া গান।",
+      "question_en": "What is the Charyapada?",
+      "answer_en": "The Charyapada is the earliest extant work in the Bengali language, Buddhist songs from the 9th to 11th centuries.",
+      "source": "https://en.banglapedia.org/index.php?title=Charyapada"
+    },
+    {
+      "id": "culture-075",
+      "topic": "মাইকেল মধুসূদন",
+      "question_bn": "মাইকেল মধুসূদন দত্ত কে ছিলেন?",
+      "answer_bn": "মাইকেল মধুসূদন দত্ত ছিলেন বাংলা সাহিত্যের অন্যতম শ্রেষ্ঠ কবি। তাঁর 'মেঘনাদবধ কাব্য' বাংলা মহাকাব্য হিসেবে বিখ্যাত।",
+      "question_en": "Who was Michael Madhusudan Dutt?",
+      "answer_en": "Michael Madhusudan Dutt was one of the greatest poets of Bengali literature. His 'Meghnadbadh Kavya' is a famous Bengali epic.",
+      "source": "https://en.banglapedia.org/index.php?title=Dutt%2C_Michael_Madhusudan"
+    },
+    {
+      "id": "culture-076",
+      "topic": "বঙ্কিমচন্দ্র",
+      "question_bn": "বঙ্কিমচন্দ্র চট্টোপাধ্যায় কে ছিলেন?",
+      "answer_bn": "বঙ্কিমচন্দ্র চট্টোপাধ্যায় ছিলেন বাংলা উপন্যাসের জনক। তাঁর 'আনন্দমঠ' উপন্যাসে 'বন্দে মাতরম' গানটি আছে।",
+      "question_en": "Who was Bankim Chandra Chattopadhyay?",
+      "answer_en": "Bankim Chandra Chattopadhyay was the father of the Bengali novel. His novel 'Anandamath' contains the song 'Vande Mataram'.",
+      "source": "https://en.wikipedia.org/wiki/Bankim_Chandra_Chatterjee"
+    },
+    {
+      "id": "culture-077",
+      "topic": "শরৎচন্দ্র",
+      "question_bn": "শরৎচন্দ্র চট্টোপাধ্যায় কে ছিলেন?",
+      "answer_bn": "শরৎচন্দ্র চট্টোপাধ্যায় ছিলেন জনপ্রিয় ঔপন্যাসিক। তাঁর 'দেবদাস' ও 'শ্রীকান্ত' বাংলা সাহিত্যের বিখ্যাত উপন্যাস।",
+      "question_en": "Who was Sarat Chandra Chattopadhyay?",
+      "answer_en": "Sarat Chandra Chattopadhyay was a popular novelist. His 'Devdas' and 'Srikanta' are famous Bengali novels.",
+      "source": "https://en.wikipedia.org/wiki/Sarat_Chandra_Chattopadhyay"
+    },
+    {
+      "id": "culture-078",
+      "topic": "বিভূতিভূষণ",
+      "question_bn": "বিভূতিভূষণ বন্দ্যোপাধ্যায় কে ছিলেন?",
+      "answer_bn": "বিভূতিভূষণ বন্দ্যোপাধ্যায় ছিলেন ঔপন্যাসিক। তাঁর 'পথের পাঁচালী' উপন্যাস অবলম্বনে সত্যজিৎ রায় বিখ্যাত চলচ্চিত্র নির্মাণ করেন।",
+      "question_en": "Who was Bibhutibhushan Bandopadhyay?",
+      "answer_en": "Bibhutibhushan Bandopadhyay was a novelist. Satyajit Ray made the famous film 'Pather Panchali' from his novel.",
+      "source": "https://en.banglapedia.org/index.php?title=Bandyopadhyay%2C_Bibhutibhushan"
+    },
+    {
+      "id": "culture-079",
+      "topic": "সুকান্ত",
+      "question_bn": "সুকান্ত ভট্টাচার্য কে ছিলেন?",
+      "answer_bn": "সুকান্ত ভট্টাচার্য ছিলেন একজন তরুণ কবি। তাঁর 'রানার' কবিতাটি তাঁর সবচেয়ে স্মরণীয় কবিতাগুলোর একটি, আর 'ছাড়পত্র' তাঁর উল্লেখযোগ্য রচনাগুলোর একটি।",
+      "question_en": "Who was Sukanta Bhattacharya?",
+      "answer_en": "Sukanta Bhattacharya was a young poet. His poem 'Runner' is one of his most unforgettable poems, and 'Chharpatra' is one of his notable works.",
+      "source": "https://en.wikipedia.org/wiki/Sukanta_Bhattacharya"
+    },
+    {
+      "id": "culture-080",
+      "topic": "সৈয়দ মুজতবা আলী",
+      "question_bn": "সৈয়দ মুজতবা আলী কে ছিলেন?",
+      "answer_bn": "সৈয়দ মুজতবা আলী ছিলেন গল্প-বলা ঢঙের লেখক ও ভ্রমণকাহিনি লেখক। তাঁর 'দেশে বিদেশে' বিখ্যাত ভ্রমণকাহিনি।",
+      "question_en": "Who was Syed Mujtaba Ali?",
+      "answer_en": "Syed Mujtaba Ali was a writer known for his anecdotal story-telling and travelogues. His 'Deshe Bideshe' is a famous travel book.",
+      "source": "https://en.wikipedia.org/wiki/Syed_Mujtaba_Ali"
+    },
+    {
+      "id": "culture-081",
+      "topic": "আহমদ ছফা",
+      "question_bn": "আহমদ ছফা কে ছিলেন?",
+      "answer_bn": "আহমদ ছফা ছিলেন বাংলাদেশের প্রখ্যাত লেখক ও চিন্তাবিদ। তাঁর 'বাঙালি মুসলমানের মন' বইটি বিখ্যাত।",
+      "question_en": "Who was Ahmed Sofa?",
+      "answer_en": "Ahmed Sofa was a renowned writer and thinker of Bangladesh. His book 'Babgali Musalmaner Man' (1976) is famous.",
+      "source": "https://en.banglapedia.org/index.php?title=Sofa%2C_Ahmed"
+    },
+    {
+      "id": "culture-082",
+      "topic": "আল মাহমুদ",
+      "question_bn": "আল মাহমুদ কে ছিলেন?",
+      "answer_bn": "আল মাহমুদ ছিলেন বাংলাদেশের অন্যতম শ্রেষ্ঠ কবি। তাঁর 'সোনালি কাবিন' কাব্যগ্রন্থ বিখ্যাত।",
+      "question_en": "Who was Al Mahmud?",
+      "answer_en": "Al Mahmud was one of Bangladesh's greatest poets. His poetry collection 'Sonali Kabin' is famous.",
+      "source": "https://en.wikipedia.org/wiki/Al_Mahmud"
+    },
+    {
+      "id": "culture-083",
+      "topic": "শামসুর রাহমান",
+      "question_bn": "শামসুর রাহমান কে ছিলেন?",
+      "answer_bn": "শামসুর রাহমান ছিলেন বাংলাদেশের অন্যতম শ্রেষ্ঠ কবি। তাঁর 'প্রথম গান, দ্বিতীয় মৃত্যুর আগে' কাব্যগ্রন্থ বিখ্যাত।",
+      "question_en": "Who was Shamsur Rahman?",
+      "answer_en": "Shamsur Rahman was one of Bangladesh's greatest poets. His collection 'Prothom Gan Dwitiyo Mrityur Aage' (1960) is famous.",
+      "source": "https://en.banglapedia.org/index.php?title=Rahman%2C_Shamsur"
+    },
+    {
+      "id": "culture-084",
+      "topic": "নির্মলেন্দু গুণ",
+      "question_bn": "নির্মলেন্দু গুণ কে ছিলেন?",
+      "answer_bn": "নির্মলেন্দু গুণ বাংলাদেশের জনপ্রিয় কবি। তাঁর কবিতায় প্রেম, স্বাধীনতা ও মানবিক চেতনার কথা আছে।",
+      "question_en": "Who is Nirmalendu Goon?",
+      "answer_en": "Nirmalendu Goon is a popular poet of Bangladesh, whose poems speak of love, freedom and the human spirit.",
+      "source": "https://en.wikipedia.org/wiki/Nirmalendu_Goon"
+    },
+    {
+      "id": "culture-085",
+      "topic": "সেলিনা হোসেন",
+      "question_bn": "সেলিনা হোসেন কে ছিলেন?",
+      "answer_bn": "সেলিনা হোসেন বাংলাদেশের প্রখ্যাত ঔপন্যাসিক। তাঁর 'হাঙর নদী গ্রেনেড' বিখ্যাত উপন্যাস।",
+      "question_en": "Who is Selina Hossain?",
+      "answer_en": "Selina Hossain is a renowned novelist of Bangladesh. Her 'Hangor Nodi Grenade' is a famous novel.",
+      "source": "https://en.wikipedia.org/wiki/Selina_Hossain"
+    },
+    {
+      "id": "culture-086",
+      "topic": "হাসান আজিজুল হক",
+      "question_bn": "হাসান আজিজুল হক কে ছিলেন?",
+      "answer_bn": "হাসান আজিজুল হক ছিলেন বাংলাদেশের একজন বিখ্যাত কথাসাহিত্যিক। তিনি ছিলেন ছোটগল্পকার ও ঔপন্যাসিক; তাঁর গল্প ইংরেজি, হিন্দি, উর্দু, রুশ, চেক ও জাপানি ভাষায় অনূদিত হয়েছে।",
+      "question_en": "Who was Hasan Azizul Huq?",
+      "answer_en": "Hasan Azizul Huq was a renowned fiction writer of Bangladesh. He was a short-story writer and novelist whose stories were translated into English, Hindi, Urdu, Russian, Czech and Japanese.",
+      "source": "https://en.wikipedia.org/wiki/Hasan_Azizul_Huq"
+    },
+    {
+      "id": "culture-087",
+      "topic": "জাতীয় গ্রন্থাগার",
+      "question_bn": "বাংলাদেশ জাতীয় গ্রন্থাগার কোথায়?",
+      "answer_bn": "বাংলাদেশ জাতীয় গ্রন্থাগার ঢাকার আগারগাঁওয়ে অবস্থিত। এখানে দেশের সব প্রকাশনার কপি সংরক্ষিত হয়।",
+      "question_en": "Where is the National Library of Bangladesh?",
+      "answer_en": "The National Library of Bangladesh is in Agargaon, Dhaka. Copies of all publications in the country are preserved there.",
+      "source": "https://en.banglapedia.org/index.php?title=National_Library"
+    },
+    {
+      "id": "culture-088",
+      "topic": "বাংলা একাডেমি পুরস্কার",
+      "question_bn": "বাংলা একাডেমি পুরস্কার কী?",
+      "answer_bn": "বাংলা একাডেমি সাহিত্য পুরস্কার বাংলা ভাষা ও সাহিত্যে সৃজনশীল অবদানের স্বীকৃতি দেয়। এটি ১৯৬০ সালে চালু হয়।",
+      "question_en": "What is the Bangla Academy Award?",
+      "answer_en": "The Bangla Academy Literary Award recognises creative genius in Bengali language and literature. It was introduced in 1960.",
+      "source": "https://en.wikipedia.org/wiki/Bangla_Academy_Literary_Award"
+    },
+    {
+      "id": "culture-089",
+      "topic": "জাতীয় চলচ্চিত্র পুরস্কার",
+      "question_bn": "জাতীয় চলচ্চিত্র পুরস্কার কী?",
+      "answer_bn": "জাতীয় চলচ্চিত্র পুরস্কার বাংলাদেশের চলচ্চিত্রের প্রাচীনতম ও সবচেয়ে সম্মানজনক পুরস্কার। প্রতি বছর সরকার এটি প্রদান করে।",
+      "question_en": "What is the National Film Award?",
+      "answer_en": "The National Film Award is Bangladesh's oldest and most prestigious honour for cinema, given by the government every year.",
+      "source": "https://en.wikipedia.org/wiki/National_Film_Awards_(Bangladesh)"
+    },
+    {
+      "id": "culture-090",
+      "topic": "শিল্পকলা একাডেমি",
+      "question_bn": "বাংলাদেশ শিল্পকলা একাডেমি কী?",
+      "answer_bn": "বাংলাদেশ শিল্পকলা একাডেমি সংগীত, নৃত্য, নাটক ও চারুকলার জাতীয় প্রতিষ্ঠান। এটি ঢাকায় অবস্থিত।",
+      "question_en": "What is Bangladesh Shilpakala Academy?",
+      "answer_en": "Bangladesh Shilpakala Academy is the national institution for music, dance, drama and fine arts, based in Dhaka.",
+      "source": "https://en.banglapedia.org/index.php?title=Bangladesh_Shilpakala_Academy"
+    },
+    {
+      "id": "culture-091",
+      "topic": "জাতীয় জাদুঘর",
+      "question_bn": "বাংলাদেশ জাতীয় জাদুঘর কোথায়?",
+      "answer_bn": "বাংলাদেশ জাতীয় জাদুঘর ঢাকার শাহবাগে অবস্থিত। এখানে দেশের ইতিহাস, শিল্প ও সংস্কৃতির নিদর্শন সংরক্ষিত আছে।",
+      "question_en": "Where is the Bangladesh National Museum?",
+      "answer_en": "The Bangladesh National Museum is at Shahbagh in Dhaka, preserving artefacts of the country's history, art and culture.",
+      "source": "https://en.wikipedia.org/wiki/Bangladesh_National_Museum"
+    },
+    {
+      "id": "culture-092",
+      "topic": "চারুকলা",
+      "question_bn": "চারুকলা কী?",
+      "answer_bn": "চারুকলা হলো চিত্রকলা, ভাস্কর্য ও নকশার শিল্প। ঢাকা বিশ্ববিদ্যালয়ের চারুকলা অনুষদ ছিল এ অঞ্চলের প্রথম আর্ট স্কুল এবং শিল্প ও সাংস্কৃতিক চর্চার প্রধান কেন্দ্রে পরিণত হয়।",
+      "question_en": "What is fine art?",
+      "answer_en": "Fine art is the art of painting, sculpture and design. The Faculty of Fine Arts at the University of Dhaka was the first art school in the region and became the main centre of art and cultural practice.",
+      "source": "https://en.wikipedia.org/wiki/Faculty_of_Fine_Arts,_University_of_Dhaka"
+    },
+    {
+      "id": "culture-093",
+      "topic": "জয়নুল আবেদিন",
+      "question_bn": "জয়নুল আবেদিন কে ছিলেন?",
+      "answer_bn": "জয়নুল আবেদিন ছিলেন বাংলাদেশের শ্রেষ্ঠ চিত্রশিল্পী। তাঁর দুর্ভিক্ষের ছবি বিশ্ববিখ্যাত। তিনি ১৯৪৮ সালে ঢাকা বিশ্ববিদ্যালয়ের চারুকলা ইনস্টিটিউটের (বর্তমানে চারুকলা অনুষদ) প্রতিষ্ঠাতা অধ্যক্ষ হন।",
+      "question_en": "Who was Zainul Abedin?",
+      "answer_en": "Zainul Abedin was Bangladesh's greatest painter. His famine sketches are world-famous, and in 1948 he became the founding principal of the Institute of Fine Arts (now the Faculty of Fine Arts, University of Dhaka).",
+      "source": "https://en.banglapedia.org/index.php?title=Abedin%2C_Zainul"
+    },
+    {
+      "id": "culture-094",
+      "topic": "কামরুল হাসান",
+      "question_bn": "কামরুল হাসান কে ছিলেন?",
+      "answer_bn": "কামরুল হাসান ছিলেন একজন বিখ্যাত চিত্রশিল্পী ও নকশাকার। তিনি বাংলাদেশ ব্যাংক ও বিমান বাংলাদেশ এয়ারলাইন্সের রাষ্ট্রীয় মনোগ্রাম নকশা করেন এবং ১৯৪৮ সালে সরকারি চারুকলা ইনস্টিটিউট প্রতিষ্ঠায় সাহায্য করেন।",
+      "question_en": "Who was Quamrul Hassan?",
+      "answer_en": "Quamrul Hassan was a renowned painter and designer. He designed the state monograms of Bangladesh Bank and Biman Bangladesh Airlines, and helped establish the Government Institute of Fine Arts in 1948.",
+      "source": "https://en.wikipedia.org/wiki/Quamrul_Hassan"
+    },
+    {
+      "id": "culture-095",
+      "topic": "সালাম",
+      "question_bn": "বাংলাদেশে অভিবাদন কীভাবে করা হয়?",
+      "answer_bn": "বাংলাদেশে মুসলিমরা 'আসসালামু আলাইকুম' বলে অভিবাদন জানায়। হিন্দুরা 'নমস্কার' বলে। বয়স্কদের প্রতি শ্রদ্ধা জানানো বাংলাদেশের সংস্কৃতির অংশ।",
+      "question_en": "How do people greet each other in Bangladesh?",
+      "answer_en": "In Bangladesh Muslims greet with 'Assalamu Alaikum' and Hindus with 'Nomoshkar'. Showing respect to elders is part of Bangladeshi culture.",
+      "source": "https://bangladeshexplore.com/bangladesh-cultural-etiquette/"
+    },
+    {
+      "id": "culture-096",
+      "topic": "আতিথেয়তা",
+      "question_bn": "বাংলাদেশের আতিথেয়তা কেমন?",
+      "answer_bn": "বাংলাদেশের মানুষ অতিথিপরায়ণ হিসেবে পরিচিত। বাংলাদেশি আতিথেয়তায় খাবার কেন্দ্রীয় ভূমিকা রাখে: অতিথিকে চা, ফল, মিষ্টি বা পূর্ণাঙ্গ খাবার দেওয়া হয়।",
+      "question_en": "What is Bangladeshi hospitality like?",
+      "answer_en": "Bangladeshi people are known for their hospitality. Food is central to Bangladeshi hospitality: a host may offer tea, fruit, sweets or a full meal to guests.",
+      "source": "https://bangladeshexplore.com/bangladesh-cultural-etiquette/"
+    },
+    {
+      "id": "culture-097",
+      "topic": "সংবাদপত্র",
+      "question_bn": "বাংলাদেশে কয়টি সংবাদপত্র প্রকাশিত হয়?",
+      "answer_bn": "বাংলাদেশে ২০০টির বেশি সংবাদপত্র প্রকাশিত হয়। বাংলাদেশের সংবাদমাধ্যম বৈচিত্র্যময় ও বেসরকারি মালিকানাধীন।",
+      "question_en": "How many newspapers are published in Bangladesh?",
+      "answer_en": "Over 200 newspapers are published in Bangladesh. The press is diverse and privately owned.",
+      "source": "https://en.wikipedia.org/wiki/Culture_of_Bangladesh"
+    },
+    {
+      "id": "culture-098",
+      "topic": "বিবিসি বাংলা",
+      "question_bn": "বিবিসি বাংলা কী?",
+      "answer_bn": "বিবিসি বাংলা হলো বিবিসির বাংলা ভাষার সংবাদ ও সমসাময়িক বিষয়ের সেবা, যা বাংলাদেশে খুব জনপ্রিয়।",
+      "question_en": "What is BBC Bangla?",
+      "answer_en": "BBC Bangla is the BBC's Bengali news and current affairs service, very popular in Bangladesh.",
+      "source": "https://en.wikipedia.org/wiki/Culture_of_Bangladesh"
+    },
+    {
+      "id": "culture-099",
+      "topic": "বেসরকারি টিভি",
+      "question_bn": "বাংলাদেশে কয়টি বেসরকারি টেলিভিশন আছে?",
+      "answer_bn": "বাংলাদেশ টেলিভিশন ছাড়াও দেশে ২০টির বেশি বেসরকারি টেলিভিশন চ্যানেল আছে, যার মধ্যে বেশ কয়েকটি সংবাদ চ্যানেল।",
+      "question_en": "How many private TV channels are there in Bangladesh?",
+      "answer_en": "Besides Bangladesh Television, there are more than 20 privately owned television networks in Bangladesh, including several news channels.",
+      "source": "https://en.wikipedia.org/wiki/Television_in_Bangladesh"
+    },
+    {
+      "id": "culture-100",
+      "topic": "চলচ্চিত্র নির্মাণ",
+      "question_bn": "বাংলাদেশে বছরে কয়টি চলচ্চিত্র নির্মিত হয়?",
+      "answer_bn": "১৯৬০-এর দশকে ঢাকায় বছরে ২৫-৩০টি চলচ্চিত্র নির্মিত হতো। ২০০০-এর দশকে বছরে ৮০-১০০টি চলচ্চিত্র নির্মিত হতো।",
+      "question_en": "How many films are made in Bangladesh each year?",
+      "answer_en": "In the 1960s, 25-30 films were produced annually in Dhaka. By the 2000s, Bangladesh produced 80-100 films a year.",
+      "source": "https://en.wikipedia.org/wiki/Culture_of_Bangladesh"
+    },
+    {
+      "id": "culture-101",
+      "topic": "ছায়ানট",
+      "question_bn": "পহেলা বৈশাখে ছায়ানট কী করে?",
+      "answer_bn": "পহেলা বৈশাখে ভোরে ঢাকার রমনা পার্কের বটতলায় ছায়ানটের শিল্পীরা রবীন্দ্রনাথ ঠাকুরের 'এসো, হে বৈশাখ, এসো এসো' গান দিয়ে নতুন বছরকে স্বাগত জানান।",
+      "question_en": "What does Chhayanaut do on Pohela Boishakh?",
+      "answer_en": "On Pohela Boishakh, Chhayanaut artists welcome the new year under the banyan tree at Ramna Park in Dhaka with Tagore's song 'Esho, hey Boishakh, esho esho'.",
+      "source": "https://en.wikipedia.org/wiki/Culture_of_Bangladesh"
+    },
+    {
+      "id": "culture-102",
+      "topic": "ঈদ সংখ্যা",
+      "question_bn": "ঈদ সংখ্যা কী?",
+      "answer_bn": "ঈদ সংখ্যা হলো ঈদ উপলক্ষে বাংলা সংবাদপত্রের বিশেষ সংখ্যা, যাতে গল্প, উপন্যাস, কবিতা ও প্রবন্ধ থাকে। এটি বাংলার একটি প্রিয় ঐতিহ্য।",
+      "question_en": "What is an Eid Shongkha?",
+      "answer_en": "An Eid Shongkha is a special Eid edition of Bengali newspapers, with stories, novels, poems and essays. It is a beloved Bengali tradition.",
+      "source": "https://www.tbsnews.net/features/panorama/what-has-happened-eid-shongkha-tradition-1101781"
+    },
+    {
+      "id": "culture-103",
+      "topic": "ঈদের খেলা",
+      "question_bn": "ঈদে কী কী খেলা হয়?",
+      "answer_bn": "ঈদের সময় গ্রামে নৌকা বাইচ, কাবাডিসহ নানা ঐতিহ্যবাহী খেলা হয়। শহরে মানুষ সংগীত শোনে, বেড়াতে যায় ও পিকনিক করে।",
+      "question_en": "What games are played on Eid?",
+      "answer_en": "During Eid, traditional games including boat racing and kabaddi are played in villages. In cities people listen to music, visit each other and arrange picnics.",
+      "source": "https://en.wikipedia.org/wiki/Culture_of_Bangladesh"
+    },
+    {
+      "id": "culture-104",
+      "topic": "বাউল গান ইউনেস্কো",
+      "question_bn": "বাউল গান কখন ইউনেস্কোর ঐতিহ্য তালিকায় আসে?",
+      "answer_bn": "বাউল গান ২০০৮ সালে ইউনেস্কোর মানবতার অমূর্ত সাংস্কৃতিক ঐতিহ্যের প্রতিনিধি তালিকায় অন্তর্ভুক্ত হয়। এটি বাংলাদেশের প্রথম উপাদান হিসেবে তালিকাভুক্ত হয়।",
+      "question_en": "When were Baul songs listed by UNESCO?",
+      "answer_en": "Baul songs were inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity in 2008, the first element from Bangladesh on the list.",
+      "source": "https://ich.unesco.org/en/state/bangladesh-BD?cp=BD&topic=en-state"
+    },
+    {
+      "id": "culture-105",
+      "topic": "জামদানি ইউনেস্কো",
+      "question_bn": "জামদানি বয়ন কখন ইউনেস্কোর স্বীকৃতি পায়?",
+      "answer_bn": "জামদানি বয়নের ঐতিহ্যবাহী শিল্প ২০১৩ সালে ইউনেস্কোর অমূর্ত সাংস্কৃতিক ঐতিহ্যের তালিকায় অন্তর্ভুক্ত হয়।",
+      "question_en": "When was Jamdani weaving recognised by UNESCO?",
+      "answer_en": "The traditional art of Jamdani weaving was inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity in 2013.",
+      "source": "https://ich.unesco.org/en/RL/traditional-art-of-jamdani-weaving-00879"
+    },
+    {
+      "id": "culture-106",
+      "topic": "মঙ্গল শোভাযাত্রা ইউনেস্কো",
+      "question_bn": "মঙ্গল শোভাযাত্রা কখন ইউনেস্কোর তালিকায় আসে?",
+      "answer_bn": "পহেলা বৈশাখের মঙ্গল শোভাযাত্রা ২০১৬ সালে ইউনেস্কোর অমূর্ত সাংস্কৃতিক ঐতিহ্যের তালিকায় অন্তর্ভুক্ত হয়।",
+      "question_en": "When was Mangal Shobhajatra listed by UNESCO?",
+      "answer_en": "Mangal Shobhajatra on Pahela Baishakh was inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity in 2016.",
+      "source": "https://ich.unesco.org/en/state/bangladesh-BD?cp=BD&topic=en-state"
+    },
+    {
+      "id": "culture-107",
+      "topic": "শীতল পাটি ইউনেস্কো",
+      "question_bn": "শীতল পাটি বয়ন কখন ইউনেস্কোর স্বীকৃতি পায়?",
+      "answer_bn": "সিলেটের শীতল পাটি বয়নের ঐতিহ্যবাহী শিল্প ২০১৭ সালে ইউনেস্কোর অমূর্ত সাংস্কৃতিক ঐতিহ্যের তালিকায় অন্তর্ভুক্ত হয়। শীতল পাটি মুর্তা গাছের আঁশ দিয়ে বোনা হয়।",
+      "question_en": "When was Shital Pati weaving recognised by UNESCO?",
+      "answer_en": "The traditional art of Shital Pati weaving of Sylhet was inscribed on UNESCO's Representative List in 2017. Shital Pati is woven from the fibre of the murta plant.",
+      "source": "https://ich.unesco.org/en/RL/traditional-art-of-shital-pati-weaving-of-sylhet-01112"
+    },
+    {
+      "id": "culture-108",
+      "topic": "রিকশা চিত্রকলা ইউনেস্কো",
+      "question_bn": "ঢাকার রিকশা ও রিকশা চিত্রকলা কখন ইউনেস্কোর তালিকায় আসে?",
+      "answer_bn": "ঢাকার রিকশা ও রিকশা চিত্রকলা ২০২৩ সালে ইউনেস্কোর অমূর্ত সাংস্কৃতিক ঐতিহ্যের তালিকায় অন্তর্ভুক্ত হয়।",
+      "question_en": "When were Dhaka's rickshaws and rickshaw painting listed by UNESCO?",
+      "answer_en": "Rickshaws and rickshaw painting in Dhaka were inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity in 2023.",
+      "source": "https://ich.unesco.org/en/RL/rickshaws-and-rickshaw-painting-in-dhaka-01589"
+    },
+    {
+      "id": "culture-109",
+      "topic": "টাঙ্গাইল শাড়ি ইউনেস্কো",
+      "question_bn": "টাঙ্গাইল শাড়ি বয়ন কখন ইউনেস্কোর স্বীকৃতি পায়?",
+      "answer_bn": "টাঙ্গাইলের ঐতিহ্যবাহী শাড়ি বয়ন শিল্প ২০২৫ সালে ইউনেস্কোর অমূর্ত সাংস্কৃতিক ঐতিহ্যের তালিকায় অন্তর্ভুক্ত হয়। এটি বাংলাদেশের ষষ্ঠ উপাদান।",
+      "question_en": "When was Tangail saree weaving recognised by UNESCO?",
+      "answer_en": "The traditional saree weaving art of Tangail was inscribed on UNESCO's Representative List in 2025, the sixth element from Bangladesh.",
+      "source": "https://ich.unesco.org/en/state/bangladesh-BD?cp=BD&topic=en-state"
+    },
+    {
+      "id": "culture-110",
+      "topic": "ইউনেস্কো কনভেনশন অনুমোদন",
+      "question_bn": "বাংলাদেশ কখন ইউনেস্কোর অমূর্ত ঐতিহ্য কনভেনশন অনুমোদন করে?",
+      "answer_bn": "বাংলাদেশ ২০০৯ সালের ১১ জুন ইউনেস্কোর অমূর্ত সাংস্কৃতিক ঐতিহ্য সংরক্ষণ কনভেনশন অনুমোদন করে।",
+      "question_en": "When did Bangladesh ratify UNESCO's Intangible Heritage Convention?",
+      "answer_en": "Bangladesh ratified UNESCO's Convention for the Safeguarding of the Intangible Cultural Heritage on 11 June 2009.",
+      "source": "https://ich.unesco.org/en/state/bangladesh-BD?cp=BD&topic=en-state"
+    },
+    {
+      "id": "culture-111",
+      "topic": "ইউনেস্কো অমূর্ত ঐতিহ্য সংখ্যা",
+      "question_bn": "বাংলাদেশের কয়টি উপাদান ইউনেস্কোর অমূর্ত ঐতিহ্য তালিকায় আছে?",
+      "answer_bn": "বাংলাদেশের ছয়টি উপাদান ইউনেস্কোর অমূর্ত সাংস্কৃতিক ঐতিহ্যের তালিকায় আছে। গোপালগঞ্জের ঐতিহ্যবাহী নৌকা নির্মাণ শিল্পের ফাইল প্রক্রিয়াধীন আছে।",
+      "question_en": "How many elements from Bangladesh are on UNESCO's Intangible Heritage list?",
+      "answer_en": "Six elements from Bangladesh are inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity. The traditional boat making art of Gopalganj is listed among the files pending treatment.",
+      "source": "https://ich.unesco.org/en/state/bangladesh-BD?cp=BD&topic=en-state"
+    },
+    {
+      "id": "culture-112",
+      "topic": "বিশ্ব ঐতিহ্য কনভেনশন",
+      "question_bn": "বাংলাদেশ কখন ইউনেস্কোর বিশ্ব ঐতিহ্য কনভেনশন গ্রহণ করে?",
+      "answer_bn": "বাংলাদেশ ১৯৮৩ সালের ৩ আগস্ট ইউনেস্কোর বিশ্ব ঐতিহ্য কনভেনশন গ্রহণ করে। এরপর দেশের ঐতিহাসিক স্থানগুলো বিশ্ব ঐতিহ্য তালিকায় অন্তর্ভুক্তির যোগ্য হয়।",
+      "question_en": "When did Bangladesh accept UNESCO's World Heritage Convention?",
+      "answer_en": "Bangladesh accepted the UNESCO World Heritage Convention on 3 August 1983, making its historical sites eligible for inclusion on the World Heritage List.",
+      "source": "http://whc.unesco.org/en/statesparties/BD"
+    },
+    {
+      "id": "culture-113",
+      "topic": "বাগেরহাট বিশ্ব ঐতিহ্য",
+      "question_bn": "বাগেরহাটের মসজিদের শহর সম্পর্কে ইউনেস্কো কী বলে?",
+      "answer_bn": "বাগেরহাটের ঐতিহাসিক মসজিদের শহর ১৯৮৫ সালে বিশ্ব ঐতিহ্য তালিকায় আসে। প্রাচীন শহরটি খলিফাতাবাদ নামে পরিচিত ছিল এবং এখানে ৩৬০টি মসজিদসহ নানা স্থাপনা আছে।",
+      "question_en": "What does UNESCO say about the Historic Mosque City of Bagerhat?",
+      "answer_en": "The Historic Mosque City of Bagerhat was inscribed on the World Heritage List in 1985. The ancient city, formerly known as Khalifatabad, contains 360 mosques, public buildings, mausoleums, bridges and water tanks.",
+      "source": "https://whc.unesco.org/document/216536"
+    },
+    {
+      "id": "culture-114",
+      "topic": "ষাট গম্বুজ মসজিদ",
+      "question_bn": "ষাট গম্বুজ মসজিদের বিশেষত্ব কী?",
+      "answer_bn": "ষাট গম্বুজ মসজিদ বাগেরহাটের সবচেয়ে বড় মসজিদগুলোর একটি। ইউনেস্কোর মতে এটি বাংলার ঐতিহ্যবাহী গোঁড়া মসজিদ নকশার একমাত্র উদাহরণ।",
+      "question_en": "What is special about the Sixty Dome Mosque?",
+      "answer_en": "The Shait-Gumbad (Sixty Dome) Mosque is one of the largest mosques at Bagerhat. According to UNESCO, it is the only example of its kind in the whole of Bengal, representing the traditional orthodox mosque plan.",
+      "source": "https://whc.unesco.org/en/list/321/"
+    },
+    {
+      "id": "culture-115",
+      "topic": "পাহাড়পুর বিশ্ব ঐতিহ্য",
+      "question_bn": "পাহাড়পুরের বৌদ্ধ বিহার সম্পর্কে ইউনেস্কো কী বলে?",
+      "answer_bn": "পাহাড়পুরের বৌদ্ধ বিহারের ধ্বংসাবশেষ ১৯৮৫ সালে বিশ্ব ঐতিহ্য তালিকায় আসে। এটি হিমালয়ের দক্ষিণে দ্বিতীয় বৃহত্তম একক বৌদ্ধ মঠ এবং বাংলাদেশের সবচেয়ে দর্শনীয় ও গুরুত্বপূর্ণ প্রাক-ইসলামি স্মৃতিস্তম্ভ।",
+      "question_en": "What does UNESCO say about the Buddhist Vihara at Paharpur?",
+      "answer_en": "The Ruins of the Buddhist Vihara at Paharpur were inscribed on the World Heritage List in 1985. It is the second largest single Buddhist monastery south of the Himalayas and the most spectacular and important pre-Islamic monument in Bangladesh.",
+      "source": "https://whc.unesco.org/document/216539"
+    },
+    {
+      "id": "culture-116",
+      "topic": "পাহাড়পুরের প্রভাব",
+      "question_bn": "পাহাড়পুরের স্থাপত্য কোথায় প্রভাব ফেলে?",
+      "answer_bn": "পাহাড়পুরের স্থাপত্য মিয়ানমারের পাগানের মন্দির এবং মধ্য জাভার লোরো-জংরাং ও চণ্ডী সেওয়ের মন্দির নির্মাণে গভীর প্রভাব ফেলে। কম্বোডিয়া পর্যন্ত বৌদ্ধ স্থাপত্যে এর প্রভাব পৌঁছায়।",
+      "question_en": "Where did Paharpur's architecture have influence?",
+      "answer_en": "The architectural form introduced at Paharpur profoundly influenced the construction of the temples of Pagan in Myanmar and the Loro-Jonggrang and Chandi Sewer temples in central Java, and Buddhist architecture as far away as Cambodia.",
+      "source": "https://whc.unesco.org/en/list/322/"
+    },
+    {
+      "id": "culture-117",
+      "topic": "বিশ্ব ঐতিহ্য সম্ভাব্য তালিকা",
+      "question_bn": "বাংলাদেশের কয়টি স্থান ইউনেস্কোর সম্ভাব্য তালিকায় আছে?",
+      "answer_bn": "বাংলাদেশের সাতটি স্থান ইউনেস্কোর বিশ্ব ঐতিহ্যের সম্ভাব্য তালিকায় আছে। এর মধ্যে আছে লালমাই-ময়নামতি, মহাস্থান ও করতোয়া নদীর সাংস্কৃতিক ভূদৃশ্য এবং ঢাকার মুঘল দুর্গ।",
+      "question_en": "How many Bangladeshi sites are on UNESCO's Tentative List?",
+      "answer_en": "Bangladesh has seven properties on UNESCO's Tentative List, including the archaeological sites of Lalmai-Mainamati, the Cultural Landscape of Mahasthan and the Karatoya River, and the Mughal Forts on Fluvial Terrains in Dhaka.",
+      "source": "http://whc.unesco.org/en/statesparties/BD"
+    },
+    {
+      "id": "culture-118",
+      "topic": "চর্যাপদ আবিষ্কার",
+      "question_bn": "চর্যাপদ কে, কখন আবিষ্কার করেন?",
+      "answer_bn": "হরপ্রসাদ শাস্ত্রী ১৯০৭ সালে নেপালের রাজদরবারের গ্রন্থাগারে চর্যাপদের পাণ্ডুলিপি আবিষ্কার করেন। ১৯১৬ সালে বঙ্গীয় সাহিত্য পরিষদ এটি প্রকাশ করে।",
+      "question_en": "Who discovered the Charyapada, and when?",
+      "answer_en": "Haraprasad Shastri discovered the Charyapada manuscript in the library of the royal court of Nepal in 1907. The Vangiya Sahitya Parishad published it in 1916.",
+      "source": "https://en.banglapedia.org/index.php/Charyapada"
+    },
+    {
+      "id": "culture-119",
+      "topic": "চর্যাপদের কবি",
+      "question_bn": "চর্যাপদে কতটি পদ ও কবি আছে?",
+      "answer_bn": "চর্যাপদে ৪৭টি পদ আছে, যা ২৩ জন কবির রচনা। কবিরা নবম থেকে একাদশ শতাব্দীর মধ্যে বেঁচে ছিলেন বলে অনুমান করা হয়।",
+      "question_en": "How many verses and poets are in the Charyapada?",
+      "answer_en": "The Charyapada manuscript contains 47 verses composed by 23 poets, estimated to have lived between the 9th and 11th centuries AD.",
+      "source": "https://en.banglapedia.org/index.php/Charyapada"
+    },
+    {
+      "id": "culture-120",
+      "topic": "জামদানি নামের অর্থ",
+      "question_bn": "জামদানি নামের অর্থ কী?",
+      "answer_bn": "'জামদানি' ফারসি শব্দ। ফারসিতে 'জামা' মানে কাপড় এবং 'দানা' মানে বুটি বা নকশা। তাই জামদানি অর্থ নকশাদার কাপড়।",
+      "question_en": "What does the word Jamdani mean?",
+      "answer_en": "Jamdani is a Persian term. In Persian, 'jama' means cloth and 'dana' means buti, or diapering. Jamdani therefore means diapered cloth.",
+      "source": "https://en.banglapedia.org/index.php/Jamdani"
+    },
+    {
+      "id": "culture-121",
+      "topic": "জামদানি বুনতে সময়",
+      "question_bn": "একটি জামদানি শাড়ি বুনতে কতদিন লাগে?",
+      "answer_bn": "একটি মানসম্মত জামদানি শাড়ি তৈরি করতে এক থেকে দুই মাস লাগে। তাঁতে নকশা তোলার সময় দুজন তাঁতি পাশাপাশি বসে কাজ করেন।",
+      "question_en": "How long does it take to weave a Jamdani sari?",
+      "answer_en": "It takes one to two months to make a standard Jamdani sari. Two weavers sit side by side at a loom to work on the delicate designs.",
+      "source": "https://en.banglapedia.org/index.php/Jamdani"
+    },
+    {
+      "id": "culture-122",
+      "topic": "শীতল পাটি ও মুর্তা",
+      "question_bn": "শীতল পাটি কী দিয়ে তৈরি হয়?",
+      "answer_bn": "শীতল পাটি মুর্তা গাছের আঁশ দিয়ে তৈরি হয়। মুর্তাকে বিভিন্ন জায়গায় পাটিপাতা, পাটিবেত, মোস্তাক ও পাইতারা নামেও ডাকা হয়।",
+      "question_en": "What is Shital Pati made of?",
+      "answer_en": "Shital Pati is made from the murta plant. Murta is also known as patipata, patibet, mostak and paitara in different parts of Bangladesh.",
+      "source": "https://en.banglapedia.org/index.php?title=Murta"
+    },
+    {
+      "id": "culture-123",
+      "topic": "জাতীয় জাদুঘর প্রতিষ্ঠা",
+      "question_bn": "বাংলাদেশ জাতীয় জাদুঘরের ঢাকা জাদুঘর হিসেবে যাত্রা কখন শুরু হয়?",
+      "answer_bn": "১৯১৩ সালের ৭ আগস্ট লর্ড কারমাইকেল ঢাকা জাদুঘর আনুষ্ঠানিকভাবে উদ্বোধন করেন। শাহবাগের নতুন ভবনে ১৯৮৩ সালের ১৭ নভেম্বর জাতীয় জাদুঘর জনসাধারণের জন্য খুলে দেওয়া হয়।",
+      "question_en": "When did the Bangladesh National Museum begin as the Dhaka Museum?",
+      "answer_en": "On 7 August 1913 Lord Carmichael formally opened the Dhaka Museum. The National Museum opened to the public in its new building at Shahbagh on 17 November 1983.",
+      "source": "https://en.banglapedia.org/index.php/Bangladesh_National_Museum"
+    },
+    {
+      "id": "culture-124",
+      "topic": "জাতীয় জাদুঘর গ্যালারি",
+      "question_bn": "জাতীয় জাদুঘরে কতগুলো গ্যালারি ও নিদর্শন আছে?",
+      "answer_bn": "শাহবাগে জাতীয় জাদুঘরের ভবনে ৪৪টি গ্যালারি আছে। ২০০৯ সাল পর্যন্ত সংগৃহীত নিদর্শনের সংখ্যা ছিল ৮৬,০০০।",
+      "question_en": "How many galleries and objects does the National Museum have?",
+      "answer_en": "The National Museum building at Shahbagh has 44 galleries. The number of objects collected up to 2009 was 86,000.",
+      "source": "https://en.banglapedia.org/index.php/Bangladesh_National_Museum"
+    },
+    {
+      "id": "culture-125",
+      "topic": "ছায়ানট প্রতিষ্ঠা",
+      "question_bn": "ছায়ানট কখন প্রতিষ্ঠিত হয়?",
+      "answer_bn": "ছায়ানট ১৯৬১ সালের শেষে প্রতিষ্ঠিত হয়। সুফিয়া কামাল ছিলেন এর প্রতিষ্ঠাতা সভাপতি।",
+      "question_en": "When was Chhayanaut founded?",
+      "answer_en": "Chhayanaut was established at the end of 1961. Sufia Kamal was the founder president of the organisation.",
+      "source": "https://en.banglapedia.org/index.php/Chhayanaut"
+    },
+    {
+      "id": "culture-126",
+      "topic": "ছায়ানট সংগীত বিদ্যায়তন",
+      "question_bn": "ছায়ানট সংগীত বিদ্যায়তন কখন চালু হয়?",
+      "answer_bn": "১৯৬৩ সালের পহেলা বৈশাখে ছায়ানট সংগীত বিদ্যায়তন প্রতিষ্ঠিত হয়। ছায়ানটের প্রধান অনুষ্ঠানগুলোর মধ্যে রমনার বটমূলে বাংলা নববর্ষ উদযাপন আছে।",
+      "question_en": "When was Chhayanaut Sangit Vidyayatan established?",
+      "answer_en": "Chhayanaut Sangit Vidyayatan was established on Pahela Baishakh, the first day of the Bangla year, in 1963. Its main programmes include the Bangla New Year celebration under the banyan tree at Ramna.",
+      "source": "https://en.banglapedia.org/index.php/Chhayanaut"
+    },
+    {
+      "id": "culture-127",
+      "topic": "রায়বেঁশে নাচ",
+      "question_bn": "রায়বেঁশে নাচ কী?",
+      "answer_bn": "রায়বেঁশে গ্রামবাংলার একটি সামরিক নাচ। 'রায়বেঁশে' শব্দের অর্থ রাজকীয় বাঁশ। লাঠিয়ালরা তাঁদের সামন্ত প্রভুদের রক্ষার জন্য এই কলা চর্চা করতেন এবং গুরুসদয় দত্ত প্রথম এটিকে নাচের রূপ হিসেবে নথিভুক্ত করেন।",
+      "question_en": "What is Raibenshe dance?",
+      "answer_en": "Raibenshe is a martial dance form of rural Bengal. The name literally means 'royal bamboo'. It was a martial art practised by the lathiyals who defended their feudal lords, and Gurusaday Dutta first documented it as a dance form.",
+      "source": "https://www.thedailystar.net/news-detail-69556"
+    },
+    {
+      "id": "culture-128",
+      "topic": "পুতুল নাচের ধরন",
+      "question_bn": "বাংলাদেশের পুতুল কয় ধরনের?",
+      "answer_bn": "বাংলাপিডিয়া অনুযায়ী বাংলাদেশের পুতুল তিন ধরনের: তারের পুতুল, লাঠির পুতুল ও বেণী পুতুল। একজন দক্ষ পুতুলশিল্পী একসঙ্গে তিনটি পুতুল নাচাতে পারেন। মুস্তাফা মনোয়ারের বাংলাদেশ টেলিভিশনে সাপ্তাহিক পুতুল নাচের অনুষ্ঠান ১৯৬৫ সাল থেকে চলছে।",
+      "question_en": "What types of puppets are there in Bangladesh?",
+      "answer_en": "According to Banglapedia, there are three types of puppets in Bangladesh: wire puppets, stick puppets and tressed puppets. A skilled puppeteer can manipulate up to three puppets at a time. Mustafa Monwar has a weekly puppet-show slot on Bangladesh Television, running since 1965.",
+      "source": "https://www.thedailystar.net/news/one-of-a-kind"
+    }
+  ]
+}

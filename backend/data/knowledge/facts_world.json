@@ -1,0 +1,1761 @@
+{
+  "version": "1.0",
+  "date": "2026-12-06",
+  "domain": "world",
+  "language": "bn+en",
+  "counts": {
+    "total": 182
+  },
+  "sources": [
+    "https://data.worldbank.org/indicator/AG.LND.FRST.ZS?locations=AU",
+    "https://data.worldbank.org/indicator/AG.LND.FRST.ZS?locations=BR",
+    "https://data.worldbank.org/indicator/AG.LND.FRST.ZS?locations=CA",
+    "https://data.worldbank.org/indicator/AG.LND.FRST.ZS?locations=DE",
+    "https://data.worldbank.org/indicator/AG.LND.FRST.ZS?locations=EG",
+    "https://data.worldbank.org/indicator/AG.LND.FRST.ZS?locations=FR",
+    "https://data.worldbank.org/indicator/AG.LND.FRST.ZS?locations=ID",
+    "https://data.worldbank.org/indicator/AG.LND.FRST.ZS?locations=IN",
+    "https://data.worldbank.org/indicator/AG.LND.FRST.ZS?locations=JP",
+    "https://data.worldbank.org/indicator/AG.LND.FRST.ZS?locations=KE",
+    "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=AU",
+    "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BR",
+    "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=CA",
+    "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=DE",
+    "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=EG",
+    "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=FR",
+    "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=ID",
+    "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=IN",
+    "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=JP",
+    "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=KE",
+    "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=AU",
+    "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=BR",
+    "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=CA",
+    "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=DE",
+    "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=EG",
+    "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=FR",
+    "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=ID",
+    "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=IN",
+    "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=JP",
+    "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=KE",
+    "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=BR",
+    "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=EG",
+    "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=ID",
+    "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=IN",
+    "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=AU",
+    "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=BR",
+    "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=CA",
+    "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=DE",
+    "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=EG",
+    "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=FR",
+    "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=ID",
+    "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=IN",
+    "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=JP",
+    "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=KE",
+    "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=AU",
+    "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BR",
+    "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=CA",
+    "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=DE",
+    "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=EG",
+    "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=FR",
+    "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=ID",
+    "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=IN",
+    "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=JP",
+    "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=KE",
+    "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=AU",
+    "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=BR",
+    "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=CA",
+    "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=DE",
+    "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=EG",
+    "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=FR",
+    "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=ID",
+    "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=IN",
+    "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=JP",
+    "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=KE",
+    "https://medlineplus.gov/anemia.html",
+    "https://medlineplus.gov/asthma.html",
+    "https://medlineplus.gov/cholesterol.html",
+    "https://medlineplus.gov/diabetes.html",
+    "https://medlineplus.gov/flu.html",
+    "https://medlineplus.gov/highbloodpressure.html",
+    "https://medlineplus.gov/sleepdisorders.html",
+    "https://medlineplus.gov/vitamins.html",
+    "https://oceanservice.noaa.gov/facts/coral.html",
+    "https://oceanservice.noaa.gov/facts/oceandepth.html",
+    "https://oceanservice.noaa.gov/facts/oceanwater.html",
+    "https://oceanservice.noaa.gov/facts/tides.html",
+    "https://science.nasa.gov/earth/facts/",
+    "https://solarsystem.nasa.gov/moons/earths-moon/overview/",
+    "https://solarsystem.nasa.gov/planets/jupiter/overview/",
+    "https://solarsystem.nasa.gov/planets/mars/overview/",
+    "https://solarsystem.nasa.gov/planets/mercury/overview/",
+    "https://solarsystem.nasa.gov/planets/neptune/overview/",
+    "https://solarsystem.nasa.gov/planets/saturn/overview/",
+    "https://solarsystem.nasa.gov/planets/uranus/overview/",
+    "https://solarsystem.nasa.gov/planets/venus/overview/",
+    "https://solarsystem.nasa.gov/solar-system/sun/overview/",
+    "https://whc.unesco.org/en/list/274/",
+    "https://whc.unesco.org/en/list/438/",
+    "https://www.britannica.com/place/Japan",
+    "https://www.cdc.gov/handwashing/when-how-handwashing.html",
+    "https://www.fao.org/hunger/en",
+    "https://www.fao.org/state-of-food-security-nutrition/en",
+    "https://www.olympics.com/en/olympic-games",
+    "https://www.un.org/en/about-us/history-of-the-un",
+    "https://www.un.org/en/about-us/member-states",
+    "https://www.un.org/en/about-us/universal-declaration-of-human-rights",
+    "https://www.usgs.gov/programs/earthquake-hazards/cool-earthquake-facts",
+    "https://www.who.int/news-room/fact-sheets/detail/anaemia",
+    "https://www.who.int/news-room/fact-sheets/detail/cholera",
+    "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue",
+    "https://www.who.int/news-room/fact-sheets/detail/depression",
+    "https://www.who.int/news-room/fact-sheets/detail/diabetes",
+    "https://www.who.int/news-room/fact-sheets/detail/drowning",
+    "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+    "https://www.who.int/news-room/fact-sheets/detail/hypertension",
+    "https://www.who.int/news-room/fact-sheets/detail/malaria",
+    "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+    "https://www.who.int/news-room/fact-sheets/detail/road-traffic-injuries",
+    "https://www.who.int/news-room/fact-sheets/detail/tobacco",
+    "https://www.who.int/news-room/fact-sheets/detail/tuberculosis"
+  ],
+  "entries": [
+    {
+      "id": "wor-001",
+      "topic": "Japan population",
+      "question_bn": "জাপানের জনসংখ্যা কত?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে জাপানের জনসংখ্যা ছিল প্রায় ১২.৪০ কোটি।",
+      "question_en": "What is the population of Japan?",
+      "answer_en": "According to World Bank data, the population of Japan was about 124.0 million in 2024.",
+      "source": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=JP"
+    },
+    {
+      "id": "wor-002",
+      "topic": "India population",
+      "question_bn": "ভারতের জনসংখ্যা কত?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে ভারতের জনসংখ্যা ছিল প্রায় ১৪৫.০৯ কোটি।",
+      "question_en": "What is the population of India?",
+      "answer_en": "According to World Bank data, the population of India was about 1.45 billion in 2024.",
+      "source": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=IN"
+    },
+    {
+      "id": "wor-003",
+      "topic": "Brazil population",
+      "question_bn": "ব্রাজিলের জনসংখ্যা কত?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে ব্রাজিলের জনসংখ্যা ছিল প্রায় ২১.২০ কোটি।",
+      "question_en": "What is the population of Brazil?",
+      "answer_en": "According to World Bank data, the population of Brazil was about 212.0 million in 2024.",
+      "source": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BR"
+    },
+    {
+      "id": "wor-004",
+      "topic": "Egypt population",
+      "question_bn": "মিশরের জনসংখ্যা কত?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে মিশরের জনসংখ্যা ছিল প্রায় ১১.৬৫ কোটি।",
+      "question_en": "What is the population of Egypt?",
+      "answer_en": "According to World Bank data, the population of Egypt was about 116.5 million in 2024.",
+      "source": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=EG"
+    },
+    {
+      "id": "wor-005",
+      "topic": "Kenya population",
+      "question_bn": "কেনিয়াের জনসংখ্যা কত?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে কেনিয়াের জনসংখ্যা ছিল প্রায় ৫.৬৪ কোটি।",
+      "question_en": "What is the population of Kenya?",
+      "answer_en": "According to World Bank data, the population of Kenya was about 56.4 million in 2024.",
+      "source": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=KE"
+    },
+    {
+      "id": "wor-006",
+      "topic": "France population",
+      "question_bn": "ফ্রান্সের জনসংখ্যা কত?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে ফ্রান্সের জনসংখ্যা ছিল প্রায় ৬.৮৬ কোটি।",
+      "question_en": "What is the population of France?",
+      "answer_en": "According to World Bank data, the population of France was about 68.6 million in 2024.",
+      "source": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=FR"
+    },
+    {
+      "id": "wor-007",
+      "topic": "Germany population",
+      "question_bn": "জার্মানিের জনসংখ্যা কত?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে জার্মানিের জনসংখ্যা ছিল প্রায় ৮.৩৫ কোটি।",
+      "question_en": "What is the population of Germany?",
+      "answer_en": "According to World Bank data, the population of Germany was about 83.5 million in 2024.",
+      "source": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=DE"
+    },
+    {
+      "id": "wor-008",
+      "topic": "Canada population",
+      "question_bn": "কানাডাের জনসংখ্যা কত?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে কানাডাের জনসংখ্যা ছিল প্রায় ৪.১৩ কোটি।",
+      "question_en": "What is the population of Canada?",
+      "answer_en": "According to World Bank data, the population of Canada was about 41.3 million in 2024.",
+      "source": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=CA"
+    },
+    {
+      "id": "wor-009",
+      "topic": "Australia population",
+      "question_bn": "অস্ট্রেলিয়াের জনসংখ্যা কত?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে অস্ট্রেলিয়াের জনসংখ্যা ছিল প্রায় ২.৭২ কোটি।",
+      "question_en": "What is the population of Australia?",
+      "answer_en": "According to World Bank data, the population of Australia was about 27.2 million in 2024.",
+      "source": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=AU"
+    },
+    {
+      "id": "wor-010",
+      "topic": "Indonesia population",
+      "question_bn": "ইন্দোনেশিয়াের জনসংখ্যা কত?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে ইন্দোনেশিয়াের জনসংখ্যা ছিল প্রায় ২৮.৩৫ কোটি।",
+      "question_en": "What is the population of Indonesia?",
+      "answer_en": "According to World Bank data, the population of Indonesia was about 283.5 million in 2024.",
+      "source": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=ID"
+    },
+    {
+      "id": "wor-011",
+      "topic": "Japan life expectancy at birth",
+      "question_bn": "জাপানে জন্মের সময় গড় আয়ু কত?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে জাপানে জন্মের সময় গড় আয়ু ছিল প্রায় ৮৪.০ বছর।",
+      "question_en": "What is the life expectancy at birth in Japan?",
+      "answer_en": "According to World Bank data, life expectancy at birth in Japan was about 84.0 years in 2024.",
+      "source": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=JP"
+    },
+    {
+      "id": "wor-012",
+      "topic": "India life expectancy at birth",
+      "question_bn": "ভারতে জন্মের সময় গড় আয়ু কত?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে ভারতে জন্মের সময় গড় আয়ু ছিল প্রায় ৭২.২ বছর।",
+      "question_en": "What is the life expectancy at birth in India?",
+      "answer_en": "According to World Bank data, life expectancy at birth in India was about 72.2 years in 2024.",
+      "source": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=IN"
+    },
+    {
+      "id": "wor-013",
+      "topic": "Brazil life expectancy at birth",
+      "question_bn": "ব্রাজিলে জন্মের সময় গড় আয়ু কত?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে ব্রাজিলে জন্মের সময় গড় আয়ু ছিল প্রায় ৭৬.০ বছর।",
+      "question_en": "What is the life expectancy at birth in Brazil?",
+      "answer_en": "According to World Bank data, life expectancy at birth in Brazil was about 76.0 years in 2024.",
+      "source": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=BR"
+    },
+    {
+      "id": "wor-014",
+      "topic": "Egypt life expectancy at birth",
+      "question_bn": "মিশরে জন্মের সময় গড় আয়ু কত?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে মিশরে জন্মের সময় গড় আয়ু ছিল প্রায় ৭১.৮ বছর।",
+      "question_en": "What is the life expectancy at birth in Egypt?",
+      "answer_en": "According to World Bank data, life expectancy at birth in Egypt was about 71.8 years in 2024.",
+      "source": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=EG"
+    },
+    {
+      "id": "wor-015",
+      "topic": "Kenya life expectancy at birth",
+      "question_bn": "কেনিয়াে জন্মের সময় গড় আয়ু কত?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে কেনিয়াে জন্মের সময় গড় আয়ু ছিল প্রায় ৬৩.৮ বছর।",
+      "question_en": "What is the life expectancy at birth in Kenya?",
+      "answer_en": "According to World Bank data, life expectancy at birth in Kenya was about 63.8 years in 2024.",
+      "source": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=KE"
+    },
+    {
+      "id": "wor-016",
+      "topic": "France life expectancy at birth",
+      "question_bn": "ফ্রান্সে জন্মের সময় গড় আয়ু কত?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে ফ্রান্সে জন্মের সময় গড় আয়ু ছিল প্রায় ৮৩.০ বছর।",
+      "question_en": "What is the life expectancy at birth in France?",
+      "answer_en": "According to World Bank data, life expectancy at birth in France was about 83.0 years in 2024.",
+      "source": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=FR"
+    },
+    {
+      "id": "wor-017",
+      "topic": "Germany life expectancy at birth",
+      "question_bn": "জার্মানিে জন্মের সময় গড় আয়ু কত?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে জার্মানিে জন্মের সময় গড় আয়ু ছিল প্রায় ৮০.৮ বছর।",
+      "question_en": "What is the life expectancy at birth in Germany?",
+      "answer_en": "According to World Bank data, life expectancy at birth in Germany was about 80.8 years in 2024.",
+      "source": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=DE"
+    },
+    {
+      "id": "wor-018",
+      "topic": "Canada life expectancy at birth",
+      "question_bn": "কানাডাে জন্মের সময় গড় আয়ু কত?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে কানাডাে জন্মের সময় গড় আয়ু ছিল প্রায় ৮২.১ বছর।",
+      "question_en": "What is the life expectancy at birth in Canada?",
+      "answer_en": "According to World Bank data, life expectancy at birth in Canada was about 82.1 years in 2024.",
+      "source": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=CA"
+    },
+    {
+      "id": "wor-019",
+      "topic": "Australia life expectancy at birth",
+      "question_bn": "অস্ট্রেলিয়াে জন্মের সময় গড় আয়ু কত?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে অস্ট্রেলিয়াে জন্মের সময় গড় আয়ু ছিল প্রায় ৮৩.১ বছর।",
+      "question_en": "What is the life expectancy at birth in Australia?",
+      "answer_en": "According to World Bank data, life expectancy at birth in Australia was about 83.1 years in 2024.",
+      "source": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=AU"
+    },
+    {
+      "id": "wor-020",
+      "topic": "Indonesia life expectancy at birth",
+      "question_bn": "ইন্দোনেশিয়াে জন্মের সময় গড় আয়ু কত?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে ইন্দোনেশিয়াে জন্মের সময় গড় আয়ু ছিল প্রায় ৭১.৩ বছর।",
+      "question_en": "What is the life expectancy at birth in Indonesia?",
+      "answer_en": "According to World Bank data, life expectancy at birth in Indonesia was about 71.3 years in 2024.",
+      "source": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=ID"
+    },
+    {
+      "id": "wor-021",
+      "topic": "Japan GDP per capita",
+      "question_bn": "জাপানের মাথাপিছু জিডিপি কত?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে জাপানের মাথাপিছু জিডিপি ছিল প্রায় ৩৩,৭৯৭ মার্কিন ডলার।",
+      "question_en": "What is the GDP per capita of Japan?",
+      "answer_en": "According to World Bank data, the GDP per capita of Japan was about $33,797 in 2024.",
+      "source": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=JP"
+    },
+    {
+      "id": "wor-022",
+      "topic": "India GDP per capita",
+      "question_bn": "ভারতের মাথাপিছু জিডিপি কত?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে ভারতের মাথাপিছু জিডিপি ছিল প্রায় ২,৫৯২ মার্কিন ডলার।",
+      "question_en": "What is the GDP per capita of India?",
+      "answer_en": "According to World Bank data, the GDP per capita of India was about $2,592 in 2024.",
+      "source": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=IN"
+    },
+    {
+      "id": "wor-023",
+      "topic": "Brazil GDP per capita",
+      "question_bn": "ব্রাজিলের মাথাপিছু জিডিপি কত?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে ব্রাজিলের মাথাপিছু জিডিপি ছিল প্রায় ১০,৩১১ মার্কিন ডলার।",
+      "question_en": "What is the GDP per capita of Brazil?",
+      "answer_en": "According to World Bank data, the GDP per capita of Brazil was about $10,311 in 2024.",
+      "source": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=BR"
+    },
+    {
+      "id": "wor-024",
+      "topic": "Egypt GDP per capita",
+      "question_bn": "মিশরের মাথাপিছু জিডিপি কত?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে মিশরের মাথাপিছু জিডিপি ছিল প্রায় ৩,৩৩৮ মার্কিন ডলার।",
+      "question_en": "What is the GDP per capita of Egypt?",
+      "answer_en": "According to World Bank data, the GDP per capita of Egypt was about $3,338 in 2024.",
+      "source": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=EG"
+    },
+    {
+      "id": "wor-025",
+      "topic": "Kenya GDP per capita",
+      "question_bn": "কেনিয়াের মাথাপিছু জিডিপি কত?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে কেনিয়াের মাথাপিছু জিডিপি ছিল প্রায় ২,১৩৩ মার্কিন ডলার।",
+      "question_en": "What is the GDP per capita of Kenya?",
+      "answer_en": "According to World Bank data, the GDP per capita of Kenya was about $2,133 in 2024.",
+      "source": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=KE"
+    },
+    {
+      "id": "wor-026",
+      "topic": "France GDP per capita",
+      "question_bn": "ফ্রান্সের মাথাপিছু জিডিপি কত?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে ফ্রান্সের মাথাপিছু জিডিপি ছিল প্রায় ৪৬,১০৩ মার্কিন ডলার।",
+      "question_en": "What is the GDP per capita of France?",
+      "answer_en": "According to World Bank data, the GDP per capita of France was about $46,103 in 2024.",
+      "source": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=FR"
+    },
+    {
+      "id": "wor-027",
+      "topic": "Germany GDP per capita",
+      "question_bn": "জার্মানিের মাথাপিছু জিডিপি কত?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে জার্মানিের মাথাপিছু জিডিপি ছিল প্রায় ৫৬,১০৪ মার্কিন ডলার।",
+      "question_en": "What is the GDP per capita of Germany?",
+      "answer_en": "According to World Bank data, the GDP per capita of Germany was about $56,104 in 2024.",
+      "source": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=DE"
+    },
+    {
+      "id": "wor-028",
+      "topic": "Canada GDP per capita",
+      "question_bn": "কানাডাের মাথাপিছু জিডিপি কত?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে কানাডাের মাথাপিছু জিডিপি ছিল প্রায় ৫৫,০১৬ মার্কিন ডলার।",
+      "question_en": "What is the GDP per capita of Canada?",
+      "answer_en": "According to World Bank data, the GDP per capita of Canada was about $55,016 in 2024.",
+      "source": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=CA"
+    },
+    {
+      "id": "wor-029",
+      "topic": "Australia GDP per capita",
+      "question_bn": "অস্ট্রেলিয়াের মাথাপিছু জিডিপি কত?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে অস্ট্রেলিয়াের মাথাপিছু জিডিপি ছিল প্রায় ৬৪,৬১০ মার্কিন ডলার।",
+      "question_en": "What is the GDP per capita of Australia?",
+      "answer_en": "According to World Bank data, the GDP per capita of Australia was about $64,610 in 2024.",
+      "source": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=AU"
+    },
+    {
+      "id": "wor-030",
+      "topic": "Indonesia GDP per capita",
+      "question_bn": "ইন্দোনেশিয়াের মাথাপিছু জিডিপি কত?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে ইন্দোনেশিয়াের মাথাপিছু জিডিপি ছিল প্রায় ৪,৯২৫ মার্কিন ডলার।",
+      "question_en": "What is the GDP per capita of Indonesia?",
+      "answer_en": "According to World Bank data, the GDP per capita of Indonesia was about $4,925 in 2024.",
+      "source": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=ID"
+    },
+    {
+      "id": "wor-031",
+      "topic": "India adult literacy rate",
+      "question_bn": "ভারতে প্রাপ্তবয়স্কদের সাক্ষরতার হার কত?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে ভারতে প্রাপ্তবয়স্কদের সাক্ষরতার হার ছিল প্রায় ৭৮.২ শতাংশ।",
+      "question_en": "What is the adult literacy rate in India?",
+      "answer_en": "According to World Bank data, the adult literacy rate in India was about 78.2 percent in 2024.",
+      "source": "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=IN"
+    },
+    {
+      "id": "wor-032",
+      "topic": "Brazil adult literacy rate",
+      "question_bn": "ব্রাজিলে প্রাপ্তবয়স্কদের সাক্ষরতার হার কত?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে ব্রাজিলে প্রাপ্তবয়স্কদের সাক্ষরতার হার ছিল প্রায় ৯৪.৭ শতাংশ।",
+      "question_en": "What is the adult literacy rate in Brazil?",
+      "answer_en": "According to World Bank data, the adult literacy rate in Brazil was about 94.7 percent in 2024.",
+      "source": "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=BR"
+    },
+    {
+      "id": "wor-033",
+      "topic": "Egypt adult literacy rate",
+      "question_bn": "মিশরে প্রাপ্তবয়স্কদের সাক্ষরতার হার কত?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২২ সালে মিশরে প্রাপ্তবয়স্কদের সাক্ষরতার হার ছিল প্রায় ৭৯.৫ শতাংশ।",
+      "question_en": "What is the adult literacy rate in Egypt?",
+      "answer_en": "According to World Bank data, the adult literacy rate in Egypt was about 79.5 percent in 2022.",
+      "source": "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=EG"
+    },
+    {
+      "id": "wor-034",
+      "topic": "Indonesia adult literacy rate",
+      "question_bn": "ইন্দোনেশিয়াে প্রাপ্তবয়স্কদের সাক্ষরতার হার কত?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২০ সালে ইন্দোনেশিয়াে প্রাপ্তবয়স্কদের সাক্ষরতার হার ছিল প্রায় ৯৬.০ শতাংশ।",
+      "question_en": "What is the adult literacy rate in Indonesia?",
+      "answer_en": "According to World Bank data, the adult literacy rate in Indonesia was about 96.0 percent in 2020.",
+      "source": "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=ID"
+    },
+    {
+      "id": "wor-035",
+      "topic": "Japan share of people using the Internet",
+      "question_bn": "জাপানে কত শতাংশ মানুষ ইন্টারনেট ব্যবহার করে?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে জাপানে প্রায় ৮৫.৫ শতাংশ মানুষ ইন্টারনেট ব্যবহার করত।",
+      "question_en": "What share of people in Japan use the Internet?",
+      "answer_en": "According to World Bank data, about 85.5 percent of people in Japan used the Internet in 2024.",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=JP"
+    },
+    {
+      "id": "wor-036",
+      "topic": "India share of people using the Internet",
+      "question_bn": "ভারতে কত শতাংশ মানুষ ইন্টারনেট ব্যবহার করে?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে ভারতে প্রায় ৬৪.৯ শতাংশ মানুষ ইন্টারনেট ব্যবহার করত।",
+      "question_en": "What share of people in India use the Internet?",
+      "answer_en": "According to World Bank data, about 64.9 percent of people in India used the Internet in 2024.",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=IN"
+    },
+    {
+      "id": "wor-037",
+      "topic": "Brazil share of people using the Internet",
+      "question_bn": "ব্রাজিলে কত শতাংশ মানুষ ইন্টারনেট ব্যবহার করে?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে ব্রাজিলে প্রায় ৮৪.৫ শতাংশ মানুষ ইন্টারনেট ব্যবহার করত।",
+      "question_en": "What share of people in Brazil use the Internet?",
+      "answer_en": "According to World Bank data, about 84.5 percent of people in Brazil used the Internet in 2024.",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BR"
+    },
+    {
+      "id": "wor-038",
+      "topic": "Egypt share of people using the Internet",
+      "question_bn": "মিশরে কত শতাংশ মানুষ ইন্টারনেট ব্যবহার করে?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে মিশরে প্রায় ৭৪.৬ শতাংশ মানুষ ইন্টারনেট ব্যবহার করত।",
+      "question_en": "What share of people in Egypt use the Internet?",
+      "answer_en": "According to World Bank data, about 74.6 percent of people in Egypt used the Internet in 2024.",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=EG"
+    },
+    {
+      "id": "wor-039",
+      "topic": "Kenya share of people using the Internet",
+      "question_bn": "কেনিয়াে কত শতাংশ মানুষ ইন্টারনেট ব্যবহার করে?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে কেনিয়াে প্রায় ৩৫.০ শতাংশ মানুষ ইন্টারনেট ব্যবহার করত।",
+      "question_en": "What share of people in Kenya use the Internet?",
+      "answer_en": "According to World Bank data, about 35.0 percent of people in Kenya used the Internet in 2024.",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=KE"
+    },
+    {
+      "id": "wor-040",
+      "topic": "France share of people using the Internet",
+      "question_bn": "ফ্রান্সে কত শতাংশ মানুষ ইন্টারনেট ব্যবহার করে?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে ফ্রান্সে প্রায় ৮৮.৭ শতাংশ মানুষ ইন্টারনেট ব্যবহার করত।",
+      "question_en": "What share of people in France use the Internet?",
+      "answer_en": "According to World Bank data, about 88.7 percent of people in France used the Internet in 2024.",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=FR"
+    },
+    {
+      "id": "wor-041",
+      "topic": "Germany share of people using the Internet",
+      "question_bn": "জার্মানিে কত শতাংশ মানুষ ইন্টারনেট ব্যবহার করে?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে জার্মানিে প্রায় ৯৩.৫ শতাংশ মানুষ ইন্টারনেট ব্যবহার করত।",
+      "question_en": "What share of people in Germany use the Internet?",
+      "answer_en": "According to World Bank data, about 93.5 percent of people in Germany used the Internet in 2024.",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=DE"
+    },
+    {
+      "id": "wor-042",
+      "topic": "Canada share of people using the Internet",
+      "question_bn": "কানাডাে কত শতাংশ মানুষ ইন্টারনেট ব্যবহার করে?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে কানাডাে প্রায় ৯৪.৪ শতাংশ মানুষ ইন্টারনেট ব্যবহার করত।",
+      "question_en": "What share of people in Canada use the Internet?",
+      "answer_en": "According to World Bank data, about 94.4 percent of people in Canada used the Internet in 2024.",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=CA"
+    },
+    {
+      "id": "wor-043",
+      "topic": "Australia share of people using the Internet",
+      "question_bn": "অস্ট্রেলিয়াে কত শতাংশ মানুষ ইন্টারনেট ব্যবহার করে?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে অস্ট্রেলিয়াে প্রায় ৯৬.১ শতাংশ মানুষ ইন্টারনেট ব্যবহার করত।",
+      "question_en": "What share of people in Australia use the Internet?",
+      "answer_en": "According to World Bank data, about 96.1 percent of people in Australia used the Internet in 2024.",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=AU"
+    },
+    {
+      "id": "wor-044",
+      "topic": "Indonesia share of people using the Internet",
+      "question_bn": "ইন্দোনেশিয়াে কত শতাংশ মানুষ ইন্টারনেট ব্যবহার করে?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে ইন্দোনেশিয়াে প্রায় ৭২.৮ শতাংশ মানুষ ইন্টারনেট ব্যবহার করত।",
+      "question_en": "What share of people in Indonesia use the Internet?",
+      "answer_en": "According to World Bank data, about 72.8 percent of people in Indonesia used the Internet in 2024.",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=ID"
+    },
+    {
+      "id": "wor-045",
+      "topic": "Japan forest area as a share of land area",
+      "question_bn": "জাপানের মোট ভূমির কত শতাংশ বনভূমি?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে জাপানের মোট ভূমির প্রায় ৬৮.৩ শতাংশ ছিল বনভূমি।",
+      "question_en": "What share of Japan's land area is forest?",
+      "answer_en": "According to World Bank data, forests covered about 68.3 percent of Japan's land area in 2024.",
+      "source": "https://data.worldbank.org/indicator/AG.LND.FRST.ZS?locations=JP"
+    },
+    {
+      "id": "wor-046",
+      "topic": "India forest area as a share of land area",
+      "question_bn": "ভারতের মোট ভূমির কত শতাংশ বনভূমি?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে ভারতের মোট ভূমির প্রায় ২৪.৪ শতাংশ ছিল বনভূমি।",
+      "question_en": "What share of India's land area is forest?",
+      "answer_en": "According to World Bank data, forests covered about 24.4 percent of India's land area in 2024.",
+      "source": "https://data.worldbank.org/indicator/AG.LND.FRST.ZS?locations=IN"
+    },
+    {
+      "id": "wor-047",
+      "topic": "Brazil forest area as a share of land area",
+      "question_bn": "ব্রাজিলের মোট ভূমির কত শতাংশ বনভূমি?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে ব্রাজিলের মোট ভূমির প্রায় ৫৮.৫ শতাংশ ছিল বনভূমি।",
+      "question_en": "What share of Brazil's land area is forest?",
+      "answer_en": "According to World Bank data, forests covered about 58.5 percent of Brazil's land area in 2024.",
+      "source": "https://data.worldbank.org/indicator/AG.LND.FRST.ZS?locations=BR"
+    },
+    {
+      "id": "wor-048",
+      "topic": "Egypt forest area as a share of land area",
+      "question_bn": "মিশরের মোট ভূমির কত শতাংশ বনভূমি?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে মিশরের মোট ভূমির প্রায় ০.০ শতাংশ ছিল বনভূমি।",
+      "question_en": "What share of Egypt's land area is forest?",
+      "answer_en": "According to World Bank data, forests covered about 0.0 percent of Egypt's land area in 2024.",
+      "source": "https://data.worldbank.org/indicator/AG.LND.FRST.ZS?locations=EG"
+    },
+    {
+      "id": "wor-049",
+      "topic": "Kenya forest area as a share of land area",
+      "question_bn": "কেনিয়াের মোট ভূমির কত শতাংশ বনভূমি?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে কেনিয়াের মোট ভূমির প্রায় ৬.৬ শতাংশ ছিল বনভূমি।",
+      "question_en": "What share of Kenya's land area is forest?",
+      "answer_en": "According to World Bank data, forests covered about 6.6 percent of Kenya's land area in 2024.",
+      "source": "https://data.worldbank.org/indicator/AG.LND.FRST.ZS?locations=KE"
+    },
+    {
+      "id": "wor-050",
+      "topic": "France forest area as a share of land area",
+      "question_bn": "ফ্রান্সের মোট ভূমির কত শতাংশ বনভূমি?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে ফ্রান্সের মোট ভূমির প্রায় ৩২.৯ শতাংশ ছিল বনভূমি।",
+      "question_en": "What share of France's land area is forest?",
+      "answer_en": "According to World Bank data, forests covered about 32.9 percent of France's land area in 2024.",
+      "source": "https://data.worldbank.org/indicator/AG.LND.FRST.ZS?locations=FR"
+    },
+    {
+      "id": "wor-051",
+      "topic": "Germany forest area as a share of land area",
+      "question_bn": "জার্মানিের মোট ভূমির কত শতাংশ বনভূমি?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে জার্মানিের মোট ভূমির প্রায় ৩২.৮ শতাংশ ছিল বনভূমি।",
+      "question_en": "What share of Germany's land area is forest?",
+      "answer_en": "According to World Bank data, forests covered about 32.8 percent of Germany's land area in 2024.",
+      "source": "https://data.worldbank.org/indicator/AG.LND.FRST.ZS?locations=DE"
+    },
+    {
+      "id": "wor-052",
+      "topic": "Canada forest area as a share of land area",
+      "question_bn": "কানাডাের মোট ভূমির কত শতাংশ বনভূমি?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে কানাডাের মোট ভূমির প্রায় ৪২.০ শতাংশ ছিল বনভূমি।",
+      "question_en": "What share of Canada's land area is forest?",
+      "answer_en": "According to World Bank data, forests covered about 42.0 percent of Canada's land area in 2024.",
+      "source": "https://data.worldbank.org/indicator/AG.LND.FRST.ZS?locations=CA"
+    },
+    {
+      "id": "wor-053",
+      "topic": "Australia forest area as a share of land area",
+      "question_bn": "অস্ট্রেলিয়াের মোট ভূমির কত শতাংশ বনভূমি?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে অস্ট্রেলিয়াের মোট ভূমির প্রায় ১৭.৪ শতাংশ ছিল বনভূমি।",
+      "question_en": "What share of Australia's land area is forest?",
+      "answer_en": "According to World Bank data, forests covered about 17.4 percent of Australia's land area in 2024.",
+      "source": "https://data.worldbank.org/indicator/AG.LND.FRST.ZS?locations=AU"
+    },
+    {
+      "id": "wor-054",
+      "topic": "Indonesia forest area as a share of land area",
+      "question_bn": "ইন্দোনেশিয়াের মোট ভূমির কত শতাংশ বনভূমি?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে ইন্দোনেশিয়াের মোট ভূমির প্রায় ৫০.৭ শতাংশ ছিল বনভূমি।",
+      "question_en": "What share of Indonesia's land area is forest?",
+      "answer_en": "According to World Bank data, forests covered about 50.7 percent of Indonesia's land area in 2024.",
+      "source": "https://data.worldbank.org/indicator/AG.LND.FRST.ZS?locations=ID"
+    },
+    {
+      "id": "wor-055",
+      "topic": "Japan urban population as a share of total population",
+      "question_bn": "জাপানের মোট জনসংখ্যার কত শতাংশ শহরে বাস করে?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে জাপানের মোট জনসংখ্যার প্রায় ৯২.২ শতাংশ শহরে বাস করত।",
+      "question_en": "What share of Japan's population lives in urban areas?",
+      "answer_en": "According to World Bank data, about 92.2 percent of Japan's population lived in urban areas in 2024.",
+      "source": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=JP"
+    },
+    {
+      "id": "wor-056",
+      "topic": "India urban population as a share of total population",
+      "question_bn": "ভারতের মোট জনসংখ্যার কত শতাংশ শহরে বাস করে?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে ভারতের মোট জনসংখ্যার প্রায় ৩৫.৪ শতাংশ শহরে বাস করত।",
+      "question_en": "What share of India's population lives in urban areas?",
+      "answer_en": "According to World Bank data, about 35.4 percent of India's population lived in urban areas in 2024.",
+      "source": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=IN"
+    },
+    {
+      "id": "wor-057",
+      "topic": "Brazil urban population as a share of total population",
+      "question_bn": "ব্রাজিলের মোট জনসংখ্যার কত শতাংশ শহরে বাস করে?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে ব্রাজিলের মোট জনসংখ্যার প্রায় ৮৭.৯ শতাংশ শহরে বাস করত।",
+      "question_en": "What share of Brazil's population lives in urban areas?",
+      "answer_en": "According to World Bank data, about 87.9 percent of Brazil's population lived in urban areas in 2024.",
+      "source": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=BR"
+    },
+    {
+      "id": "wor-058",
+      "topic": "Egypt urban population as a share of total population",
+      "question_bn": "মিশরের মোট জনসংখ্যার কত শতাংশ শহরে বাস করে?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে মিশরের মোট জনসংখ্যার প্রায় ৪২.৮ শতাংশ শহরে বাস করত।",
+      "question_en": "What share of Egypt's population lives in urban areas?",
+      "answer_en": "According to World Bank data, about 42.8 percent of Egypt's population lived in urban areas in 2024.",
+      "source": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=EG"
+    },
+    {
+      "id": "wor-059",
+      "topic": "Kenya urban population as a share of total population",
+      "question_bn": "কেনিয়াের মোট জনসংখ্যার কত শতাংশ শহরে বাস করে?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে কেনিয়াের মোট জনসংখ্যার প্রায় ৩১.৯ শতাংশ শহরে বাস করত।",
+      "question_en": "What share of Kenya's population lives in urban areas?",
+      "answer_en": "According to World Bank data, about 31.9 percent of Kenya's population lived in urban areas in 2024.",
+      "source": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=KE"
+    },
+    {
+      "id": "wor-060",
+      "topic": "France urban population as a share of total population",
+      "question_bn": "ফ্রান্সের মোট জনসংখ্যার কত শতাংশ শহরে বাস করে?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে ফ্রান্সের মোট জনসংখ্যার প্রায় ৭৮.৮ শতাংশ শহরে বাস করত।",
+      "question_en": "What share of France's population lives in urban areas?",
+      "answer_en": "According to World Bank data, about 78.8 percent of France's population lived in urban areas in 2024.",
+      "source": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=FR"
+    },
+    {
+      "id": "wor-061",
+      "topic": "Germany urban population as a share of total population",
+      "question_bn": "জার্মানিের মোট জনসংখ্যার কত শতাংশ শহরে বাস করে?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে জার্মানিের মোট জনসংখ্যার প্রায় ৮২.০ শতাংশ শহরে বাস করত।",
+      "question_en": "What share of Germany's population lives in urban areas?",
+      "answer_en": "According to World Bank data, about 82.0 percent of Germany's population lived in urban areas in 2024.",
+      "source": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=DE"
+    },
+    {
+      "id": "wor-062",
+      "topic": "Canada urban population as a share of total population",
+      "question_bn": "কানাডাের মোট জনসংখ্যার কত শতাংশ শহরে বাস করে?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে কানাডাের মোট জনসংখ্যার প্রায় ৮২.৭ শতাংশ শহরে বাস করত।",
+      "question_en": "What share of Canada's population lives in urban areas?",
+      "answer_en": "According to World Bank data, about 82.7 percent of Canada's population lived in urban areas in 2024.",
+      "source": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=CA"
+    },
+    {
+      "id": "wor-063",
+      "topic": "Australia urban population as a share of total population",
+      "question_bn": "অস্ট্রেলিয়াের মোট জনসংখ্যার কত শতাংশ শহরে বাস করে?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে অস্ট্রেলিয়াের মোট জনসংখ্যার প্রায় ৮৭.৬ শতাংশ শহরে বাস করত।",
+      "question_en": "What share of Australia's population lives in urban areas?",
+      "answer_en": "According to World Bank data, about 87.6 percent of Australia's population lived in urban areas in 2024.",
+      "source": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=AU"
+    },
+    {
+      "id": "wor-064",
+      "topic": "Indonesia urban population as a share of total population",
+      "question_bn": "ইন্দোনেশিয়াের মোট জনসংখ্যার কত শতাংশ শহরে বাস করে?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী ২০২৪ সালে ইন্দোনেশিয়াের মোট জনসংখ্যার প্রায় ৫৮.৮ শতাংশ শহরে বাস করত।",
+      "question_en": "What share of Indonesia's population lives in urban areas?",
+      "answer_en": "According to World Bank data, about 58.8 percent of Indonesia's population lived in urban areas in 2024.",
+      "source": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=ID"
+    },
+    {
+      "id": "wor-065",
+      "topic": "Mercury closest planet",
+      "question_bn": "সূর্যের সবচেয়ে কাছের গ্রহ কোনটি?",
+      "answer_bn": "বুধ সূর্যের সবচেয়ে কাছের গ্রহ এবং আমাদের সৌরজগতের সবচেয়ে ছোট গ্রহ।",
+      "question_en": "Which planet is closest to the Sun?",
+      "answer_en": "Mercury is the closest planet to the Sun, and the smallest planet in our solar system.",
+      "source": "https://solarsystem.nasa.gov/planets/mercury/overview/"
+    },
+    {
+      "id": "wor-066",
+      "topic": "Mercury smallest planet",
+      "question_bn": "সৌরজগতের সবচেয়ে ছোট গ্রহ কোনটি?",
+      "answer_bn": "বুধ আমাদের সৌরজগতের সবচেয়ে ছোট গ্রহ; এটি পৃথিবীর চাঁদের চেয়ে সামান্য বড়।",
+      "question_en": "Which is the smallest planet in our solar system?",
+      "answer_en": "Mercury is the smallest planet in our solar system; it is only slightly larger than Earth's Moon.",
+      "source": "https://solarsystem.nasa.gov/planets/mercury/overview/"
+    },
+    {
+      "id": "wor-067",
+      "topic": "Mercury year length",
+      "question_bn": "বুধে এক বছর কত দিনের?",
+      "answer_bn": "বুধ সবচেয়ে দ্রুতগতির গ্রহ; সূর্যের চারদিকে একবার ঘুরতে এর ৮৮ পৃথিবী-দিন লাগে।",
+      "question_en": "How long is a year on Mercury?",
+      "answer_en": "Mercury is the fastest planet, zipping around the Sun every 88 Earth days.",
+      "source": "https://solarsystem.nasa.gov/planets/mercury/overview/"
+    },
+    {
+      "id": "wor-068",
+      "topic": "Venus hottest planet",
+      "question_bn": "সৌরজগতের সবচেয়ে গরম গ্রহ কোনটি?",
+      "answer_bn": "শুক্র সূর্য থেকে দ্বিতীয় গ্রহ এবং আমাদের সৌরজগতের সবচেয়ে গরম গ্রহ।",
+      "question_en": "Which planet is the hottest in our solar system?",
+      "answer_en": "Venus is the second planet from the Sun, and the hottest planet in our solar system.",
+      "source": "https://solarsystem.nasa.gov/planets/venus/overview/"
+    },
+    {
+      "id": "wor-069",
+      "topic": "Venus surface heat",
+      "question_bn": "শুক্রের পৃষ্ঠ কেমন গরম?",
+      "answer_bn": "শুক্র মেঘে ঢাকা একটি গ্রহ, যার পৃষ্ঠ এত গরম যে সীসা গলে যায়।",
+      "question_en": "How hot is the surface of Venus?",
+      "answer_en": "Venus is a cloud-swaddled planet with a surface hot enough to melt lead.",
+      "source": "https://solarsystem.nasa.gov/planets/venus/overview/"
+    },
+    {
+      "id": "wor-070",
+      "topic": "Venus nearest neighbour",
+      "question_bn": "পৃথিবীর সবচেয়ে কাছের গ্রহ কোনটি?",
+      "answer_bn": "শুক্র আমাদের সবচেয়ে কাছের গ্রহ-প্রতিবেশী।",
+      "question_en": "Which planet is Earth's nearest planetary neighbour?",
+      "answer_en": "Venus is our nearest planetary neighbor.",
+      "source": "https://solarsystem.nasa.gov/planets/venus/overview/"
+    },
+    {
+      "id": "wor-071",
+      "topic": "Earth planet order",
+      "question_bn": "পৃথিবী সূর্য থেকে কত নম্বর গ্রহ?",
+      "answer_bn": "পৃথিবী সূর্য থেকে তৃতীয় গ্রহ এবং সৌরজগতের পঞ্চম বৃহত্তম গ্রহ।",
+      "question_en": "Which planet from the Sun is Earth?",
+      "answer_en": "Earth is the third planet from the Sun, and the fifth largest planet.",
+      "source": "https://science.nasa.gov/earth/facts/"
+    },
+    {
+      "id": "wor-072",
+      "topic": "Earth only inhabited planet",
+      "question_bn": "জীবন আছে এমন একমাত্র গ্রহ কোনটি?",
+      "answer_bn": "পৃথিবীই একমাত্র জায়গা যেখানে জীবনের অস্তিত্ব জানা আছে।",
+      "question_en": "Which is the only planet known to have life?",
+      "answer_en": "Earth is the only place we know of inhabited by living things.",
+      "source": "https://science.nasa.gov/earth/facts/"
+    },
+    {
+      "id": "wor-073",
+      "topic": "Earth liquid water",
+      "question_bn": "কোন গ্রহের পৃষ্ঠে তরল পানি আছে?",
+      "answer_bn": "আমাদের সৌরজগতে পৃথিবীই একমাত্র গ্রহ যার পৃষ্ঠে তরল পানি আছে।",
+      "question_en": "Which planet has liquid water on its surface?",
+      "answer_en": "Earth is the only planet in our solar system with liquid water on the surface.",
+      "source": "https://science.nasa.gov/earth/facts/"
+    },
+    {
+      "id": "wor-074",
+      "topic": "Earth distance from Sun",
+      "question_bn": "পৃথিবী সূর্য থেকে কত দূরে?",
+      "answer_bn": "পৃথিবী সূর্য থেকে প্রায় ৯ কোটি ৩৩ লাখ মাইল (১৫ কোটি ২ লাখ কিলোমিটার) দূরে।",
+      "question_en": "How far is Earth from the Sun?",
+      "answer_en": "Earth is about 93,327,712 miles (150,196,428 kilometers) from the Sun.",
+      "source": "https://science.nasa.gov/earth/facts/"
+    },
+    {
+      "id": "wor-075",
+      "topic": "Mars planet order",
+      "question_bn": "সূর্য থেকে চতুর্থ গ্রহ কোনটি?",
+      "answer_bn": "মঙ্গল সূর্য থেকে চতুর্থ গ্রহ। এটি শুষ্ক, পাথুরে ও প্রচণ্ড ঠান্ডা।",
+      "question_en": "Which is the fourth planet from the Sun?",
+      "answer_en": "Mars is the fourth planet from the Sun. It is dry, rocky, and bitter cold.",
+      "source": "https://solarsystem.nasa.gov/planets/mars/overview/"
+    },
+    {
+      "id": "wor-076",
+      "topic": "Mars robots only",
+      "question_bn": "কোন গ্রহে শুধু রোবট বাস করে?",
+      "answer_bn": "মঙ্গলই একমাত্র গ্রহ যেখানে শুধু রোবট বাস করে বলে জানা যায়।",
+      "question_en": "Which planet is inhabited entirely by robots?",
+      "answer_en": "Mars is the only planet we know of inhabited entirely by robots.",
+      "source": "https://solarsystem.nasa.gov/planets/mars/overview/"
+    },
+    {
+      "id": "wor-077",
+      "topic": "Mars Viking 1 landing",
+      "question_bn": "মঙ্গলে প্রথম ল্যান্ডার কবে নামে?",
+      "answer_bn": "১৯৭৬ সালের ২০ জুলাই নাসার ভাইকিং ১ ল্যান্ডার মঙ্গলে নামে এবং পৃষ্ঠের প্রথম ছবি পাঠায়।",
+      "question_en": "When did the first lander reach the surface of Mars?",
+      "answer_en": "NASA's Viking 1 lander touched down on Mars on July 20, 1976, and sent back the first images from the surface.",
+      "source": "https://solarsystem.nasa.gov/planets/mars/overview/"
+    },
+    {
+      "id": "wor-078",
+      "topic": "Jupiter largest planet",
+      "question_bn": "সৌরজগতের সবচেয়ে বড় গ্রহ কোনটি?",
+      "answer_bn": "বৃহস্পতি সূর্য থেকে পঞ্চম গ্রহ এবং সৌরজগতের সবচেয়ে বড় গ্রহ — অন্য সব গ্রহ মিলিয়ে যা, তার দ্বিগুণেরও বেশি ভারী।",
+      "question_en": "Which is the largest planet in our solar system?",
+      "answer_en": "Jupiter is the fifth planet from the Sun, and the largest in the solar system — more than twice as massive as the other planets combined.",
+      "source": "https://solarsystem.nasa.gov/planets/jupiter/overview/"
+    },
+    {
+      "id": "wor-079",
+      "topic": "Jupiter shortest day",
+      "question_bn": "কোন গ্রহের দিন সবচেয়ে ছোট?",
+      "answer_bn": "বৃহস্পতির দিন সৌরজগতে সবচেয়ে ছোট — নিজের অক্ষের চারদিকে একবার ঘুরতে এর প্রায় ৯.৯ ঘণ্টা লাগে।",
+      "question_en": "Which planet has the shortest day in the solar system?",
+      "answer_en": "Jupiter has the shortest day in the solar system, taking about 9.9 hours to spin around once on its axis.",
+      "source": "https://solarsystem.nasa.gov/planets/jupiter/overview/"
+    },
+    {
+      "id": "wor-080",
+      "topic": "Jupiter moons count",
+      "question_bn": "বৃহস্পতির কয়টি চাঁদ আছে?",
+      "answer_bn": "আন্তর্জাতিক জ্যোতির্বিজ্ঞান সংঘের স্বীকৃত বৃহস্পতির ১০০টির বেশি চাঁদ আছে।",
+      "question_en": "How many moons does Jupiter have?",
+      "answer_en": "Jupiter has more than 100 moons that have been officially recognized by the International Astronomical Union.",
+      "source": "https://solarsystem.nasa.gov/planets/jupiter/overview/"
+    },
+    {
+      "id": "wor-081",
+      "topic": "Jupiter Galileo observation",
+      "question_bn": "বৃহস্পতিকে প্রথম বিস্তারিতভাবে কে পর্যবেক্ষণ করেন?",
+      "answer_bn": "১৬১০ সালে গ্যালিলিও গ্যালিলেই প্রথম বৃহস্পতিকে বিস্তারিতভাবে পর্যবেক্ষণ করেন।",
+      "question_en": "Who made the first detailed observations of Jupiter?",
+      "answer_en": "The first detailed observations of Jupiter were made by Galileo Galilei in 1610.",
+      "source": "https://solarsystem.nasa.gov/planets/jupiter/overview/"
+    },
+    {
+      "id": "wor-082",
+      "topic": "Saturn planet order",
+      "question_bn": "সূর্য থেকে ষষ্ঠ গ্রহ কোনটি?",
+      "answer_bn": "শনি সূর্য থেকে ষষ্ঠ গ্রহ এবং সৌরজগতের দ্বিতীয় বৃহত্তম গ্রহ; এর চারদিকে সুন্দর বলয় আছে।",
+      "question_en": "Which is the sixth planet from the Sun?",
+      "answer_en": "Saturn is the sixth planet from the Sun, and the second largest in the solar system. It is surrounded by beautiful rings.",
+      "source": "https://solarsystem.nasa.gov/planets/saturn/overview/"
+    },
+    {
+      "id": "wor-083",
+      "topic": "Saturn composition",
+      "question_bn": "শনি কী দিয়ে তৈরি?",
+      "answer_bn": "শনি মূলত হাইড্রোজেন ও হিলিয়াম দিয়ে তৈরি একটি বিশাল গোলক।",
+      "question_en": "What is Saturn mostly made of?",
+      "answer_en": "Saturn is a massive ball made mostly of hydrogen and helium.",
+      "source": "https://solarsystem.nasa.gov/planets/saturn/overview/"
+    },
+    {
+      "id": "wor-084",
+      "topic": "Saturn most moons",
+      "question_bn": "কোন গ্রহের চাঁদ সবচেয়ে বেশি?",
+      "answer_bn": "আনুষ্ঠানিকভাবে স্বীকৃত শনির চাঁদের সংখ্যা অন্য যেকোনো গ্রহের চেয়ে বেশি।",
+      "question_en": "Which planet has the most moons?",
+      "answer_en": "Saturn has dozens of officially recognized moons in its orbit, more than any other planet.",
+      "source": "https://solarsystem.nasa.gov/planets/saturn/overview/"
+    },
+    {
+      "id": "wor-085",
+      "topic": "Saturn Titan larger than Mercury",
+      "question_bn": "শনির চাঁদ টাইটান কত বড়?",
+      "answer_bn": "শনির চাঁদ টাইটান বুধ গ্রহের চেয়েও বড়।",
+      "question_en": "How large is Saturn's moon Titan?",
+      "answer_en": "Saturn's moon Titan is larger than the planet Mercury.",
+      "source": "https://solarsystem.nasa.gov/planets/saturn/overview/"
+    },
+    {
+      "id": "wor-086",
+      "topic": "Uranus planet order",
+      "question_bn": "সূর্য থেকে সপ্তম গ্রহ কোনটি?",
+      "answer_bn": "ইউরেনাস সূর্য থেকে সপ্তম গ্রহ এবং তৃতীয় বৃহত্তম গ্রহ; এটি পাশ ফিরে ঘোরে বলে মনে হয়।",
+      "question_en": "Which is the seventh planet from the Sun?",
+      "answer_en": "Uranus is the seventh planet from the Sun, and the third largest planet in our solar system. It appears to spin sideways.",
+      "source": "https://solarsystem.nasa.gov/planets/uranus/overview/"
+    },
+    {
+      "id": "wor-087",
+      "topic": "Uranus tilt",
+      "question_bn": "ইউরেনাসের অক্ষ কতটা হেলে আছে?",
+      "answer_bn": "ইউরেনাস তার কক্ষপথের তলের সঙ্গে প্রায় ৯০ ডিগ্রি কোণে ঘোরে; এই হেলানো ভঙ্গির কারণে এটি পাশ ফিরে ঘুরছে বলে মনে হয়।",
+      "question_en": "Why does Uranus appear to spin on its side?",
+      "answer_en": "Uranus rotates at a nearly 90-degree angle from the plane of its orbit. This unique tilt makes Uranus appear to spin on its side.",
+      "source": "https://solarsystem.nasa.gov/planets/uranus/overview/"
+    },
+    {
+      "id": "wor-088",
+      "topic": "Uranus moons count",
+      "question_bn": "ইউরেনাসের কয়টি চাঁদ আছে?",
+      "answer_bn": "ইউরেনাসের ২৭টি চাঁদ আছে।",
+      "question_en": "How many moons does Uranus have?",
+      "answer_en": "Uranus has 27 moons.",
+      "source": "https://solarsystem.nasa.gov/planets/uranus/overview/"
+    },
+    {
+      "id": "wor-089",
+      "topic": "Uranus single spacecraft",
+      "question_bn": "ইউরেনাসে কয়টি মহাকাশযান গেছে?",
+      "answer_bn": "মাত্র একটি মহাকাশযানই ইউরেনাস গ্রহটি অন্বেষণ করেছে।",
+      "question_en": "How many spacecraft have explored Uranus?",
+      "answer_en": "Only one spacecraft has explored planet Uranus.",
+      "source": "https://solarsystem.nasa.gov/planets/uranus/overview/"
+    },
+    {
+      "id": "wor-090",
+      "topic": "Neptune most distant planet",
+      "question_bn": "সূর্য থেকে সবচেয়ে দূরের গ্রহ কোনটি?",
+      "answer_bn": "নেপচুন সূর্য থেকে অষ্টম ও সবচেয়ে দূরবর্তী গ্রহ; এটি গণিতের হিসাব দিয়ে আবিষ্কৃত প্রথম গ্রহ।",
+      "question_en": "Which is the most distant planet from the Sun?",
+      "answer_en": "Neptune is the eighth, and most distant planet from the Sun. It is the first planet discovered with math.",
+      "source": "https://solarsystem.nasa.gov/planets/neptune/overview/"
+    },
+    {
+      "id": "wor-091",
+      "topic": "Neptune Voyager 2 flyby",
+      "question_bn": "নেপচুনের পাশ দিয়ে প্রথম কোন মহাকাশযান উড়ে যায়?",
+      "answer_bn": "১৯৮৯ সালের গ্রীষ্মে নাসার ভয়েজার ২ প্রথম নেপচুনের পাশ দিয়ে উড়ে যায়।",
+      "question_en": "Which spacecraft first flew by Neptune?",
+      "answer_en": "NASA's Voyager 2 was the first spacecraft to fly by Neptune, in the summer of 1989.",
+      "source": "https://solarsystem.nasa.gov/planets/neptune/overview/"
+    },
+    {
+      "id": "wor-092",
+      "topic": "Neptune Triton discovery",
+      "question_bn": "নেপচুনের সবচেয়ে বড় চাঁদ কোনটি?",
+      "answer_bn": "নেপচুনের সবচেয়ে বড় চাঁদ ট্রাইটন ১৮৪৬ সালের ১০ অক্টোবর আবিষ্কৃত হয় — নেপচুন আবিষ্কারের মাত্র ১৭ দিন পর।",
+      "question_en": "What is Neptune's largest moon, and when was it found?",
+      "answer_en": "Neptune's largest moon Triton was discovered on Oct. 10, 1846, just 17 days after Neptune itself was discovered.",
+      "source": "https://solarsystem.nasa.gov/planets/neptune/overview/"
+    },
+    {
+      "id": "wor-093",
+      "topic": "Moon phases count",
+      "question_bn": "চাঁদের কয়টি দশা আছে?",
+      "answer_bn": "চাঁদের আটটি দশা আছে: অমাবস্যা, শুক্ল কাস্তে, প্রথম চতুর্থাংশ, শুক্ল গিবাস, পূর্ণিমা, কৃষ্ণ গিবাস, শেষ চতুর্থাংশ ও কৃষ্ণ কাস্তে।",
+      "question_en": "How many phases does the Moon have?",
+      "answer_en": "The Moon has eight phases: new moon, waxing crescent, first quarter, waxing gibbous, full moon, waning gibbous, third quarter, and waning crescent.",
+      "source": "https://solarsystem.nasa.gov/moons/earths-moon/overview/"
+    },
+    {
+      "id": "wor-094",
+      "topic": "Moon formation collision",
+      "question_bn": "পৃথিবীর চাঁদ কীভাবে তৈরি হয়েছিল?",
+      "answer_bn": "ধারণা করা হয়, পৃথিবীর চাঁদ এক ভয়াবহ সংঘর্ষে তৈরি হয়েছিল।",
+      "question_en": "How did Earth's Moon form?",
+      "answer_en": "Earth's Moon is thought to have formed in a tremendous collision.",
+      "source": "https://solarsystem.nasa.gov/moons/earths-moon/overview/"
+    },
+    {
+      "id": "wor-095",
+      "topic": "Moon layers",
+      "question_bn": "চাঁদের ভেতরের গঠন কেমন?",
+      "answer_bn": "পৃথিবীর মতো চাঁদেরও তিনটি প্রধান স্তর আছে: ভূত্বক, ম্যান্টল ও কেন্দ্র।",
+      "question_en": "What are the Moon's main layers?",
+      "answer_en": "Like Earth, the Moon consists of three main layers: a crust, a mantle, and a core.",
+      "source": "https://solarsystem.nasa.gov/moons/earths-moon/overview/"
+    },
+    {
+      "id": "wor-096",
+      "topic": "Sun star at centre",
+      "question_bn": "সূর্য কী?",
+      "answer_bn": "সূর্য আমাদের সৌরজগতের কেন্দ্রের নক্ষত্র; এর মাধ্যাকর্ষণ সৌরজগতকে একত্রে ধরে রেখেছে।",
+      "question_en": "What is the Sun?",
+      "answer_en": "The Sun is the star at the heart of our solar system. Its gravity holds the solar system together.",
+      "source": "https://solarsystem.nasa.gov/solar-system/sun/overview/"
+    },
+    {
+      "id": "wor-097",
+      "topic": "Sun drives seasons weather",
+      "question_bn": "সূর্য পৃথিবীকে কীভাবে প্রভাবিত করে?",
+      "answer_bn": "সূর্য ও পৃথিবীর পারস্পরিক সম্পর্ক ঋতু, সমুদ্রস্রোত, আবহাওয়া, জলবায়ু, বিকিরণ বলয় ও মেরুজ্যোতি নিয়ন্ত্রণ করে।",
+      "question_en": "How does the Sun affect Earth?",
+      "answer_en": "The connection and interactions between the Sun and Earth drive the seasons, ocean currents, weather, climate, radiation belts and auroras.",
+      "source": "https://solarsystem.nasa.gov/solar-system/sun/overview/"
+    },
+    {
+      "id": "wor-098",
+      "topic": "Ocean covers Earth surface",
+      "question_bn": "পৃথিবীর পৃষ্ঠের কত শতাংশ সমুদ্র?",
+      "answer_bn": "সমুদ্র পৃথিবীর পৃষ্ঠের ৭০ শতাংশের বেশি জুড়ে আছে।",
+      "question_en": "How much of Earth's surface is covered by ocean?",
+      "answer_en": "The ocean covers more than 70 percent of the surface of our planet.",
+      "source": "https://oceanservice.noaa.gov/facts/oceanwater.html"
+    },
+    {
+      "id": "wor-099",
+      "topic": "Ocean share of Earth water",
+      "question_bn": "পৃথিবীর পানির কত শতাংশ সমুদ্রে আছে?",
+      "answer_bn": "পৃথিবীর পানির প্রায় ৯৭ শতাংশই সমুদ্রে আছে।",
+      "question_en": "What share of Earth's water is in the ocean?",
+      "answer_en": "About 97 percent of the Earth's water can be found in our ocean.",
+      "source": "https://oceanservice.noaa.gov/facts/oceanwater.html"
+    },
+    {
+      "id": "wor-100",
+      "topic": "Fresh water share",
+      "question_bn": "পৃথিবীর কতটুকু পানি মিঠা পানি?",
+      "answer_bn": "পৃথিবীর মোট পানির ১ শতাংশেরও কম মিঠা পানি।",
+      "question_en": "How much of Earth's water is fresh water?",
+      "answer_en": "Less than one percent of all the water on Earth is fresh.",
+      "source": "https://oceanservice.noaa.gov/facts/oceanwater.html"
+    },
+    {
+      "id": "wor-101",
+      "topic": "Coral is animal",
+      "question_bn": "প্রবাল কি উদ্ভিদ নাকি প্রাণী?",
+      "answer_bn": "প্রবাল প্রাণী, উদ্ভিদ নয় — এরা নিজের খাবার নিজে তৈরি করে না।",
+      "question_en": "Is coral a plant or an animal?",
+      "answer_en": "Corals are animals, not plants, because they do not make their own food.",
+      "source": "https://oceanservice.noaa.gov/facts/coral.html"
+    },
+    {
+      "id": "wor-102",
+      "topic": "Coral reefs largest structures",
+      "question_bn": "জীবজগতের তৈরি সবচেয়ে বড় কাঠামো কী?",
+      "answer_bn": "প্রবালপ্রাচীর পৃথিবীতে জীবজগতের তৈরি সবচেয়ে বড় কাঠামো।",
+      "question_en": "What are the largest structures of biological origin on Earth?",
+      "answer_en": "Coral reefs are the largest structures of biological origin on Earth.",
+      "source": "https://oceanservice.noaa.gov/facts/coral.html"
+    },
+    {
+      "id": "wor-103",
+      "topic": "Coral bleaching",
+      "question_bn": "প্রবাল বিবর্ণ হওয়া কী?",
+      "answer_bn": "তাপমাত্রা, আলো বা পুষ্টির পরিবর্তনে চাপে পড়লে প্রবাল তাদের টিস্যুর শৈবাল বের করে দেয় এবং সম্পূর্ণ সাদা হয়ে যায়। বিবর্ণ প্রবাল মৃত নয় — এটি বেঁচে থাকতে পারে।",
+      "question_en": "What is coral bleaching?",
+      "answer_en": "When corals are stressed by changes in temperature, light, or nutrients, they expel the symbiotic algae living in their tissues, causing them to turn completely white. When a coral bleaches, it is not dead.",
+      "source": "https://oceanservice.noaa.gov/facts/coral.html"
+    },
+    {
+      "id": "wor-104",
+      "topic": "Ocean average depth",
+      "question_bn": "সমুদ্রের গড় গভীরতা কত?",
+      "answer_bn": "সমুদ্রের গড় গভীরতা প্রায় ৩,৬৮২ মিটার (১২,০৮০ ফুট)।",
+      "question_en": "What is the average depth of the ocean?",
+      "answer_en": "The average depth of the ocean is about 3,682 meters (12,080 feet).",
+      "source": "https://oceanservice.noaa.gov/facts/oceandepth.html"
+    },
+    {
+      "id": "wor-105",
+      "topic": "Challenger Deep deepest",
+      "question_bn": "সমুদ্রের সবচেয়ে গভীর জায়গা কোনটি?",
+      "answer_bn": "চ্যালেঞ্জার ডিপ সমুদ্রের সবচেয়ে গভীর জায়গা — মারিয়ানা ট্রেঞ্চে, প্রায় ১০,৯৩৫ মিটার (৩৫,৮৭৬ ফুট) গভীর।",
+      "question_en": "What is the deepest part of the ocean?",
+      "answer_en": "The deepest part of the ocean is called the Challenger Deep, in the Mariana Trench, approximately 10,935 meters (35,876 feet) deep.",
+      "source": "https://oceanservice.noaa.gov/facts/oceandepth.html"
+    },
+    {
+      "id": "wor-106",
+      "topic": "Tides Moon Sun forces",
+      "question_bn": "জোয়ার-ভাটা কীসের কারণে হয়?",
+      "answer_bn": "জোয়ার-ভাটা হলো চাঁদ ও সূর্যের আকর্ষণে সৃষ্ট খুব দীর্ঘ তরঙ্গ, যা সমুদ্রের মধ্য দিয়ে চলে।",
+      "question_en": "What causes the tides?",
+      "answer_en": "Tides are very long-period waves that move through the ocean in response to the forces exerted by the moon and sun.",
+      "source": "https://oceanservice.noaa.gov/facts/tides.html"
+    },
+    {
+      "id": "wor-107",
+      "topic": "Malaria cases deaths 2024",
+      "question_bn": "২০২৪ সালে বিশ্বে কত ম্যালেরিয়া রোগী ও মৃত্যু হয়েছিল?",
+      "answer_bn": "২০২৪ সালে বিশ্বে আনুমানিক ২৮ কোটি ২০ লাখ ম্যালেরিয়া রোগী ও ৬ লাখ ১০ হাজার মৃত্যু হয়েছিল, ৮০টি দেশে।",
+      "question_en": "How many malaria cases and deaths were there worldwide in 2024?",
+      "answer_en": "Globally in 2024, there were an estimated 282 million malaria cases and 610 000 malaria deaths in 80 countries.",
+      "source": "https://www.who.int/news-room/fact-sheets/detail/malaria"
+    },
+    {
+      "id": "wor-108",
+      "topic": "Malaria spread symptoms",
+      "question_bn": "ম্যালেরিয়া কীভাবে ছড়ায়?",
+      "answer_bn": "ম্যালেরিয়া কিছু সংক্রমিত স্ত্রী মশার কামড়ে ছড়ায়। কামড়ের ১০–১৫ দিনের মধ্যে জ্বর, ঠান্ডা লাগা ও মাথাব্যথা দেখা দিতে পারে। ম্যালেরিয়া প্রতিরোধযোগ্য ও নিরাময়যোগ্য।",
+      "question_en": "How does malaria spread, and what are its first symptoms?",
+      "answer_en": "Malaria is spread to humans by the bites of some infected female mosquitoes. The first symptoms are usually fever, headache and chills, starting within 10–15 days of the bite. Malaria is preventable and curable.",
+      "source": "https://www.who.int/news-room/fact-sheets/detail/malaria"
+    },
+    {
+      "id": "wor-109",
+      "topic": "Tuberculosis cases deaths 2025",
+      "question_bn": "২০২৫ সালে বিশ্বে কতজন যক্ষ্মায় আক্রান্ত হয় ও মারা যায়?",
+      "answer_bn": "২০২৫ সালে বিশ্বে আনুমানিক ১ কোটি ৬ লাখ মানুষ যক্ষ্মায় আক্রান্ত হয় এবং ১১ লাখ ৩০ হাজার মানুষ মারা যায়।",
+      "question_en": "How many people fell ill with tuberculosis and died from it in 2025?",
+      "answer_en": "In 2025, an estimated 10.6 million people fell ill with tuberculosis worldwide, and 1.13 million people died from it.",
+      "source": "https://www.who.int/news-room/fact-sheets/detail/tuberculosis"
+    },
+    {
+      "id": "wor-110",
+      "topic": "Tuberculosis leading infectious killer",
+      "question_bn": "একক সংক্রামক রোগ হিসেবে সবচেয়ে বেশি মৃত্যুর কারণ কোনটি?",
+      "answer_bn": "যক্ষ্মা বিশ্বে একক সংক্রামক জীবাণুজনিত মৃত্যুর প্রধান কারণ। শিশুদের বিসিজি টিকা যক্ষ্মার গুরুতর রূপ থেকে রক্ষা করে।",
+      "question_en": "What is the world's leading cause of death from a single infectious agent?",
+      "answer_en": "Tuberculosis is the world's leading cause of death from a single infectious agent. The BCG vaccine given to babies protects children from serious forms of TB.",
+      "source": "https://www.who.int/news-room/fact-sheets/detail/tuberculosis"
+    },
+    {
+      "id": "wor-111",
+      "topic": "Diabetes numbers rise",
+      "question_bn": "বিশ্বে ডায়াবেটিস রোগীর সংখ্যা কেমন বেড়েছে?",
+      "answer_bn": "ডায়াবেটিসে আক্রান্ত মানুষের সংখ্যা ১৯৯০ সালের ২০ কোটি থেকে বেড়ে ২০২২ সালে ৮৩ কোটি হয়েছে।",
+      "question_en": "How has the number of people living with diabetes changed?",
+      "answer_en": "The number of people living with diabetes rose from 200 million in 1990 to 830 million in 2022.",
+      "source": "https://www.who.int/news-room/fact-sheets/detail/diabetes"
+    },
+    {
+      "id": "wor-112",
+      "topic": "Diabetes deaths prevention",
+      "question_bn": "ডায়াবেটিসে কত মানুষ মারা যায়, আর টাইপ ২ কীভাবে ঠেকানো যায়?",
+      "answer_bn": "২০২৩ সালে ডায়াবেটিস সরাসরি প্রায় ২০ লাখ মৃত্যুর কারণ হয়। স্বাস্থ্যকর খাবার, নিয়মিত ব্যায়াম, স্বাভাবিক ওজন ও তামাক এড়িয়ে টাইপ ২ ডায়াবেটিস প্রতিরোধ বা দেরি করানো যায়।",
+      "question_en": "How many deaths does diabetes cause, and how can type 2 diabetes be prevented?",
+      "answer_en": "In 2023, diabetes was the direct cause of 2.0 million deaths. A healthy diet, regular physical activity, maintaining a normal body weight and avoiding tobacco use are ways to prevent or delay the onset of type 2 diabetes.",
+      "source": "https://www.who.int/news-room/fact-sheets/detail/diabetes"
+    },
+    {
+      "id": "wor-113",
+      "topic": "Hypertension how many",
+      "question_bn": "বিশ্বে কত প্রাপ্তবয়স্কের উচ্চ রক্তচাপ আছে?",
+      "answer_bn": "৩০–৭৯ বছর বয়সী আনুমানিক ১৪০ কোটি প্রাপ্তবয়স্কের উচ্চ রক্তচাপ আছে; তাদের দুই-তৃতীয়াংশ নিম্ন ও মধ্যম আয়ের দেশে বাস করে।",
+      "question_en": "How many adults worldwide have hypertension?",
+      "answer_en": "An estimated 1.4 billion adults aged 30–79 years have hypertension. Two-thirds of them live in low- and middle-income countries.",
+      "source": "https://www.who.int/news-room/fact-sheets/detail/hypertension"
+    },
+    {
+      "id": "wor-114",
+      "topic": "Hypertension control",
+      "question_bn": "উচ্চ রক্তচাপে আক্রান্ত কতজনের রোগ নিয়ন্ত্রণে আছে?",
+      "answer_bn": "উচ্চ রক্তচাপে আক্রান্ত প্রাপ্তবয়স্কদের মাত্র ২৩ শতাংশের (প্রায় ৩২ কোটি) রক্তচাপ নিয়ন্ত্রণে আছে; ৪৪ শতাংশ (৬০ কোটি) জানেই না যে তাদের উচ্চ রক্তচাপ আছে।",
+      "question_en": "What share of people with hypertension have it under control?",
+      "answer_en": "Only about 23% of adults with hypertension (320 million) have it under control, and 44% (600 million) are unaware they have the condition.",
+      "source": "https://www.who.int/news-room/fact-sheets/detail/hypertension"
+    },
+    {
+      "id": "wor-115",
+      "topic": "Tobacco deaths yearly",
+      "question_bn": "তামাক বছরে কত মানুষকে মারে?",
+      "answer_bn": "তামাক বছরে ৭০ লাখের বেশি মানুষকে মারে, যাদের মধ্যে পরোক্ষ ধূমপানে আক্রান্ত ১৬ লাখের বেশি অধূমপায়ীও আছে।",
+      "question_en": "How many people does tobacco kill each year?",
+      "answer_en": "Tobacco kills more than 7 million people each year, including over 1.6 million non-smokers exposed to second-hand smoke.",
+      "source": "https://www.who.int/news-room/fact-sheets/detail/tobacco"
+    },
+    {
+      "id": "wor-116",
+      "topic": "Secondhand smoke no safe level",
+      "question_bn": "পরোক্ষ ধূমপান কি নিরাপদ?",
+      "answer_bn": "পরোক্ষ ধূমপানের কোনো নিরাপদ মাত্রা নেই; এটি হৃদরোগ ও ফুসফুসের ক্যান্সারসহ গুরুতর রোগ ঘটায়।",
+      "question_en": "Is there a safe level of exposure to second-hand smoke?",
+      "answer_en": "There is no safe level of exposure to second-hand tobacco smoke. It causes serious cardiovascular and respiratory diseases, including coronary heart disease and lung cancer.",
+      "source": "https://www.who.int/news-room/fact-sheets/detail/tobacco"
+    },
+    {
+      "id": "wor-117",
+      "topic": "Dengue at risk",
+      "question_bn": "বিশ্বের কত মানুষ ডেঙ্গুর ঝুঁকিতে আছে?",
+      "answer_bn": "বিশ্বের প্রায় অর্ধেক জনসংখ্যা এখন ডেঙ্গুর ঝুঁকিতে আছে; প্রতি বছর আনুমানিক ১০–৪০ কোটি সংক্রমণ ঘটে।",
+      "question_en": "How many people are at risk of dengue?",
+      "answer_en": "About half of the world's population is now at risk of dengue, with an estimated 100–400 million infections occurring each year.",
+      "source": "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue"
+    },
+    {
+      "id": "wor-118",
+      "topic": "Dengue cases growth",
+      "question_bn": "ডেঙ্গুর প্রকোপ কতটা বেড়েছে?",
+      "answer_bn": "বিশ্ব স্বাস্থ্য সংস্থায় জানানো ডেঙ্গু রোগীর সংখ্যা ২০০০ সালের ৫ লাখ ৫ হাজার থেকে বেড়ে ২০২৪ সালে ১ কোটি ৪৬ লাখ হয়েছে; রোগটি এখন ১০০টির বেশি দেশে স্থানীয়।",
+      "question_en": "How much has dengue grown in recent decades?",
+      "answer_en": "Dengue cases reported to WHO rose from 505,430 in 2000 to 14.6 million in 2024. The disease is now endemic in more than 100 countries.",
+      "source": "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue"
+    },
+    {
+      "id": "wor-119",
+      "topic": "Cholera cases deaths",
+      "question_bn": "বিশ্বে প্রতি বছর কত কলেরা হয়?",
+      "answer_bn": "প্রতি বছর বিশ্বে আনুমানিক ১৩ লাখ থেকে ৪০ লাখ কলেরা রোগী হয় এবং ২১ হাজার থেকে ১ লাখ ৪৩ হাজার মানুষ মারা যায়।",
+      "question_en": "How many cholera cases and deaths occur each year?",
+      "answer_en": "Researchers estimate 1.3 to 4.0 million cholera cases and 21,000 to 143,000 deaths worldwide each year.",
+      "source": "https://www.who.int/news-room/fact-sheets/detail/cholera"
+    },
+    {
+      "id": "wor-120",
+      "topic": "Cholera treatment",
+      "question_bn": "কলেরার চিকিৎসা কী?",
+      "answer_bn": "বেশিরভাগ কলেরা রোগীর লক্ষণ হালকা থাকে এবং মুখে স্যালাইনেই চিকিৎসা হয়; গুরুতর রোগীর শিরায় স্যালাইন ও অ্যান্টিবায়োটিক লাগে।",
+      "question_en": "How is cholera treated?",
+      "answer_en": "Most people with cholera have no or mild symptoms and can be treated with oral rehydration solution. Severe cases need intravenous fluids, oral rehydration solution and antibiotics.",
+      "source": "https://www.who.int/news-room/fact-sheets/detail/cholera"
+    },
+    {
+      "id": "wor-121",
+      "topic": "Anaemia who affected",
+      "question_bn": "রক্তস্বল্পতায় কারা বেশি আক্রান্ত হয়?",
+      "answer_bn": "বিশ্বে ৬–৫৯ মাস বয়সী শিশুদের ৪০%, গর্ভবতী নারীদের ৩৭% এবং ১৫–৪৯ বছর বয়সী নারীদের ৩০% রক্তস্বল্পতায় আক্রান্ত।",
+      "question_en": "Who is most affected by anaemia?",
+      "answer_en": "Globally, 40% of children aged 6–59 months, 37% of pregnant women and 30% of women aged 15–49 are affected by anaemia.",
+      "source": "https://www.who.int/news-room/fact-sheets/detail/anaemia"
+    },
+    {
+      "id": "wor-122",
+      "topic": "Anaemia definition",
+      "question_bn": "রক্তস্বল্পতা কী?",
+      "answer_bn": "রক্তস্বল্পতা এমন অবস্থা যেখানে লোহিত রক্তকণিকার সংখ্যা বা তার ভেতরের হিমোগ্লোবিন স্বাভাবিকের চেয়ে কম থাকে; এটি মূলত নারী ও শিশুদের হয়।",
+      "question_en": "What is anaemia?",
+      "answer_en": "Anaemia is a condition in which the number of red blood cells or the haemoglobin concentration within them is lower than normal. It mainly affects women and children.",
+      "source": "https://www.who.int/news-room/fact-sheets/detail/anaemia"
+    },
+    {
+      "id": "wor-123",
+      "topic": "Healthy diet fruit veg",
+      "question_bn": "প্রতিদিন কতটুকু ফল ও সবজি খাওয়া উচিত?",
+      "answer_bn": "১০ বছরের বেশি বয়সী প্রত্যেকের প্রতিদিন অন্তত ৪০০ গ্রাম ফল ও সবজি খাওয়া উচিত।",
+      "question_en": "How much fruit and vegetables should a person eat each day?",
+      "answer_en": "Everyone older than 10 years of age should aim for at least 400 grams of fruits and vegetables per day.",
+      "source": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+    },
+    {
+      "id": "wor-124",
+      "topic": "Healthy diet fibre",
+      "question_bn": "প্রতিদিন কতটুকু আঁশ খাওয়া উচিত?",
+      "answer_bn": "১০ বছরের বেশি বয়সী প্রত্যেকের প্রতিদিন অন্তত ২৫ গ্রাম খাদ্য-আঁশ খাওয়া উচিত।",
+      "question_en": "How much dietary fibre should a person eat each day?",
+      "answer_en": "Everyone older than 10 years of age should aim for a daily intake of at least 25 grams of naturally-occurring dietary fibre.",
+      "source": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+    },
+    {
+      "id": "wor-125",
+      "topic": "Physical activity weekly",
+      "question_bn": "প্রাপ্তবয়স্কদের সপ্তাহে কতটুকু ব্যায়াম করা উচিত?",
+      "answer_bn": "প্রাপ্তবয়স্কদের সপ্তাহে অন্তত ১৫০ মিনিট মাঝারি ধরনের শারীরিক পরিশ্রম করা উচিত; বিশ্বের ৩১% প্রাপ্তবয়স্ক (১৮০ কোটি মানুষ) এই লক্ষ্য পূরণ করে না।",
+      "question_en": "How much physical activity do adults need each week?",
+      "answer_en": "Adults should do at least 150 minutes of moderate-intensity physical activity per week. Yet 31% of adults worldwide (1.8 billion people) do not meet this recommendation.",
+      "source": "https://www.who.int/news-room/fact-sheets/detail/physical-activity"
+    },
+    {
+      "id": "wor-126",
+      "topic": "Physical activity adolescents",
+      "question_bn": "কিশোর-কিশোরীদের কতজন যথেষ্ট ব্যায়াম করে না?",
+      "answer_bn": "বিশ্বের ৮৬% কিশোর-কিশোরী সুপারিশকৃত শারীরিক পরিশ্রমের মাত্রা পূরণ করে না।",
+      "question_en": "What share of adolescents do not get enough physical activity?",
+      "answer_en": "86% of adolescents worldwide do not meet the recommended levels of physical activity.",
+      "source": "https://www.who.int/news-room/fact-sheets/detail/physical-activity"
+    },
+    {
+      "id": "wor-127",
+      "topic": "Depression how common",
+      "question_bn": "বিশ্বে বিষণ্নতা কতটা সাধারণ?",
+      "answer_bn": "২০২৩ সালে বিশ্বের প্রায় ৪% মানুষ বিষণ্নতায় ভুগেছে — প্রায় ৩২ কোটি ২০ লাখ মানুষ; নারীদের মধ্যে এটি পুরুষদের চেয়ে বেশি।",
+      "question_en": "How common is depression worldwide?",
+      "answer_en": "In 2023, an estimated 4% of the world's population experienced depression — approximately 322 million people. It is more common among women than men.",
+      "source": "https://www.who.int/news-room/fact-sheets/detail/depression"
+    },
+    {
+      "id": "wor-128",
+      "topic": "Suicide young people",
+      "question_bn": "আত্মহত্যা তরুণদের মৃত্যুর কত নম্বর কারণ?",
+      "answer_bn": "২০২১ সালে আনুমানিক ৭ লাখ ২৭ হাজার মানুষ আত্মহত্যায় মারা যায়; ১৫–২৯ বছর বয়সীদের মৃত্যুর তৃতীয় প্রধান কারণ আত্মহত্যা।",
+      "question_en": "How common is suicide among young people?",
+      "answer_en": "In 2021, an estimated 727,000 people died by suicide. Suicide is the third leading cause of death in 15–29-year-olds.",
+      "source": "https://www.who.int/news-room/fact-sheets/detail/depression"
+    },
+    {
+      "id": "wor-129",
+      "topic": "Drowning deaths yearly",
+      "question_bn": "বিশ্বে প্রতি বছর কতজন পানিতে ডুবে মারা যায়?",
+      "answer_bn": "বিশ্বে প্রতি বছর প্রায় ৩ লাখ মানুষ পানিতে ডুবে মারা যায়।",
+      "question_en": "How many people drown each year worldwide?",
+      "answer_en": "There are around 300,000 annual drowning deaths worldwide.",
+      "source": "https://www.who.int/news-room/fact-sheets/detail/drowning"
+    },
+    {
+      "id": "wor-130",
+      "topic": "Drowning children risk",
+      "question_bn": "পানিতে ডুবে মৃত্যুর ঝুঁকি শিশুদের কতটা?",
+      "answer_bn": "৫ বছরের কম বয়সী শিশুরা পানিতে ডুবে মৃত্যুর প্রায় এক-চতুর্থাংশ; ১–৪ বছর বয়সীদের মৃত্যুর চতুর্থ প্রধান কারণ পানিতে ডোবা।",
+      "question_en": "How does drowning affect young children?",
+      "answer_en": "Children under 5 account for nearly a quarter of all drowning deaths. Drowning is the fourth leading cause of death for children aged 1–4 years.",
+      "source": "https://www.who.int/news-room/fact-sheets/detail/drowning"
+    },
+    {
+      "id": "wor-131",
+      "topic": "Road traffic young deaths",
+      "question_bn": "৫–২৯ বছর বয়সীদের মৃত্যুর প্রধান কারণ কী?",
+      "answer_bn": "সড়ক দুর্ঘটনায় আহত হওয়া ৫–২৯ বছর বয়সী শিশু ও তরুণদের মৃত্যুর প্রধান কারণ।",
+      "question_en": "What is the leading cause of death for children and young adults aged 5–29?",
+      "answer_en": "Road traffic injuries are the leading cause of death for children and young adults aged 5–29 years.",
+      "source": "https://www.who.int/news-room/fact-sheets/detail/road-traffic-injuries"
+    },
+    {
+      "id": "wor-132",
+      "topic": "Road traffic working age",
+      "question_bn": "সড়কে মৃত্যুর বেশিরভাগই কোন বয়সীদের?",
+      "answer_bn": "সড়ক দুর্ঘটনায় মৃত্যুর দুই-তৃতীয়াংশই কর্মক্ষম বয়সীদের (১৮–৫৯ বছর) মধ্যে ঘটে।",
+      "question_en": "Which age group accounts for most road traffic deaths?",
+      "answer_en": "Two thirds of road traffic fatalities occur among people of working age (18–59 years).",
+      "source": "https://www.who.int/news-room/fact-sheets/detail/road-traffic-injuries"
+    },
+    {
+      "id": "wor-133",
+      "topic": "Diabetes blood sugar insulin",
+      "question_bn": "ডায়াবেটিস কী?",
+      "answer_bn": "ডায়াবেটিসে রক্তে শর্করার মাত্রা বেশি থাকে। অগ্ন্যাশয়ের তৈরি ইনসুলিন শর্করাকে রক্ত থেকে কোষে নিয়ে যায়; ডায়াবেটিসে শরীর ইনসুলিন তৈরি করতে পারে না বা ঠিকমতো ব্যবহার করতে পারে না।",
+      "question_en": "What is diabetes?",
+      "answer_en": "In diabetes, blood sugar (glucose) levels are too high. Insulin, made by the pancreas, helps move glucose from the bloodstream into the cells. In diabetes, the body can't make insulin or can't use it properly.",
+      "source": "https://medlineplus.gov/diabetes.html"
+    },
+    {
+      "id": "wor-134",
+      "topic": "Diabetes type 1",
+      "question_bn": "টাইপ ১ ডায়াবেটিস কী?",
+      "answer_bn": "টাইপ ১ ডায়াবেটিসে শরীর সামান্য বা কোনো ইনসুলিনই তৈরি করে না।",
+      "question_en": "What is type 1 diabetes?",
+      "answer_en": "In type 1 diabetes, the body makes little or no insulin.",
+      "source": "https://medlineplus.gov/diabetes.html"
+    },
+    {
+      "id": "wor-135",
+      "topic": "Blood pressure numbers",
+      "question_bn": "রক্তচাপের ১২০/৮০ মানে কী?",
+      "answer_bn": "১২০/৮০ মানে সিস্টোলিক চাপ ১২০ ও ডায়াস্টোলিক চাপ ৮০। সিস্টোলিক সংখ্যাটি সাধারণত আগে বা উপরে থাকে।",
+      "question_en": "What does a blood pressure reading of 120/80 mean?",
+      "answer_en": "A reading of 120/80 means a systolic pressure of 120 and a diastolic pressure of 80. The systolic number usually comes first or above the diastolic number.",
+      "source": "https://medlineplus.gov/highbloodpressure.html"
+    },
+    {
+      "id": "wor-136",
+      "topic": "High blood pressure no symptoms",
+      "question_bn": "উচ্চ রক্তচাপের লক্ষণ কী?",
+      "answer_bn": "উচ্চ রক্তচাপের সাধারণত কোনো লক্ষণ থাকে না; নিয়মিত রক্তচাপ মাপলেই কেবল ধরা পড়ে।",
+      "question_en": "What are the symptoms of high blood pressure?",
+      "answer_en": "High blood pressure usually has no symptoms. The only way to find out if you have it is to get regular blood pressure checks.",
+      "source": "https://medlineplus.gov/highbloodpressure.html"
+    },
+    {
+      "id": "wor-137",
+      "topic": "Asthma airways narrowed",
+      "question_bn": "অ্যাজমা কী?",
+      "answer_bn": "অ্যাজমা একটি দীর্ঘমেয়াদি ফুসফুসের রোগ; এতে শ্বাসনালি ফুলে ও সরু হয়ে যায়, ফলে শ্বাসকষ্ট ও শোঁ শোঁ শব্দ হয়।",
+      "question_en": "What is asthma?",
+      "answer_en": "Asthma is a chronic (long-term) lung disease. It affects the airways, the tubes that carry air in and out of the lungs. When you have asthma, the airways can become inflamed and narrowed, causing wheezing.",
+      "source": "https://medlineplus.gov/asthma.html"
+    },
+    {
+      "id": "wor-138",
+      "topic": "Asthma triggers",
+      "question_bn": "অ্যাজমার আক্রমণ কীসে শুরু হয়?",
+      "answer_bn": "অ্যাজমার আক্রমণ শুরু হয় ট্রিগারের সংস্পর্শে এলে; একেক জনের ট্রিগার একেক রকম হতে পারে এবং সময়ের সঙ্গে বদলাতে পারে।",
+      "question_en": "What triggers an asthma attack?",
+      "answer_en": "An asthma attack happens when you are exposed to an asthma trigger. Triggers can be different for each person and can change over time.",
+      "source": "https://medlineplus.gov/asthma.html"
+    },
+    {
+      "id": "wor-139",
+      "topic": "Anemia iron hemoglobin",
+      "question_bn": "রক্তস্বল্পতা কেন হয়?",
+      "answer_bn": "শরীরের হিমোগ্লোবিন তৈরিতে লোহা লাগে; হিমোগ্লোবিন ফুসফুস থেকে শরীরের বাকি অংশে অক্সিজেন বয়ে নিয়ে যায়।",
+      "question_en": "Why is iron important in anaemia?",
+      "answer_en": "The body needs iron to make hemoglobin. Hemoglobin is an iron-rich protein that carries oxygen from the lungs to the rest of the body.",
+      "source": "https://medlineplus.gov/anemia.html"
+    },
+    {
+      "id": "wor-140",
+      "topic": "Hemoglobin red blood",
+      "question_bn": "রক্ত লাল হয় কেন?",
+      "answer_bn": "হিমোগ্লোবিন একটি লোহাসমৃদ্ধ প্রোটিন যা রক্তকে লাল রং দেয়।",
+      "question_en": "What gives blood its red colour?",
+      "answer_en": "Hemoglobin is an iron-rich protein that gives the red color to blood.",
+      "source": "https://medlineplus.gov/anemia.html"
+    },
+    {
+      "id": "wor-141",
+      "topic": "Cholesterol plaque arteries",
+      "question_bn": "বেশি কোলেস্টেরল কী ক্ষতি করে?",
+      "answer_bn": "রক্তে বেশি কোলেস্টেরল থাকলে তা অন্য পদার্থের সঙ্গে মিশে প্লাক তৈরি করে, যা ধমনির দেয়ালে লেগে ধমনিকে সরু বা বন্ধ করে দিতে পারে।",
+      "question_en": "What harm does too much cholesterol do?",
+      "answer_en": "If you have too much cholesterol in your blood, it can combine with other substances to form plaque. Plaque sticks to the walls of your arteries, narrowing or blocking them.",
+      "source": "https://medlineplus.gov/cholesterol.html"
+    },
+    {
+      "id": "wor-142",
+      "topic": "Cholesterol lipoproteins",
+      "question_bn": "এইচডিএল, এলডিএল ও ভিএলডিএল কী?",
+      "answer_bn": "এইচডিএল, এলডিএল ও ভিএলডিএল হলো লিপোপ্রোটিন — চর্বি ও প্রোটিনের সমন্বয়, যাতে চর্বি রক্তে চলাচল করতে পারে।",
+      "question_en": "What are HDL, LDL and VLDL?",
+      "answer_en": "HDL, LDL, and VLDL are lipoproteins — combinations of fat (lipid) and protein, so the lipids can move through the blood.",
+      "source": "https://medlineplus.gov/cholesterol.html"
+    },
+    {
+      "id": "wor-143",
+      "topic": "Vitamins count",
+      "question_bn": "শরীরের কয়টি ভিটামিন দরকার?",
+      "answer_bn": "শরীরের সুস্থভাবে বাড়তে ও বিকশিত হতে ১৩টি ভিটামিন দরকার।",
+      "question_en": "How many vitamins does the body need?",
+      "answer_en": "There are 13 vitamins your body needs to grow and develop normally.",
+      "source": "https://medlineplus.gov/vitamins.html"
+    },
+    {
+      "id": "wor-144",
+      "topic": "Vitamins from food",
+      "question_bn": "ভিটামিন কোথা থেকে পাওয়া যায়?",
+      "answer_bn": "সাধারণত খাবার থেকেই সব ভিটামিন পাওয়া যায়; শরীর নিজে ভিটামিন ডি ও কে তৈরি করতে পারে।",
+      "question_en": "Where do we get vitamins from?",
+      "answer_en": "You can usually get all your vitamins from the foods you eat. Your body can also make vitamins D and K.",
+      "source": "https://medlineplus.gov/vitamins.html"
+    },
+    {
+      "id": "wor-145",
+      "topic": "Sleep hours adults",
+      "question_bn": "প্রাপ্তবয়স্কদের কত ঘণ্টা ঘুম দরকার?",
+      "answer_bn": "বেশিরভাগ প্রাপ্তবয়স্কের প্রতি রাতে প্রায় ৭–৯ ঘণ্টা ঘুম দরকার।",
+      "question_en": "How many hours of sleep do most adults need?",
+      "answer_en": "Most adults need about 7–9 hours of sleep each night.",
+      "source": "https://medlineplus.gov/sleepdisorders.html"
+    },
+    {
+      "id": "wor-146",
+      "topic": "Sleep stages REM",
+      "question_bn": "ঘুমের সময় মস্তিষ্কে কী হয়?",
+      "answer_bn": "রাতে মস্তিষ্ক নন-রেম ও রেম ঘুমের বিভিন্ন পর্যায়ের মধ্য দিয়ে যায়; নিম্নমানের ঘুম স্বাস্থ্য, চিন্তা ও দৈনন্দিন কাজকর্মে প্রভাব ফেলে।",
+      "question_en": "What happens in the brain during sleep?",
+      "answer_en": "During the night, the brain cycles through different stages of non-REM sleep and REM sleep. Poor-quality sleep can affect physical and mental health, thinking, and daily functioning.",
+      "source": "https://medlineplus.gov/sleepdisorders.html"
+    },
+    {
+      "id": "wor-147",
+      "topic": "Flu influenza virus",
+      "question_bn": "ফ্লু কী?",
+      "answer_bn": "ফ্লু, যাকে ইনফ্লুয়েঞ্জাও বলা হয়, ভাইরাসে হওয়া শ্বাসযন্ত্রের সংক্রমণ। প্রতি বছর লাখ লাখ মানুষ ফ্লুতে আক্রান্ত হয়।",
+      "question_en": "What is the flu?",
+      "answer_en": "The flu, also called influenza, is a respiratory infection caused by viruses. Each year, millions of people get sick with the flu.",
+      "source": "https://medlineplus.gov/flu.html"
+    },
+    {
+      "id": "wor-148",
+      "topic": "Flu who at risk",
+      "question_bn": "ফ্লু কার জন্য বেশি বিপজ্জনক?",
+      "answer_bn": "ফ্লু ৬৫ বছরের বেশি বয়সীদের, নবজাতক শিশুদের ও দীর্ঘমেয়াদি রোগে আক্রান্তদের জন্য গুরুতর এমনকি প্রাণঘাতীও হতে পারে।",
+      "question_en": "For whom can the flu be serious?",
+      "answer_en": "The flu can be serious or even deadly, especially for people over 65, newborn babies, and people with certain chronic illnesses.",
+      "source": "https://medlineplus.gov/flu.html"
+    },
+    {
+      "id": "wor-149",
+      "topic": "UN San Francisco conference",
+      "question_bn": "জাতিসংঘের সনদ কোথায় তৈরি হয়?",
+      "answer_bn": "১৯৪৫ সালের ২৫ এপ্রিল থেকে ২৬ জুন সান ফ্রান্সিসকোতে ৫০টি দেশের প্রতিনিধিরা মিলে জাতিসংঘের সনদ তৈরি ও স্বাক্ষর করেন।",
+      "question_en": "Where was the United Nations Charter drafted?",
+      "answer_en": "Representatives of 50 countries gathered at the United Nations Conference in San Francisco from 25 April to 26 June 1945, and drafted and signed the UN Charter.",
+      "source": "https://www.un.org/en/about-us/history-of-the-un"
+    },
+    {
+      "id": "wor-150",
+      "topic": "UN founded date",
+      "question_bn": "জাতিসংঘ কবে আনুষ্ঠানিকভাবে শুরু হয়?",
+      "answer_bn": "জাতিসংঘ আনুষ্ঠানিকভাবে শুরু হয় ১৯৪৫ সালের ২৪ অক্টোবর, যখন চীন, ফ্রান্স, সোভিয়েত ইউনিয়ন, যুক্তরাজ্য, যুক্তরাষ্ট্র ও অন্য স্বাক্ষরকারীদের সংখ্যাগরিষ্ঠ অংশ সনদটি অনুমোদন করে।",
+      "question_en": "When did the United Nations officially come into existence?",
+      "answer_en": "The United Nations officially began on 24 October 1945, when its Charter had been ratified by China, France, the Soviet Union, the United Kingdom, the United States and by a majority of other signatories.",
+      "source": "https://www.un.org/en/about-us/history-of-the-un"
+    },
+    {
+      "id": "wor-151",
+      "topic": "UN Nobel Peace Prize",
+      "question_bn": "জাতিসংঘ কতবার নোবেল শান্তি পুরস্কার পেয়েছে?",
+      "answer_bn": "জাতিসংঘ ও এর সংস্থাগুলো মিলে মোট তেরোবার নোবেল শান্তি পুরস্কার পেয়েছে।",
+      "question_en": "How many times has the United Nations won the Nobel Peace Prize?",
+      "answer_en": "The United Nations, its specialized agencies, related agencies, funds, programmes and staff have been awarded the Nobel Peace Prize thirteen times.",
+      "source": "https://www.un.org/en/about-us/history-of-the-un"
+    },
+    {
+      "id": "wor-152",
+      "topic": "UDHR proclaimed date",
+      "question_bn": "মানবাধিকারের সার্বজনীন ঘোষণা কবে গৃহীত হয়?",
+      "answer_bn": "মানবাধিকারের সার্বজনীন ঘোষণা ১৯৪৮ সালের ১০ ডিসেম্বর প্যারিসে জাতিসংঘের সাধারণ পরিষদে ঘোষিত হয়।",
+      "question_en": "When was the Universal Declaration of Human Rights proclaimed?",
+      "answer_en": "The Universal Declaration of Human Rights was proclaimed by the United Nations General Assembly in Paris on 10 December 1948.",
+      "source": "https://www.un.org/en/about-us/universal-declaration-of-human-rights"
+    },
+    {
+      "id": "wor-153",
+      "topic": "UDHR articles count",
+      "question_bn": "মানবাধিকারের সার্বজনীন ঘোষণায় কয়টি অনুচ্ছেদ আছে?",
+      "answer_bn": "মানবাধিকারের সার্বজনীন ঘোষণায় ৩০টি অনুচ্ছেদ আছে।",
+      "question_en": "How many articles does the Universal Declaration of Human Rights have?",
+      "answer_en": "The Universal Declaration of Human Rights has 30 Articles.",
+      "source": "https://www.un.org/en/about-us/universal-declaration-of-human-rights"
+    },
+    {
+      "id": "wor-154",
+      "topic": "FAO hunger statistics role",
+      "question_bn": "বিশ্বে ক্ষুধার সরকারি পরিসংখ্যান কে তৈরি করে?",
+      "answer_bn": "খাদ্য ও কৃষি সংস্থা (এফএও) হলো জাতিসংঘের বিশেষায়িত সংস্থা যারা টেকসই উন্নয়ন লক্ষ্য ২ (শূন্য ক্ষুধা) পর্যবেক্ষণের জন্য বিশ্বব্যাপী ক্ষুধা ও খাদ্য নিরাপত্তাহীনতার সরকারি পরিসংখ্যান তৈরি করে।",
+      "question_en": "Which agency produces the official global hunger statistics?",
+      "answer_en": "The Food and Agriculture Organization (FAO) is the specialized UN agency responsible for producing the official global hunger and food insecurity statistics used to monitor progress toward Sustainable Development Goal 2 (Zero Hunger).",
+      "source": "https://www.fao.org/hunger/en"
+    },
+    {
+      "id": "wor-155",
+      "topic": "Hunger by region 2025",
+      "question_bn": "২০২৫ সালে কোন অঞ্চলে কত মানুষ ক্ষুধায় ভুগেছে?",
+      "answer_bn": "২০২৫ সালে আফ্রিকায় ৩০ কোটি ৯০ লাখ, এশিয়ায় ২৯ কোটি ২০ লাখ এবং লাতিন আমেরিকা ও ক্যারিবীয় অঞ্চলে ৩ কোটি ২০ লাখ মানুষ ক্ষুধায় ভুগেছে।",
+      "question_en": "How many people suffered from hunger by region in 2025?",
+      "answer_en": "In 2025, hunger affected 309 million people in Africa, 292 million in Asia and 32 million in Latin America and the Caribbean.",
+      "source": "https://www.fao.org/hunger/en"
+    },
+    {
+      "id": "wor-156",
+      "topic": "Undernourished 2020",
+      "question_bn": "২০২০ সালে বিশ্বে কত মানুষ অপুষ্টিতে ভুগেছে?",
+      "answer_bn": "২০২০ সালে বিশ্বে প্রায় ৭৬ কোটি ৮০ লাখ মানুষ অপুষ্টিতে ভুগেছে।",
+      "question_en": "How many people were undernourished in the world in 2020?",
+      "answer_en": "In 2020, about 768 million people in the world were undernourished.",
+      "source": "https://www.fao.org/state-of-food-security-nutrition/en"
+    },
+    {
+      "id": "wor-157",
+      "topic": "Hunger driver economic slowdown",
+      "question_bn": "ক্ষুধা বাড়ার একটি প্রধান কারণ কী?",
+      "answer_bn": "অর্থনৈতিক মন্দা ক্ষুধা ও খাদ্য নিরাপত্তাহীনতার একটি প্রধান কারণ — এতে বেকারত্ব বাড়ে ও মজুরি কমে, ফলে খাবার কেনা কঠিন হয়।",
+      "question_en": "What is a key driver of hunger?",
+      "answer_en": "Economic slowdowns and downturns are a key driver of hunger and food insecurity, often leading to a rise in unemployment and a decline in wages, challenging access to food.",
+      "source": "https://www.fao.org/hunger/en"
+    },
+    {
+      "id": "wor-158",
+      "topic": "Handwashing scrub 20 seconds",
+      "question_bn": "হাত ধোয়ার সময় কতক্ষণ ঘষতে হয়?",
+      "answer_bn": "হাত সাবান দিয়ে অন্তত ২০ সেকেন্ড ঘষতে হয় — 'হ্যাপি বার্থডে' গানটি শুরু থেকে শেষ পর্যন্ত দুবার গাওয়ার সমান সময়।",
+      "question_en": "How long should you scrub your hands when washing them?",
+      "answer_en": "Scrub your hands with soap for at least 20 seconds — about as long as it takes to hum the 'Happy Birthday' song from beginning to end twice.",
+      "source": "https://www.cdc.gov/handwashing/when-how-handwashing.html"
+    },
+    {
+      "id": "wor-159",
+      "topic": "Hand sanitizer 60 percent alcohol",
+      "question_bn": "সাবান-পানি না থাকলে হাত কীভাবে পরিষ্কার করব?",
+      "answer_bn": "সাবান ও পানি না থাকলে অন্তত ৬০% অ্যালকোহলযুক্ত হ্যান্ড স্যানিটাইজার ব্যবহার করতে হয়।",
+      "question_en": "What should you use to clean your hands if soap and water are not available?",
+      "answer_en": "If soap and water are not readily available, use a hand sanitizer with at least 60% alcohol.",
+      "source": "https://www.cdc.gov/handwashing/when-how-handwashing.html"
+    },
+    {
+      "id": "wor-160",
+      "topic": "Global Handwashing Day",
+      "question_bn": "বিশ্ব হাত ধোয়া দিবস কবে?",
+      "answer_bn": "বিশ্ব হাত ধোয়া দিবস প্রতি বছর ১৫ অক্টোবর পালিত হয়।",
+      "question_en": "When is Global Handwashing Day?",
+      "answer_en": "Global Handwashing Day is celebrated each year on October 15.",
+      "source": "https://www.cdc.gov/handwashing/when-how-handwashing.html"
+    },
+    {
+      "id": "wor-161",
+      "topic": "Japan four main islands",
+      "question_bn": "জাপানের প্রধান চারটি দ্বীপ কী কী?",
+      "answer_bn": "জাপানের প্রায় পুরো ভূমি চারটি প্রধান দ্বীপ নিয়ে গঠিত — উত্তর থেকে দক্ষিণে হোক্কাইদো, হোনশু, শিকোকু ও কিউশু; হোনশু সবচেয়ে বড়।",
+      "question_en": "What are the four main islands of Japan?",
+      "answer_en": "Nearly the entire land area of Japan is taken up by its four main islands: Hokkaido, Honshu, Shikoku, and Kyushu. Honshu is the largest.",
+      "source": "https://www.britannica.com/place/Japan"
+    },
+    {
+      "id": "wor-162",
+      "topic": "Japan Mount Fuji height",
+      "question_bn": "জাপানের সর্বোচ্চ পর্বত কোনটি?",
+      "answer_bn": "মাউন্ট ফুজি জাপানের সর্বোচ্চ পর্বত — উচ্চতা ৩,৭৭৬ মিটার (১২,৩৮৮ ফুট)।",
+      "question_en": "What is the highest mountain in Japan?",
+      "answer_en": "Mount Fuji, at 12,388 feet (3,776 meters), is Japan's highest mountain.",
+      "source": "https://www.britannica.com/place/Japan"
+    },
+    {
+      "id": "wor-163",
+      "topic": "Japan capital Tokyo Edo",
+      "question_bn": "জাপানের রাজধানী কোনটি, আর আগে এর নাম কী ছিল?",
+      "answer_bn": "জাপানের রাজধানী টোকিও; আগে এর নাম ছিল এদো। ১৮৬৮ সালে এটি রাজধানী হয়, কিয়োটোর জায়গায়।",
+      "question_en": "What is the capital of Japan, and what was it formerly called?",
+      "answer_en": "The capital of Japan is Tokyo. Formerly known as Edo, the city became the imperial capital in 1868, replacing Kyoto.",
+      "source": "https://www.britannica.com/place/Japan"
+    },
+    {
+      "id": "wor-164",
+      "topic": "Japan writing system",
+      "question_bn": "জাপানি ভাষা কোন লিপিতে লেখা হয়?",
+      "answer_bn": "জাপানি ভাষায় কানজি (চীনা থেকে নেওয়া অক্ষর) এবং দুটি ধ্বনিমূলক লিপি হিরাগানা ও কাতাকানা ব্যবহৃত হয়।",
+      "question_en": "What writing system does Japanese use?",
+      "answer_en": "Japanese uses a writing system that combines kanji, characters adapted from Chinese, with two phonetic scripts, hiragana and katakana.",
+      "source": "https://www.britannica.com/place/Japan"
+    },
+    {
+      "id": "wor-165",
+      "topic": "Great Wall length",
+      "question_bn": "চীনের প্রাচীর কত লম্বা?",
+      "answer_bn": "চীনের প্রাচীরের মোট দৈর্ঘ্য ২০,০০০ কিলোমিটারের বেশি।",
+      "question_en": "How long is the Great Wall of China?",
+      "answer_en": "The Great Wall has a total length of more than 20,000 kilometers.",
+      "source": "https://whc.unesco.org/en/list/438/"
+    },
+    {
+      "id": "wor-166",
+      "topic": "Great Wall built when",
+      "question_bn": "চীনের প্রাচীর কবে তৈরি হয়?",
+      "answer_bn": "চীনের প্রাচীর খ্রিষ্টপূর্ব তৃতীয় শতাব্দী থেকে খ্রিষ্টীয় সপ্তদশ শতাব্দী পর্যন্ত ধারাবাহিকভাবে তৈরি হয়েছিল।",
+      "question_en": "Over what period was the Great Wall built?",
+      "answer_en": "The Great Wall was continuously built from the 3rd century BC to the 17th century AD.",
+      "source": "https://whc.unesco.org/en/list/438/"
+    },
+    {
+      "id": "wor-167",
+      "topic": "Great Wall endpoints",
+      "question_bn": "চীনের প্রাচীর কোথা থেকে কোথায় গেছে?",
+      "answer_bn": "চীনের প্রাচীর পূর্বে হপেই প্রদেশের শানহাইগুয়ান থেকে শুরু হয়ে পশ্চিমে কানসু প্রদেশের চিয়াইউকুয়ানে শেষ হয়েছে।",
+      "question_en": "Where does the Great Wall begin and end?",
+      "answer_en": "The Great Wall begins in the east at Shanhaiguan in Hebei province and ends at Jiayuguan in Gansu province to the west.",
+      "source": "https://whc.unesco.org/en/list/438/"
+    },
+    {
+      "id": "wor-168",
+      "topic": "Machu Picchu built century",
+      "question_bn": "মাচু পিচু কবে তৈরি হয়?",
+      "answer_bn": "মাচু পিচু পঞ্চদশ শতাব্দীতে তৈরি হয়েছিল; ষোড়শ শতাব্দীতে ইনকা সাম্রাজ্য স্প্যানিশদের হাতে পরাজিত হলে এটি পরিত্যক্ত হয়।",
+      "question_en": "When was Machu Picchu built?",
+      "answer_en": "Machu Picchu was built in the fifteenth century and was abandoned when the Inca Empire was conquered by the Spaniards in the sixteenth century.",
+      "source": "https://whc.unesco.org/en/list/274/"
+    },
+    {
+      "id": "wor-169",
+      "topic": "Machu Picchu rediscovered 1911",
+      "question_bn": "মাচু পিচু বাইরের বিশ্বের কাছে কবে পরিচিত হয়?",
+      "answer_bn": "১৯১১ সালের আগে মাচু পিচু বাইরের বিশ্বের কাছে অজানা ছিল; এটি সমুদ্রপৃষ্ঠ থেকে ২,৪০০ মিটারের বেশি উচ্চতায় অবস্থিত।",
+      "question_en": "When did the outside world learn about Machu Picchu?",
+      "answer_en": "It was not until 1911 that the archaeological complex was made known to the outside world. The Citadel sits at more than 2,400 meters above sea level.",
+      "source": "https://whc.unesco.org/en/list/274/"
+    },
+    {
+      "id": "wor-170",
+      "topic": "Machu Picchu size structures",
+      "question_bn": "মাচু পিচু অভয়ারণ্য কত বড়?",
+      "answer_bn": "মাচু পিচুর ঐতিহাসিক অভয়ারণ্য ৩২,৫৯২ হেক্টর জুড়ে বিস্তৃত; এতে প্রায় ২০০টি স্থাপনা আছে।",
+      "question_en": "How large is the Historic Sanctuary of Machu Picchu?",
+      "answer_en": "The Historic Sanctuary of Machu Picchu covers 32,592 hectares, with approximately 200 structures making up the religious, ceremonial, astronomical and agricultural centre.",
+      "source": "https://whc.unesco.org/en/list/274/"
+    },
+    {
+      "id": "wor-171",
+      "topic": "Olympics countries events",
+      "question_bn": "অলিম্পিকে কত দেশ ও কত ইভেন্ট থাকে?",
+      "answer_bn": "গ্রীষ্ম ও শীতকালীন অলিম্পিকে ২০০টির বেশি দেশ ৪০০টির বেশি ইভেন্টে অংশ নেয়।",
+      "question_en": "How many countries and events are in the Olympic Games?",
+      "answer_en": "More than 200 countries participate in over 400 events across the Summer and Winter Olympic Games.",
+      "source": "https://www.olympics.com/en/olympic-games"
+    },
+    {
+      "id": "wor-172",
+      "topic": "Milano Cortina 2026 dates",
+      "question_bn": "মিলানো কর্টিনা শীতকালীন অলিম্পিক কবে?",
+      "answer_bn": "মিলানো কর্টিনা ২০২৬ শীতকালীন অলিম্পিক ২০২৬ সালের ৬ থেকে ২২ ফেব্রুয়ারি অনুষ্ঠিত হবে।",
+      "question_en": "When are the Milano Cortina 2026 Winter Olympics?",
+      "answer_en": "The Milano Cortina 2026 Winter Olympics run from 6 February to 22 February 2026.",
+      "source": "https://www.olympics.com/en/olympic-games"
+    },
+    {
+      "id": "wor-173",
+      "topic": "Future Olympic hosts",
+      "question_bn": "পরের অলিম্পিকগুলো কোথায় হবে?",
+      "answer_bn": "পরের অলিম্পিক আয়োজক: লস অ্যাঞ্জেলেস ২০২৮, ফ্রেঞ্চ আল্পস ২০৩০, ব্রিসবেন ২০৩২ ও সল্ট লেক সিটি-ইউটাহ ২০৩৪।",
+      "question_en": "Where will the next Olympic Games be held?",
+      "answer_en": "The next Olympic hosts are LA 2028, French Alps 2030, Brisbane 2032 and Salt Lake City-Utah 2034.",
+      "source": "https://www.olympics.com/en/olympic-games"
+    },
+    {
+      "id": "wor-174",
+      "topic": "Bangladesh UN admission",
+      "question_bn": "বাংলাদেশ জাতিসংঘের সদস্য কবে হয়?",
+      "answer_bn": "বাংলাদেশ ১৯৭৪ সালের ১৭ সেপ্টেম্বর জাতিসংঘের সদস্য হয়।",
+      "question_en": "When did Bangladesh join the United Nations?",
+      "answer_en": "Bangladesh was admitted to the United Nations on 17 September 1974.",
+      "source": "https://www.un.org/en/about-us/member-states"
+    },
+    {
+      "id": "wor-175",
+      "topic": "Japan UN admission",
+      "question_bn": "জাপান জাতিসংঘের সদস্য কবে হয়?",
+      "answer_bn": "জাপান ১৯৫৬ সালের ১৮ ডিসেম্বর জাতিসংঘের সদস্য হয়।",
+      "question_en": "When did Japan join the United Nations?",
+      "answer_en": "Japan was admitted to the United Nations on 18 December 1956.",
+      "source": "https://www.un.org/en/about-us/member-states"
+    },
+    {
+      "id": "wor-176",
+      "topic": "Largest earthquake world",
+      "question_bn": "বিশ্বের সবচেয়ে বড় ভূমিকম্প কোনটি?",
+      "answer_bn": "বিশ্বের সবচেয়ে বড় রেকর্ডকৃত ভূমিকম্প চিলিতে ১৯৬০ সালের ২২ মে হয়েছিল — মাত্রা ৯.৫।",
+      "question_en": "What was the largest recorded earthquake in the world?",
+      "answer_en": "The largest recorded earthquake in the world was a magnitude 9.5 in Chile on May 22, 1960.",
+      "source": "https://www.usgs.gov/programs/earthquake-hazards/cool-earthquake-facts"
+    },
+    {
+      "id": "wor-177",
+      "topic": "Largest earthquake USA",
+      "question_bn": "যুক্তরাষ্ট্রের সবচেয়ে বড় ভূমিকম্প কোনটি?",
+      "answer_bn": "যুক্তরাষ্ট্রের সবচেয়ে বড় রেকর্ডকৃত ভূমিকম্প ১৯৬৪ সালের ২৮ মার্চ আলাস্কার প্রিন্স উইলিয়াম সাউন্ডে হয়েছিল — মাত্রা ৯.২।",
+      "question_en": "What was the largest recorded earthquake in the United States?",
+      "answer_en": "The largest recorded earthquake in the United States was a magnitude 9.2 that struck Prince William Sound, Alaska on March 28, 1964.",
+      "source": "https://www.usgs.gov/programs/earthquake-hazards/cool-earthquake-facts"
+    },
+    {
+      "id": "wor-178",
+      "topic": "Earthquakes per year count",
+      "question_bn": "বিশ্বে প্রতি বছর কত ভূমিকম্প ধরা পড়ে?",
+      "answer_bn": "বিশ্বে প্রতি বছর আনুমানিক ৫ লাখ ভূমিকম্প ধরা পড়ে; এর মধ্যে ১ লাখ অনুভূত হয় এবং ১০০টি ক্ষতি করে।",
+      "question_en": "How many earthquakes are detected in the world each year?",
+      "answer_en": "It is estimated that there are 500,000 detectable earthquakes in the world each year. 100,000 of those can be felt, and 100 of them cause damage.",
+      "source": "https://www.usgs.gov/programs/earthquake-hazards/cool-earthquake-facts"
+    },
+    {
+      "id": "wor-179",
+      "topic": "Ring of Fire share",
+      "question_bn": "বিশ্বের কত শতাংশ ভূমিকম্প রিং অব ফায়ারে হয়?",
+      "answer_bn": "বিশ্বের প্রায় ৯০% ভূমিকম্প প্রশান্ত মহাসাগর ঘিরে থাকা 'রিং অব ফায়ার' অঞ্চলে হয়।",
+      "question_en": "What share of the world's earthquakes occur in the Ring of Fire?",
+      "answer_en": "About 90% of the world's earthquakes occur in the Ring of Fire, the zone of earthquakes surrounding the Pacific Ocean.",
+      "source": "https://www.usgs.gov/programs/earthquake-hazards/cool-earthquake-facts"
+    },
+    {
+      "id": "wor-180",
+      "topic": "Earthquake depth most",
+      "question_bn": "বেশিরভাগ ভূমিকম্প কত গভীরে হয়?",
+      "answer_bn": "বেশিরভাগ ভূমিকম্প পৃথিবীর পৃষ্ঠ থেকে ৮০ কিলোমিটারের কম গভীরে হয়।",
+      "question_en": "At what depth do most earthquakes occur?",
+      "answer_en": "Most earthquakes occur at depths of less than 80 km (50 miles) from the Earth's surface.",
+      "source": "https://www.usgs.gov/programs/earthquake-hazards/cool-earthquake-facts"
+    },
+    {
+      "id": "wor-181",
+      "topic": "Deadliest earthquake 1556",
+      "question_bn": "বিশ্বের সবচেয়ে প্রাণঘাতী ভূমিকম্প কোনটি?",
+      "answer_bn": "বিশ্বের সবচেয়ে প্রাণঘাতী রেকর্ডকৃত ভূমিকম্প ১৫৫৬ সালে মধ্য চীনে হয়েছিল; আনুমানিক ৮ লাখ ৩০ হাজার মানুষ মারা যায়।",
+      "question_en": "What was the world's deadliest recorded earthquake?",
+      "answer_en": "The world's deadliest recorded earthquake occurred in 1556 in central China, killing an estimated 830,000 people.",
+      "source": "https://www.usgs.gov/programs/earthquake-hazards/cool-earthquake-facts"
+    },
+    {
+      "id": "wor-182",
+      "topic": "San Andreas motion rate",
+      "question_bn": "সান আন্দ্রেয়াস ফল্ট কত দ্রুত সরে?",
+      "answer_bn": "সান আন্দ্রেয়াস ফল্ট অঞ্চলে গত ৩০ লাখ বছরে গড়ে বছরে ৫৬ মিলিমিটার করে সরণ হয়েছে — প্রায় নখ বাড়ার গতির সমান।",
+      "question_en": "How fast does the San Andreas Fault move?",
+      "answer_en": "The average rate of motion across the San Andreas Fault Zone during the past 3 million years is 56 mm/yr — about the same rate at which your fingernails grow.",
+      "source": "https://www.usgs.gov/programs/earthquake-hazards/cool-earthquake-facts"
+    }
+  ]
+}

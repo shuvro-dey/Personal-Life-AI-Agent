@@ -1,0 +1,2005 @@
+{
+  "version": "1.0",
+  "date": "2026-12-06",
+  "range": "1-249",
+  "counts": {
+    "total": 249,
+    "used": 217,
+    "not_used": 32
+  },
+  "sites": [
+    {
+      "n": 1,
+      "url": "https://data.gov",
+      "domain": "data.gov",
+      "category": "open-data portal",
+      "verdict": "USED",
+      "reason": "National government open-data portal: datasets are published free for public download (CSV/JSON/API files) with no payment or API key needed to browse and download."
+    },
+    {
+      "n": 2,
+      "url": "https://catalog.data.gov",
+      "domain": "catalog.data.gov",
+      "category": "open-data portal",
+      "verdict": "USED",
+      "reason": "National government open-data portal: datasets are published free for public download (CSV/JSON/API files) with no payment or API key needed to browse and download."
+    },
+    {
+      "n": 3,
+      "url": "https://data.gov.uk",
+      "domain": "data.gov.uk",
+      "category": "open-data portal",
+      "verdict": "USED",
+      "reason": "National government open-data portal: datasets are published free for public download (CSV/JSON/API files) with no payment or API key needed to browse and download."
+    },
+    {
+      "n": 4,
+      "url": "https://data.gov.au",
+      "domain": "data.gov.au",
+      "category": "open-data portal",
+      "verdict": "USED",
+      "reason": "National government open-data portal: datasets are published free for public download (CSV/JSON/API files) with no payment or API key needed to browse and download."
+    },
+    {
+      "n": 5,
+      "url": "https://data.govt.nz",
+      "domain": "data.govt.nz",
+      "category": "open-data portal",
+      "verdict": "USED",
+      "reason": "National government open-data portal: datasets are published free for public download (CSV/JSON/API files) with no payment or API key needed to browse and download."
+    },
+    {
+      "n": 6,
+      "url": "https://open.canada.ca",
+      "domain": "open.canada.ca",
+      "category": "open-data portal",
+      "verdict": "USED",
+      "reason": "National government open-data portal: datasets are published free for public download (CSV/JSON/API files) with no payment or API key needed to browse and download."
+    },
+    {
+      "n": 7,
+      "url": "https://data.europa.eu",
+      "domain": "data.europa.eu",
+      "category": "open-data portal",
+      "verdict": "USED",
+      "reason": "National government open-data portal: datasets are published free for public download (CSV/JSON/API files) with no payment or API key needed to browse and download."
+    },
+    {
+      "n": 8,
+      "url": "https://data.gov.in",
+      "domain": "data.gov.in",
+      "category": "open-data portal",
+      "verdict": "USED",
+      "reason": "National government open-data portal: datasets are published free for public download (CSV/JSON/API files) with no payment or API key needed to browse and download."
+    },
+    {
+      "n": 9,
+      "url": "https://data.gov.sg",
+      "domain": "data.gov.sg",
+      "category": "open-data portal",
+      "verdict": "USED",
+      "reason": "National government open-data portal: datasets are published free for public download (CSV/JSON/API files) with no payment or API key needed to browse and download."
+    },
+    {
+      "n": 10,
+      "url": "https://data.gov.my",
+      "domain": "data.gov.my",
+      "category": "open-data portal",
+      "verdict": "USED",
+      "reason": "National government open-data portal: datasets are published free for public download (CSV/JSON/API files) with no payment or API key needed to browse and download."
+    },
+    {
+      "n": 11,
+      "url": "https://data.go.id",
+      "domain": "data.go.id",
+      "category": "open-data portal",
+      "verdict": "USED",
+      "reason": "National government open-data portal: datasets are published free for public download (CSV/JSON/API files) with no payment or API key needed to browse and download."
+    },
+    {
+      "n": 12,
+      "url": "https://data.gov.jp",
+      "domain": "data.gov.jp",
+      "category": "open-data portal",
+      "verdict": "USED",
+      "reason": "National government open-data portal: datasets are published free for public download (CSV/JSON/API files) with no payment or API key needed to browse and download."
+    },
+    {
+      "n": 13,
+      "url": "https://data.go.kr",
+      "domain": "data.go.kr",
+      "category": "open-data portal",
+      "verdict": "USED",
+      "reason": "National government open-data portal: datasets are published free for public download (CSV/JSON/API files) with no payment or API key needed to browse and download."
+    },
+    {
+      "n": 14,
+      "url": "https://data.gov.tw",
+      "domain": "data.gov.tw",
+      "category": "open-data portal",
+      "verdict": "USED",
+      "reason": "National government open-data portal: datasets are published free for public download (CSV/JSON/API files) with no payment or API key needed to browse and download."
+    },
+    {
+      "n": 15,
+      "url": "https://data.gov.hk",
+      "domain": "data.gov.hk",
+      "category": "open-data portal",
+      "verdict": "USED",
+      "reason": "National government open-data portal: datasets are published free for public download (CSV/JSON/API files) with no payment or API key needed to browse and download."
+    },
+    {
+      "n": 16,
+      "url": "https://data.gov.ph",
+      "domain": "data.gov.ph",
+      "category": "open-data portal",
+      "verdict": "USED",
+      "reason": "National government open-data portal: datasets are published free for public download (CSV/JSON/API files) with no payment or API key needed to browse and download."
+    },
+    {
+      "n": 17,
+      "url": "https://data.gov.vn",
+      "domain": "data.gov.vn",
+      "category": "open-data portal",
+      "verdict": "USED",
+      "reason": "National government open-data portal: datasets are published free for public download (CSV/JSON/API files) with no payment or API key needed to browse and download."
+    },
+    {
+      "n": 18,
+      "url": "https://data.gov.th",
+      "domain": "data.gov.th",
+      "category": "open-data portal",
+      "verdict": "USED",
+      "reason": "National government open-data portal: datasets are published free for public download (CSV/JSON/API files) with no payment or API key needed to browse and download."
+    },
+    {
+      "n": 19,
+      "url": "https://data.gov.pk",
+      "domain": "data.gov.pk",
+      "category": "open-data portal",
+      "verdict": "USED",
+      "reason": "National government open-data portal: datasets are published free for public download (CSV/JSON/API files) with no payment or API key needed to browse and download."
+    },
+    {
+      "n": 20,
+      "url": "https://data.gov.lk",
+      "domain": "data.gov.lk",
+      "category": "open-data portal",
+      "verdict": "USED",
+      "reason": "National government open-data portal: datasets are published free for public download (CSV/JSON/API files) with no payment or API key needed to browse and download."
+    },
+    {
+      "n": 21,
+      "url": "https://data.gov.np",
+      "domain": "data.gov.np",
+      "category": "open-data portal",
+      "verdict": "USED",
+      "reason": "National government open-data portal: datasets are published free for public download (CSV/JSON/API files) with no payment or API key needed to browse and download."
+    },
+    {
+      "n": 22,
+      "url": "https://data.gov.za",
+      "domain": "data.gov.za",
+      "category": "open-data portal",
+      "verdict": "USED",
+      "reason": "National government open-data portal: datasets are published free for public download (CSV/JSON/API files) with no payment or API key needed to browse and download."
+    },
+    {
+      "n": 23,
+      "url": "https://data.gov.ke",
+      "domain": "data.gov.ke",
+      "category": "open-data portal",
+      "verdict": "USED",
+      "reason": "National government open-data portal: datasets are published free for public download (CSV/JSON/API files) with no payment or API key needed to browse and download."
+    },
+    {
+      "n": 24,
+      "url": "https://data.gov.gh",
+      "domain": "data.gov.gh",
+      "category": "open-data portal",
+      "verdict": "USED",
+      "reason": "National government open-data portal: datasets are published free for public download (CSV/JSON/API files) with no payment or API key needed to browse and download."
+    },
+    {
+      "n": 25,
+      "url": "https://data.gov.ng",
+      "domain": "data.gov.ng",
+      "category": "open-data portal",
+      "verdict": "USED",
+      "reason": "National government open-data portal: datasets are published free for public download (CSV/JSON/API files) with no payment or API key needed to browse and download."
+    },
+    {
+      "n": 26,
+      "url": "https://dados.gov.br",
+      "domain": "dados.gov.br",
+      "category": "open-data portal",
+      "verdict": "USED",
+      "reason": "National government open-data portal: datasets are published free for public download (CSV/JSON/API files) with no payment or API key needed to browse and download."
+    },
+    {
+      "n": 27,
+      "url": "https://datos.gob.es",
+      "domain": "datos.gob.es",
+      "category": "open-data portal",
+      "verdict": "USED",
+      "reason": "National government open-data portal: datasets are published free for public download (CSV/JSON/API files) with no payment or API key needed to browse and download."
+    },
+    {
+      "n": 28,
+      "url": "https://datos.gob.mx",
+      "domain": "datos.gob.mx",
+      "category": "open-data portal",
+      "verdict": "USED",
+      "reason": "National government open-data portal: datasets are published free for public download (CSV/JSON/API files) with no payment or API key needed to browse and download."
+    },
+    {
+      "n": 29,
+      "url": "https://datos.gob.ar",
+      "domain": "datos.gob.ar",
+      "category": "open-data portal",
+      "verdict": "USED",
+      "reason": "National government open-data portal: datasets are published free for public download (CSV/JSON/API files) with no payment or API key needed to browse and download."
+    },
+    {
+      "n": 30,
+      "url": "https://datos.gob.cl",
+      "domain": "datos.gob.cl",
+      "category": "open-data portal",
+      "verdict": "USED",
+      "reason": "National government open-data portal: datasets are published free for public download (CSV/JSON/API files) with no payment or API key needed to browse and download."
+    },
+    {
+      "n": 31,
+      "url": "https://datos.gov.co",
+      "domain": "datos.gov.co",
+      "category": "open-data portal",
+      "verdict": "USED",
+      "reason": "National government open-data portal: datasets are published free for public download (CSV/JSON/API files) with no payment or API key needed to browse and download."
+    },
+    {
+      "n": 32,
+      "url": "https://datos.gob.pe",
+      "domain": "datos.gob.pe",
+      "category": "open-data portal",
+      "verdict": "USED",
+      "reason": "National government open-data portal: datasets are published free for public download (CSV/JSON/API files) with no payment or API key needed to browse and download."
+    },
+    {
+      "n": 33,
+      "url": "https://datos.gob.ec",
+      "domain": "datos.gob.ec",
+      "category": "open-data portal",
+      "verdict": "USED",
+      "reason": "National government open-data portal: datasets are published free for public download (CSV/JSON/API files) with no payment or API key needed to browse and download."
+    },
+    {
+      "n": 34,
+      "url": "https://datos.gub.uy",
+      "domain": "datos.gub.uy",
+      "category": "open-data portal",
+      "verdict": "USED",
+      "reason": "National government open-data portal: datasets are published free for public download (CSV/JSON/API files) with no payment or API key needed to browse and download."
+    },
+    {
+      "n": 35,
+      "url": "https://data.gov.ie",
+      "domain": "data.gov.ie",
+      "category": "open-data portal",
+      "verdict": "USED",
+      "reason": "National government open-data portal: datasets are published free for public download (CSV/JSON/API files) with no payment or API key needed to browse and download."
+    },
+    {
+      "n": 36,
+      "url": "https://data.gov.mt",
+      "domain": "data.gov.mt",
+      "category": "open-data portal",
+      "verdict": "USED",
+      "reason": "National government open-data portal: datasets are published free for public download (CSV/JSON/API files) with no payment or API key needed to browse and download."
+    },
+    {
+      "n": 37,
+      "url": "https://data.gov.cy",
+      "domain": "data.gov.cy",
+      "category": "open-data portal",
+      "verdict": "USED",
+      "reason": "National government open-data portal: datasets are published free for public download (CSV/JSON/API files) with no payment or API key needed to browse and download."
+    },
+    {
+      "n": 38,
+      "url": "https://data.gov.gr",
+      "domain": "data.gov.gr",
+      "category": "open-data portal",
+      "verdict": "USED",
+      "reason": "National government open-data portal: datasets are published free for public download (CSV/JSON/API files) with no payment or API key needed to browse and download."
+    },
+    {
+      "n": 39,
+      "url": "https://data.gov.pl",
+      "domain": "data.gov.pl",
+      "category": "open-data portal",
+      "verdict": "USED",
+      "reason": "National government open-data portal: datasets are published free for public download (CSV/JSON/API files) with no payment or API key needed to browse and download."
+    },
+    {
+      "n": 40,
+      "url": "https://data.gov.cz",
+      "domain": "data.gov.cz",
+      "category": "open-data portal",
+      "verdict": "USED",
+      "reason": "National government open-data portal: datasets are published free for public download (CSV/JSON/API files) with no payment or API key needed to browse and download."
+    },
+    {
+      "n": 41,
+      "url": "https://data.gov.ro",
+      "domain": "data.gov.ro",
+      "category": "open-data portal",
+      "verdict": "USED",
+      "reason": "National government open-data portal: datasets are published free for public download (CSV/JSON/API files) with no payment or API key needed to browse and download."
+    },
+    {
+      "n": 42,
+      "url": "https://data.gov.bg",
+      "domain": "data.gov.bg",
+      "category": "open-data portal",
+      "verdict": "USED",
+      "reason": "National government open-data portal: datasets are published free for public download (CSV/JSON/API files) with no payment or API key needed to browse and download."
+    },
+    {
+      "n": 43,
+      "url": "https://data.gov.hr",
+      "domain": "data.gov.hr",
+      "category": "open-data portal",
+      "verdict": "USED",
+      "reason": "National government open-data portal: datasets are published free for public download (CSV/JSON/API files) with no payment or API key needed to browse and download."
+    },
+    {
+      "n": 44,
+      "url": "https://data.gov.si",
+      "domain": "data.gov.si",
+      "category": "open-data portal",
+      "verdict": "USED",
+      "reason": "National government open-data portal: datasets are published free for public download (CSV/JSON/API files) with no payment or API key needed to browse and download."
+    },
+    {
+      "n": 45,
+      "url": "https://data.gov.sk",
+      "domain": "data.gov.sk",
+      "category": "open-data portal",
+      "verdict": "USED",
+      "reason": "National government open-data portal: datasets are published free for public download (CSV/JSON/API files) with no payment or API key needed to browse and download."
+    },
+    {
+      "n": 46,
+      "url": "https://data.gov.hu",
+      "domain": "data.gov.hu",
+      "category": "open-data portal",
+      "verdict": "USED",
+      "reason": "National government open-data portal: datasets are published free for public download (CSV/JSON/API files) with no payment or API key needed to browse and download."
+    },
+    {
+      "n": 47,
+      "url": "https://data.gov.lv",
+      "domain": "data.gov.lv",
+      "category": "open-data portal",
+      "verdict": "USED",
+      "reason": "National government open-data portal: datasets are published free for public download (CSV/JSON/API files) with no payment or API key needed to browse and download."
+    },
+    {
+      "n": 48,
+      "url": "https://data.gov.lt",
+      "domain": "data.gov.lt",
+      "category": "open-data portal",
+      "verdict": "USED",
+      "reason": "National government open-data portal: datasets are published free for public download (CSV/JSON/API files) with no payment or API key needed to browse and download."
+    },
+    {
+      "n": 49,
+      "url": "https://data.gov.ee",
+      "domain": "data.gov.ee",
+      "category": "open-data portal",
+      "verdict": "USED",
+      "reason": "National government open-data portal: datasets are published free for public download (CSV/JSON/API files) with no payment or API key needed to browse and download."
+    },
+    {
+      "n": 50,
+      "url": "https://data.gov.bd",
+      "domain": "data.gov.bd",
+      "category": "open-data portal",
+      "verdict": "USED",
+      "reason": "National government open-data portal: datasets are published free for public download (CSV/JSON/API files) with no payment or API key needed to browse and download."
+    },
+    {
+      "n": 51,
+      "url": "https://www.worldbank.org",
+      "domain": "www.worldbank.org",
+      "category": "government",
+      "verdict": "USED",
+      "reason": "World Bank public website: reports, country data and publications are freely readable and downloadable, no payment or key."
+    },
+    {
+      "n": 52,
+      "url": "https://data.worldbank.org",
+      "domain": "data.worldbank.org",
+      "category": "statistics",
+      "verdict": "USED",
+      "reason": "World Bank Open Data: country indicators freely browsable and downloadable as CSV/Excel, no payment or API key."
+    },
+    {
+      "n": 53,
+      "url": "https://databank.worldbank.org",
+      "domain": "databank.worldbank.org",
+      "category": "statistics",
+      "verdict": "USED",
+      "reason": "World Bank DataBank: free web tool to build and download indicator tables, no payment or key."
+    },
+    {
+      "n": 54,
+      "url": "https://data.imf.org",
+      "domain": "data.imf.org",
+      "category": "statistics",
+      "verdict": "USED",
+      "reason": "IMF data portal: macroeconomic datasets freely browsable and downloadable, no payment or key."
+    },
+    {
+      "n": 55,
+      "url": "https://www.imf.org/en/Data",
+      "domain": "www.imf.org",
+      "category": "statistics",
+      "verdict": "USED",
+      "reason": "IMF data hub pages: free public datasets and reports, no payment or key."
+    },
+    {
+      "n": 56,
+      "url": "https://www.oecd.org/en/data.html",
+      "domain": "www.oecd.org",
+      "category": "statistics",
+      "verdict": "USED",
+      "reason": "OECD data pages: free public statistics, reports and charts, no payment or key."
+    },
+    {
+      "n": 57,
+      "url": "https://stats.oecd.org",
+      "domain": "stats.oecd.org",
+      "category": "statistics",
+      "verdict": "USED",
+      "reason": "OECD.Stat: free web tables of OECD statistics, downloadable without payment or key."
+    },
+    {
+      "n": 58,
+      "url": "https://www.bis.org/statistics",
+      "domain": "www.bis.org",
+      "category": "statistics",
+      "verdict": "USED",
+      "reason": "Bank for International Settlements statistics: free public central-bank statistics, downloadable without payment or key."
+    },
+    {
+      "n": 59,
+      "url": "https://unctadstat.unctad.org",
+      "domain": "unctadstat.unctad.org",
+      "category": "statistics",
+      "verdict": "USED",
+      "reason": "UNCTADstat: free UN trade and development statistics, browsable and downloadable without payment or key."
+    },
+    {
+      "n": 60,
+      "url": "https://comtradeapi.un.org",
+      "domain": "comtradeapi.un.org",
+      "category": "API endpoint",
+      "verdict": "NOT USED",
+      "reason": "This URL is the UN Comtrade API endpoint itself; programmatic access requires registration and an API key, so it is not a key-free open source."
+    },
+    {
+      "n": 61,
+      "url": "https://www.wto.org/english/res_e/statis_e/statis_e.htm",
+      "domain": "www.wto.org",
+      "category": "statistics",
+      "verdict": "USED",
+      "reason": "WTO statistics pages: free public trade statistics and reports, no payment or key."
+    },
+    {
+      "n": 62,
+      "url": "https://ilostat.ilo.org",
+      "domain": "ilostat.ilo.org",
+      "category": "statistics",
+      "verdict": "USED",
+      "reason": "ILO ILOSTAT: free public labour statistics, browsable and downloadable without payment or key."
+    },
+    {
+      "n": 63,
+      "url": "https://www.fao.org/faostat",
+      "domain": "www.fao.org",
+      "category": "statistics",
+      "verdict": "USED",
+      "reason": "FAOSTAT: FAO food and agriculture statistics freely browsable and downloadable, no payment or key."
+    },
+    {
+      "n": 64,
+      "url": "https://ec.europa.eu/eurostat",
+      "domain": "ec.europa.eu",
+      "category": "statistics",
+      "verdict": "USED",
+      "reason": "Eurostat: EU statistics freely browsable and downloadable as files, no payment or key."
+    },
+    {
+      "n": 65,
+      "url": "https://fred.stlouisfed.org",
+      "domain": "fred.stlouisfed.org",
+      "category": "statistics",
+      "verdict": "USED",
+      "reason": "FRED (Federal Reserve Bank of St. Louis): free public economic time series, downloadable as CSV without payment; account is optional, not required."
+    },
+    {
+      "n": 66,
+      "url": "https://www.bea.gov/data",
+      "domain": "www.bea.gov",
+      "category": "statistics",
+      "verdict": "USED",
+      "reason": "US Bureau of Economic Analysis data: free public national accounts data, downloadable without payment or key."
+    },
+    {
+      "n": 67,
+      "url": "https://www.bls.gov/data",
+      "domain": "www.bls.gov",
+      "category": "statistics",
+      "verdict": "USED",
+      "reason": "US Bureau of Labor Statistics data: free public employment and price data, downloadable without payment or key."
+    },
+    {
+      "n": 68,
+      "url": "https://www.census.gov/data.html",
+      "domain": "www.census.gov",
+      "category": "statistics",
+      "verdict": "USED",
+      "reason": "US Census Bureau data pages: free public census and survey data, downloadable without payment or key."
+    },
+    {
+      "n": 69,
+      "url": "https://fiscaldata.treasury.gov",
+      "domain": "fiscaldata.treasury.gov",
+      "category": "government",
+      "verdict": "USED",
+      "reason": "US Treasury Fiscal Data: free public federal fiscal datasets, downloadable without payment or key."
+    },
+    {
+      "n": 70,
+      "url": "https://www.usaspending.gov",
+      "domain": "www.usaspending.gov",
+      "category": "government",
+      "verdict": "USED",
+      "reason": "USAspending.gov: free public US federal spending data, downloadable without payment or key."
+    },
+    {
+      "n": 71,
+      "url": "https://www.sec.gov/edgar",
+      "domain": "www.sec.gov",
+      "category": "government",
+      "verdict": "USED",
+      "reason": "SEC EDGAR: free public company filings, full text searchable and downloadable without payment or key."
+    },
+    {
+      "n": 72,
+      "url": "https://www.federalreserve.gov/data.htm",
+      "domain": "www.federalreserve.gov",
+      "category": "statistics",
+      "verdict": "USED",
+      "reason": "US Federal Reserve data pages: free public monetary and financial statistics, downloadable without payment or key."
+    },
+    {
+      "n": 73,
+      "url": "https://www.finra.org/finra-data",
+      "domain": "www.finra.org",
+      "category": "statistics",
+      "verdict": "USED",
+      "reason": "FINRA Data: free public market and regulatory data pages, no payment or key."
+    },
+    {
+      "n": 74,
+      "url": "https://www.ons.gov.uk",
+      "domain": "www.ons.gov.uk",
+      "category": "statistics",
+      "verdict": "USED",
+      "reason": "UK Office for National Statistics: free public statistics, downloadable without payment or key."
+    },
+    {
+      "n": 75,
+      "url": "https://www.destatis.de",
+      "domain": "www.destatis.de",
+      "category": "statistics",
+      "verdict": "USED",
+      "reason": "Destatis (German Federal Statistical Office): free public statistics, downloadable without payment or key."
+    },
+    {
+      "n": 76,
+      "url": "https://www.ine.es",
+      "domain": "www.ine.es",
+      "category": "statistics",
+      "verdict": "USED",
+      "reason": "INE Spain: free public national statistics, downloadable without payment or key."
+    },
+    {
+      "n": 77,
+      "url": "https://www.insee.fr",
+      "domain": "www.insee.fr",
+      "category": "statistics",
+      "verdict": "USED",
+      "reason": "INSEE France: free public national statistics, downloadable without payment or key."
+    },
+    {
+      "n": 78,
+      "url": "https://www.istat.it",
+      "domain": "www.istat.it",
+      "category": "statistics",
+      "verdict": "USED",
+      "reason": "ISTAT Italy: free public national statistics, downloadable without payment or key."
+    },
+    {
+      "n": 79,
+      "url": "https://www.cso.ie",
+      "domain": "www.cso.ie",
+      "category": "statistics",
+      "verdict": "USED",
+      "reason": "Central Statistics Office Ireland: free public statistics, downloadable without payment or key."
+    },
+    {
+      "n": 80,
+      "url": "https://www.abs.gov.au",
+      "domain": "www.abs.gov.au",
+      "category": "statistics",
+      "verdict": "USED",
+      "reason": "Australian Bureau of Statistics: free public statistics, downloadable without payment or key."
+    },
+    {
+      "n": 81,
+      "url": "https://www.stats.govt.nz",
+      "domain": "www.stats.govt.nz",
+      "category": "statistics",
+      "verdict": "USED",
+      "reason": "Stats NZ: free public New Zealand statistics, downloadable without payment or key."
+    },
+    {
+      "n": 82,
+      "url": "https://www.statcan.gc.ca",
+      "domain": "www.statcan.gc.ca",
+      "category": "statistics",
+      "verdict": "USED",
+      "reason": "Statistics Canada: free public statistics, downloadable without payment or key."
+    },
+    {
+      "n": 83,
+      "url": "https://www.censusindia.gov.in",
+      "domain": "www.censusindia.gov.in",
+      "category": "statistics",
+      "verdict": "USED",
+      "reason": "Census of India: free public census data and reports, no payment or key."
+    },
+    {
+      "n": 84,
+      "url": "https://www.mospi.gov.in",
+      "domain": "www.mospi.gov.in",
+      "category": "statistics",
+      "verdict": "USED",
+      "reason": "Ministry of Statistics and Programme Implementation (India): free public statistics and reports, no payment or key."
+    },
+    {
+      "n": 85,
+      "url": "https://www.bps.go.id",
+      "domain": "www.bps.go.id",
+      "category": "statistics",
+      "verdict": "USED",
+      "reason": "BPS Statistics Indonesia: free public statistics, downloadable without payment or key."
+    },
+    {
+      "n": 86,
+      "url": "https://www.dosm.gov.my",
+      "domain": "www.dosm.gov.my",
+      "category": "statistics",
+      "verdict": "USED",
+      "reason": "Department of Statistics Malaysia: free public statistics, downloadable without payment or key."
+    },
+    {
+      "n": 87,
+      "url": "https://www.singstat.gov.sg",
+      "domain": "www.singstat.gov.sg",
+      "category": "statistics",
+      "verdict": "USED",
+      "reason": "SingStat (Singapore): free public statistics, downloadable without payment or key."
+    },
+    {
+      "n": 88,
+      "url": "https://www.stats.gov.cn",
+      "domain": "www.stats.gov.cn",
+      "category": "statistics",
+      "verdict": "USED",
+      "reason": "National Bureau of Statistics of China: free public statistics pages, no payment or key."
+    },
+    {
+      "n": 89,
+      "url": "https://www.kostat.go.kr",
+      "domain": "www.kostat.go.kr",
+      "category": "statistics",
+      "verdict": "USED",
+      "reason": "Statistics Korea (KOSTAT): free public statistics, downloadable without payment or key."
+    },
+    {
+      "n": 90,
+      "url": "https://www.stat.go.jp",
+      "domain": "www.stat.go.jp",
+      "category": "statistics",
+      "verdict": "USED",
+      "reason": "Statistics Bureau of Japan: free public statistics, downloadable without payment or key."
+    },
+    {
+      "n": 91,
+      "url": "https://www.nso.go.th",
+      "domain": "www.nso.go.th",
+      "category": "statistics",
+      "verdict": "USED",
+      "reason": "National Statistical Office of Thailand: free public statistics, downloadable without payment or key."
+    },
+    {
+      "n": 92,
+      "url": "https://www.stats.gov.sa",
+      "domain": "www.stats.gov.sa",
+      "category": "statistics",
+      "verdict": "USED",
+      "reason": "General Authority for Statistics, Saudi Arabia: free public statistics, downloadable without payment or key."
+    },
+    {
+      "n": 93,
+      "url": "https://www.statssa.gov.za",
+      "domain": "www.statssa.gov.za",
+      "category": "statistics",
+      "verdict": "USED",
+      "reason": "Statistics South Africa: free public statistics, downloadable without payment or key."
+    },
+    {
+      "n": 94,
+      "url": "https://bbs.gov.bd",
+      "domain": "bbs.gov.bd",
+      "category": "statistics",
+      "verdict": "USED",
+      "reason": "Bangladesh Bureau of Statistics: free public statistics and reports, no payment or key."
+    },
+    {
+      "n": 95,
+      "url": "https://www.bb.org.bd",
+      "domain": "www.bb.org.bd",
+      "category": "government",
+      "verdict": "USED",
+      "reason": "Bangladesh Bank: free public monetary, banking and economic data and reports, no payment or key."
+    },
+    {
+      "n": 96,
+      "url": "https://nbr.gov.bd",
+      "domain": "nbr.gov.bd",
+      "category": "government",
+      "verdict": "USED",
+      "reason": "National Board of Revenue, Bangladesh: free public tax and revenue information and reports, no payment or key."
+    },
+    {
+      "n": 97,
+      "url": "https://mof.gov.bd",
+      "domain": "mof.gov.bd",
+      "category": "government",
+      "verdict": "USED",
+      "reason": "Ministry of Finance, Bangladesh: free public budget and economic reports, no payment or key."
+    },
+    {
+      "n": 98,
+      "url": "https://www.bankofengland.co.uk",
+      "domain": "www.bankofengland.co.uk",
+      "category": "statistics",
+      "verdict": "USED",
+      "reason": "Bank of England: free public monetary, financial and economic statistics and reports, no payment or key."
+    },
+    {
+      "n": 99,
+      "url": "https://www.ecb.europa.eu",
+      "domain": "www.ecb.europa.eu",
+      "category": "statistics",
+      "verdict": "USED",
+      "reason": "European Central Bank: free public euro-area statistics and reports, downloadable without payment or key."
+    },
+    {
+      "n": 100,
+      "url": "https://www.eia.gov",
+      "domain": "www.eia.gov",
+      "category": "government",
+      "verdict": "USED",
+      "reason": "US Energy Information Administration: free public energy statistics and reports, downloadable without payment or key."
+    },
+    {
+      "n": 101,
+      "url": "https://data.nasa.gov",
+      "domain": "data.nasa.gov",
+      "category": "open-data portal",
+      "verdict": "USED",
+      "reason": "NASA open data portal: free public NASA datasets, downloadable without payment or key."
+    },
+    {
+      "n": 102,
+      "url": "https://api.nasa.gov",
+      "domain": "api.nasa.gov",
+      "category": "API endpoint",
+      "verdict": "NOT USED",
+      "reason": "This URL is the NASA API portal itself; API access requires a free API key, so it is not a key-free open source."
+    },
+    {
+      "n": 103,
+      "url": "https://earthdata.nasa.gov",
+      "domain": "earthdata.nasa.gov",
+      "category": "science",
+      "verdict": "USED",
+      "reason": "NASA Earthdata: free public Earth science data; browsing is open and data is free, though some downloads ask for a free (no-payment) Earthdata account."
+    },
+    {
+      "n": 104,
+      "url": "https://planetarydata.jpl.nasa.gov",
+      "domain": "planetarydata.jpl.nasa.gov",
+      "category": "science",
+      "verdict": "USED",
+      "reason": "NASA Planetary Data System (JPL node): free public planetary mission data archives, downloadable without payment or key."
+    },
+    {
+      "n": 105,
+      "url": "https://pds.nasa.gov",
+      "domain": "pds.nasa.gov",
+      "category": "science",
+      "verdict": "USED",
+      "reason": "NASA Planetary Data System: free public planetary science data archives, downloadable without payment or key."
+    },
+    {
+      "n": 106,
+      "url": "https://ssd.jpl.nasa.gov",
+      "domain": "ssd.jpl.nasa.gov",
+      "category": "science",
+      "verdict": "USED",
+      "reason": "JPL Solar System Dynamics: free public asteroid, comet and planetary ephemeris data, no payment or key."
+    },
+    {
+      "n": 107,
+      "url": "https://exoplanetarchive.ipac.caltech.edu",
+      "domain": "exoplanetarchive.ipac.caltech.edu",
+      "category": "science",
+      "verdict": "USED",
+      "reason": "NASA Exoplanet Archive: free public exoplanet catalogue and data, downloadable without payment or key."
+    },
+    {
+      "n": 108,
+      "url": "https://ned.ipac.caltech.edu",
+      "domain": "ned.ipac.caltech.edu",
+      "category": "science",
+      "verdict": "USED",
+      "reason": "NASA/IPAC Extragalactic Database: free public astronomy catalogue, searchable without payment or key."
+    },
+    {
+      "n": 109,
+      "url": "https://irsa.ipac.caltech.edu",
+      "domain": "irsa.ipac.caltech.edu",
+      "category": "science",
+      "verdict": "USED",
+      "reason": "NASA/IPAC Infrared Science Archive: free public astronomy data archive, searchable and downloadable without payment or key."
+    },
+    {
+      "n": 110,
+      "url": "https://archive.stsci.edu",
+      "domain": "archive.stsci.edu",
+      "category": "science",
+      "verdict": "USED",
+      "reason": "MAST archive (Space Telescope Science Institute): free public Hubble and other mission data, searchable without payment or key."
+    },
+    {
+      "n": 111,
+      "url": "https://mast.stsci.edu",
+      "domain": "mast.stsci.edu",
+      "category": "science",
+      "verdict": "USED",
+      "reason": "MAST portal: free public space-telescope data archive, searchable without payment or key."
+    },
+    {
+      "n": 112,
+      "url": "https://heasarc.gsfc.nasa.gov",
+      "domain": "heasarc.gsfc.nasa.gov",
+      "category": "science",
+      "verdict": "USED",
+      "reason": "HEASARC (NASA high-energy astrophysics archive): free public mission data and catalogues, no payment or key."
+    },
+    {
+      "n": 113,
+      "url": "https://cdaweb.gsfc.nasa.gov",
+      "domain": "cdaweb.gsfc.nasa.gov",
+      "category": "science",
+      "verdict": "USED",
+      "reason": "CDAWeb (NASA space physics data): free public heliophysics data, downloadable without payment or key."
+    },
+    {
+      "n": 114,
+      "url": "https://www.noaa.gov",
+      "domain": "www.noaa.gov",
+      "category": "weather",
+      "verdict": "USED",
+      "reason": "NOAA: free public weather, ocean and climate information and data, no payment or key."
+    },
+    {
+      "n": 115,
+      "url": "https://www.ncei.noaa.gov",
+      "domain": "www.ncei.noaa.gov",
+      "category": "weather",
+      "verdict": "USED",
+      "reason": "NOAA National Centers for Environmental Information: free public climate and weather archives, downloadable without payment or key."
+    },
+    {
+      "n": 116,
+      "url": "https://www.nhc.noaa.gov",
+      "domain": "www.nhc.noaa.gov",
+      "category": "weather",
+      "verdict": "USED",
+      "reason": "National Hurricane Center: free public hurricane forecasts, advisories and archive data, no payment or key."
+    },
+    {
+      "n": 117,
+      "url": "https://www.weather.gov",
+      "domain": "www.weather.gov",
+      "category": "weather",
+      "verdict": "USED",
+      "reason": "National Weather Service: free public forecasts, warnings and weather data, no payment or key."
+    },
+    {
+      "n": 118,
+      "url": "https://www.climate.gov",
+      "domain": "www.climate.gov",
+      "category": "weather",
+      "verdict": "USED",
+      "reason": "Climate.gov (NOAA): free public climate data, maps and articles, no payment or key."
+    },
+    {
+      "n": 119,
+      "url": "https://www.usgs.gov",
+      "domain": "www.usgs.gov",
+      "category": "environment",
+      "verdict": "USED",
+      "reason": "US Geological Survey: free public geological, water and mapping data and publications, no payment or key."
+    },
+    {
+      "n": 120,
+      "url": "https://earthexplorer.usgs.gov",
+      "domain": "earthexplorer.usgs.gov",
+      "category": "environment",
+      "verdict": "USED",
+      "reason": "USGS EarthExplorer: free public satellite and aerial imagery catalogue; data itself is free, though downloads ask for a free (no-payment) USGS account."
+    },
+    {
+      "n": 121,
+      "url": "https://www.epa.gov/data",
+      "domain": "www.epa.gov",
+      "category": "environment",
+      "verdict": "USED",
+      "reason": "US EPA data pages: free public environmental data and reports, downloadable without payment or key."
+    },
+    {
+      "n": 122,
+      "url": "https://www.eea.europa.eu",
+      "domain": "www.eea.europa.eu",
+      "category": "environment",
+      "verdict": "USED",
+      "reason": "European Environment Agency: free public environmental data, indicators and reports, no payment or key."
+    },
+    {
+      "n": 123,
+      "url": "https://climate.copernicus.eu",
+      "domain": "climate.copernicus.eu",
+      "category": "environment",
+      "verdict": "USED",
+      "reason": "Copernicus Climate Change Service: free public climate data and indicators, no payment or key."
+    },
+    {
+      "n": 124,
+      "url": "https://cds.climate.copernicus.eu",
+      "domain": "cds.climate.copernicus.eu",
+      "category": "environment",
+      "verdict": "USED",
+      "reason": "Copernicus Climate Data Store: free public climate datasets; data is free, though downloads ask for a free (no-payment) account and licence acceptance."
+    },
+    {
+      "n": 125,
+      "url": "https://atmosphere.copernicus.eu",
+      "domain": "atmosphere.copernicus.eu",
+      "category": "environment",
+      "verdict": "USED",
+      "reason": "Copernicus Atmosphere Monitoring Service: free public air-quality and atmosphere data, no payment or key."
+    },
+    {
+      "n": 126,
+      "url": "https://marine.copernicus.eu",
+      "domain": "marine.copernicus.eu",
+      "category": "environment",
+      "verdict": "USED",
+      "reason": "Copernicus Marine Service: free public ocean data products, no payment or key."
+    },
+    {
+      "n": 127,
+      "url": "https://land.copernicus.eu",
+      "domain": "land.copernicus.eu",
+      "category": "environment",
+      "verdict": "USED",
+      "reason": "Copernicus Land Monitoring Service: free public land-cover and land data products, no payment or key."
+    },
+    {
+      "n": 128,
+      "url": "https://dataspace.copernicus.eu",
+      "domain": "dataspace.copernicus.eu",
+      "category": "environment",
+      "verdict": "USED",
+      "reason": "Copernicus Data Space Ecosystem: free public Sentinel satellite data; browsing is open and data is free, with a free (no-payment) account for download."
+    },
+    {
+      "n": 129,
+      "url": "https://www.esa.int",
+      "domain": "www.esa.int",
+      "category": "science",
+      "verdict": "USED",
+      "reason": "European Space Agency: free public mission information, images and reports, no payment or key."
+    },
+    {
+      "n": 130,
+      "url": "https://earth.esa.int",
+      "domain": "earth.esa.int",
+      "category": "science",
+      "verdict": "USED",
+      "reason": "ESA Earth Online: free public Earth-observation mission information and data access pages, no payment or key."
+    },
+    {
+      "n": 131,
+      "url": "https://www.eumetsat.int",
+      "domain": "www.eumetsat.int",
+      "category": "weather",
+      "verdict": "USED",
+      "reason": "EUMETSAT: free public weather-satellite information and data pages; core data is free, with a free account for some data services."
+    },
+    {
+      "n": 132,
+      "url": "https://www.metoffice.gov.uk",
+      "domain": "www.metoffice.gov.uk",
+      "category": "weather",
+      "verdict": "USED",
+      "reason": "UK Met Office: free public weather forecasts, climate data pages and reports, no payment or key."
+    },
+    {
+      "n": 133,
+      "url": "https://www.naturalearthdata.com",
+      "domain": "www.naturalearthdata.com",
+      "category": "environment",
+      "verdict": "USED",
+      "reason": "Natural Earth: free public-domain map datasets (vectors and rasters), downloadable without payment or key."
+    },
+    {
+      "n": 134,
+      "url": "https://www.worldclim.org",
+      "domain": "www.worldclim.org",
+      "category": "environment",
+      "verdict": "USED",
+      "reason": "WorldClim: free public global climate layers, downloadable for non-commercial use without payment or key."
+    },
+    {
+      "n": 135,
+      "url": "https://www.gbif.org",
+      "domain": "www.gbif.org",
+      "category": "environment",
+      "verdict": "USED",
+      "reason": "GBIF: free public biodiversity occurrence data under open licences, downloadable without payment or key."
+    },
+    {
+      "n": 136,
+      "url": "https://obis.org",
+      "domain": "obis.org",
+      "category": "environment",
+      "verdict": "USED",
+      "reason": "OBIS (Ocean Biodiversity Information System): free public marine species distribution data, downloadable without payment or key."
+    },
+    {
+      "n": 137,
+      "url": "https://www.iucnredlist.org",
+      "domain": "www.iucnredlist.org",
+      "category": "environment",
+      "verdict": "USED",
+      "reason": "IUCN Red List: species conservation assessments are freely readable on the public website; bulk downloads need permission, so use the public pages only."
+    },
+    {
+      "n": 138,
+      "url": "https://www.inaturalist.org",
+      "domain": "www.inaturalist.org",
+      "category": "environment",
+      "verdict": "USED",
+      "reason": "iNaturalist: free public biodiversity observations shared under open licences, no payment or key."
+    },
+    {
+      "n": 139,
+      "url": "https://eol.org",
+      "domain": "eol.org",
+      "category": "environment",
+      "verdict": "USED",
+      "reason": "Encyclopedia of Life: free public species pages built from open sources, no payment or key."
+    },
+    {
+      "n": 140,
+      "url": "https://www.fishbase.se",
+      "domain": "www.fishbase.se",
+      "category": "environment",
+      "verdict": "USED",
+      "reason": "FishBase: free public fish species database, browsable without payment or key."
+    },
+    {
+      "n": 141,
+      "url": "https://www.sealifebase.ca",
+      "domain": "www.sealifebase.ca",
+      "category": "environment",
+      "verdict": "USED",
+      "reason": "SeaLifeBase: free public marine species database, browsable without payment or key."
+    },
+    {
+      "n": 142,
+      "url": "https://www.globalforestwatch.org",
+      "domain": "www.globalforestwatch.org",
+      "category": "environment",
+      "verdict": "USED",
+      "reason": "Global Forest Watch: free public forest and deforestation data and maps, no payment or key."
+    },
+    {
+      "n": 143,
+      "url": "https://www.protectedplanet.net",
+      "domain": "www.protectedplanet.net",
+      "category": "environment",
+      "verdict": "USED",
+      "reason": "Protected Planet: free public database of protected areas, browsable and downloadable without payment or key."
+    },
+    {
+      "n": 144,
+      "url": "https://www.ipcc.ch",
+      "domain": "www.ipcc.ch",
+      "category": "environment",
+      "verdict": "USED",
+      "reason": "IPCC: free public climate assessment reports and figures, downloadable without payment or key."
+    },
+    {
+      "n": 145,
+      "url": "https://www.unep.org",
+      "domain": "www.unep.org",
+      "category": "environment",
+      "verdict": "USED",
+      "reason": "UN Environment Programme: free public environmental reports and data pages, no payment or key."
+    },
+    {
+      "n": 146,
+      "url": "https://www.wri.org",
+      "domain": "www.wri.org",
+      "category": "environment",
+      "verdict": "USED",
+      "reason": "World Resources Institute: free public research, data and tools, no payment or key."
+    },
+    {
+      "n": 147,
+      "url": "https://www.wmo.int",
+      "domain": "www.wmo.int",
+      "category": "weather",
+      "verdict": "USED",
+      "reason": "World Meteorological Organization: free public weather and climate information and reports, no payment or key."
+    },
+    {
+      "n": 148,
+      "url": "https://www.gdacs.org",
+      "domain": "www.gdacs.org",
+      "category": "environment",
+      "verdict": "USED",
+      "reason": "GDACS (Global Disaster Alert and Coordination System): free public disaster alerts and data, no payment or key."
+    },
+    {
+      "n": 149,
+      "url": "https://earthquake.usgs.gov",
+      "domain": "earthquake.usgs.gov",
+      "category": "environment",
+      "verdict": "USED",
+      "reason": "USGS Earthquake Hazards Program: free public earthquake data, maps and feeds, no payment or key."
+    },
+    {
+      "n": 150,
+      "url": "https://firms.modaps.eosdis.nasa.gov",
+      "domain": "firms.modaps.eosdis.nasa.gov",
+      "category": "environment",
+      "verdict": "USED",
+      "reason": "NASA FIRMS: free public near-real-time active fire data, downloadable without payment or key."
+    },
+    {
+      "n": 151,
+      "url": "https://worldview.earthdata.nasa.gov",
+      "domain": "worldview.earthdata.nasa.gov",
+      "category": "environment",
+      "verdict": "USED",
+      "reason": "NASA Worldview: free public satellite imagery browser, no payment or key."
+    },
+    {
+      "n": 152,
+      "url": "https://www.ncbi.nlm.nih.gov",
+      "domain": "www.ncbi.nlm.nih.gov",
+      "category": "health",
+      "verdict": "USED",
+      "reason": "NCBI: free public biomedical databases and literature gateway run by the US National Library of Medicine, no payment or key."
+    },
+    {
+      "n": 153,
+      "url": "https://pubmed.ncbi.nlm.nih.gov",
+      "domain": "pubmed.ncbi.nlm.nih.gov",
+      "category": "health",
+      "verdict": "USED",
+      "reason": "PubMed: free public index of biomedical literature with free abstracts and links to free full texts, no payment or key."
+    },
+    {
+      "n": 154,
+      "url": "https://www.ncbi.nlm.nih.gov/geo",
+      "domain": "www.ncbi.nlm.nih.gov",
+      "category": "health",
+      "verdict": "NOT USED",
+      "reason": "NCBI GEO is a repository of researchers' deposited gene-expression datasets — a pre-made/curated dataset collection, not a public-records source. NOT USED under the consistent rule."
+    },
+    {
+      "n": 155,
+      "url": "https://www.ncbi.nlm.nih.gov/sra",
+      "domain": "www.ncbi.nlm.nih.gov",
+      "category": "health",
+      "verdict": "USED",
+      "reason": "NCBI SRA: free public sequence-read archive, downloadable without payment or key."
+    },
+    {
+      "n": 156,
+      "url": "https://www.ncbi.nlm.nih.gov/genbank",
+      "domain": "www.ncbi.nlm.nih.gov",
+      "category": "health",
+      "verdict": "USED",
+      "reason": "NCBI GenBank: free public genetic sequence database, downloadable without payment or key."
+    },
+    {
+      "n": 157,
+      "url": "https://www.ebi.ac.uk",
+      "domain": "www.ebi.ac.uk",
+      "category": "health",
+      "verdict": "USED",
+      "reason": "European Bioinformatics Institute: free public bioinformatics databases and tools, no payment or key."
+    },
+    {
+      "n": 158,
+      "url": "https://www.ensembl.org",
+      "domain": "www.ensembl.org",
+      "category": "health",
+      "verdict": "USED",
+      "reason": "Ensembl: free public genome browser and annotation data, downloadable without payment or key."
+    },
+    {
+      "n": 159,
+      "url": "https://www.uniprot.org",
+      "domain": "www.uniprot.org",
+      "category": "health",
+      "verdict": "USED",
+      "reason": "UniProt: free public protein sequence and function database, downloadable without payment or key."
+    },
+    {
+      "n": 160,
+      "url": "https://www.rcsb.org",
+      "domain": "www.rcsb.org",
+      "category": "health",
+      "verdict": "USED",
+      "reason": "RCSB Protein Data Bank: free public 3D protein structures, downloadable without payment or key."
+    },
+    {
+      "n": 161,
+      "url": "https://www.ebi.ac.uk/pdbe",
+      "domain": "www.ebi.ac.uk",
+      "category": "health",
+      "verdict": "USED",
+      "reason": "PDBe (EMBL-EBI): free public protein structure database, downloadable without payment or key."
+    },
+    {
+      "n": 162,
+      "url": "https://www.ebi.ac.uk/chebi",
+      "domain": "www.ebi.ac.uk",
+      "category": "health",
+      "verdict": "USED",
+      "reason": "ChEBI: free public dictionary of chemical entities of biological interest, downloadable without payment or key."
+    },
+    {
+      "n": 163,
+      "url": "https://www.ebi.ac.uk/metabolights",
+      "domain": "www.ebi.ac.uk",
+      "category": "health",
+      "verdict": "NOT USED",
+      "reason": "MetaboLights is a repository of researchers' deposited metabolomics study datasets — a pre-made/curated dataset collection, not a public-records source. NOT USED under the consistent rule (dataset repositories are not used, even when free and downloadable)."
+    },
+    {
+      "n": 164,
+      "url": "https://www.ebi.ac.uk/biostudies",
+      "domain": "www.ebi.ac.uk",
+      "category": "health",
+      "verdict": "NOT USED",
+      "reason": "BioStudies is a repository of researchers' deposited biological study data — a pre-made/curated dataset collection, not a public-records source. NOT USED under the consistent rule."
+    },
+    {
+      "n": 165,
+      "url": "https://europepmc.org",
+      "domain": "europepmc.org",
+      "category": "research",
+      "verdict": "USED",
+      "reason": "Europe PMC: free public full-text biomedical literature archive, searchable and downloadable without payment or key."
+    },
+    {
+      "n": 166,
+      "url": "https://clinicaltrials.gov",
+      "domain": "clinicaltrials.gov",
+      "category": "health",
+      "verdict": "USED",
+      "reason": "ClinicalTrials.gov: free public registry of clinical studies, searchable and downloadable without payment or key."
+    },
+    {
+      "n": 167,
+      "url": "https://www.who.int/data",
+      "domain": "www.who.int",
+      "category": "health",
+      "verdict": "USED",
+      "reason": "WHO data portal: free public global health statistics, browsable and downloadable without payment or key."
+    },
+    {
+      "n": 168,
+      "url": "https://www.cdc.gov/data",
+      "domain": "www.cdc.gov",
+      "category": "health",
+      "verdict": "USED",
+      "reason": "CDC data pages: free public US public-health data, downloadable without payment or key."
+    },
+    {
+      "n": 169,
+      "url": "https://data.unicef.org",
+      "domain": "data.unicef.org",
+      "category": "health",
+      "verdict": "USED",
+      "reason": "UNICEF Data: free public child and maternal health statistics, downloadable without payment or key."
+    },
+    {
+      "n": 170,
+      "url": "https://ghdx.healthdata.org",
+      "domain": "ghdx.healthdata.org",
+      "category": "health",
+      "verdict": "USED",
+      "reason": "Global Health Data Exchange: free public health datasets from IHME, downloadable without payment or key."
+    },
+    {
+      "n": 171,
+      "url": "https://www.healthdata.org",
+      "domain": "www.healthdata.org",
+      "category": "health",
+      "verdict": "USED",
+      "reason": "Institute for Health Metrics and Evaluation: free public health research and data pages, no payment or key."
+    },
+    {
+      "n": 172,
+      "url": "https://www.openicpsr.org",
+      "domain": "www.openicpsr.org",
+      "category": "dataset repo",
+      "verdict": "NOT USED",
+      "reason": "openICPSR is a repository of other researchers' deposited datasets, and much access is limited to member institutions or login-gated; it is others' pre-made datasets, not a freely usable open source."
+    },
+    {
+      "n": 173,
+      "url": "https://physionet.org",
+      "domain": "physionet.org",
+      "category": "health",
+      "verdict": "NOT USED",
+      "reason": "PhysioNet is a repository of researchers' deposited physiological-signal datasets — a pre-made/curated dataset collection, not a public-records source. NOT USED under the consistent rule (credentialed-access subsets are an additional bar)."
+    },
+    {
+      "n": 174,
+      "url": "https://mimic.mit.edu",
+      "domain": "mimic.mit.edu",
+      "category": "dataset repo",
+      "verdict": "NOT USED",
+      "reason": "MIMIC is a restricted clinical database: access requires credentialed approval, CITI training and a signed data-use agreement, so it is not freely usable without restriction."
+    },
+    {
+      "n": 175,
+      "url": "https://www.cancer.gov",
+      "domain": "www.cancer.gov",
+      "category": "health",
+      "verdict": "USED",
+      "reason": "National Cancer Institute: free public cancer information, statistics and reports, no payment or key."
+    },
+    {
+      "n": 176,
+      "url": "https://seer.cancer.gov",
+      "domain": "seer.cancer.gov",
+      "category": "health",
+      "verdict": "USED",
+      "reason": "SEER (Surveillance, Epidemiology, and End Results): free public cancer statistics; research microdata needs an application, so use the public statistics only."
+    },
+    {
+      "n": 177,
+      "url": "https://gdc.cancer.gov",
+      "domain": "gdc.cancer.gov",
+      "category": "health",
+      "verdict": "USED",
+      "reason": "NCI Genomic Data Commons: free public cancer genomics data portal, downloadable without payment or key."
+    },
+    {
+      "n": 178,
+      "url": "https://portal.gdc.cancer.gov",
+      "domain": "portal.gdc.cancer.gov",
+      "category": "health",
+      "verdict": "USED",
+      "reason": "GDC Data Portal: free public cancer genomics data, downloadable without payment or key."
+    },
+    {
+      "n": 179,
+      "url": "https://www.genome.gov",
+      "domain": "www.genome.gov",
+      "category": "health",
+      "verdict": "USED",
+      "reason": "National Human Genome Research Institute: free public genomics information and resources, no payment or key."
+    },
+    {
+      "n": 180,
+      "url": "https://www.internationalgenome.org",
+      "domain": "www.internationalgenome.org",
+      "category": "health",
+      "verdict": "USED",
+      "reason": "International Genome Sample Resource (1000 Genomes): free public human genome variation data, downloadable without payment or key."
+    },
+    {
+      "n": 181,
+      "url": "https://www.encodeproject.org",
+      "domain": "www.encodeproject.org",
+      "category": "health",
+      "verdict": "USED",
+      "reason": "ENCODE Project: free public encyclopedia of DNA elements data, downloadable without payment or key."
+    },
+    {
+      "n": 182,
+      "url": "https://www.proteinatlas.org",
+      "domain": "www.proteinatlas.org",
+      "category": "health",
+      "verdict": "USED",
+      "reason": "Human Protein Atlas: free public protein expression data and images under open terms, no payment or key."
+    },
+    {
+      "n": 183,
+      "url": "https://www.reactome.org",
+      "domain": "www.reactome.org",
+      "category": "health",
+      "verdict": "USED",
+      "reason": "Reactome: free public pathway database, downloadable without payment or key."
+    },
+    {
+      "n": 184,
+      "url": "https://string-db.org",
+      "domain": "string-db.org",
+      "category": "health",
+      "verdict": "USED",
+      "reason": "STRING database: free public protein-interaction data, downloadable without payment or key."
+    },
+    {
+      "n": 185,
+      "url": "https://www.kegg.jp",
+      "domain": "www.kegg.jp",
+      "category": "health",
+      "verdict": "USED",
+      "reason": "KEGG: pathway and genome data freely browsable on the public website for academic use; bulk FTP download is subscription-only, so use the public website only."
+    },
+    {
+      "n": 186,
+      "url": "https://www.disease-ontology.org",
+      "domain": "www.disease-ontology.org",
+      "category": "health",
+      "verdict": "USED",
+      "reason": "Disease Ontology: free open disease classification, downloadable without payment or key."
+    },
+    {
+      "n": 187,
+      "url": "https://www.orpha.net",
+      "domain": "www.orpha.net",
+      "category": "health",
+      "verdict": "USED",
+      "reason": "Orphanet: free public rare-disease information and data, browsable without payment or key."
+    },
+    {
+      "n": 188,
+      "url": "https://www.omim.org",
+      "domain": "www.omim.org",
+      "category": "health",
+      "verdict": "NOT USED",
+      "reason": "OMIM requires an account login for full entries and an API key for programmatic access; could not verify free key-free access from the sandbox."
+    },
+    {
+      "n": 189,
+      "url": "https://www.chembl.org",
+      "domain": "www.chembl.org",
+      "category": "health",
+      "verdict": "USED",
+      "reason": "ChEMBL: free public bioactive molecule database, downloadable without payment or key."
+    },
+    {
+      "n": 190,
+      "url": "https://pubchem.ncbi.nlm.nih.gov",
+      "domain": "pubchem.ncbi.nlm.nih.gov",
+      "category": "health",
+      "verdict": "USED",
+      "reason": "PubChem: free public chemical information database, searchable and downloadable without payment or key."
+    },
+    {
+      "n": 191,
+      "url": "https://www.openfda.gov",
+      "domain": "www.openfda.gov",
+      "category": "health",
+      "verdict": "USED",
+      "reason": "openFDA: free public FDA data pages; its API is also free and works without a key, and the website data is freely downloadable."
+    },
+    {
+      "n": 192,
+      "url": "https://openprescribing.net",
+      "domain": "openprescribing.net",
+      "category": "health",
+      "verdict": "USED",
+      "reason": "OpenPrescribing: free public NHS prescribing data, browsable and downloadable without payment or key."
+    },
+    {
+      "n": 193,
+      "url": "https://www.healthdata.gov",
+      "domain": "www.healthdata.gov",
+      "category": "health",
+      "verdict": "USED",
+      "reason": "HealthData.gov: US government open health-data portal, free public datasets downloadable without payment or key."
+    },
+    {
+      "n": 194,
+      "url": "https://www.paho.org/en/data",
+      "domain": "www.paho.org",
+      "category": "health",
+      "verdict": "USED",
+      "reason": "PAHO data pages: free public Pan American health statistics, downloadable without payment or key."
+    },
+    {
+      "n": 195,
+      "url": "https://www.euro.who.int",
+      "domain": "www.euro.who.int",
+      "category": "health",
+      "verdict": "USED",
+      "reason": "WHO Regional Office for Europe: free public European health data and reports, no payment or key."
+    },
+    {
+      "n": 196,
+      "url": "https://www.efsa.europa.eu",
+      "domain": "www.efsa.europa.eu",
+      "category": "health",
+      "verdict": "USED",
+      "reason": "European Food Safety Authority: free public food-safety opinions, data and reports, no payment or key."
+    },
+    {
+      "n": 197,
+      "url": "https://www.fda.gov",
+      "domain": "www.fda.gov",
+      "category": "health",
+      "verdict": "USED",
+      "reason": "US Food and Drug Administration: free public drug, food and safety information, no payment or key."
+    },
+    {
+      "n": 198,
+      "url": "https://www.nih.gov",
+      "domain": "www.nih.gov",
+      "category": "health",
+      "verdict": "USED",
+      "reason": "National Institutes of Health: free public health research information and resources, no payment or key."
+    },
+    {
+      "n": 199,
+      "url": "https://www.niaid.nih.gov",
+      "domain": "www.niaid.nih.gov",
+      "category": "health",
+      "verdict": "USED",
+      "reason": "NIAID: free public infectious-disease research information and resources, no payment or key."
+    },
+    {
+      "n": 200,
+      "url": "https://www.nature.com/subjects/medical-research",
+      "domain": "www.nature.com",
+      "category": "paywalled",
+      "verdict": "NOT USED",
+      "reason": "Nature is a paywalled journal: subject pages show only abstracts for free while full articles need a subscription, so it is not a freely usable data source."
+    },
+    {
+      "n": 201,
+      "url": "https://www.medrxiv.org",
+      "domain": "www.medrxiv.org",
+      "category": "research",
+      "verdict": "USED",
+      "reason": "medRxiv: free public preprint server for health sciences, full texts freely readable and downloadable without payment or key."
+    },
+    {
+      "n": 202,
+      "url": "https://arxiv.org",
+      "domain": "arxiv.org",
+      "category": "research",
+      "verdict": "USED",
+      "reason": "arXiv: free public preprint archive for physics, maths and computer science, full texts freely downloadable without payment or key."
+    },
+    {
+      "n": 203,
+      "url": "https://api.openalex.org",
+      "domain": "api.openalex.org",
+      "category": "API endpoint",
+      "verdict": "NOT USED",
+      "reason": "This URL is the OpenAlex API endpoint itself; the OpenAlex website is the usable source, but this URL is an API, and APIs are not to be used under Shuvro's rules."
+    },
+    {
+      "n": 204,
+      "url": "https://www.crossref.org",
+      "domain": "www.crossref.org",
+      "category": "research",
+      "verdict": "USED",
+      "reason": "Crossref: free public metadata for scholarly works (DOIs, titles, authors), searchable without payment or key."
+    },
+    {
+      "n": 205,
+      "url": "https://api.crossref.org",
+      "domain": "api.crossref.org",
+      "category": "API endpoint",
+      "verdict": "NOT USED",
+      "reason": "This URL is the Crossref API endpoint itself; the Crossref website is the usable source, but this URL is an API, and APIs are not to be used under Shuvro's rules."
+    },
+    {
+      "n": 206,
+      "url": "https://www.semanticscholar.org",
+      "domain": "www.semanticscholar.org",
+      "category": "research",
+      "verdict": "USED",
+      "reason": "Semantic Scholar: free public scholarly search with free abstracts and open-access paper links, no payment or key."
+    },
+    {
+      "n": 207,
+      "url": "https://api.semanticscholar.org",
+      "domain": "api.semanticscholar.org",
+      "category": "API endpoint",
+      "verdict": "NOT USED",
+      "reason": "This URL is the Semantic Scholar API endpoint itself; the Semantic Scholar website is the usable source, but this URL is an API, and APIs are not to be used under Shuvro's rules."
+    },
+    {
+      "n": 208,
+      "url": "https://core.ac.uk",
+      "domain": "core.ac.uk",
+      "category": "research",
+      "verdict": "USED",
+      "reason": "CORE: free public aggregator of open-access research papers, full texts freely downloadable without payment or key."
+    },
+    {
+      "n": 209,
+      "url": "https://doaj.org",
+      "domain": "doaj.org",
+      "category": "research",
+      "verdict": "USED",
+      "reason": "Directory of Open Access Journals: free public index of open-access journals and articles, no payment or key."
+    },
+    {
+      "n": 210,
+      "url": "https://zenodo.org",
+      "domain": "zenodo.org",
+      "category": "dataset repo",
+      "verdict": "NOT USED",
+      "reason": "Zenodo is an open repository hosting other people's deposited datasets and papers; taking its datasets would mean using someone else's pre-made dataset, which Shuvro forbids."
+    },
+    {
+      "n": 211,
+      "url": "https://figshare.com",
+      "domain": "figshare.com",
+      "category": "dataset repo",
+      "verdict": "NOT USED",
+      "reason": "Figshare is a repository hosting other people's deposited datasets; taking its datasets would mean using someone else's pre-made dataset, which Shuvro forbids."
+    },
+    {
+      "n": 212,
+      "url": "https://dataverse.harvard.edu",
+      "domain": "dataverse.harvard.edu",
+      "category": "dataset repo",
+      "verdict": "NOT USED",
+      "reason": "Harvard Dataverse is a repository hosting other researchers' deposited datasets; taking its datasets would mean using someone else's pre-made dataset, which Shuvro forbids."
+    },
+    {
+      "n": 213,
+      "url": "https://datadryad.org",
+      "domain": "datadryad.org",
+      "category": "dataset repo",
+      "verdict": "NOT USED",
+      "reason": "Dryad is a repository hosting other researchers' deposited datasets; taking its datasets would mean using someone else's pre-made dataset, which Shuvro forbids."
+    },
+    {
+      "n": 214,
+      "url": "https://osf.io",
+      "domain": "osf.io",
+      "category": "dataset repo",
+      "verdict": "NOT USED",
+      "reason": "Open Science Framework is a platform hosting other researchers' deposited projects and datasets; taking its datasets would mean using someone else's pre-made dataset, which Shuvro forbids."
+    },
+    {
+      "n": 215,
+      "url": "https://www.re3data.org",
+      "domain": "www.re3data.org",
+      "category": "other",
+      "verdict": "NOT USED",
+      "reason": "re3data is only a registry/index of research data repositories, not a data source itself, so it is not usable as a data source."
+    },
+    {
+      "n": 216,
+      "url": "https://www.science.gov",
+      "domain": "www.science.gov",
+      "category": "research",
+      "verdict": "USED",
+      "reason": "Science.gov: free public federated search across US government science information, no payment or key."
+    },
+    {
+      "n": 217,
+      "url": "https://www.plos.org",
+      "domain": "www.plos.org",
+      "category": "research",
+      "verdict": "USED",
+      "reason": "PLOS: open-access publisher; all articles are freely readable and downloadable, no payment or key."
+    },
+    {
+      "n": 218,
+      "url": "https://journals.plos.org",
+      "domain": "journals.plos.org",
+      "category": "research",
+      "verdict": "USED",
+      "reason": "PLOS journals: open-access articles freely readable and downloadable, no payment or key."
+    },
+    {
+      "n": 219,
+      "url": "https://peerj.com",
+      "domain": "peerj.com",
+      "category": "research",
+      "verdict": "USED",
+      "reason": "PeerJ: open-access publisher; articles are freely readable and downloadable, no payment or key."
+    },
+    {
+      "n": 220,
+      "url": "https://elifesciences.org",
+      "domain": "elifesciences.org",
+      "category": "research",
+      "verdict": "USED",
+      "reason": "eLife: open-access publisher; articles are freely readable and downloadable, no payment or key."
+    },
+    {
+      "n": 221,
+      "url": "https://www.frontiersin.org",
+      "domain": "www.frontiersin.org",
+      "category": "research",
+      "verdict": "USED",
+      "reason": "Frontiers: open-access publisher; articles are freely readable and downloadable, no payment or key."
+    },
+    {
+      "n": 222,
+      "url": "https://www.biorxiv.org",
+      "domain": "www.biorxiv.org",
+      "category": "research",
+      "verdict": "USED",
+      "reason": "bioRxiv: free public preprint server for biology, full texts freely readable and downloadable without payment or key."
+    },
+    {
+      "n": 223,
+      "url": "https://chemrxiv.org",
+      "domain": "chemrxiv.org",
+      "category": "research",
+      "verdict": "USED",
+      "reason": "ChemRxiv: free public preprint server for chemistry, full texts freely readable and downloadable without payment or key."
+    },
+    {
+      "n": 224,
+      "url": "https://essopenarchive.org",
+      "domain": "essopenarchive.org",
+      "category": "research",
+      "verdict": "USED",
+      "reason": "ESS Open Archive: free public preprint server for Earth and space science, full texts freely downloadable without payment or key."
+    },
+    {
+      "n": 225,
+      "url": "https://www.ssrn.com",
+      "domain": "www.ssrn.com",
+      "category": "research",
+      "verdict": "USED",
+      "reason": "SSRN: free public preprint repository for social sciences and other fields; papers are freely downloadable, though some downloads ask for a free (no-payment) account."
+    },
+    {
+      "n": 226,
+      "url": "https://www.researchsquare.com",
+      "domain": "www.researchsquare.com",
+      "category": "research",
+      "verdict": "USED",
+      "reason": "Research Square: free public preprint platform; preprints are freely readable and downloadable without payment or key."
+    },
+    {
+      "n": 227,
+      "url": "https://www.openaire.eu",
+      "domain": "www.openaire.eu",
+      "category": "research",
+      "verdict": "USED",
+      "reason": "OpenAIRE: free public European open-science portal aggregating open-access publications and data, no payment or key."
+    },
+    {
+      "n": 228,
+      "url": "https://explore.openaire.eu",
+      "domain": "explore.openaire.eu",
+      "category": "research",
+      "verdict": "USED",
+      "reason": "OpenAIRE Explore: free public search over open-access publications and projects, no payment or key."
+    },
+    {
+      "n": 229,
+      "url": "https://www.lens.org",
+      "domain": "www.lens.org",
+      "category": "research",
+      "verdict": "USED",
+      "reason": "The Lens: free public scholarly and patent search; core search is free, though some exports ask for a free account."
+    },
+    {
+      "n": 230,
+      "url": "https://ror.org",
+      "domain": "ror.org",
+      "category": "research",
+      "verdict": "USED",
+      "reason": "ROR (Research Organization Registry): free open registry of research organisations, data available under CC0 without payment or key."
+    },
+    {
+      "n": 231,
+      "url": "https://www.doi.org",
+      "domain": "www.doi.org",
+      "category": "research",
+      "verdict": "USED",
+      "reason": "DOI.org: free public DOI resolver and metadata pages, no payment or key."
+    },
+    {
+      "n": 232,
+      "url": "https://www.base-search.net",
+      "domain": "www.base-search.net",
+      "category": "research",
+      "verdict": "USED",
+      "reason": "BASE Search: free public Bielefeld academic search engine over open-access documents, no payment or key."
+    },
+    {
+      "n": 233,
+      "url": "https://www.scielo.org",
+      "domain": "www.scielo.org",
+      "category": "research",
+      "verdict": "USED",
+      "reason": "SciELO: free public open-access journal collection, articles freely readable and downloadable without payment or key."
+    },
+    {
+      "n": 234,
+      "url": "https://www.pubpeer.com",
+      "domain": "www.pubpeer.com",
+      "category": "research",
+      "verdict": "USED",
+      "reason": "PubPeer: free public post-publication peer-review comments, readable without payment or key."
+    },
+    {
+      "n": 235,
+      "url": "https://www.worldscientific.com",
+      "domain": "www.worldscientific.com",
+      "category": "paywalled",
+      "verdict": "NOT USED",
+      "reason": "World Scientific is a commercial publisher; its journal and book content is paywalled by subscription, so it is not a freely usable data source."
+    },
+    {
+      "n": 236,
+      "url": "https://www.jstor.org",
+      "domain": "www.jstor.org",
+      "category": "paywalled",
+      "verdict": "NOT USED",
+      "reason": "JSTOR is a subscription archive: most journal content is paywalled, with only a small free tier, so it is not a freely usable data source."
+    },
+    {
+      "n": 237,
+      "url": "https://www.hathitrust.org",
+      "domain": "www.hathitrust.org",
+      "category": "culture",
+      "verdict": "USED",
+      "reason": "HathiTrust: free public access to public-domain digitised books, readable and downloadable without payment or key; in-copyright items are view-restricted, so use public-domain items only."
+    },
+    {
+      "n": 238,
+      "url": "https://www.nature.com",
+      "domain": "www.nature.com",
+      "category": "paywalled",
+      "verdict": "NOT USED",
+      "reason": "Nature.com is a paywalled journal site: full articles need a subscription and only abstracts are free, so it is not a freely usable data source."
+    },
+    {
+      "n": 239,
+      "url": "https://www.science.org",
+      "domain": "www.science.org",
+      "category": "paywalled",
+      "verdict": "NOT USED",
+      "reason": "Science.org (AAAS) is a paywalled journal site: full articles need a subscription and only abstracts are free, so it is not a freely usable data source."
+    },
+    {
+      "n": 240,
+      "url": "https://www.cell.com",
+      "domain": "www.cell.com",
+      "category": "paywalled",
+      "verdict": "NOT USED",
+      "reason": "Cell.com (Elsevier) is a paywalled journal site: full articles need a subscription, so it is not a freely usable data source."
+    },
+    {
+      "n": 241,
+      "url": "https://www.pnas.org",
+      "domain": "www.pnas.org",
+      "category": "paywalled",
+      "verdict": "NOT USED",
+      "reason": "PNAS is a paywalled journal for current articles (free only after a 6-month embargo, abstracts otherwise), so it is not a freely usable data source."
+    },
+    {
+      "n": 242,
+      "url": "https://www.acs.org",
+      "domain": "www.acs.org",
+      "category": "paywalled",
+      "verdict": "NOT USED",
+      "reason": "American Chemical Society journals are paywalled by subscription, so this is not a freely usable data source."
+    },
+    {
+      "n": 243,
+      "url": "https://www.rsc.org",
+      "domain": "www.rsc.org",
+      "category": "paywalled",
+      "verdict": "NOT USED",
+      "reason": "Royal Society of Chemistry journals are largely paywalled by subscription, so this is not a freely usable data source."
+    },
+    {
+      "n": 244,
+      "url": "https://www.ieee.org",
+      "domain": "www.ieee.org",
+      "category": "paywalled",
+      "verdict": "NOT USED",
+      "reason": "IEEE journals and conference papers in IEEE Xplore are paywalled by subscription, so this is not a freely usable data source."
+    },
+    {
+      "n": 245,
+      "url": "https://dl.acm.org",
+      "domain": "dl.acm.org",
+      "category": "paywalled",
+      "verdict": "NOT USED",
+      "reason": "ACM Digital Library is paywalled by subscription (only some articles are open access), so it is not a freely usable data source."
+    },
+    {
+      "n": 246,
+      "url": "https://www.aaai.org",
+      "domain": "www.aaai.org",
+      "category": "research",
+      "verdict": "USED",
+      "reason": "AAAI: its conference proceedings are published open access and freely downloadable, no payment or key."
+    },
+    {
+      "n": 247,
+      "url": "https://www.aps.org",
+      "domain": "www.aps.org",
+      "category": "paywalled",
+      "verdict": "NOT USED",
+      "reason": "American Physical Society journals are largely paywalled by subscription, so this is not a freely usable data source."
+    },
+    {
+      "n": 248,
+      "url": "https://www.ams.org",
+      "domain": "www.ams.org",
+      "category": "paywalled",
+      "verdict": "NOT USED",
+      "reason": "American Mathematical Society journals are largely paywalled by subscription, so this is not a freely usable data source."
+    },
+    {
+      "n": 249,
+      "url": "https://www.siam.org",
+      "domain": "www.siam.org",
+      "category": "paywalled",
+      "verdict": "NOT USED",
+      "reason": "SIAM journals are paywalled by subscription, so this is not a freely usable data source."
+    }
+  ],
+  "notes": "CONSISTENT USED RULE (applied 2026-12-06 fix pass; one rule for every entry). USED = the source is usable under Shuvro's rules: free, no API key, no payment, no paywall, and NOT someone else's pre-made dataset. That covers: government / public open-data portals (data.gov, data.gov.bd, national statistics portals — public records published as downloadable files); free public reference pages and literature/preprint archives (Wikipedia/Wikidata/Wikimedia, arXiv, bioRxiv, SSRN, PubMed, Europe PMC, Crossref); free public media/imagery libraries (Wikimedia Commons, OpenAerialMap); and raw open-web source material (Common Crawl WARC/WET dumps — raw material, not a curated dataset). NOT USED = repositories of researchers' deposited or curated datasets (Zenodo, Figshare, Dataverse, Dryad, Kaggle, Hugging Face Datasets, OpenML, UCI ML Repository, Papers With Code datasets, NCBI GEO, MetaboLights, BioStudies, PhysioNet, WorldPop gridded population datasets); someone else's API (any api.* endpoint, dictionaryapi.dev); paywalled sites; dead sites. 'USED' is a usability verdict, not a claim the site contributed data to v1 — only a small minority of USED sites contributed fact entries. Dedupe: the 500 raw entries held 3 www/non-www duplicate pairs (eol.org, europepmc.org, wordnet.princeton.edu); the second copy of each was removed, so the list now holds 497 unique normalised URLs."
+}

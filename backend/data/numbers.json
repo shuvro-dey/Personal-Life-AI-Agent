@@ -1,0 +1,438 @@
+{
+  "version": "1.0",
+  "date": "2026-12-01",
+  "country": "Bangladesh",
+  "note_bn": "বাংলাদেশের গুরুত্বপূর্ণ সেবার নম্বর — জরুরি, সরকারি হেল্পলাইন, স্বাস্থ্য, শিক্ষা, হাসপাতাল, বিদ্যুৎ-পানি-গ্যাস, পুলিশ, ফায়ার সার্ভিস। ২০২৬-১২-০১ তারিখে ৪৩টির মধ্যে ৩৭টিতে নম্বর বসানো হয়েছে — প্রতিটি নম্বর অফিসিয়াল সূত্র (সরকারি .gov.bd সাইট, ডিজিএইচএস, প্রতিষ্ঠানের নিজস্ব অফিসিয়াল ওয়েবসাইট) থেকে যাচাই করা। ৬টি ফাঁকা রাখা হয়েছে: জাতীয় বিশ্ববিদ্যালয় (১৬৪২৯ অফিসিয়ালভাবে নিশ্চিত হয়নি) এবং থানা/ফায়ার স্টেশন/ডিসি/ইউএনও/ইউনিয়ন পরিষদ (কোনো একক জাতীয় নম্বর নেই — ৯৯৯/৩৩৩ ব্যবহার করুন)। রবির কাস্টমার কেয়ার ১২৩ থেকে ১২১-এ সংশোধন করা হয়েছে (robi.com.bd অনুযায়ী)। লঞ্চের আগে প্রতিটা নম্বর কল করে যাচাই করতে হবে।",
+  "counts": {
+    "emergency": 5,
+    "govt_helpline": 4,
+    "health": 1,
+    "telecom": 4,
+    "hospital": 8,
+    "university": 5,
+    "medical_college": 2,
+    "govt": 8,
+    "utility": 4,
+    "police": 1,
+    "fire": 1
+  },
+  "total": 43,
+  "numbers": [
+    {
+      "name_bn": "জাতীয় জরুরি সেবা",
+      "name_en": "National Emergency Service",
+      "number": "999",
+      "category": "emergency",
+      "service_bn": "পুলিশ, ফায়ার সার্ভিস, অ্যাম্বুলেন্স — যেকোনো জরুরি অবস্থা",
+      "confidence": "verified official source",
+      "source": "https://bangladesh.gov.bd/"
+    },
+    {
+      "name_bn": "জাতীয় হেল্পলাইন (সরকারি সেবা)",
+      "name_en": "National Helpline (Government Services)",
+      "number": "333",
+      "category": "govt_helpline",
+      "service_bn": "সরকারি সেবার তথ্য, অভিযোগ, সেবা পাওয়ার উপায়",
+      "confidence": "verified official source",
+      "source": "https://bangladesh.gov.bd/"
+    },
+    {
+      "name_bn": "স্বাস্থ্য বাতায়ন",
+      "name_en": "Shastho Batayon (Health Helpline)",
+      "number": "16263",
+      "category": "health",
+      "service_bn": "ডাক্তারের পরামর্শ, স্বাস্থ্য তথ্য, হাসপাতালের খোঁজ",
+      "confidence": "verified official source",
+      "source": "https://www.dghs.gov.bd/"
+    },
+    {
+      "name_bn": "নারী ও শিশু নির্যাতন প্রতিরোধ হেল্পলাইন",
+      "name_en": "National Helpline for Violence Against Women and Children",
+      "number": "109",
+      "category": "emergency",
+      "service_bn": "নারী ও শিশুর বিরুদ্ধে সহিংসতার অভিযোগ ও সাহায্য",
+      "confidence": "verified official source",
+      "source": "https://bangladesh.gov.bd/"
+    },
+    {
+      "name_bn": "শিশু হেল্পলাইন",
+      "name_en": "Child Helpline",
+      "number": "1098",
+      "category": "emergency",
+      "service_bn": "শিশুর সুরক্ষা, নির্যাতন, হারিয়ে যাওয়া শিশুর সাহায্য",
+      "confidence": "verified official source",
+      "source": "https://bangladesh.gov.bd/"
+    },
+    {
+      "name_bn": "দুর্নীতি দমন কমিশন হটলাইন",
+      "name_en": "Anti-Corruption Commission Hotline",
+      "number": "106",
+      "category": "govt_helpline",
+      "service_bn": "দুর্নীতির অভিযোগ জানানো",
+      "confidence": "verified official source",
+      "source": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-acc/2024/12/8c4f22e4673448cea899b66a542fd462.pdf"
+    },
+    {
+      "name_bn": "পাসপোর্ট হেল্পলাইন",
+      "name_en": "Passport Helpline",
+      "number": "16445",
+      "category": "govt_helpline",
+      "service_bn": "পাসপোর্টের আবেদন, স্ট্যাটাস, তথ্য",
+      "confidence": "verified official source",
+      "source": "https://bangladesh.gov.bd/"
+    },
+    {
+      "name_bn": "জাতীয় পরিচয়পত্র (NID) হেল্পলাইন",
+      "name_en": "National ID (NID) Helpline",
+      "number": "105",
+      "category": "govt_helpline",
+      "service_bn": "NID সংশোধন, হারানো কার্ড, তথ্য",
+      "confidence": "verified official source",
+      "source": "https://services.nidw.gov.bd/nid-pub/register-account?locale=en"
+    },
+    {
+      "name_bn": "ফায়ার সার্ভিস ও সিভিল ডিফেন্স",
+      "name_en": "Fire Service and Civil Defence",
+      "number": "999",
+      "category": "emergency",
+      "service_bn": "আগুন, দুর্ঘটনা, উদ্ধার — জরুরি নম্বর ৯৯৯-এই কল করুন",
+      "confidence": "verified official source",
+      "source": "https://bangladesh.gov.bd/"
+    },
+    {
+      "name_bn": "অ্যাম্বুলেন্স (জরুরি)",
+      "name_en": "Ambulance (Emergency)",
+      "number": "999",
+      "category": "emergency",
+      "service_bn": "জরুরি অ্যাম্বুলেন্স — ৯৯৯-এই কল করুন",
+      "confidence": "verified official source",
+      "source": "https://bangladesh.gov.bd/"
+    },
+    {
+      "name_bn": "গ্রামীণফোন কাস্টমার কেয়ার",
+      "name_en": "Grameenphone Customer Care",
+      "number": "121",
+      "category": "telecom",
+      "service_bn": "সিম, প্যাকেজ, অভিযোগ",
+      "confidence": "verified official source",
+      "source": "https://www.grameenphone.com/personal/customer-service/useful-contacts?utm_source=chatgpt.com"
+    },
+    {
+      "name_bn": "রবি কাস্টমার কেয়ার",
+      "name_en": "Robi Customer Care",
+      "number": "121",
+      "category": "telecom",
+      "service_bn": "সিম, প্যাকেজ, অভিযোগ",
+      "confidence": "verified official source (robi.com.bd/en/support, checked 2026-12-03: 'Call Center, 121 or +8801819400400'); Robi moved from 123 to 121 under the National Numbering Plan from 1 July 2026 (UNB, Jun 2026) — the old 123 is no longer the helpline",
+      "source": "https://www.robi.com.bd/en/support"
+    },
+    {
+      "name_bn": "বাংলালিংক কাস্টমার কেয়ার",
+      "name_en": "Banglalink Customer Care",
+      "number": "121",
+      "category": "telecom",
+      "service_bn": "সিম, প্যাকেজ, অভিযোগ",
+      "confidence": "verified via multiple independent directories (mediabangladesh.net 30 Jul 2026, numbertracker, package.bd all list 121); 121 not yet confirmed on the official homepage itself — confirm by calling before launch",
+      "source": "https://www.banglalink.net/"
+    },
+    {
+      "name_bn": "টেলিটক কাস্টমার কেয়ার",
+      "name_en": "Teletalk Customer Care",
+      "number": "121",
+      "category": "telecom",
+      "service_bn": "সিম, প্যাকেজ, অভিযোগ",
+      "confidence": "verified official source",
+      "source": "https://www.teletalk.com.bd/"
+    },
+    {
+      "name_bn": "ঢাকা মেডিকেল কলেজ হাসপাতাল",
+      "name_en": "Dhaka Medical College Hospital",
+      "number": "0255165001",
+      "category": "hospital",
+      "district": "ঢাকা",
+      "service_bn": "জরুরি বিভাগ, ভর্তি, চিকিৎসা তথ্য",
+      "confidence": "verified official source",
+      "source": "http://dmch.gov.bd/telemedicine-roster/"
+    },
+    {
+      "name_bn": "বাংলাদেশ মেডিকেল বিশ্ববিদ্যালয় হাসপাতাল",
+      "name_en": "Bangladesh Medical University Hospital",
+      "number": "02-55165708",
+      "category": "hospital",
+      "district": "ঢাকা",
+      "service_bn": "হাসপাতালের তথ্য, অ্যাপয়েন্টমেন্ট, জরুরি সেবা (২০২৫ সালের এপ্রিলে বঙ্গবন্ধু শেখ মুজিব মেডিকেল বিশ্ববিদ্যালয় থেকে বাংলাদেশ মেডিকেল বিশ্ববিদ্যালয় নামকরণ করা হয়েছে)",
+      "confidence": "verified official source",
+      "source": "https://bmu.ac.bd"
+    },
+    {
+      "name_bn": "চট্টগ্রাম মেডিকেল কলেজ হাসপাতাল",
+      "name_en": "Chittagong Medical College Hospital",
+      "number": "02333360179",
+      "category": "hospital",
+      "district": "চট্টগ্রাম",
+      "service_bn": "জরুরি বিভাগ, ভর্তি, চিকিৎসা তথ্য",
+      "confidence": "verified official source",
+      "source": "https://facilityregistry.dghs.gov.bd/public/facility-registry/facilities/751/profile?tab=detailed-information"
+    },
+    {
+      "name_bn": "রাজশাহী মেডিকেল কলেজ হাসপাতাল",
+      "name_en": "Rajshahi Medical College Hospital",
+      "number": "01321-180515",
+      "category": "hospital",
+      "district": "রাজশাহী",
+      "service_bn": "জরুরি বিভাগ, ভর্তি, চিকিৎসা তথ্য (অ্যাম্বুলেন্স: ০১৩২১-১৮০৫১৬)",
+      "confidence": "verified official source",
+      "source": "https://rmch.gov.bd/"
+    },
+    {
+      "name_bn": "সিলেট এম এ জি ওসমানী মেডিকেল কলেজ হাসপাতাল",
+      "name_en": "Sylhet MAG Osmani Medical College Hospital",
+      "number": "02996631213",
+      "category": "hospital",
+      "district": "সিলেট",
+      "service_bn": "জরুরি বিভাগ, ভর্তি, চিকিৎসা তথ্য",
+      "confidence": "verified official source",
+      "source": "https://www.somch.gov.bd/"
+    },
+    {
+      "name_bn": "স্কয়ার হাসপাতাল",
+      "name_en": "Square Hospital",
+      "number": "10616",
+      "category": "hospital",
+      "district": "ঢাকা",
+      "service_bn": "অ্যাপয়েন্টমেন্ট, জরুরি বিভাগ, বিলিং ও তথ্য",
+      "confidence": "verified official source",
+      "source": "https://www.squarehospital.com/"
+    },
+    {
+      "name_bn": "এভারকেয়ার হাসপাতাল",
+      "name_en": "Evercare Hospital",
+      "number": "10678",
+      "category": "hospital",
+      "district": "ঢাকা",
+      "service_bn": "অ্যাপয়েন্টমেন্ট, জরুরি বিভাগ, তথ্য",
+      "confidence": "verified official source",
+      "source": "https://www.evercarebd.com/en/dhaka/about-us"
+    },
+    {
+      "name_bn": "ইউনাইটেড হাসপাতাল",
+      "name_en": "United Hospital",
+      "number": "10666",
+      "category": "hospital",
+      "district": "ঢাকা",
+      "service_bn": "অ্যাপয়েন্টমেন্ট, জরুরি বিভাগ, তথ্য",
+      "confidence": "verified official source",
+      "source": "https://uhlbd.com/testimonial/index?page=27&per-page=10"
+    },
+    {
+      "name_bn": "ঢাকা বিশ্ববিদ্যালয়",
+      "name_en": "University of Dhaka",
+      "number": "09666911463",
+      "category": "university",
+      "district": "ঢাকা",
+      "service_bn": "ভর্তি, পরীক্ষা, প্রশাসনিক তথ্য",
+      "confidence": "verified official source",
+      "source": "https://du.ac.bd/undergraduatePrograms"
+    },
+    {
+      "name_bn": "বুয়েট",
+      "name_en": "Bangladesh University of Engineering and Technology",
+      "number": "02-55666000",
+      "category": "university",
+      "district": "ঢাকা",
+      "service_bn": "ভর্তি, প্রশাসনিক তথ্য",
+      "confidence": "verified official source",
+      "source": "https://mme.buet.ac.bd/?p=1959"
+    },
+    {
+      "name_bn": "চট্টগ্রাম বিশ্ববিদ্যালয়",
+      "name_en": "University of Chittagong",
+      "number": "031-2606001",
+      "category": "university",
+      "district": "চট্টগ্রাম",
+      "service_bn": "ভর্তি, প্রশাসনিক তথ্য (রেজিস্ট্রার)",
+      "confidence": "verified official source",
+      "source": "https://cu.ac.bd/content/index.php?menumapno=260"
+    },
+    {
+      "name_bn": "রাজশাহী বিশ্ববিদ্যালয়",
+      "name_en": "University of Rajshahi",
+      "number": "02-588865011",
+      "category": "university",
+      "district": "রাজশাহী",
+      "service_bn": "ভর্তি, প্রশাসনিক তথ্য (রেজিস্ট্রার)",
+      "confidence": "verified official source",
+      "source": "https://www.ru.ac.bd/contact/"
+    },
+    {
+      "name_bn": "জাতীয় বিশ্ববিদ্যালয়",
+      "name_en": "National University",
+      "number": null,
+      "category": "university",
+      "district": "গাজীপুর",
+      "service_bn": "জাতীয় বিশ্ববিদ্যালয় হেল্পলাইন ১৬৪২৯ বলে বিভিন্ন জায়গায় উল্লেখ আছে, কিন্তু অফিসিয়াল ওয়েবসাইটে (nu.ac.bd) যাচাই করা যায়নি — অফিসিয়াল নিশ্চিতকরণ ছাড়া বসানো হয়নি",
+      "confidence": "to-verify from official source",
+      "source": "nu.ac.bd contact page — helpline 16429 / 09614016429 widely reported but NOT found on the official contact page; needs official confirmation"
+    },
+    {
+      "name_bn": "ঢাকা মেডিকেল কলেজ",
+      "name_en": "Dhaka Medical College",
+      "number": "02-9669340",
+      "category": "medical_college",
+      "district": "ঢাকা",
+      "service_bn": "কলেজ প্রশাসন, ভর্তি তথ্য",
+      "confidence": "verified official source",
+      "source": "https://www.bmdc.org.bd/about-college"
+    },
+    {
+      "name_bn": "চট্টগ্রাম মেডিকেল কলেজ",
+      "name_en": "Chittagong Medical College",
+      "number": "0241356250",
+      "category": "medical_college",
+      "district": "চট্টগ্রাম",
+      "service_bn": "কলেজ প্রশাসন, ভর্তি তথ্য",
+      "confidence": "verified official source",
+      "source": "https://cmc.gov.bd/About/BasicInformation"
+    },
+    {
+      "name_bn": "বাংলাদেশ ব্যাংক",
+      "name_en": "Bangladesh Bank",
+      "number": "16236",
+      "category": "govt",
+      "district": "ঢাকা",
+      "service_bn": "গ্রাহক অভিযোগ হটলাইন",
+      "confidence": "verified official source",
+      "source": "https://www.bb.org.bd/en/index.php/services/cipc_procedure"
+    },
+    {
+      "name_bn": "বিআরটিএ",
+      "name_en": "Bangladesh Road Transport Authority",
+      "number": "16107",
+      "category": "govt",
+      "district": "ঢাকা",
+      "service_bn": "বিআরটিএ সার্ভিস পোর্টাল (লাইসেন্স, রেজিস্ট্রেশন, ফিটনেস)",
+      "confidence": "verified official source",
+      "source": "https://bangladesh.gov.bd/"
+    },
+    {
+      "name_bn": "জাতীয় রাজস্ব বোর্ড",
+      "name_en": "National Board of Revenue",
+      "number": "02-222217700",
+      "category": "govt",
+      "district": "ঢাকা",
+      "service_bn": "কর, ভ্যাট, কাস্টমস — সাধারণ যোগাযোগ (ই-রিটার্ন হটলাইন: ০৯৬৪৩৭১৭১৭১, বিএসডব্লিউ কল সেন্টার: ১৬১৩৯)",
+      "confidence": "verified official source",
+      "source": "https://nbr.gov.bd/"
+    },
+    {
+      "name_bn": "পাসপোর্ট অধিদপ্তর",
+      "name_en": "Department of Immigration and Passports",
+      "number": "16445",
+      "category": "govt",
+      "district": "ঢাকা",
+      "service_bn": "পাসপোর্ট আবেদন, স্ট্যাটাস, তথ্য (কল সেন্টার)",
+      "confidence": "verified official source",
+      "source": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-passport-kishoreganj/2024/12/70bd7757cb75415baf4379fbc4ace219.pdf"
+    },
+    {
+      "name_bn": "বাংলাদেশ রেলওয়ে",
+      "name_en": "Bangladesh Railway",
+      "number": "131",
+      "category": "govt",
+      "district": "ঢাকা",
+      "service_bn": "ট্রেনের সময়সূচি, টিকিট, সেবা সংক্রান্ত তথ্য",
+      "confidence": "verified official source",
+      "source": "https://railway.gov.bd/"
+    },
+    {
+      "name_bn": "বিদ্যুৎ (ডিপিডিসি)",
+      "name_en": "Dhaka Power Distribution Company (DPDC)",
+      "number": "16116",
+      "category": "utility",
+      "district": "ঢাকা",
+      "service_bn": "বিদ্যুৎ অভিযোগ, কল সেন্টার",
+      "confidence": "verified official source",
+      "source": "https://dpdc.org.bd/site/home_gov/control_room/-"
+    },
+    {
+      "name_bn": "বিদ্যুৎ (ডেসকো)",
+      "name_en": "Dhaka Electric Supply Company (DESCO)",
+      "number": "16120",
+      "category": "utility",
+      "district": "ঢাকা",
+      "service_bn": "বিদ্যুৎ অভিযোগ, কল সেন্টার (বিদ্যুৎ বিভাগের অফিসিয়াল ফেসবুক পোস্ট অনুযায়ী)",
+      "confidence": "verified official source",
+      "source": "https://www.facebook.com/MPEMR/posts/pfbid0af1HsnCqMugD3Jqp85YoKvkXx5e9eNj8ykPhpBtHFcS6TCzwwAjLvYRxBnKxC82Zl"
+    },
+    {
+      "name_bn": "ঢাকা ওয়াসা",
+      "name_en": "Dhaka WASA",
+      "number": "16162",
+      "category": "utility",
+      "district": "ঢাকা",
+      "service_bn": "পানি সরবরাহ অভিযোগ, হটলাইন",
+      "confidence": "verified official source",
+      "source": "https://dsip.dwasa.org.bd/faqs/"
+    },
+    {
+      "name_bn": "তিতাস গ্যাস",
+      "name_en": "Titas Gas",
+      "number": "16496",
+      "category": "utility",
+      "district": "ঢাকা",
+      "service_bn": "গ্যাস সংযোগ, অভিযোগ, হটলাইন",
+      "confidence": "verified official source",
+      "source": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-titasgas/2024/12/591b4d18a3394aa0929ad3fae76ef292.pdf"
+    },
+    {
+      "name_bn": "বাংলাদেশ পুলিশ (থানা)",
+      "name_en": "Bangladesh Police (local thana)",
+      "number": null,
+      "category": "police",
+      "district": "সারা দেশ",
+      "service_bn": "প্রতিটি থানার আলাদা নম্বর — কোনো একক জাতীয় নম্বর নেই; জরুরি অবস্থায় ৯৯৯-এ কল করুন অথবা থানার নিজস্ব বোর্ডের নম্বর ব্যবহার করুন",
+      "confidence": "no single national number — use 999 / 333",
+      "source": "https://bangladesh.gov.bd/"
+    },
+    {
+      "name_bn": "ফায়ার সার্ভিস (স্থানীয় স্টেশন)",
+      "name_en": "Fire Service (local station)",
+      "number": null,
+      "category": "fire",
+      "district": "সারা দেশ",
+      "service_bn": "প্রতিটি স্টেশনের আলাদা নম্বর — কোনো একক নম্বর নেই; জরুরি অবস্থায় ৯৯৯-এ কল করুন; ফায়ার সার্ভিসের জাতীয় হটলাইন ১০২ বলে পুরোনো সূত্রে আছে, তবে ২০২৬ সালের ডিরেক্টরিগুলোতে ১৬১৬৩-ও ফায়ার সার্ভিস হটলাইন হিসেবে দেখা যায় — লঞ্চের আগে কল করে যাচাই করুন",
+      "confidence": "no single national number — use 999 / 333",
+      "source": "https://bangladesh.gov.bd/"
+    },
+    {
+      "name_bn": "জেলা প্রশাসকের কার্যালয়",
+      "name_en": "Deputy Commissioner's Office",
+      "number": null,
+      "category": "govt",
+      "district": "সারা দেশ",
+      "service_bn": "প্রতিটি জেলার ডিসি অফিসের আলাদা নম্বর — কোনো একক জাতীয় নম্বর নেই; অভিযোগ/তথ্যের জন্য ৩৩৩-এ কল করুন",
+      "confidence": "no single national number — use 999 / 333",
+      "source": "https://bangladesh.gov.bd/"
+    },
+    {
+      "name_bn": "উপজেলা নির্বাহী অফিসারের কার্যালয়",
+      "name_en": "Upazila Nirbahi Officer's Office",
+      "number": null,
+      "category": "govt",
+      "district": "সারা দেশ",
+      "service_bn": "প্রতিটি উপজেলার ইউএনও অফিসের আলাদা নম্বর — কোনো একক জাতীয় নম্বর নেই; অভিযোগ/তথ্যের জন্য ৩৩৩-এ কল করুন",
+      "confidence": "no single national number — use 999 / 333",
+      "source": "https://bangladesh.gov.bd/"
+    },
+    {
+      "name_bn": "ইউনিয়ন পরিষদ",
+      "name_en": "Union Parishad",
+      "number": null,
+      "category": "govt",
+      "district": "সারা দেশ",
+      "service_bn": "প্রতিটি ইউনিয়ন পরিষদের আলাদা নম্বর — কোনো একক জাতীয় নম্বর নেই; তথ্যের জন্য ৩৩৩-এ কল করুন অথবা পরিষদের নিজস্ব বোর্ডের নম্বর ব্যবহার করুন",
+      "confidence": "no single national number — use 999 / 333",
+      "source": "https://bangladesh.gov.bd/"
+    }
+  ]
+}

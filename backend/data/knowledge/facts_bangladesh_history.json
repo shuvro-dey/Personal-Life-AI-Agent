@@ -1,0 +1,1288 @@
+{
+  "version": "1.0",
+  "date": "2026-12-06",
+  "domain": "Bangladesh history",
+  "language": "bn+en",
+  "counts": {
+    "total": 133
+  },
+  "sources": [
+    "https://bn.wikipedia.org/wiki/%E0%A6%86%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A7%8D%E0%A6%9C%E0%A6%BE%E0%A6%A4%E0%A6%BF%E0%A6%95_%E0%A6%85%E0%A6%AA%E0%A6%B0%E0%A6%BE%E0%A6%A7_%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A7%81%E0%A6%A8%E0%A6%BE%E0%A6%B2_%28%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%29",
+    "https://bn.wikipedia.org/wiki/%E0%A6%86%E0%A6%AE%E0%A6%BE%E0%A6%B0_%E0%A6%B8%E0%A7%8B%E0%A6%A8%E0%A6%BE%E0%A6%B0_%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE",
+    "https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE_%E0%A6%AD%E0%A6%BE%E0%A6%B7%E0%A6%BE_%E0%A6%86%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8B%E0%A6%B2%E0%A6%A8",
+    "https://bn.wikipedia.org/wiki/%E0%A6%AD%E0%A6%BE%E0%A6%B7%E0%A6%BE_%E0%A6%B6%E0%A6%B9%E0%A7%80%E0%A6%A6",
+    "https://bn.wikipedia.org/wiki/%E0%A6%AE%E0%A7%81%E0%A6%9C%E0%A6%BF%E0%A6%AC%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%B7",
+    "https://en.banglapedia.org/index.php/Ahsan_Manzil",
+    "https://en.banglapedia.org/index.php/Lalbagh_Fort",
+    "https://en.banglapedia.org/index.php/Newspapers_and_Periodicals",
+    "https://en.banglapedia.org/index.php/Pala_Dynasty",
+    "https://en.banglapedia.org/index.php/Sena_Dynasty",
+    "https://en.banglapedia.org/index.php/Sonargaon",
+    "https://en.banglapedia.org/index.php?title=Agartala_Conspiracy_Case",
+    "https://en.banglapedia.org/index.php?title=Dhaka",
+    "https://en.banglapedia.org/index.php?title=Diwani",
+    "https://en.banglapedia.org/index.php?title=Eleven_Points_Programme",
+    "https://en.banglapedia.org/index.php?title=Fakhruddin_Mubarak_Shah",
+    "https://en.banglapedia.org/index.php?title=International_Mother_Language_Day",
+    "https://en.banglapedia.org/index.php?title=Language_Movement",
+    "https://en.banglapedia.org/index.php?title=Mujibnagar_Government",
+    "https://en.banglapedia.org/index.php?title=Operation_Jackpot",
+    "https://en.banglapedia.org/index.php?title=Operation_Searchlight",
+    "https://en.banglapedia.org/index.php?title=Sena_Dynasty",
+    "https://en.banglapedia.org/index.php?title=Shah_Jalal_%28R%29",
+    "https://en.banglapedia.org/index.php?title=Shashanka",
+    "https://en.banglapedia.org/index.php?title=Wari-Bateshwar",
+    "https://en.banglapedia.org/index.php?title=Women",
+    "https://en.wikipedia.org/wiki/1956_Constitution_of_Pakistan",
+    "https://en.wikipedia.org/wiki/1958_Pakistani_military_coup",
+    "https://en.wikipedia.org/wiki/7_March_Speech_of_Sheikh_Mujibur_Rahman",
+    "https://en.wikipedia.org/wiki/Atisha",
+    "https://en.wikipedia.org/wiki/Bangla_Academy",
+    "https://en.wikipedia.org/wiki/Bangladesh",
+    "https://en.wikipedia.org/wiki/Bangladesh_Air_Force",
+    "https://en.wikipedia.org/wiki/Bangladesh_Liberation_War",
+    "https://en.wikipedia.org/wiki/Bangladesh_and_the_United_Nations",
+    "https://en.wikipedia.org/wiki/Bengal_famine_of_1943",
+    "https://en.wikipedia.org/wiki/Bir_Sreshtho",
+    "https://en.wikipedia.org/wiki/Constitution_of_Bangladesh",
+    "https://en.wikipedia.org/wiki/Dhaka_Metro_Rail",
+    "https://en.wikipedia.org/wiki/East_Pakistan",
+    "https://en.wikipedia.org/wiki/Ekushey_Book_Fair",
+    "https://en.wikipedia.org/wiki/Ekushey_Padak",
+    "https://en.wikipedia.org/wiki/Flag_of_Bangladesh",
+    "https://en.wikipedia.org/wiki/Gangaridai",
+    "https://en.wikipedia.org/wiki/Geography_of_Bangladesh",
+    "https://en.wikipedia.org/wiki/Government_of_Bangladesh",
+    "https://en.wikipedia.org/wiki/History_of_Bangladesh",
+    "https://en.wikipedia.org/wiki/History_of_Bengal",
+    "https://en.wikipedia.org/wiki/Hussain_Muhammad_Ershad",
+    "https://en.wikipedia.org/wiki/Independence_Award",
+    "https://en.wikipedia.org/wiki/July_Uprising",
+    "https://en.wikipedia.org/wiki/Lahore_Resolution",
+    "https://en.wikipedia.org/wiki/Liberation_War_Museum",
+    "https://en.wikipedia.org/wiki/Mahasthan_Brahmi_Inscription",
+    "https://en.wikipedia.org/wiki/Martyred_Intellectuals_Day",
+    "https://en.wikipedia.org/wiki/Mukti_Bahini",
+    "https://en.wikipedia.org/wiki/Notuner_Gaan",
+    "https://en.wikipedia.org/wiki/Padma_Bridge",
+    "https://en.wikipedia.org/wiki/Pala_Empire",
+    "https://en.wikipedia.org/wiki/Pohela_Boishakh",
+    "https://en.wikipedia.org/wiki/Port_of_Chittagong",
+    "https://en.wikipedia.org/wiki/Proclamation_of_Bangladeshi_Independence",
+    "https://en.wikipedia.org/wiki/Rohingya_refugees_in_Bangladesh",
+    "https://en.wikipedia.org/wiki/Samachar_Darpan",
+    "https://en.wikipedia.org/wiki/Shaheed_Minar,_Dhaka",
+    "https://en.wikipedia.org/wiki/Sheikh_Mujibur_Rahman",
+    "https://en.wikipedia.org/wiki/Somapura_Mahavihara",
+    "https://en.wikipedia.org/wiki/Textile_industry_in_Bangladesh",
+    "https://en.wikipedia.org/wiki/Vallalasena",
+    "https://en.wikipedia.org/wiki/Vision_2021",
+    "https://www.undp.org/bangladesh",
+    "https://www.worldbank.org/en/country/bangladesh/overview",
+    "https://en.wikipedia.org/wiki/National_emblem_of_Bangladesh",
+    "https://en.wikipedia.org/wiki/National_Martyrs%27_Memorial",
+    "https://en.wikipedia.org/wiki/Tajuddin_Ahmad",
+    "https://blogs.worldbank.org/en/endpovertyinsouthasia/bangladeshs-50-years-journey-climate-resilience",
+    "https://en.wikipedia.org/wiki/Vikramashila",
+    "https://teachers.gov.bd/index.php/blog/details/688269"
+  ],
+  "entries": [
+    {
+      "id": "history-001",
+      "topic": "প্রাচীন বাংলা",
+      "question_bn": "বাংলার প্রাচীন ইতিহাস কত পুরোনো?",
+      "answer_bn": "বাংলার ইতিহাস চার হাজার বছরেরও বেশি পুরোনো, তাম্র যুগ পর্যন্ত এর নিদর্শন পাওয়া যায়। প্রাচীনকালে এ অঞ্চলে হিন্দু ও বৌদ্ধ রাজবংশ শাসন করত।",
+      "question_en": "How old is the ancient history of Bengal?",
+      "answer_en": "The history of Bengal goes back more than four thousand years, to the Chalcolithic period. In ancient times the region was ruled by Hindu and Buddhist dynasties.",
+      "source": "https://en.wikipedia.org/wiki/History_of_Bangladesh"
+    },
+    {
+      "id": "history-002",
+      "topic": "মহাস্থানগড়",
+      "question_bn": "মহাস্থান ব্রাহ্মী লিপি কী?",
+      "answer_bn": "মহাস্থান ব্রাহ্মী লিপি খ্রিস্টপূর্ব তৃতীয় শতাব্দীর একটি শিলালিপি, যা বাংলার শাসনব্যবস্থার প্রাচীনতম লেখা নিদর্শন। এটি ১৯৩১ সালে বগুড়ার মহাস্থানগড়ে পাওয়া যায়।",
+      "question_en": "What is the Mahasthan Brahmi Inscription?",
+      "answer_en": "The Mahasthan Brahmi Inscription is a stone inscription from the 3rd century BCE, the earliest written evidence of governance in Bengal. It was found at Mahasthangarh in Bogra in 1931.",
+      "source": "https://en.wikipedia.org/wiki/Mahasthan_Brahmi_Inscription"
+    },
+    {
+      "id": "history-003",
+      "topic": "মৌর্য সাম্রাজ্য",
+      "question_bn": "বাংলায় প্রথম বড় সাম্রাজ্য কোনটি ছিল?",
+      "answer_bn": "বাংলা অঞ্চল জুড়ে প্রথম বড় সাম্রাজ্য ছিল মৌর্য সাম্রাজ্য, যা প্রায় খ্রিস্টপূর্ব ৩২০ থেকে ১৮৫ অব্দ পর্যন্ত টিকে ছিল।",
+      "question_en": "Which was the first great empire covering Bengal?",
+      "answer_en": "The first great empire to cover the territory of Bengal was the Maurya Empire, which lasted from about 320 to 185 BCE.",
+      "source": "https://en.wikipedia.org/wiki/History_of_Bengal"
+    },
+    {
+      "id": "history-004",
+      "topic": "ওয়ারী-বটেশ্বর",
+      "question_bn": "ওয়ারী-বটেশ্বর কেন গুরুত্বপূর্ণ?",
+      "answer_bn": "নরসিংদীর ওয়ারী-বটেশ্বর ছিল তাম্র যুগের প্রায় আড়াই হাজার বছরের পুরোনো দুর্গ-নগর, পুরোনো ব্রহ্মপুত্র নদের তীরে অবস্থিত। এখানে মুদ্রা, মৃৎপাত্র, পুঁতি ও অন্যান্য নিদর্শন পাওয়া গেছে এবং এই স্থানের দক্ষিণ-পূর্ব এশিয়া ও ভূমধ্যসাগরীয় অঞ্চলের সঙ্গে বাণিজ্য সম্পর্ক ছিল।",
+      "question_en": "Why is Wari-Bateshwar important?",
+      "answer_en": "Wari-Bateshwar in Narsingdi was a 2,500-year-old fort-city of the Chalcolithic (Copper Age) period, on the bank of the old Brahmaputra river. Archaeologists found coins, pottery, beads and other artefacts there, and the site had trade relations with Southeast Asia and the Mediterranean.",
+      "source": "https://en.banglapedia.org/index.php?title=Wari-Bateshwar"
+    },
+    {
+      "id": "history-005",
+      "topic": "গঙ্গারিডাই",
+      "question_bn": "গঙ্গারিডাই সাম্রাজ্য কী ছিল?",
+      "answer_bn": "গঙ্গারিডাই ছিল বাংলার একটি শক্তিশালী প্রাচীন সাম্রাজ্য। গ্রিক ইতিহাসবিদদের মতে, আলেকজান্ডার তার শক্তির কথা শুনে ভারত থেকে ফিরে যাওয়ার সিদ্ধান্ত নেন।",
+      "question_en": "What was the Gangaridai empire?",
+      "answer_en": "Gangaridai was a powerful ancient empire in Bengal. According to Greek historians, Alexander the Great decided to turn back from India after hearing of its strength.",
+      "source": "https://en.wikipedia.org/wiki/Gangaridai"
+    },
+    {
+      "id": "history-006",
+      "topic": "বঙ্গ রাজ্য",
+      "question_bn": "প্রাচীন বঙ্গ রাজ্য কেমন ছিল?",
+      "answer_bn": "বঙ্গ ছিল প্রাচীন বাংলার একটি শক্তিশালী সমুদ্রগামী রাজ্য। এর জাভা, সুমাত্রা ও শ্যামদেশের (বর্তমান থাইল্যান্ড) সঙ্গে বাণিজ্য সম্পর্ক ছিল।",
+      "question_en": "What was the ancient Vanga Kingdom like?",
+      "answer_en": "Vanga was a powerful seafaring kingdom of ancient Bengal. It had overseas trade relations with Java, Sumatra and Siam (modern Thailand).",
+      "source": "https://en.wikipedia.org/wiki/History_of_Bangladesh"
+    },
+    {
+      "id": "history-007",
+      "topic": "শশাঙ্ক",
+      "question_bn": "গৌড়ের রাজা শশাঙ্ক কে ছিলেন?",
+      "answer_bn": "শশাঙ্ক ছিলেন সপ্তম শতাব্দীর গোড়ার দিকে (প্রায় ৬০০–৬২৫ খ্রিস্টাব্দ) গৌড়ের রাজা। তিনি প্রাচীন বাংলার প্রথম গুরুত্বপূর্ণ রাজা ছিলেন এবং তাঁর গৌড় রাজ্যে ওড়িশার একটি অংশ অন্তর্ভুক্ত ছিল।",
+      "question_en": "Who was King Shashanka of Gauda?",
+      "answer_en": "Shashanka was the king of Gauda in the early 7th century (about 600–625 AD). He was the first important king of ancient Bengal, and his kingdom of Gauda embraced a part of Orissa.",
+      "source": "https://en.banglapedia.org/index.php?title=Shashanka"
+    },
+    {
+      "id": "history-008",
+      "topic": "পাল সাম্রাজ্য",
+      "question_bn": "পাল সাম্রাজ্য কবে শাসন করে?",
+      "answer_bn": "পাল সাম্রাজ্য ৭৫০ থেকে প্রায় ১১৫০ খ্রিস্টাব্দ পর্যন্ত বাংলা শাসন করে। এর প্রতিষ্ঠাতা ছিলেন গোপাল, যিনি ৭৫০ সালে সামন্ত প্রধানদের দ্বারা নির্বাচিত হয়ে ক্ষমতায় আসেন।",
+      "question_en": "When did the Pala Empire rule Bengal?",
+      "answer_en": "The Pala Empire ruled Bengal from 750 to about 1150 CE. Its founder was Gopala, who came to power in 750 after being elected by feudal chiefs.",
+      "source": "https://en.wikipedia.org/wiki/Pala_Empire"
+    },
+    {
+      "id": "history-009",
+      "topic": "পাল সাম্রাজ্যের ধর্ম",
+      "question_bn": "পাল রাজারা কোন ধর্মের পৃষ্ঠপোষক ছিলেন?",
+      "answer_bn": "পাল রাজারা মহাযান ও তান্ত্রিক বৌদ্ধধর্মের পৃষ্ঠপোষক ছিলেন। তারা বিক্রমশীলা ও নালন্দা বৌদ্ধ বিশ্ববিদ্যালয়কে সহায়তা দিতেন এবং শিল্পকলার পৃষ্ঠপোষকতা করতেন।",
+      "question_en": "Which religion did the Pala kings support?",
+      "answer_en": "The Pala kings supported Mahayana and Tantric Buddhism. They supported the Buddhist universities of Vikramashila and Nalanda and patronised the arts.",
+      "source": "https://en.wikipedia.org/wiki/History_of_Bangladesh"
+    },
+    {
+      "id": "history-010",
+      "topic": "ধর্মপাল",
+      "question_bn": "ধর্মপাল কে ছিলেন?",
+      "answer_bn": "ধর্মপাল পাল সাম্রাজ্যের উত্থানের যুগের রাজা ছিলেন। তিনি পালদের প্রভাব উত্তর ভারতের কনৌজ পর্যন্ত বিস্তৃত করেন, যেখানে তিনি তাঁর অনুগত এক রাজাকে সিংহাসনে বসান। সোমপুর মহাবিহার ছিল ধর্মপালের সৃষ্টি।",
+      "question_en": "Who was Dharmapala?",
+      "answer_en": "Dharmapala ruled the Pala Empire in its period of ascendancy. He spread Pala influence into northern India, up to Kanauj, where he placed his own protege on the throne. Somapura Mahavihara was a creation of Dharmapala.",
+      "source": "https://en.banglapedia.org/index.php/Pala_Dynasty"
+    },
+    {
+      "id": "history-011",
+      "topic": "সোমপুর মহাবিহার",
+      "question_bn": "সোমপুর মহাবিহার কী?",
+      "answer_bn": "সোমপুর মহাবিহার (পাহাড়পুর) ভারতীয় উপমহাদেশের সর্ববৃহৎ বৌদ্ধ বিহার। এটি ধর্মপাল নির্মাণ করেন এবং এটি এখন ইউনেস্কো বিশ্ব ঐতিহ্য স্থান।",
+      "question_en": "What is Somapura Mahavihara?",
+      "answer_en": "Somapura Mahavihara at Paharpur is the greatest Buddhist monastery in the Indian subcontinent. It was built by Dharmapala and is now a UNESCO World Heritage Site.",
+      "source": "https://en.wikipedia.org/wiki/Somapura_Mahavihara"
+    },
+    {
+      "id": "history-012",
+      "topic": "অতীশ দীপঙ্কর",
+      "question_bn": "অতীশ দীপঙ্কর কে ছিলেন?",
+      "answer_bn": "অতীশ দীপঙ্কর ছিলেন পাল আমলের একজন প্রভাবশালী বৌদ্ধ পণ্ডিত ও ধর্মপ্রচারক। তিনি বাংলায় জন্মগ্রহণ করেন এবং তিব্বতে বৌদ্ধধর্ম প্রচারে গুরুত্বপূর্ণ ভূমিকা রাখেন।",
+      "question_en": "Who was Atisha Dipankara?",
+      "answer_en": "Atisha Dipankara was one of the most influential Buddhist scholars of the Pala period. He was born in Bengal and played a key role in spreading Buddhism to Tibet.",
+      "source": "https://en.wikipedia.org/wiki/Atisha"
+    },
+    {
+      "id": "history-013",
+      "topic": "সেন বংশ",
+      "question_bn": "সেন বংশ কবে বাংলা শাসন করে?",
+      "answer_bn": "পাল সাম্রাজ্যের পতনের পর হিন্দু সেন বংশ বাংলা শাসন করে। তারা এক শতাব্দীরও বেশি সময় (প্রায় ১০৯৭–১২২৫ খ্রিষ্টাব্দ) শাসন করে। ১২০৪ খ্রিষ্টাব্দে মুহম্মদ বখতিয়ার খলজি সেন রাজ্যকে চূড়ান্ত আঘাত করেন।",
+      "question_en": "When did the Sena dynasty rule Bengal?",
+      "answer_en": "After the fall of the Pala Empire, the Hindu Sena dynasty ruled Bengal for a little over a century (c. 1097–1225). Muhammad Bakhtiyar Khalji gave the final blow to the Sena kingdom in 1204 AD.",
+      "source": "https://en.banglapedia.org/index.php?title=Sena_Dynasty"
+    },
+    {
+      "id": "history-014",
+      "topic": "বখতিয়ার খলজি",
+      "question_bn": "বাংলায় মুসলিম শাসন কবে শুরু হয়?",
+      "answer_bn": "১২০৪ সালে মুহাম্মদ বখতিয়ার খলজির নেতৃত্বে মুসলিম বিজয়ের মাধ্যমে বাংলায় মুসলিম শাসন শুরু হয়। এরপর এ অঞ্চল দিল্লি সালতানাতের অংশ হয়।",
+      "question_en": "When did Muslim rule begin in Bengal?",
+      "answer_en": "Muslim rule in Bengal began with the conquest led by Muhammad Bakhtiyar Khalji in 1204. The region then became part of the Delhi Sultanate.",
+      "source": "https://en.wikipedia.org/wiki/Bangladesh"
+    },
+    {
+      "id": "history-015",
+      "topic": "শাহ জালাল",
+      "question_bn": "শাহ জালাল কে ছিলেন?",
+      "answer_bn": "শাহ জালাল ছিলেন একজন সুফি সাধক ও ধর্মপ্রচারক, যাঁর কার্যক্রমে বাংলায় ইসলাম ছড়িয়ে পড়ে। তিনি সিলেটে বসতি স্থাপন করেন এবং সিলেট তাঁর নামে পরিচিত।",
+      "question_en": "Who was Shah Jalal?",
+      "answer_en": "Shah Jalal was a Sufi saint and missionary whose work helped spread Islam in Bengal. He settled in Sylhet, which is closely associated with his name.",
+      "source": "https://en.banglapedia.org/index.php?title=Shah_Jalal_%28R%29"
+    },
+    {
+      "id": "history-016",
+      "topic": "বাংলা সালতানাত",
+      "question_bn": "বাংলা সালতানাত কবে প্রতিষ্ঠিত হয়?",
+      "answer_bn": "১৩৩৮ সালে ফখরুদ্দিন মোবারক শাহ স্বাধীন বাংলা সালতানাত প্রতিষ্ঠা করেন। তিনি ১৩৩৮ থেকে ১৩৪৯ সাল পর্যন্ত সোনারগাঁওকে রাজধানী করে শাসন করেন এবং বাণিজ্যের পৃষ্ঠপোষকতা করেন।",
+      "question_en": "When was the Bengal Sultanate founded?",
+      "answer_en": "The independent Bengal Sultanate was founded by Fakhruddin Mubarak Shah in 1338, with his capital at Sonargaon. He reigned until 1349 and promoted trade and commerce.",
+      "source": "https://en.banglapedia.org/index.php?title=Fakhruddin_Mubarak_Shah"
+    },
+    {
+      "id": "history-017",
+      "topic": "ইলিয়াস শাহ",
+      "question_bn": "শামসুদ্দিন ইলিয়াস শাহ কে ছিলেন?",
+      "answer_bn": "শামসুদ্দিন ইলিয়াস শাহ ১৩৪২ সালে নিজেকে 'বাংলার শাহ' হিসেবে ঘোষণা করেন। তিনিই প্রথম শাসক যিনি আনুষ্ঠানিকভাবে 'বাংলা' নামটি ব্যবহার করেন।",
+      "question_en": "Who was Shamsuddin Ilyas Shah?",
+      "answer_en": "Shamsuddin Ilyas Shah proclaimed himself the first 'Shah of Bangala' in 1342. He was the first ruler to officially use the name Bangla.",
+      "source": "https://en.wikipedia.org/wiki/Bangladesh"
+    },
+    {
+      "id": "history-018",
+      "topic": "মুঘল বাংলা",
+      "question_bn": "মুঘলরা কবে বাংলা জয় করে?",
+      "answer_bn": "মুঘল সাম্রাজ্য ১৫৭৬ সালে বাংলা জয় করে। অষ্টাদশ শতাব্দীতে বাংলা সুবা সাম্রাজ্যের অন্যতম ধনী প্রদেশে পরিণত হয় এবং একে 'দেশের স্বর্গ' বলা হতো।",
+      "question_en": "When did the Mughals conquer Bengal?",
+      "answer_en": "The Mughal Empire conquered Bengal in 1576. By the 18th century the Bengal Subah had become one of the empire's wealthiest provinces, called the 'Paradise of Countries'.",
+      "source": "https://en.wikipedia.org/wiki/Bangladesh"
+    },
+    {
+      "id": "history-019",
+      "topic": "মসলিন",
+      "question_bn": "বাংলার মসলিন কেন বিখ্যাত ছিল?",
+      "answer_bn": "বাংলার মসলিন ছিল বিশ্ববিখ্যাত সূক্ষ্ম সুতি কাপড়। মুঘল আমলে বাংলা সুতি বস্ত্র, রেশম ও জাহাজ নির্মাণের প্রধান রপ্তানিকারক ছিল।",
+      "question_en": "Why was Bengal's muslin famous?",
+      "answer_en": "Bengal's muslin was a world-famous fine cotton textile. In the Mughal period Bengal was a major exporter of cotton textiles, silk and ships.",
+      "source": "https://en.wikipedia.org/wiki/Bangladesh"
+    },
+    {
+      "id": "history-020",
+      "topic": "নবাব",
+      "question_bn": "বাংলার নবাবরা কারা ছিলেন?",
+      "answer_bn": "মুঘল সাম্রাজ্যের পতনের পর ১৭১৭ সালে মুর্শিদ কুলি খান বাংলার নবাব হিসেবে স্বাধীনভাবে শাসন শুরু করেন। শেষ স্বাধীন নবাব ছিলেন সিরাজ-উদ-দৌলা।",
+      "question_en": "Who were the Nawabs of Bengal?",
+      "answer_en": "After the decline of the Mughal Empire, Murshid Quli Khan founded the Nawabs of Bengal in 1717 and ruled semi-independently. The last independent Nawab was Siraj-ud-Daulah.",
+      "source": "https://en.wikipedia.org/wiki/Bangladesh"
+    },
+    {
+      "id": "history-021",
+      "topic": "পলাশীর যুদ্ধ",
+      "question_bn": "পলাশীর যুদ্ধ কবে হয় এবং এর ফল কী?",
+      "answer_bn": "১৭৫৭ সালের ২৩ জুন পলাশীর যুদ্ধে ব্রিটিশ ইস্ট ইন্ডিয়া কোম্পানি নবাব সিরাজ-উদ-দৌলাকে পরাজিত করে। এই যুদ্ধের মাধ্যমে বাংলায় ব্রিটিশ ঔপনিবেশিক শাসন শুরু হয়।",
+      "question_en": "When was the Battle of Plassey and what was its result?",
+      "answer_en": "On 23 June 1757 the British East India Company defeated Nawab Siraj-ud-Daulah at the Battle of Plassey. This battle began British colonial rule in Bengal.",
+      "source": "https://en.wikipedia.org/wiki/Bangladesh"
+    },
+    {
+      "id": "history-022",
+      "topic": "দিওয়ানি",
+      "question_bn": "দিওয়ানি অধিকার কী ছিল?",
+      "answer_bn": "১৭৬৫ সালে মুঘল সম্রাট শাহ আলম ইস্ট ইন্ডিয়া কোম্পানিকে দিওয়ানি অধিকার দেন, অর্থাৎ বাংলা, বিহার ও উড়িষ্যা থেকে রাজস্ব আদায়ের অধিকার। এতে কোম্পানির প্রশাসনিক নিয়ন্ত্রণ আরও দৃঢ় হয়।",
+      "question_en": "What was the Diwani right?",
+      "answer_en": "In 1765 the Mughal emperor Shah Alam II granted the East India Company the diwani, the right to collect revenue from Bengal, Bihar and Orissa. This strengthened the Company's control.",
+      "source": "https://en.banglapedia.org/index.php?title=Diwani"
+    },
+    {
+      "id": "history-023",
+      "topic": "১৭৭০ সালের দুর্ভিক্ষ",
+      "question_bn": "১৭৭০ সালের বাংলার দুর্ভিক্ষ কত ভয়াবহ ছিল?",
+      "answer_bn": "১৭৭০ সালের মহাদুর্ভিক্ষে প্রায় এক থেকে এক কোটি মানুষ মারা যায়, যা বাংলা প্রেসিডেন্সির মোট জনসংখ্যার এক-তৃতীয়াংশ পর্যন্ত ছিল।",
+      "question_en": "How terrible was the Bengal famine of 1770?",
+      "answer_en": "In the Great Bengal famine of 1770 between one and ten million people died, up to one-third of the total population of the Bengal Presidency.",
+      "source": "https://en.wikipedia.org/wiki/Bangladesh"
+    },
+    {
+      "id": "history-024",
+      "topic": "১৯৪৩ সালের দুর্ভিক্ষ",
+      "question_bn": "১৯৪৩ সালের বাংলার দুর্ভিক্ষ সম্পর্কে কী জানা যায়?",
+      "answer_bn": "১৯৪৩ সালের দুর্ভিক্ষ দ্বিতীয় বিশ্বযুদ্ধের সময় ব্রিটিশ ভারতের বাংলা প্রদেশে দেখা দেয়। এতে আনুমানিক আট লাখ থেকে ৩৮ লাখ মানুষ মারা যায়।",
+      "question_en": "What is known about the Bengal famine of 1943?",
+      "answer_en": "The Bengal famine of 1943 struck during World War II in the Bengal Province of British India. An estimated 800,000 to 3.8 million people died.",
+      "source": "https://en.wikipedia.org/wiki/Bengal_famine_of_1943"
+    },
+    {
+      "id": "history-025",
+      "topic": "দেশভাগ ১৯৪৭",
+      "question_bn": "১৯৪৭ সালে বাংলা কীভাবে ভাগ হয়?",
+      "answer_bn": "১৯৪৭ সালের ১৫ আগস্ট ভারত ভাগের সময় র্যাডক্লিফ লাইনের মাধ্যমে বাংলা ভাগ হয়। পূর্ব বাংলা নবগঠিত পাকিস্তানের পূর্বাঞ্চল হয় এবং পশ্চিম বাংলা ভারতের অংশ হয়।",
+      "question_en": "How was Bengal partitioned in 1947?",
+      "answer_en": "On 15 August 1947, during the Partition of India, Bengal was divided by the Radcliffe Line. East Bengal became the eastern wing of the new Pakistan, and West Bengal became part of India.",
+      "source": "https://en.wikipedia.org/wiki/Bangladesh"
+    },
+    {
+      "id": "history-026",
+      "topic": "পূর্ব পাকিস্তান",
+      "question_bn": "পূর্ব বাংলা কবে পূর্ব পাকিস্তান নাম পায়?",
+      "answer_bn": "১৯৫৬ সালে পূর্ব বাংলা 'পূর্ব পাকিস্তান' নামে পরিচিত হয়। এর আগে ১৯৪৭ সাল থেকে এটি পূর্ব বাংলা নামে পাকিস্তানের অংশ ছিল।",
+      "question_en": "When did East Bengal become East Pakistan?",
+      "answer_en": "In 1956 East Bengal was renamed East Pakistan. From 1947 it had been part of Pakistan as East Bengal.",
+      "source": "https://en.wikipedia.org/wiki/East_Pakistan"
+    },
+    {
+      "id": "history-027",
+      "topic": "ভাষা আন্দোলন",
+      "question_bn": "ভাষা আন্দোলন কী ছিল?",
+      "answer_bn": "ভাষা আন্দোলন ছিল ১৯৪৮ থেকে ১৯৫২ সাল পর্যন্ত পূর্ব বাংলায় বাংলাকে রাষ্ট্রভাষা করার দাবিতে সংগঠিত আন্দোলন। ১৯৪৮ সালে জিন্নাহ ঘোষণা করেন 'উর্দুই হবে পাকিস্তানের একমাত্র রাষ্ট্রভাষা', যার বিরুদ্ধে বাঙালিরা প্রতিবাদ করে।",
+      "question_en": "What was the Language Movement?",
+      "answer_en": "The Language Movement was the 1948-1952 movement in East Bengal demanding Bengali as a state language. In 1948 Jinnah declared Urdu would be Pakistan's only state language, which Bengalis protested.",
+      "source": "https://en.banglapedia.org/index.php?title=Language_Movement"
+    },
+    {
+      "id": "history-028",
+      "topic": "২১ ফেব্রুয়ারি ১৯৫২",
+      "question_bn": "২১ ফেব্রুয়ারি ১৯৫২ সালে কী ঘটেছিল?",
+      "answer_bn": "১৯৫২ সালের ২১ ফেব্রুয়ারি ঢাকায় ভাষার দাবিতে মিছিলরত ছাত্র-জনতার ওপর পুলিশ গুলি চালায়। এতে সালাম, বরকত, রফিক, জব্বার, শফিউরসহ কয়েকজন শহীদ হন।",
+      "question_en": "What happened on 21 February 1952?",
+      "answer_en": "On 21 February 1952 police fired on students and civilians protesting in Dhaka for Bengali as a state language. Salam, Barkat, Rafiq, Jabbar and Shafiur were among those killed.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE_%E0%A6%AD%E0%A6%BE%E0%A6%B7%E0%A6%BE_%E0%A6%86%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8B%E0%A6%B2%E0%A6%A8"
+    },
+    {
+      "id": "history-029",
+      "topic": "শহীদ মিনার",
+      "question_bn": "শহীদ মিনার কেন নির্মিত হয়?",
+      "answer_bn": "১৯৫২ সালের ভাষা শহীদদের স্মরণে ঢাকায় শহীদ মিনার নির্মিত হয়। প্রতি বছর ২১ ফেব্রুয়ারি সেখানে শহীদ দিবস পালনের অনুষ্ঠান হয়।",
+      "question_en": "Why was the Shaheed Minar built?",
+      "answer_en": "The Shaheed Minar in Dhaka was built in memory of the language martyrs of 1952. Every year on 21 February, activities are held there to mark Martyrs' Day.",
+      "source": "https://en.wikipedia.org/wiki/Shaheed_Minar,_Dhaka"
+    },
+    {
+      "id": "history-030",
+      "topic": "আন্তর্জাতিক মাতৃভাষা দিবস",
+      "question_bn": "২১ ফেব্রুয়ারি আন্তর্জাতিক মাতৃভাষা দিবস হলো কীভাবে?",
+      "answer_bn": "ভাষা শহীদদের স্মরণে ইউনেস্কো ১৯৯৯ সালের নভেম্বরে ২১ ফেব্রুয়ারিকে আন্তর্জাতিক মাতৃভাষা দিবস হিসেবে ঘোষণা করে। এখন সারা বিশ্বে এই দিনটি পালিত হয়।",
+      "question_en": "How did 21 February become International Mother Language Day?",
+      "answer_en": "In memory of the language martyrs, UNESCO declared 21 February International Mother Language Day in November 1999. It is now observed around the world.",
+      "source": "https://en.banglapedia.org/index.php?title=International_Mother_Language_Day"
+    },
+    {
+      "id": "history-031",
+      "topic": "যুক্তফ্রন্ট ১৯৫৪",
+      "question_bn": "১৯৫৪ সালের যুক্তফ্রন্ট নির্বাচন কী ছিল?",
+      "answer_bn": "১৯৫৪ সালের প্রাদেশিক নির্বাচনে যুক্তফ্রন্ট মুসলিম লীগকে বিপুল ব্যবধানে পরাজিত করে — মুসলিম লীগ ৩৯০ আসনের মধ্যে মাত্র ৭টি পায়।",
+      "question_en": "What was the 1954 United Front election?",
+      "answer_en": "In the 1954 provincial election the United Front defeated the Muslim League by a huge margin — the League won only 7 of the 390 seats.",
+      "source": "https://en.wikipedia.org/wiki/History_of_Bangladesh"
+    },
+    {
+      "id": "history-032",
+      "topic": "ছয় দফা",
+      "question_bn": "ছয় দফা কী ছিল?",
+      "answer_bn": "১৯৬৬ সালে শেখ মুজিবুর রহমান ছয় দফা দাবি পেশ করেন, যাতে পূর্ব পাকিস্তানের স্বায়ত্তশাসনের দাবি ছিল। এটি বাংলাদেশের স্বাধীনতা আন্দোলনের মাইলফলক হিসেবে বিবেচিত হয়।",
+      "question_en": "What was the Six-Point Movement?",
+      "answer_en": "In 1966 Sheikh Mujibur Rahman presented the Six Points, demanding autonomy for East Pakistan. It is considered a milestone of the independence movement.",
+      "source": "https://en.wikipedia.org/wiki/History_of_Bangladesh"
+    },
+    {
+      "id": "history-033",
+      "topic": "১৯৬৯ গণঅভ্যুত্থান",
+      "question_bn": "১৯৬৯ সালের গণঅভ্যুত্থান কী ছিল?",
+      "answer_bn": "১৯৬৯ সালের গণঅভ্যুত্থান ছিল আইয়ুব খানের শাসনের বিরুদ্ধে পূর্ব পাকিস্তানে ছাত্র-জনতার ব্যাপক আন্দোলন। এই আন্দোলনের ফলে আইয়ুব খান ক্ষমতা ছাড়তে বাধ্য হন।",
+      "question_en": "What was the 1969 mass uprising?",
+      "answer_en": "The 1969 mass uprising was a large student and popular movement in East Pakistan against Ayub Khan's rule. It forced Ayub Khan to step down.",
+      "source": "https://en.wikipedia.org/wiki/Bangladesh"
+    },
+    {
+      "id": "history-034",
+      "topic": "১৯৭০ নির্বাচন",
+      "question_bn": "১৯৭০ সালের নির্বাচনে কী হয়েছিল?",
+      "answer_bn": "১৯৭০ সালের সাধারণ নির্বাচনে আওয়ামী লীগ পাকিস্তানের জাতীয় পরিষদে সংখ্যাগরিষ্ঠতা অর্জন করে। কিন্তু পশ্চিম পাকিস্তানের শাসকগোষ্ঠী ক্ষমতা হস্তান্তর করতে অস্বীকার করে, যা স্বাধীনতা সংগ্রামের পথ তৈরি করে।",
+      "question_en": "What happened in the 1970 election?",
+      "answer_en": "In the 1970 general election the Awami League won a majority in Pakistan's National Assembly. The West Pakistani rulers refused to hand over power, which paved the way for the independence struggle.",
+      "source": "https://en.wikipedia.org/wiki/Bangladesh_Liberation_War"
+    },
+    {
+      "id": "history-035",
+      "topic": "১৯৭০ ঘূর্ণিঝড়",
+      "question_bn": "১৯৭০ সালের ভোলা ঘূর্ণিঝড় কত ভয়াবহ ছিল?",
+      "answer_bn": "১৯৭০ সালের ভোলা ঘূর্ণিঝড় পূর্ব পাকিস্তানের উপকূলে আঘাত হানে এবং লক্ষ লক্ষ মানুষের মৃত্যু ঘটে। পাকিস্তান সরকারের ত্রাণ কার্যক্রমের ব্যর্থতা পূর্ব বাংলার মানুষের ক্ষোভ আরও বাড়িয়ে দেয়।",
+      "question_en": "How devastating was the 1970 Bhola cyclone?",
+      "answer_en": "The 1970 Bhola cyclone struck the coast of East Pakistan and killed hundreds of thousands of people. The Pakistan government's failed relief effort deepened anger in East Bengal.",
+      "source": "https://en.wikipedia.org/wiki/Bangladesh_Liberation_War"
+    },
+    {
+      "id": "history-036",
+      "topic": "৭ মার্চের ভাষণ",
+      "question_bn": "৭ মার্চের ভাষণ কেন গুরুত্বপূর্ণ?",
+      "answer_bn": "১৯৭১ সালের ৭ মার্চ ঢাকার রেসকোর্স ময়দানে শেখ মুজিবুর রহমান ঐতিহাসিক ভাষণ দেন। তিনি বলেন, 'এবারের সংগ্রাম আমাদের মুক্তির সংগ্রাম, এবারের সংগ্রাম স্বাধীনতার সংগ্রাম।' এই ভাষণ স্বাধীনতা সংগ্রামে জনগণকে উদ্বুদ্ধ করে।",
+      "question_en": "Why is the 7 March speech important?",
+      "answer_en": "On 7 March 1971 Sheikh Mujibur Rahman gave his historic speech at the Racecourse ground in Dhaka, declaring 'This time the struggle is for our freedom, this time the struggle is for our independence.' It inspired the people for the liberation struggle.",
+      "source": "https://en.wikipedia.org/wiki/7_March_Speech_of_Sheikh_Mujibur_Rahman"
+    },
+    {
+      "id": "history-037",
+      "topic": "অপারেশন সার্চলাইট",
+      "question_bn": "অপারেশন সার্চলাইট কী ছিল?",
+      "answer_bn": "১৯৭১ সালের ২৫ মার্চ রাতে পাকিস্তানি সেনাবাহিনী অপারেশন সার্চলাইট নামে ঢাকাসহ সারা পূর্ব পাকিস্তানে বাঙালিদের ওপর নৃশংস হামলা চালায়। এই হামলার মাধ্যমেই মুক্তিযুদ্ধ শুরু হয়।",
+      "question_en": "What was Operation Searchlight?",
+      "answer_en": "On the night of 25 March 1971 the Pakistani army launched Operation Searchlight, a brutal crackdown on Bengalis in Dhaka and across East Pakistan. This attack started the Liberation War.",
+      "source": "https://en.banglapedia.org/index.php?title=Operation_Searchlight"
+    },
+    {
+      "id": "history-038",
+      "topic": "স্বাধীনতার ঘোষণা",
+      "question_bn": "বাংলাদেশের স্বাধীনতা কবে ঘোষণা করা হয়?",
+      "answer_bn": "১৯৭১ সালের ২৬ মার্চ শেখ মুজিবুর রহমান বাংলাদেশের স্বাধীনতা ঘোষণা করেন। এজন্য ২৬ মার্চ বাংলাদেশের স্বাধীনতা দিবস হিসেবে পালিত হয়।",
+      "question_en": "When was Bangladesh's independence declared?",
+      "answer_en": "Sheikh Mujibur Rahman declared the independence of Bangladesh on 26 March 1971. That is why 26 March is observed as Independence Day.",
+      "source": "https://en.wikipedia.org/wiki/Bangladesh_Liberation_War"
+    },
+    {
+      "id": "history-039",
+      "topic": "মুজিবনগর সরকার",
+      "question_bn": "মুজিবনগর সরকার কী ছিল?",
+      "answer_bn": "১৯৭১ সালের ১০ এপ্রিল মুজিবনগরে বাংলাদেশের অস্থায়ী সরকার গঠিত হয়। সৈয়দ নজরুল ইসলাম অস্থায়ী রাষ্ট্রপতি এবং তাজউদ্দীন আহমদ প্রধানমন্ত্রী হন। এই সরকার মুক্তিযুদ্ধ পরিচালনা করে।",
+      "question_en": "What was the Mujibnagar Government?",
+      "answer_en": "On 10 April 1971 the provisional government of Bangladesh was formed at Mujibnagar. Syed Nazrul Islam became acting President and Tajuddin Ahmad Prime Minister. This government led the Liberation War.",
+      "source": "https://en.banglapedia.org/index.php?title=Mujibnagar_Government"
+    },
+    {
+      "id": "history-040",
+      "topic": "মুক্তিবাহিনী",
+      "question_bn": "মুক্তিবাহিনী কারা ছিল?",
+      "answer_bn": "মুক্তিবাহিনী ছিল বাঙালি সৈনিক, আধাসামরিক বাহিনী ও সাধারণ মানুষের সমন্বয়ে গঠিত গেরিলা প্রতিরোধ বাহিনী। এর প্রধান সেনাপতি ছিলেন এম এ জি ওসমানী।",
+      "question_en": "Who were the Mukti Bahini?",
+      "answer_en": "The Mukti Bahini was a guerrilla resistance force formed by Bengali soldiers, paramilitary personnel and civilians. Its commander-in-chief was M. A. G. Osmani.",
+      "source": "https://en.wikipedia.org/wiki/Mukti_Bahini"
+    },
+    {
+      "id": "history-041",
+      "topic": "মুক্তিযুদ্ধের সময়কাল",
+      "question_bn": "মুক্তিযুদ্ধ কতদিন চলেছিল?",
+      "answer_bn": "মুক্তিযুদ্ধ ১৯৭১ সালের ২৬ মার্চ থেকে ১৬ ডিসেম্বর পর্যন্ত চলে, প্রায় নয় মাস। এই যুদ্ধে প্রায় এক কোটি মানুষ ভারতে শরণার্থী হিসেবে আশ্রয় নেয় এবং তিন কোটি মানুষ অভ্যন্তরীণভাবে বাস্তুচ্যুত হয়।",
+      "question_en": "How long did the Liberation War last?",
+      "answer_en": "The Liberation War lasted from 26 March to 16 December 1971, about nine months. Around 10 million people fled to India as refugees and 30 million were internally displaced.",
+      "source": "https://en.wikipedia.org/wiki/Bangladesh_Liberation_War"
+    },
+    {
+      "id": "history-042",
+      "topic": "বিজয় দিবস",
+      "question_bn": "বিজয় দিবস কবে পালিত হয়?",
+      "answer_bn": "১৯৭১ সালের ১৬ ডিসেম্বর পাকিস্তানি বাহিনী ঢাকায় আত্মসমর্পণ করে। এই দিনটি বাংলাদেশের বিজয় দিবস হিসেবে পালিত হয়।",
+      "question_en": "When is Victory Day observed?",
+      "answer_en": "On 16 December 1971 the Pakistani forces surrendered in Dhaka. This day is observed as Victory Day in Bangladesh.",
+      "source": "https://en.wikipedia.org/wiki/Bangladesh_Liberation_War"
+    },
+    {
+      "id": "history-043",
+      "topic": "আত্মসমর্পণ ১৯৭১",
+      "question_bn": "১৯৭১ সালের আত্মসমর্পণ কেন ঐতিহাসিক?",
+      "answer_bn": "১৯৭১ সালের ১৬ ডিসেম্বর প্রায় ৯৩ হাজার পাকিস্তানি সৈন্য ঢাকায় আত্মসমর্পণ করে। এটি দ্বিতীয় বিশ্বযুদ্ধের পর সবচেয়ে বড় সৈন্য আত্মসমর্পণের ঘটনা হিসেবে বিবেচিত হয়।",
+      "question_en": "Why is the 1971 surrender historic?",
+      "answer_en": "On 16 December 1971 about 93,000 Pakistani troops surrendered in Dhaka. It remains the largest surrender of armed personnel since the Second World War.",
+      "source": "https://en.wikipedia.org/wiki/Bangladesh_Liberation_War"
+    },
+    {
+      "id": "history-044",
+      "topic": "বুদ্ধিজীবী হত্যা",
+      "question_bn": "শহীদ বুদ্ধিজীবী দিবস কবে?",
+      "answer_bn": "১৯৭১ সালের ১৪ ডিসেম্বর পাকিস্তানি বাহিনী ও তাদের সহযোগীরা ঢাকার বহু শিক্ষক, চিকিৎসক, সাংবাদিক ও বুদ্ধিজীবীকে হত্যা করে। এই দিনটি শহীদ বুদ্ধিজীবী দিবস হিসেবে পালিত হয়।",
+      "question_en": "When is Martyred Intellectuals Day?",
+      "answer_en": "On 14 December 1971 Pakistani forces and their collaborators killed many teachers, doctors, journalists and intellectuals in Dhaka. The day is observed as Martyred Intellectuals Day.",
+      "source": "https://en.wikipedia.org/wiki/Martyred_Intellectuals_Day"
+    },
+    {
+      "id": "history-045",
+      "topic": "মুক্তিযুদ্ধে নারী",
+      "question_bn": "মুক্তিযুদ্ধে নারীদের ভূমিকা কী ছিল?",
+      "answer_bn": "মুক্তিযুদ্ধে নারীরা গৌরবোজ্জ্বল ভূমিকা পালন করেন। অনেকে মুক্তিযোদ্ধাদের শিবিরে যোগ দিয়ে পুরুষদের পাশাপাশি গেরিলা যুদ্ধ ও অস্ত্র চালনার প্রশিক্ষণ নেন। তারামন (বীর প্রতীক), কাঁকন বিবি ও রহিমা বেগমের মতো নারীরা সরাসরি যুদ্ধক্ষেত্রে লড়াই করেন। আরও অনেকে আহত যোদ্ধাদের সেবা করেন, যোদ্ধাদের আশ্রয় ও আতিথ্য দেন এবং তাঁদের জন্য অর্থ, কাপড় ও ওষুধ সংগ্রহ করেন। প্রায় দুই লাখ নারী শত্রুবাহিনীর হাতে ধর্ষণের শিকার হন; মুক্তিযুদ্ধে তাঁদের ভূমিকার স্বীকৃতিস্বরূপ সরকার পরে তাঁদের 'বীরাঙ্গনা' বা বীর নারী ঘোষণা করে।",
+      "question_en": "What was the role of women in the Liberation War?",
+      "answer_en": "Women played glorious roles in the War of Liberation. Many joined the freedom fighters' camps and took training alongside men in guerilla fighting and the use of weapons. Women like Taraman (Bir Pratik), Kakan Bibi and Rahima Begum fought directly in the field. Many others nursed the wounded fighters, gave shelter, hospitality and care to fighters, and collected money, clothes and medicines for freedom fighters. About two hundred thousand women were raped by the enemy forces, and in recognition of their role in the war the government later declared them Birangana, or heroines.",
+      "source": "https://en.banglapedia.org/index.php?title=Women"
+    },
+    {
+      "id": "history-046",
+      "topic": "বীরশ্রেষ্ঠ",
+      "question_bn": "বীরশ্রেষ্ঠ কারা?",
+      "answer_bn": "বীরশ্রেষ্ঠ বাংলাদেশের সর্বোচ্চ সামরিক সম্মান। মুক্তিযুদ্ধে অসামান্য বীরত্বের জন্য সাতজনকে এই উপাধি দেওয়া হয়, যাঁদের মধ্যে মতিউর রহমান, হামিদুর রহমান ও মোস্তফা কামাল অন্যতম।",
+      "question_en": "Who are the Bir Sreshtho?",
+      "answer_en": "Bir Sreshtho is Bangladesh's highest military honour. Seven people received it for outstanding bravery in the Liberation War, including Matiur Rahman, Hamidur Rahman and Mostafa Kamal.",
+      "source": "https://en.wikipedia.org/wiki/Bir_Sreshtho"
+    },
+    {
+      "id": "history-047",
+      "topic": "ভারতের সহায়তা",
+      "question_bn": "মুক্তিযুদ্ধে ভারত কী ভূমিকা রাখে?",
+      "answer_bn": "ভারত প্রায় এক কোটি শরণার্থীকে আশ্রয় দেয় এবং মুক্তিবাহিনীকে প্রশিক্ষণ ও অস্ত্র দিয়ে সহায়তা করে। ১৯৭১ সালের ৩ ডিসেম্বর ভারত সরাসরি যুদ্ধে যোগ দেয় এবং ১৬ ডিসেম্বর যৌথ বাহিনীর কাছে পাকিস্তান আত্মসমর্পণ করে।",
+      "question_en": "What role did India play in the Liberation War?",
+      "answer_en": "India sheltered about 10 million refugees and gave training and arms to the Mukti Bahini. On 3 December 1971 India joined the war directly, and on 16 December Pakistan surrendered to the joint forces.",
+      "source": "https://en.wikipedia.org/wiki/Bangladesh_Liberation_War"
+    },
+    {
+      "id": "history-048",
+      "topic": "স্বাধীনতার পর মুজিব",
+      "question_bn": "স্বাধীনতার পর শেখ মুজিবুর রহমান কী করেন?",
+      "answer_bn": "স্বাধীনতার পর শেখ মুজিবুর রহমান দেশের প্রথম নেতা হিসেবে যুদ্ধবিধ্বস্ত দেশ পুনর্গঠন শুরু করেন। ১৯৭২ সালে সংবিধান প্রণীত হয়। ১৯৭৫ সালের ১৫ আগস্ট তিনি সপরিবারে হত্যার শিকার হন।",
+      "question_en": "What did Sheikh Mujibur Rahman do after independence?",
+      "answer_en": "After independence Sheikh Mujibur Rahman led the rebuilding of the war-torn country. The Constitution was adopted in 1972. He was assassinated with his family on 15 August 1975.",
+      "source": "https://en.wikipedia.org/wiki/Sheikh_Mujibur_Rahman"
+    },
+    {
+      "id": "history-049",
+      "topic": "১৯৭৫ পরবর্তী সময়",
+      "question_bn": "১৯৭৫ সালের পর বাংলাদেশের রাজনীতি কেমন ছিল?",
+      "answer_bn": "১৯৭৫ সালের পর বাংলাদেশে সামরিক শাসন ও রাজনৈতিক অস্থিরতা দেখা দেয়। জিয়াউর রহমান ক্ষমতায় আসেন এবং ১৯৮১ সালে তাঁকে হত্যা করা হয়। এরপর ১৯৮২ থেকে ১৯৯০ সাল পর্যন্ত হুসেইন মুহাম্মদ এরশাদ শাসন করেন।",
+      "question_en": "What was politics like after 1975?",
+      "answer_en": "After 1975 Bangladesh saw military rule and political instability. Ziaur Rahman came to power and was assassinated in 1981. Hussain Muhammad Ershad then ruled from 1982 to 1990.",
+      "source": "https://en.wikipedia.org/wiki/Hussain_Muhammad_Ershad"
+    },
+    {
+      "id": "history-050",
+      "topic": "১৯৯০ গণঅভ্যুত্থান",
+      "question_bn": "১৯৯০ সালের গণঅভ্যুত্থান কী ছিল?",
+      "answer_bn": "১৯৯০ সালের গণঅভ্যুত্থানে ছাত্র-জনতার আন্দোলনের মুখে হুসেইন মুহাম্মদ এরশাদের সামরিক শাসনের পতন ঘটে। এরপর ১৯৯১ সালে সংসদীয় গণতন্ত্র পুনঃপ্রতিষ্ঠিত হয়।",
+      "question_en": "What was the 1990 mass uprising?",
+      "answer_en": "In the 1990 mass uprising, a student and popular movement brought down Hussain Muhammad Ershad's military rule. Parliamentary democracy was restored in 1991.",
+      "source": "https://en.wikipedia.org/wiki/Bangladesh"
+    },
+    {
+      "id": "history-051",
+      "topic": "জাতিসংঘ স্বীকৃতি",
+      "question_bn": "বাংলাদেশ কবে জাতিসংঘের সদস্য হয়?",
+      "answer_bn": "১৯৭৪ সালের ১৭ সেপ্টেম্বর বাংলাদেশ জাতিসংঘের সদস্য হয়। ১৯৭২ সালে সদস্যপদের জন্য বাংলাদেশের আবেদন চীনের ভেটোর কারণে ব্যর্থ হয়েছিল।",
+      "question_en": "When did Bangladesh join the United Nations?",
+      "answer_en": "Bangladesh became a member of the United Nations on 17 September 1974. Its bid for membership in 1972 had failed due to China's veto.",
+      "source": "https://en.wikipedia.org/wiki/Bangladesh_and_the_United_Nations"
+    },
+    {
+      "id": "history-052",
+      "topic": "শান্তিরক্ষী",
+      "question_bn": "বাংলাদেশ জাতিসংঘ শান্তিরক্ষায় কী ভূমিকা রাখে?",
+      "answer_bn": "বাংলাদেশ জাতিসংঘ শান্তিরক্ষা অভিযানে বিশ্বের অন্যতম বৃহৎ সৈন্য প্রেরণকারী দেশ। বাংলাদেশি শান্তিরক্ষীরা বিশ্বের বিভিন্ন দেশে শান্তি প্রতিষ্ঠায় কাজ করেন।",
+      "question_en": "What is Bangladesh's role in UN peacekeeping?",
+      "answer_en": "Bangladesh is one of the largest contributors of troops to United Nations peacekeeping operations. Bangladeshi peacekeepers serve in many countries around the world.",
+      "source": "https://en.wikipedia.org/wiki/Bangladesh"
+    },
+    {
+      "id": "history-053",
+      "topic": "তত্ত্বাবধায়ক সরকার",
+      "question_bn": "তত্ত্বাবধায়ক সরকার ব্যবস্থা কী ছিল?",
+      "answer_bn": "১৯৯৬ সালে ত্রয়োদশ সংশোধনীর মাধ্যমে নির্বাচনকালীন নির্দলীয় তত্ত্বাবধায়ক সরকার ব্যবস্থা চালু হয়। ২০১১ সালে পঞ্চদশ সংশোধনীতে এটি বাতিল করা হয়।",
+      "question_en": "What was the caretaker government system?",
+      "answer_en": "The non-party caretaker government system for elections was introduced by the Thirteenth Amendment in 1996. It was abolished by the Fifteenth Amendment in 2011.",
+      "source": "https://en.wikipedia.org/wiki/Government_of_Bangladesh"
+    },
+    {
+      "id": "history-054",
+      "topic": "২০২৪ গণঅভ্যুত্থান",
+      "question_bn": "২০২৪ সালে বাংলাদেশে কী ঘটেছিল?",
+      "answer_bn": "২০২৪ সালে ছাত্র-জনতার ব্যাপক আন্দোলনের মুখে শেখ হাসিনার সরকারের পতন ঘটে। তিনি ১৫ বছরের বেশি সময় ক্ষমতায় ছিলেন। এরপর অন্তর্বর্তী সরকার গঠিত হয়।",
+      "question_en": "What happened in Bangladesh in 2024?",
+      "answer_en": "In 2024 a mass student and popular uprising brought down the government of Sheikh Hasina, who had ruled for more than 15 years. An interim government was then formed.",
+      "source": "https://en.wikipedia.org/wiki/July_Uprising"
+    },
+    {
+      "id": "history-055",
+      "topic": "আগরতলা মামলা",
+      "question_bn": "আগরতলা ষড়যন্ত্র মামলা কী ছিল?",
+      "answer_bn": "১৯৬৮ সালে পাকিস্তান সরকার শেখ মুজিবুর রহমানসহ ৩৫ জনের বিরুদ্ধে আগরতলা ষড়যন্ত্র মামলা করে। পূর্ব পাকিস্তানে গণআন্দোলনের মুখে সরকার মামলা প্রত্যাহার করতে বাধ্য হয়।",
+      "question_en": "What was the Agartala Conspiracy Case?",
+      "answer_en": "In 1968 the Pakistan government charged Sheikh Mujibur Rahman and 34 others in the Agartala Conspiracy Case. In the face of a mass movement in East Pakistan, the government was compelled to withdraw the case.",
+      "source": "https://en.banglapedia.org/index.php?title=Agartala_Conspiracy_Case"
+    },
+    {
+      "id": "history-056",
+      "topic": "এগারো দফা",
+      "question_bn": "এগারো দফা কী ছিল?",
+      "answer_bn": "এগারো দফা ছিল ছয় দফা আন্দোলনের ভিত্তিতে ছাত্রদের নেতৃত্বে তৈরি একটি দাবিনামা। এতে ছাত্রদের শিক্ষা ও গণতান্ত্রিক অধিকারের দাবি ছিল এবং এই আন্দোলন ১৯৬৯ সালের গণঅভ্যুত্থানে পরিণতি পায়।",
+      "question_en": "What were the Eleven Points?",
+      "answer_en": "The Eleven Points were a charter of demands led by students, based on the Six Points movement. They included student and democratic rights, and the movement culminated in the 1969 mass uprising.",
+      "source": "https://en.banglapedia.org/index.php?title=Eleven_Points_Programme"
+    },
+    {
+      "id": "history-057",
+      "topic": "ভাষা শহীদদের নাম",
+      "question_bn": "ভাষা শহীদদের মধ্যে কারা ছিলেন?",
+      "answer_bn": "১৯৫২ সালের ২১ ফেব্রুয়ারি পুলিশের গুলিতে শহীদ হন আবুল বরকত, রফিকউদ্দিন আহমদ ও আবদুল জব্বার; সেদিন গুলিবিদ্ধ আবদুস সালাম আঘাতের কারণে মারা যান ৭ এপ্রিল ১৯৫২; আর পরদিন ২২ ফেব্রুয়ারি গুলিতে শহীদ হন শফিউর রহমান। তাঁদের স্মরণে শহীদ মিনার নির্মিত হয়।",
+      "question_en": "Who were the language martyrs?",
+      "answer_en": "Abul Barkat, Rafiq Uddin Ahmed and Abdul Jabbar were killed in police firing on 21 February 1952; Abdus Salam, wounded that day, died of his injuries on 7 April 1952; Shafiur Rahman was shot dead the next day, 22 February. The Shaheed Minar was built in their memory.",
+      "source": "https://en.banglapedia.org/index.php/Language_Movement"
+    },
+    {
+      "id": "history-058",
+      "topic": "বাংলা একাডেমি",
+      "question_bn": "বাংলা একাডেমি কবে প্রতিষ্ঠিত হয়?",
+      "answer_bn": "ভাষা আন্দোলনের চেতনায় ১৯৫৫ সালে বাংলা একাডেমি প্রতিষ্ঠিত হয়। এটি বাংলা ভাষা, সাহিত্য ও সংস্কৃতি গবেষণা ও প্রচারের প্রধান প্রতিষ্ঠান। প্রতি বছর এখানে অমর একুশে বইমেলা হয়।",
+      "question_en": "When was Bangla Academy founded?",
+      "answer_en": "Bangla Academy was founded in 1955, inspired by the Language Movement. It is the main institution for research and promotion of Bengali language, literature and culture, and hosts the Ekushey Book Fair.",
+      "source": "https://en.wikipedia.org/wiki/Bangla_Academy"
+    },
+    {
+      "id": "history-059",
+      "topic": "অমর একুশে বইমেলা",
+      "question_bn": "অমর একুশে বইমেলা কী?",
+      "answer_bn": "অমর একুশে বইমেলা প্রতি বছর ফেব্রুয়ারি মাসে ঢাকায় বাংলা একাডেমি প্রাঙ্গণে অনুষ্ঠিত হয়। এটি ভাষা শহীদদের স্মরণে আয়োজিত বাংলাদেশের বৃহত্তম বইমেলা।",
+      "question_en": "What is the Amar Ekushey Book Fair?",
+      "answer_en": "The Amar Ekushey Book Fair is held every February at the Bangla Academy premises in Dhaka. It is Bangladesh's largest book fair, held in memory of the language martyrs.",
+      "source": "https://en.wikipedia.org/wiki/Ekushey_Book_Fair"
+    },
+    {
+      "id": "history-060",
+      "topic": "বঙ্গবন্ধু উপাধি",
+      "question_bn": "শেখ মুজিবুর রহমান 'বঙ্গবন্ধু' উপাধি কবে পান?",
+      "answer_bn": "১৯৬৯ সালের ২৩ ফেব্রুয়ারি গণঅভ্যুত্থানের পর ছাত্র-জনতা শেখ মুজিবুর রহমানকে 'বঙ্গবন্ধু' উপাধি দেয়। এরপর থেকে তিনি এই নামেই পরিচিত হন।",
+      "question_en": "When did Sheikh Mujibur Rahman get the title Bangabandhu?",
+      "answer_en": "On 23 February 1969, after the mass uprising, students and the people gave Sheikh Mujibur Rahman the title 'Bangabandhu' (Friend of Bengal). He became known by this name ever after.",
+      "source": "https://en.wikipedia.org/wiki/Sheikh_Mujibur_Rahman"
+    },
+    {
+      "id": "history-061",
+      "topic": "জাতির পিতা",
+      "question_bn": "বাংলাদেশের জাতির পিতা কে?",
+      "answer_bn": "শেখ মুজিবুর রহমান বাংলাদেশের জাতির পিতা হিসেবে স্বীকৃত। তিনি স্বাধীনতা সংগ্রামের নেতৃত্ব দেন এবং দেশের প্রথম রাষ্ট্রপতি হন।",
+      "question_en": "Who is the Father of the Nation of Bangladesh?",
+      "answer_en": "Sheikh Mujibur Rahman is recognised as the Father of the Nation of Bangladesh. He led the independence struggle and became the country's first President.",
+      "source": "https://en.wikipedia.org/wiki/Sheikh_Mujibur_Rahman"
+    },
+    {
+      "id": "history-062",
+      "topic": "সংবিধান ১৯৭২",
+      "question_bn": "বাংলাদেশের সংবিধান কবে গৃহীত হয়?",
+      "answer_bn": "বাংলাদেশের সংবিধান ১৯৭২ সালের ৪ নভেম্বর গৃহীত হয় এবং ১৬ ডিসেম্বর ১৯৭২ থেকে কার্যকর হয়। এটি দেশের সর্বোচ্চ আইন।",
+      "question_en": "When was Bangladesh's Constitution adopted?",
+      "answer_en": "Bangladesh's Constitution was adopted on 4 November 1972 and came into force on 16 December 1972. It is the supreme law of the country.",
+      "source": "https://en.wikipedia.org/wiki/Government_of_Bangladesh"
+    },
+    {
+      "id": "history-063",
+      "topic": "সংবিধানের মূলনীতি",
+      "question_bn": "সংবিধানের চার মূলনীতি কী?",
+      "answer_bn": "বাংলাদেশের সংবিধানের চারটি মূলনীতি হলো জাতীয়তাবাদ, সমাজতন্ত্র, গণতন্ত্র ও ধর্মনিরপেক্ষতা। এগুলো রাষ্ট্র পরিচালনার মূলনীতি হিসেবে সংবিধানে উল্লেখ আছে।",
+      "question_en": "What are the four fundamental principles of the Constitution?",
+      "answer_en": "The four fundamental principles of Bangladesh's Constitution are nationalism, socialism, democracy and secularism. They are stated in the Constitution as principles of state policy.",
+      "source": "https://en.wikipedia.org/wiki/Constitution_of_Bangladesh"
+    },
+    {
+      "id": "history-064",
+      "topic": "জাতীয় সংগীত",
+      "question_bn": "বাংলাদেশের জাতীয় সংগীত কোনটি?",
+      "answer_bn": "বাংলাদেশের জাতীয় সংগীত 'আমার সোনার বাংলা', যা রবীন্দ্রনাথ ঠাকুর ১৯০৫ সালে রচনা করেন। স্বাধীনতার পর এটি জাতীয় সংগীত হিসেবে গৃহীত হয়।",
+      "question_en": "What is the national anthem of Bangladesh?",
+      "answer_en": "Bangladesh's national anthem is 'Amar Sonar Bangla', written by Rabindranath Tagore in 1905. It was adopted as the national anthem after independence.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%86%E0%A6%AE%E0%A6%BE%E0%A6%B0_%E0%A6%B8%E0%A7%8B%E0%A6%A8%E0%A6%BE%E0%A6%B0_%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE"
+    },
+    {
+      "id": "history-065",
+      "topic": "জাতীয় সংগীত রেকর্ড",
+      "question_bn": "জাতীয় সংগীত গাওয়ার বিশ্ব রেকর্ড সম্পর্কে কী জানা যায়?",
+      "answer_bn": "২০১৪ সালের ২৬ মার্চ ঢাকার জাতীয় প্যারেড ময়দানে একসঙ্গে ২,৫৪,৫৩৭ জন জাতীয় সংগীত গেয়ে বিশ্ব রেকর্ড গড়েন।",
+      "question_en": "What is known about the national anthem world record?",
+      "answer_en": "On 26 March 2014, 254,537 people sang the national anthem together at the National Parade Ground in Dhaka, setting a world record.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%86%E0%A6%AE%E0%A6%BE%E0%A6%B0_%E0%A6%B8%E0%A7%8B%E0%A6%A8%E0%A6%BE%E0%A6%B0_%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE"
+    },
+    {
+      "id": "history-066",
+      "topic": "রণসংগীত",
+      "question_bn": "বাংলাদেশের রণসংগীত কোনটি?",
+      "answer_bn": "বাংলাদেশের রণসংগীত 'চল চল চল', যা জাতীয় কবি কাজী নজরুল ইসলাম রচনা করেন। এটি সশস্ত্র বাহিনীর কুচকাওয়াজ সংগীত হিসেবে ব্যবহৃত হয়।",
+      "question_en": "What is the national marching song of Bangladesh?",
+      "answer_en": "Bangladesh's national marching song is 'Chol Chol Chol', written by national poet Kazi Nazrul Islam. It is used as the marching song of the armed forces.",
+      "source": "https://en.wikipedia.org/wiki/Notuner_Gaan"
+    },
+    {
+      "id": "history-067",
+      "topic": "জাতীয় পতাকা",
+      "question_bn": "বাংলাদেশের জাতীয় পতাকার অর্থ কী?",
+      "answer_bn": "বাংলাদেশের জাতীয় পতাকায় সবুজ পটভূমিতে লাল বৃত্ত আছে। সবুজ রং দেশের সবুজ প্রকৃতি ও তারুণ্যের প্রতীক, আর লাল বৃত্ত উদীয়মান সূর্য ও শহীদদের রক্তের প্রতীক।",
+      "question_en": "What does Bangladesh's national flag mean?",
+      "answer_en": "Bangladesh's national flag has a red disc on a green field. The green stands for the country's greenery and youth, and the red disc stands for the rising sun and the blood of the martyrs.",
+      "source": "https://en.wikipedia.org/wiki/Flag_of_Bangladesh"
+    },
+    {
+      "id": "history-068",
+      "topic": "জাতীয় প্রতীক",
+      "question_bn": "বাংলাদেশের জাতীয় প্রতীকে কী আছে?",
+      "answer_bn": "বাংলাদেশের জাতীয় প্রতীকে শাপলা ফুল, ধানের শীষ, পাট পাতা ও চারটি তারা আছে। শাপলা জাতীয় ফুল, ধান ও পাট দেশের প্রধান ফসল, আর চারটি তারা সংবিধানের চার মূলনীতির প্রতীক।",
+      "question_en": "What is in Bangladesh's national emblem?",
+      "answer_en": "Bangladesh's national emblem features a water lily (shapla), sheaves of paddy, jute leaves and four stars. Shapla is the national flower, paddy and jute are major crops, and the four stars stand for the four principles of the Constitution.",
+      "source": "https://en.wikipedia.org/wiki/National_emblem_of_Bangladesh"
+    },
+    {
+      "id": "history-069",
+      "topic": "পোশাক শিল্প",
+      "question_bn": "বাংলাদেশের পোশাক শিল্প কবে শুরু হয়?",
+      "answer_bn": "বাংলাদেশের তৈরি পোশাক শিল্প ১৯৭০-এর দশকের শেষে শুরু হয় এবং ১৯৮০-এর দশকে দ্রুত বেড়ে ওঠে। এখন এটি দেশের সবচেয়ে বড় রপ্তানি খাত এবং বিশ্বের অন্যতম বৃহৎ পোশাক রপ্তানিকারক দেশ বাংলাদেশ।",
+      "question_en": "When did Bangladesh's garment industry begin?",
+      "answer_en": "Bangladesh's readymade garment industry began in the late 1970s and grew rapidly in the 1980s. It is now the country's largest export sector, and Bangladesh is one of the world's largest garment exporters.",
+      "source": "https://en.wikipedia.org/wiki/Textile_industry_in_Bangladesh"
+    },
+    {
+      "id": "history-070",
+      "topic": "প্রবাসী আয়",
+      "question_bn": "প্রবাসী আয় বাংলাদেশের অর্থনীতিতে কেন গুরুত্বপূর্ণ?",
+      "answer_bn": "বিদেশে কর্মরত বাংলাদেশিদের পাঠানো অর্থ (রেমিট্যান্স) দেশের বৈদেশিক মুদ্রা আয়ের অন্যতম প্রধান উৎস। পোশাক রপ্তানি ও রেমিট্যান্স দেশের অর্থনীতির মূল চালিকাশক্তি।",
+      "question_en": "Why is remittance important to Bangladesh's economy?",
+      "answer_en": "Money sent home by Bangladeshis working abroad (remittance) is one of the main sources of foreign exchange. Garment exports and remittances are the main drivers of the economy.",
+      "source": "https://en.wikipedia.org/wiki/Geography_of_Bangladesh"
+    },
+    {
+      "id": "history-071",
+      "topic": "পদ্মা সেতু",
+      "question_bn": "পদ্মা সেতু কবে চালু হয়?",
+      "answer_bn": "পদ্মা সেতু ২০২২ সালের ২৫ জুন চালু হয়। এটি দেশের নিজস্ব অর্থায়নে নির্মিত দীর্ঘতম সেতু, যা দক্ষিণ-পশ্চিমাঞ্চলকে ঢাকার সঙ্গে সরাসরি যুক্ত করেছে।",
+      "question_en": "When was the Padma Bridge opened?",
+      "answer_en": "The Padma Bridge opened on 25 June 2022. It is the country's longest bridge, built with domestic funding, directly connecting the south-west region with Dhaka.",
+      "source": "https://en.wikipedia.org/wiki/Padma_Bridge"
+    },
+    {
+      "id": "history-072",
+      "topic": "মেট্রোরেল",
+      "question_bn": "ঢাকা মেট্রোরেল কবে চালু হয়?",
+      "answer_bn": "ঢাকা মেট্রোরেলের প্রথম লাইন (এমআরটি-৬) ২০২২ সালের ২৯ ডিসেম্বর চালু হয়। এটি ঢাকার প্রথম মেট্রোরেল, যা যানজট কমাতে সাহায্য করছে।",
+      "question_en": "When did Dhaka Metro Rail open?",
+      "answer_en": "The first line of Dhaka Metro Rail (MRT-6) opened on 29 December 2022. It is Dhaka's first metro rail, helping reduce traffic congestion.",
+      "source": "https://en.wikipedia.org/wiki/Dhaka_Metro_Rail"
+    },
+    {
+      "id": "history-073",
+      "topic": "ডিজিটাল বাংলাদেশ",
+      "question_bn": "ডিজিটাল বাংলাদেশ কী?",
+      "answer_bn": "ডিজিটাল বাংলাদেশ ছিল তথ্যপ্রযুক্তির মাধ্যমে দেশের উন্নয়নের একটি কর্মসূচি। এর লক্ষ্য ছিল প্রযুক্তির সর্বোচ্চ ব্যবহারের মাধ্যমে নাগরিকদের কাছে সরকারি সেবা পৌঁছে দেওয়া ও জনজীবনের মান উন্নত করা।",
+      "question_en": "What was Digital Bangladesh?",
+      "answer_en": "Digital Bangladesh was a programme to develop the country through information technology. It aimed to deliver government services to citizens through maximum use of technology, improving daily life.",
+      "source": "https://en.wikipedia.org/wiki/Vision_2021"
+    },
+    {
+      "id": "history-074",
+      "topic": "রোহিঙ্গা",
+      "question_bn": "রোহিঙ্গা শরণার্থী সংকট কী?",
+      "answer_bn": "২০১৭ সালের আগস্ট থেকে সাত লাখ ২৩ হাজারের বেশি রোহিঙ্গা বাংলাদেশে পালিয়ে এসেছে, প্রধানত কক্সবাজারে। বাংলাদেশে প্রায় ১১ লাখ রোহিঙ্গা শরণার্থী রয়েছে।",
+      "question_en": "What is the Rohingya refugee crisis?",
+      "answer_en": "Since August 2017 more than 723,000 Rohingya have fled to Bangladesh, mainly to Cox's Bazar. Bangladesh hosts about 1.1 million Rohingya refugees.",
+      "source": "https://en.wikipedia.org/wiki/Rohingya_refugees_in_Bangladesh"
+    },
+    {
+      "id": "history-075",
+      "topic": "স্বল্পোন্নত দেশ",
+      "question_bn": "বাংলাদেশ কবে স্বল্পোন্নত দেশ থেকে উত্তরণের পথে?",
+      "answer_bn": "বাংলাদেশ জাতিসংঘের স্বল্পোন্নত দেশের তালিকায় আছে, তবে ২০২৬ সালে এই তালিকা থেকে উত্তরণের কথা রয়েছে। এটি দেশের অর্থনৈতিক অগ্রগতির একটি মাইলফলক হিসেবে দেখা হয়।",
+      "question_en": "When is Bangladesh set to graduate from least developed country status?",
+      "answer_en": "Bangladesh is on the UN list of least developed countries, but is scheduled to graduate from it in 2026. This is seen as a milestone of the country's economic progress.",
+      "source": "https://en.wikipedia.org/wiki/Bangladesh"
+    },
+    {
+      "id": "history-076",
+      "topic": "মুক্তিযুদ্ধ জাদুঘর",
+      "question_bn": "মুক্তিযুদ্ধ জাদুঘর কোথায়?",
+      "answer_bn": "মুক্তিযুদ্ধ জাদুঘর ঢাকার আগারগাঁওয়ে অবস্থিত। এখানে মুক্তিযুদ্ধের দলিল, ছবি, অস্ত্র ও স্মৃতিচিহ্ন সংরক্ষিত আছে।",
+      "question_en": "Where is the Liberation War Museum?",
+      "answer_en": "The Liberation War Museum is in Agargaon, Dhaka. It preserves documents, photographs, weapons and memorabilia of the Liberation War.",
+      "source": "https://en.wikipedia.org/wiki/Liberation_War_Museum"
+    },
+    {
+      "id": "history-077",
+      "topic": "জাতীয় স্মৃতিসৌধ",
+      "question_bn": "জাতীয় স্মৃতিসৌধ কোথায় এবং কেন নির্মিত?",
+      "answer_bn": "জাতীয় স্মৃতিসৌধ সাভারে অবস্থিত, ঢাকা থেকে প্রায় ৩৫ কিলোমিটার উত্তর-পশ্চিমে। এটি ১৯৭১ সালের মুক্তিযুদ্ধে নিহতদের সম্মানে ও স্মরণে নির্মিত হয়েছে।",
+      "question_en": "Where is the National Martyrs' Memorial and why was it built?",
+      "answer_en": "The National Martyrs' Memorial is at Savar, about 35 km northwest of Dhaka. It was built to honour and remember those who died during the Bangladesh Liberation War of 1971.",
+      "source": "https://en.wikipedia.org/wiki/National_Martyrs%27_Memorial"
+    },
+    {
+      "id": "history-078",
+      "topic": "স্বাধীনতা পুরস্কার",
+      "question_bn": "স্বাধীনতা পুরস্কার কী?",
+      "answer_bn": "স্বাধীনতা পুরস্কার বাংলাদেশের সর্বোচ্চ রাষ্ট্রীয় সম্মাননা। স্বাধীনতা সংগ্রাম ও বিভিন্ন ক্ষেত্রে অসামান্য অবদানের জন্য প্রতি বছর এটি দেওয়া হয়।",
+      "question_en": "What is the Independence Award?",
+      "answer_en": "The Independence Award is Bangladesh's highest state honour. It is given every year for outstanding contributions to the independence struggle and various fields.",
+      "source": "https://en.wikipedia.org/wiki/Independence_Award"
+    },
+    {
+      "id": "history-079",
+      "topic": "একুশে পদক",
+      "question_bn": "একুশে পদক কী?",
+      "answer_bn": "একুশে পদক বাংলাদেশের দ্বিতীয় সর্বোচ্চ বেসামরিক সম্মাননা। ভাষা আন্দোলন, সাহিত্য, সংস্কৃতি, শিক্ষা ও বিভিন্ন ক্ষেত্রে অবদানের জন্য এটি দেওয়া হয়।",
+      "question_en": "What is the Ekushey Padak?",
+      "answer_en": "The Ekushey Padak is Bangladesh's second-highest civilian honour. It is given for contributions to the Language Movement, literature, culture, education and other fields.",
+      "source": "https://en.wikipedia.org/wiki/Ekushey_Padak"
+    },
+    {
+      "id": "history-080",
+      "topic": "বাংলা নববর্ষ ইতিহাস",
+      "question_bn": "বাংলা নববর্ষের ইতিহাস কী?",
+      "answer_bn": "বাংলা নববর্ষের সূচনা মুঘল সম্রাট আকবরের সময়ে খাজনা আদায়ের সুবিধার জন্য বাংলা সন চালুর সঙ্গে যুক্ত বলে ধারণা করা হয়। এখন পহেলা বৈশাখ ১৪ এপ্রিল পালিত হয়।",
+      "question_en": "What is the history of the Bengali New Year?",
+      "answer_en": "The Bengali New Year is believed to trace back to the Bengali calendar introduced in Emperor Akbar's time to ease tax collection. Pohela Boishakh is now observed on 14 April.",
+      "source": "https://en.wikipedia.org/wiki/Pohela_Boishakh"
+    },
+    {
+      "id": "history-081",
+      "topic": "ঢাকার ইতিহাস",
+      "question_bn": "ঢাকা শহর কবে প্রতিষ্ঠিত হয়?",
+      "answer_bn": "১৬১০ সালে ঢাকা প্রাদেশিক রাজধানী হয়। মুঘল সুবাদার ইসলাম খান ঢাকাকে তাঁর রাজধানী করে এর নাম দেন জাহাঙ্গীরনগর, সম্রাট জাহাঙ্গীরের নামে।",
+      "question_en": "When was Dhaka founded as a city?",
+      "answer_en": "In 1610, Dhaka became a provincial capital. The Mughal subadar Islam Khan ruled Bengal from his capital Dhaka, which he renamed Jahangirnagar after Emperor Jahangir.",
+      "source": "https://en.wikipedia.org/wiki/History_of_Bangladesh"
+    },
+    {
+      "id": "history-082",
+      "topic": "জাহাঙ্গীরনগর",
+      "question_bn": "ঢাকার পুরোনো নাম কী ছিল?",
+      "answer_bn": "মুঘল আমলে ঢাকার নাম ছিল জাহাঙ্গীরনগর, যা সম্রাট জাহাঙ্গীরের নামে রাখা হয়। পরে শহরটি আবার ঢাকা নামে পরিচিত হয়।",
+      "question_en": "What was Dhaka's old name?",
+      "answer_en": "In the Mughal period Dhaka was called Jahangirnagar, named after Emperor Jahangir. Later the city became known again as Dhaka.",
+      "source": "https://en.banglapedia.org/index.php?title=Dhaka"
+    },
+    {
+      "id": "history-083",
+      "topic": "চট্টগ্রাম বন্দর ইতিহাস",
+      "question_bn": "চট্টগ্রাম বন্দর কত পুরোনো?",
+      "answer_bn": "চট্টগ্রাম বন্দর হাজার বছরের পুরোনো বাণিজ্য বন্দর। প্রাচীনকালে আরব, পর্তুগিজ ও অন্যান্য বণিকরা এখানে বাণিজ্য করত। এখন এটি দেশের ব্যস্ততম সমুদ্রবন্দর।",
+      "question_en": "How old is the port of Chattogram?",
+      "answer_en": "The port of Chattogram is a trading port a thousand years old. Arab, Portuguese and other merchants traded here in ancient times. It is now the country's busiest seaport.",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Chittagong"
+    },
+    {
+      "id": "history-084",
+      "topic": "বাংলার নাম",
+      "question_bn": "'বাংলাদেশ' নামটি কোথা থেকে এসেছে?",
+      "answer_bn": "'বাংলাদেশ' শব্দের অর্থ 'বাংলার দেশ'। 'বাংলা' শব্দের উৎপত্তি প্রাচীন বঙ্গ রাজ্য থেকে বলে ধারণা করা হয়, আর 'দেশ' সংস্কৃত 'দেশ' শব্দ থেকে এসেছে, যার অর্থ ভূমি বা দেশ।",
+      "question_en": "Where does the name 'Bangladesh' come from?",
+      "answer_en": "Bangladesh means 'Land of Bengal'. Bangla is believed to come from the ancient Vanga kingdom, and desh comes from the Sanskrit word desha, meaning land or country.",
+      "source": "https://en.wikipedia.org/wiki/Bangladesh"
+    },
+    {
+      "id": "history-085",
+      "topic": "১৯৪৭ যুক্ত বাংলা প্রস্তাব",
+      "question_bn": "যুক্ত বাংলার প্রস্তাব কী ছিল?",
+      "answer_bn": "১৯৪৬ সালে হোসেন শহীদ সোহরাওয়ার্দী স্বাধীন যুক্ত বাংলার প্রস্তাব দেন, যাতে হিন্দু ও মুসলিম অধ্যুষিত বাংলা একসঙ্গে থাকত। ঔপনিবেশিক কর্তৃপক্ষ এই প্রস্তাবের বিরোধিতা করে।",
+      "question_en": "What was the United Bengal proposal?",
+      "answer_en": "In 1946 Huseyn Shaheed Suhrawardy proposed an independent United Bengal, where Hindu and Muslim majority Bengal would stay together. The colonial authorities opposed it.",
+      "source": "https://en.wikipedia.org/wiki/Bangladesh_Liberation_War"
+    },
+    {
+      "id": "history-086",
+      "topic": "লাহোর প্রস্তাব",
+      "question_bn": "লাহোর প্রস্তাব কী ছিল?",
+      "answer_bn": "১৯৪০ সালের লাহোর প্রস্তাবে ব্রিটিশ ভারতের মুসলিম সংখ্যাগরিষ্ঠ অঞ্চলগুলোতে পৃথক রাষ্ট্রের কথা বলা হয়। এই প্রস্তাবের ভিত্তিতেই পরে পাকিস্তান গঠিত হয়।",
+      "question_en": "What was the Lahore Resolution?",
+      "answer_en": "The Lahore Resolution of 1940 proposed separate states in the Muslim-majority zones of British India. Pakistan was later formed on the basis of this resolution.",
+      "source": "https://en.wikipedia.org/wiki/Lahore_Resolution"
+    },
+    {
+      "id": "history-087",
+      "topic": "১৯৫৬ সংবিধান",
+      "question_bn": "পাকিস্তানের প্রথম সংবিধানে বাংলার কী ছিল?",
+      "answer_bn": "১৯৫৬ সালে পাকিস্তানের প্রথম সংবিধানে বাংলা ও উর্দু উভয়কে জাতীয় ভাষা হিসেবে স্বীকৃতি দেওয়া হয়। এটি ভাষা আন্দোলনের একটি অর্জন ছিল।",
+      "question_en": "What did Pakistan's first constitution give Bengal?",
+      "answer_en": "Pakistan's first constitution in 1956 recognised both Bengali and Urdu as national languages. This was an achievement of the Language Movement.",
+      "source": "https://en.wikipedia.org/wiki/1956_Constitution_of_Pakistan"
+    },
+    {
+      "id": "history-088",
+      "topic": "সামরিক শাসন ১৯৫৮",
+      "question_bn": "১৯৫৮ সালে পাকিস্তানে কী ঘটেছিল?",
+      "answer_bn": "১৯৫৮ সালে আইয়ুব খান পাকিস্তানে সামরিক শাসন জারি করেন এবং সামরিক অভ্যুত্থানের মাধ্যমে ক্ষমতা দখল করেন।",
+      "question_en": "What happened in Pakistan in 1958?",
+      "answer_en": "In 1958 Ayub Khan imposed martial law in Pakistan, taking power in a military coup.",
+      "source": "https://en.wikipedia.org/wiki/1958_Pakistani_military_coup"
+    },
+    {
+      "id": "history-089",
+      "topic": "মুক্তিযুদ্ধে সেক্টর",
+      "question_bn": "মুক্তিযুদ্ধে কয়টি সেক্টর ছিল?",
+      "answer_bn": "মুক্তিযুদ্ধে বাংলাদেশকে ১১টি সেক্টরে ভাগ করা হয়। প্রতিটি সেক্টরে একজন সেক্টর কমান্ডারের নেতৃত্বে মুক্তিযোদ্ধারা যুদ্ধ করেন।",
+      "question_en": "How many sectors were there in the Liberation War?",
+      "answer_en": "In the Liberation War Bangladesh was divided into 11 sectors. In each sector freedom fighters fought under a sector commander.",
+      "source": "https://en.wikipedia.org/wiki/Bangladesh_Liberation_War"
+    },
+    {
+      "id": "history-090",
+      "topic": "অপারেশন জ্যাকপট",
+      "question_bn": "অপারেশন জ্যাকপট কী ছিল?",
+      "answer_bn": "অপারেশন জ্যাকপট ছিল ১৯৭১ সালের আগস্টে মুক্তিবাহিনীর নৌ কমান্ডোদের একটি অভিযান। এতে চট্টগ্রাম ও মংলা বন্দরে পাকিস্তানি জাহাজ ধ্বংস করা হয়।",
+      "question_en": "What was Operation Jackpot?",
+      "answer_en": "Operation Jackpot was an August 1971 naval commando operation by the Mukti Bahini. It destroyed Pakistani ships at the ports of Chattogram and Mongla.",
+      "source": "https://en.banglapedia.org/index.php?title=Operation_Jackpot"
+    },
+    {
+      "id": "history-091",
+      "topic": "বাংলাদেশ বিমান বাহিনী ১৯৭১",
+      "question_bn": "মুক্তিযুদ্ধে বাংলাদেশ বিমান বাহিনী কবে গঠিত হয়?",
+      "answer_bn": "১৯৭১ সালের ২৮ সেপ্টেম্বর বাংলাদেশ বিমান বাহিনী গঠিত হয়। এটি কিলো ফ্লাইট নামে পরিচিত একটি ছোট ইউনিট দিয়ে শুরু হয় এবং পাকিস্তানি ঘাঁটিতে হামলা চালায়।",
+      "question_en": "When was the Bangladesh Air Force formed in the war?",
+      "answer_en": "The Bangladesh Air Force was formed on 28 September 1971. It began as a small unit called Kilo Flight and attacked Pakistani bases.",
+      "source": "https://en.wikipedia.org/wiki/Bangladesh_Air_Force"
+    },
+    {
+      "id": "history-092",
+      "topic": "যুদ্ধাপরাধ বিচার",
+      "question_bn": "যুদ্ধাপরাধের বিচার কবে শুরু হয়?",
+      "answer_bn": "১৯৭১ সালের যুদ্ধাপরাধীদের বিচারের জন্য ২০১০ সালে আন্তর্জাতিক অপরাধ ট্রাইব্যুনাল গঠিত হয়। এর মাধ্যমে ১৯৭১ সালের যুদ্ধাপরাধীদের বিচার শুরু হয়।",
+      "question_en": "When did the war crimes trials begin?",
+      "answer_en": "The International Crimes Tribunal was formed in 2010 to try the war criminals of 1971. Through it the trials of 1971 war criminals began.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%86%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A7%8D%E0%A6%9C%E0%A6%BE%E0%A6%A4%E0%A6%BF%E0%A6%95_%E0%A6%85%E0%A6%AA%E0%A6%B0%E0%A6%BE%E0%A6%A7_%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A7%81%E0%A6%A8%E0%A6%BE%E0%A6%B2_%28%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%29"
+    },
+    {
+      "id": "history-093",
+      "topic": "মুজিববর্ষ",
+      "question_bn": "মুজিববর্ষ কী ছিল?",
+      "answer_bn": "শেখ মুজিবুর রহমানের জন্মশতবার্ষিকী উপলক্ষে ২০২০-২০২১ সাল মুজিববর্ষ হিসেবে পালিত হয়। করোনা মহামারির কারণে এর সময়সীমা ২০২১ সালের ১৬ ডিসেম্বর পর্যন্ত বাড়ানো হয়।",
+      "question_en": "What was Mujib Year?",
+      "answer_en": "Mujib Year was observed in 2020-2021 to mark the birth centenary of Sheikh Mujibur Rahman. Due to the pandemic it was extended to 16 December 2021.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%AE%E0%A7%81%E0%A6%9C%E0%A6%BF%E0%A6%AC%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%B7"
+    },
+    {
+      "id": "history-094",
+      "topic": "বাংলা ভাষা আন্দোলনের সময়কাল",
+      "question_bn": "ভাষা আন্দোলন কতদিন ধরে চলেছিল?",
+      "answer_bn": "ভাষা আন্দোলন ১৯৪৭ সাল থেকে ১৯৫৬ সাল পর্যন্ত চলে। ১৯৫২ সালের ২১ ফেব্রুয়ারি আন্দোলন চরমে পৌঁছায়, যখন পুলিশের গুলিতে ছাত্ররা শহীদ হন।",
+      "question_en": "How long did the Language Movement last?",
+      "answer_en": "The Language Movement ran from 1947 to 1956. It reached its peak on 21 February 1952, when police fired on students and killed several of them.",
+      "source": "https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE_%E0%A6%AD%E0%A6%BE%E0%A6%B7%E0%A6%BE_%E0%A6%86%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8B%E0%A6%B2%E0%A6%A8"
+    },
+    {
+      "id": "history-095",
+      "topic": "স্বাধীনতার ঘোষণাপত্র",
+      "question_bn": "স্বাধীনতার ঘোষণাপত্র কবে জারি হয়?",
+      "answer_bn": "১৯৭১ সালের ১০ এপ্রিল মুজিবনগর সরকার স্বাধীনতার ঘোষণাপত্র জারি করে। এতে ২৬ মার্চ ১৯৭১ থেকে বাংলাদেশকে স্বাধীন রাষ্ট্র হিসেবে ঘোষণা করা হয়।",
+      "question_en": "When was the Proclamation of Independence issued?",
+      "answer_en": "The Mujibnagar Government issued the Proclamation of Independence on 10 April 1971. It declared Bangladesh an independent state from 26 March 1971.",
+      "source": "https://en.wikipedia.org/wiki/Proclamation_of_Bangladeshi_Independence"
+    },
+    {
+      "id": "history-096",
+      "topic": "বাংলাদেশের প্রথম রাষ্ট্রপতি",
+      "question_bn": "বাংলাদেশের প্রথম রাষ্ট্রপতি কে ছিলেন?",
+      "answer_bn": "শেখ মুজিবুর রহমান বাংলাদেশের প্রথম রাষ্ট্রপতি ছিলেন। মুজিবনগর সরকারে তিনি রাষ্ট্রপতি হিসেবে দায়িত্ব পালন করেন।",
+      "question_en": "Who was Bangladesh's first President?",
+      "answer_en": "Sheikh Mujibur Rahman was Bangladesh's first President. He served as President in the Mujibnagar Government.",
+      "source": "https://en.wikipedia.org/wiki/Sheikh_Mujibur_Rahman"
+    },
+    {
+      "id": "history-097",
+      "topic": "বাংলাদেশের প্রথম প্রধানমন্ত্রী",
+      "question_bn": "বাংলাদেশের প্রথম প্রধানমন্ত্রী কে ছিলেন?",
+      "answer_bn": "তাজউদ্দীন আহমদ বাংলাদেশের প্রথম প্রধানমন্ত্রী ছিলেন। তিনি মুজিবনগর সরকারের প্রধানমন্ত্রী হিসেবে মুক্তিযুদ্ধ পরিচালনায় নেতৃত্ব দেন।",
+      "question_en": "Who was Bangladesh's first Prime Minister?",
+      "answer_en": "Tajuddin Ahmad was Bangladesh's first Prime Minister. As Prime Minister of the Mujibnagar Government he led the conduct of the Liberation War.",
+      "source": "https://en.wikipedia.org/wiki/Tajuddin_Ahmad"
+    },
+    {
+      "id": "history-098",
+      "topic": "উন্নয়ন গল্প",
+      "question_bn": "স্বাধীনতার পর বাংলাদেশের অর্থনৈতিক অগ্রগতি কেমন?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী স্বাধীনতার পর বাংলাদেশ অসাধারণ অগ্রগতি করেছে। ১৯৭১ সালে বিশ্বের অন্যতম দরিদ্র দেশ থেকে চার দশকের মধ্যে এটি নিম্ন-মধ্যম আয়ের দেশে পরিণত হয় এবং এখন বিশ্বের দ্রুত বর্ধনশীল অর্থনীতিগুলোর একটি।",
+      "question_en": "How has Bangladesh's economy progressed since independence?",
+      "answer_en": "According to the World Bank, Bangladesh has made remarkable progress since independence. From one of the poorest countries in 1971, it reached lower-middle-income status within four decades and is now among the world's fastest-growing economies.",
+      "source": "https://www.worldbank.org/en/country/bangladesh/overview"
+    },
+    {
+      "id": "history-099",
+      "topic": "গড় আয়ু",
+      "question_bn": "বাংলাদেশে গড় আয়ু কত বেড়েছে?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী বাংলাদেশে গড় আয়ু ১৯৭২ সালের ৪৬.৫ বছর থেকে বেড়ে এখন ৭০ বছরের বেশি হয়েছে।",
+      "question_en": "How much has life expectancy risen in Bangladesh?",
+      "answer_en": "According to the World Bank, average life expectancy in Bangladesh rose from 46.5 years in 1972 to over 70 today.",
+      "source": "https://www.worldbank.org/en/country/bangladesh/overview"
+    },
+    {
+      "id": "history-100",
+      "topic": "পোশাক রপ্তানি বিশ্ব",
+      "question_bn": "বিশ্বে বাংলাদেশ পোশাক রপ্তানিতে কত নম্বরে?",
+      "answer_bn": "বাংলাদেশ বিশ্বের দ্বিতীয় বৃহত্তম তৈরি পোশাক রপ্তানিকারক দেশ। পোশাক উৎপাদনের সম্প্রসারণ নারীদের, বিশেষ করে গ্রাম থেকে আসা অভিবাসী নারীদের জন্য ব্যাপক আনুষ্ঠানিক কর্মসংস্থান সৃষ্টি করেছে।",
+      "question_en": "What is Bangladesh's rank in world garment exports?",
+      "answer_en": "Bangladesh is the world's second-largest exporter of ready-made garments. The expansion of garment manufacturing created large-scale formal employment for women, particularly migrants from rural areas.",
+      "source": "https://en.wikipedia.org/wiki/Textile_industry_in_Bangladesh"
+    },
+    {
+      "id": "history-101",
+      "topic": "ঘূর্ণিঝড় মৃত্যু হ্রাস",
+      "question_bn": "ঘূর্ণিঝড়ে মৃত্যু কীভাবে কমেছে?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী বাংলাদেশ দুর্যোগ ঝুঁকি হ্রাসে অগ্রণী হয়ে উঠেছে। ১৯৭০ সালে ভোলা ঘূর্ণিঝড়ে তিন লাখের বেশি মানুষ মারা যায়, আর ৫০ বছর পর একই তীব্রতার ঘূর্ণিঝড়ে প্রায় তিন হাজার মানুষের প্রাণহানি হয় — মৃত্যু ১০০ গুণ কমেছে।",
+      "question_en": "How have cyclone deaths fallen in Bangladesh?",
+      "answer_en": "According to the World Bank, Bangladesh has become a leader in disaster risk reduction. Cyclone Bhola killed more than 300,000 people in 1970, while cyclones of comparable intensity 50 years later resulted in around 3,000 lives lost — fatalities have declined 100-fold.",
+      "source": "https://blogs.worldbank.org/en/endpovertyinsouthasia/bangladeshs-50-years-journey-climate-resilience"
+    },
+    {
+      "id": "history-102",
+      "topic": "মাতৃমৃত্যু",
+      "question_bn": "বাংলাদেশে মাতৃমৃত্যু কত কমেছে?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী বাংলাদেশে মাতৃমৃত্যুর হার ১৯৯০ সালের প্রতি এক লাখ জীবিত জন্মে ৫৭৪ থেকে কমে ২০২২ সালে ১৫৩ হয়েছে।",
+      "question_en": "How much has maternal mortality fallen in Bangladesh?",
+      "answer_en": "According to the World Bank, maternal mortality in Bangladesh fell from 574 per 100,000 live births in 1990 to 153 in 2022.",
+      "source": "https://www.worldbank.org/en/country/bangladesh/overview"
+    },
+    {
+      "id": "history-103",
+      "topic": "শিশুমৃত্যু",
+      "question_bn": "বাংলাদেশে পাঁচ বছরের কম বয়সী শিশুমৃত্যু কত কমেছে?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী বাংলাদেশে পাঁচ বছরের কম বয়সী শিশুমৃত্যুর হার ১৯৯০ সালের প্রতি হাজারে ২৭৩ থেকে কমে ২০২২ সালে ৩১ হয়েছে।",
+      "question_en": "How much has under-five mortality fallen in Bangladesh?",
+      "answer_en": "According to the World Bank, under-five mortality in Bangladesh fell from 273 per 1,000 in 1990 to 31 in 2022.",
+      "source": "https://www.worldbank.org/en/country/bangladesh/overview"
+    },
+    {
+      "id": "history-104",
+      "topic": "খর্বাকৃতি",
+      "question_bn": "বাংলাদেশে শিশুদের খর্বাকৃতি কত কমেছে?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী বাংলাদেশে শিশুদের খর্বাকৃতির হার ৬৩ শতাংশ থেকে কমে ২৪ শতাংশ হয়েছে।",
+      "question_en": "How much has child stunting fallen in Bangladesh?",
+      "answer_en": "According to the World Bank, stunting in Bangladesh fell from 63 percent to 24 percent.",
+      "source": "https://www.worldbank.org/en/country/bangladesh/overview"
+    },
+    {
+      "id": "history-105",
+      "topic": "বিশ্বব্যাংক সহায়তা",
+      "question_bn": "বিশ্বব্যাংক বাংলাদেশকে কত সহায়তা দিয়েছে?",
+      "answer_bn": "বিশ্বব্যাংক তার সহজ শর্তের সংস্থা আইডিএর মাধ্যমে বাংলাদেশের টেকসই উন্নয়নে ৪৫ বিলিয়ন মার্কিন ডলারের বেশি প্রতিশ্রুতি দিয়েছে। বাংলাদেশে বিশ্বব্যাংকের অন্যতম বৃহৎ আইডিএ কর্মসূচি চলছে।",
+      "question_en": "How much has the World Bank committed to Bangladesh?",
+      "answer_en": "Through its concessional arm, the International Development Association (IDA), the World Bank has committed over $45 billion to Bangladesh's sustainable development. Bangladesh has one of the largest IDA programmes globally.",
+      "source": "https://www.worldbank.org/en/country/bangladesh/overview"
+    },
+    {
+      "id": "history-106",
+      "topic": "মানব উন্নয়ন সূচক",
+      "question_bn": "বাংলাদেশের মানব উন্নয়ন সূচক কত?",
+      "answer_bn": "জাতিসংঘ উন্নয়ন কর্মসূচির ২০২১ সালের মানব উন্নয়ন প্রতিবেদন অনুযায়ী বাংলাদেশের মানব উন্নয়ন সূচক ০.৬৬১।",
+      "question_en": "What is Bangladesh's Human Development Index?",
+      "answer_en": "According to the UNDP Human Development Report 2021, Bangladesh's Human Development Index is 0.661.",
+      "source": "https://www.undp.org/bangladesh"
+    },
+    {
+      "id": "history-107",
+      "topic": "মাথাপিছু আয় ক্রয়ক্ষমতা",
+      "question_bn": "বাংলাদেশের মাথাপিছু আয় (ক্রয়ক্ষমতা সমতা) কত?",
+      "answer_bn": "জাতিসংঘ উন্নয়ন কর্মসূচির তথ্য অনুযায়ী ২০২১ সালে বাংলাদেশের মাথাপিছু মোট জাতীয় আয় (ক্রয়ক্ষমতা সমতা) ছিল ৬,৮৪০ মার্কিন ডলার।",
+      "question_en": "What is Bangladesh's GNI per capita (PPP)?",
+      "answer_en": "According to UNDP, Bangladesh's GNI per capita (PPP) was $6,840 in 2021.",
+      "source": "https://www.undp.org/bangladesh"
+    },
+    {
+      "id": "history-108",
+      "topic": "ইউএনডিপি বাংলাদেশ",
+      "question_bn": "ইউএনডিপি বাংলাদেশে কবে থেকে কাজ করছে?",
+      "answer_bn": "জাতিসংঘ উন্নয়ন কর্মসূচি (ইউএনডিপি) ১৯৭২ সাল থেকে বাংলাদেশে কাজ করছে। এটি শাসন, দারিদ্র্য হ্রাস, জলবায়ু পরিবর্তন ও দুর্যোগ সহনশীলতায় সহায়তা দেয়।",
+      "question_en": "Since when has UNDP worked in Bangladesh?",
+      "answer_en": "The United Nations Development Programme (UNDP) has worked in Bangladesh since 1972, helping with governance, poverty reduction, climate change and disaster resilience.",
+      "source": "https://www.undp.org/bangladesh"
+    },
+    {
+      "id": "history-109",
+      "topic": "বিদ্যুৎ সুবিধা",
+      "question_bn": "বাংলাদেশে বিদ্যুৎ সুবিধা কেমন বেড়েছে?",
+      "answer_bn": "বিশ্বব্যাংকের তথ্য অনুযায়ী বাংলাদেশের প্রায় সব পরিবার এখন বিদ্যুৎ সুবিধা পায়। আইডিএ সহায়তায় জাতীয় গ্রিডে ২,৬৩৪ মেগাওয়াট বিদ্যুৎ যুক্ত হয়েছে।",
+      "question_en": "How has electricity access grown in Bangladesh?",
+      "answer_en": "According to the World Bank, nearly all households in Bangladesh now have electricity. IDA support has added 2,634 MW to the national grid.",
+      "source": "https://www.worldbank.org/en/country/bangladesh/overview"
+    },
+    {
+      "id": "history-110",
+      "topic": "পাল বংশের প্রতিষ্ঠা",
+      "question_bn": "পাল বংশ কে প্রতিষ্ঠা করেন এবং কতদিন শাসন করে?",
+      "answer_bn": "গোপাল পাল বংশ প্রতিষ্ঠা করেন। পাল বংশ প্রায় চারশো বছর ধরে বাংলা ও বিহার শাসন করে এবং এই বংশে মোট আঠারো প্রজন্মের রাজা ছিলেন।",
+      "question_en": "Who founded the Pala dynasty and how long did it rule?",
+      "answer_en": "Gopala founded the Pala dynasty. The Palas ruled Bengal and Bihar for about four hundred years, through eighteen generations of kings.",
+      "source": "https://en.banglapedia.org/index.php/Pala_Dynasty"
+    },
+    {
+      "id": "history-111",
+      "topic": "ধর্মপাল ও কনৌজ",
+      "question_bn": "ধর্মপাল কীভাবে উত্তর ভারতের রাজনীতিতে প্রভাব বিস্তার করেন?",
+      "answer_bn": "ধর্মপাল তাঁর অনুগত এক রাজাকে কনৌজের সিংহাসনে বসান। নবম শতাব্দীর শুরুতে পালদের প্রভাব কনৌজ পর্যন্ত বিস্তৃত হয় এবং এটাই ছিল বাংলার প্রথম সফল উত্তর ভারতীয় রাজনীতিতে অংশগ্রহণ।",
+      "question_en": "How did Dharmapala extend Pala influence into northern India?",
+      "answer_en": "Dharmapala placed his protege on the throne of Kanauj. By the beginning of the ninth century Pala influence had extended up to Kanauj, Bengal's first successful involvement in the politics of north India.",
+      "source": "https://en.banglapedia.org/index.php/Pala_Dynasty"
+    },
+    {
+      "id": "history-112",
+      "topic": "বরেন্দ্র বিদ্রোহ",
+      "question_bn": "বরেন্দ্র বিদ্রোহ কী ছিল?",
+      "answer_bn": "মহীপাল দ্বিতীয়ের শাসনামলে সামন্তদের বিদ্রোহে কৈবর্ত নেতা দিব্য উত্তর বাংলায় স্বাধীন শাসন প্রতিষ্ঠা করেন। এই বিদ্রোহ পাল সাম্রাজ্যকে দুর্বল করে দেয়।",
+      "question_en": "What was the Varendra rebellion?",
+      "answer_en": "During Mahipala II's reign, a revolt of the samantas let the Kaivarta chief Divya set up independent rule in northern Bengal. The rebellion weakened the Pala empire.",
+      "source": "https://en.banglapedia.org/index.php/Pala_Dynasty"
+    },
+    {
+      "id": "history-113",
+      "topic": "রামপাল",
+      "question_bn": "রামপালের শাসনামল কেমন ছিল?",
+      "answer_bn": "রামপাল চল্লিশ বছরেরও বেশি সময় শাসন করেন। তিনি উত্তর বাংলা পুনরুদ্ধার করেন এবং সাম্রাজ্য উড়িষ্যা ও কামরূপ পর্যন্ত বিস্তৃত করেন।",
+      "question_en": "What was Ramapala's reign like?",
+      "answer_en": "Ramapala reigned for more than forty years. He recaptured northern Bengal and extended the empire towards Orissa and Kamarupa.",
+      "source": "https://en.banglapedia.org/index.php/Pala_Dynasty"
+    },
+    {
+      "id": "history-114",
+      "topic": "শেষ পাল সম্রাট",
+      "question_bn": "শেষ পরিচিত পাল সম্রাট কে ছিলেন?",
+      "answer_bn": "মদনপাল ছিলেন শেষ পরিচিত পাল সম্রাট। তাঁর অষ্টম শাসনবর্ষের পর তিনি উত্তর বাংলা সেনদের কাছে হারান এবং তাঁর শাসন বিহারের কিছু অংশে সীমাবদ্ধ হয়ে যায়।",
+      "question_en": "Who was the last known Pala emperor?",
+      "answer_en": "Madanapala was the last known Pala emperor. After his eighth regnal year he lost northern Bengal to the Senas, and his rule was confined to parts of Bihar.",
+      "source": "https://en.banglapedia.org/index.php/Pala_Dynasty"
+    },
+    {
+      "id": "history-115",
+      "topic": "সোমপুর মহাবিহার নির্মাতা",
+      "question_bn": "সোমপুর মহাবিহার কে নির্মাণ করেন এবং এটি কত বড়?",
+      "answer_bn": "ধর্মপাল সোমপুর মহাবিহার নির্মাণ করেন। এটি ভারতীয় উপমহাদেশের সবচেয়ে বড় বৌদ্ধ বিহার এবং এর কেন্দ্রীয় মন্দিরের নকশা বাংলায় তৈরি হয়েছিল।",
+      "question_en": "Who built Somapura Mahavihara and how large is it?",
+      "answer_en": "Dharmapala built Somapura Mahavihara. It is the largest Buddhist vihara in the Indian subcontinent, and the plan of its central shrine was developed in Bengal.",
+      "source": "https://en.banglapedia.org/index.php/Pala_Dynasty"
+    },
+    {
+      "id": "history-116",
+      "topic": "বিক্রমশীলা মহাবিহার",
+      "question_bn": "বিক্রমশীলা মহাবিহার কে নির্মাণ করেন?",
+      "answer_bn": "ধর্মপাল বিক্রমশীলা মহাবিহার প্রতিষ্ঠা করেন। অষ্টম শতাব্দীর শেষে বা নবম শতাব্দীর শুরুতে প্রতিষ্ঠিত এই বিহার ছিল অন্যতম বৃহৎ বৌদ্ধ মহাবিহার, যেখানে শতাধিক শিক্ষক ও প্রায় এক হাজার শিক্ষার্থী ছিলেন এবং এটি প্রায় চার শতাব্দী ধরে সমৃদ্ধ ছিল।",
+      "question_en": "Who built Vikramasila Mahavihara?",
+      "answer_en": "Dharmapala founded Vikramasila Mahavihara. Founded in the late 8th or early 9th century, it was one of the largest Buddhist mahaviharas, with more than a hundred teachers and about a thousand students, and it prospered for about four centuries.",
+      "source": "https://en.wikipedia.org/wiki/Vikramashila"
+    },
+    {
+      "id": "history-117",
+      "topic": "দেবপাল ও জাভা",
+      "question_bn": "দেবপাল জাভার রাজার অনুরোধে কী করেন?",
+      "answer_bn": "জাভার শৈলেন্দ্র রাজার অনুরোধে দেবপাল নালন্দায় জাভার পণ্ডিতদের মঠের জন্য পাঁচটি গ্রাম দান করেন। এটি পাল আমলের সমুদ্রপারের কূটনৈতিক সম্পর্কের প্রমাণ।",
+      "question_en": "What did Devapala do at the request of the king of Java?",
+      "answer_en": "At the request of the Sailendra king of Java, Devapala granted five villages for the upkeep of the matha at Nalanda for the scholars of that country. It shows the Pala empire's overseas diplomatic ties.",
+      "source": "https://en.banglapedia.org/index.php/Pala_Dynasty"
+    },
+    {
+      "id": "history-118",
+      "topic": "পাল আমলে বৌদ্ধধর্মের প্রসার",
+      "question_bn": "পাল আমলে বৌদ্ধধর্ম কোথায় ছড়িয়ে পড়ে?",
+      "answer_bn": "পাল আমলে বাংলার বৌদ্ধ পণ্ডিতদের মাধ্যমে বৌদ্ধধর্ম তিব্বত, জাভা, সুমাত্রা ও মালয়েশিয়ায় ছড়িয়ে পড়ে।",
+      "question_en": "Where did Buddhism spread during the Pala period?",
+      "answer_en": "During the Pala period, Buddhism spread from Bengal to Tibet, Java, Sumatra and Malaysia through the Buddhist scholars of Bengal's viharas.",
+      "source": "https://en.banglapedia.org/index.php/Pala_Dynasty"
+    },
+    {
+      "id": "history-119",
+      "topic": "বিজয়সেন",
+      "question_bn": "সেন বংশের প্রতিষ্ঠাতা কে ছিলেন?",
+      "answer_bn": "বিজয়সেন সেন বংশের প্রতিষ্ঠাতা। তিনি প্রায় ৬২ বছর (প্রায় ১০৯৮-১১৬০ খ্রিষ্টাব্দ) শাসন করেন এবং প্রথমবারের মতো সমগ্র বাংলাকে একক শাসনের অধীনে আনেন।",
+      "question_en": "Who founded the Sena dynasty?",
+      "answer_en": "Vijayasena founded the Sena dynasty. He reigned for about 62 years (c. 1098-1160 AD) and brought the whole of Bengal under a single rule for the first time in its history.",
+      "source": "https://en.banglapedia.org/index.php/Sena_Dynasty"
+    },
+    {
+      "id": "history-120",
+      "topic": "সেনদের উৎপত্তি",
+      "question_bn": "সেনরা কোথা থেকে বাংলায় আসেন?",
+      "answer_bn": "সেনরা দক্ষিণ ভারতের কর্ণাটক অঞ্চল থেকে বাংলায় আসেন। তাঁরা ব্রহ্ম-ক্ষত্রিয় ছিলেন, অর্থাৎ প্রথমে ব্রাহ্মণ ও পরে ক্ষত্রিয়।",
+      "question_en": "Where did the Senas come from?",
+      "answer_en": "The Senas came to Bengal from the Karnata country in South India, the Kanarese-speaking region of modern Karnataka. They were Brahma-Ksatriyas, those who were Brahmanas first and became Ksatriyas afterwards.",
+      "source": "https://en.banglapedia.org/index.php/Sena_Dynasty"
+    },
+    {
+      "id": "history-121",
+      "topic": "কৌলিন্য প্রথা",
+      "question_bn": "কৌলিন্য প্রথা কে চালু করেন বলে মনে করা হয়?",
+      "answer_bn": "বল্লালসেন কৌলিন্য প্রথা চালু করেন বলে মনে করা হয়। এই প্রথায় সমাজে কুলীনদের বিশেষ মর্যাদা দেওয়া হতো।",
+      "question_en": "Who is believed to have introduced Kulinism in Bengal?",
+      "answer_en": "Vallalasena is believed to have introduced the system of Kulinism in Bengal. Under this system, ranks were bestowed on a very few in consideration of their nobility in society.",
+      "source": "https://en.banglapedia.org/index.php/Sena_Dynasty"
+    },
+    {
+      "id": "history-122",
+      "topic": "বল্লালসেনের গ্রন্থ",
+      "question_bn": "বল্লালসেন কোন গ্রন্থ রচনা করেন?",
+      "answer_bn": "বল্লালসেন ১১৬৮ সালে দানসাগর রচনা করেন এবং ১১৬৯ সালে অদ্ভুতসাগর লেখা শুরু করেন। তাঁর পুত্র লক্ষ্মণসেন অদ্ভুতসাগর সম্পূর্ণ করেন।",
+      "question_en": "Which books did Vallalasena write?",
+      "answer_en": "Vallalasena wrote the Danasagara in 1168 and began the Adbhutasagara in 1169. His son Lakshmanasena completed the Adbhutasagara.",
+      "source": "https://en.wikipedia.org/wiki/Vallalasena"
+    },
+    {
+      "id": "history-123",
+      "topic": "লক্ষ্মণসেনের রাজসভা",
+      "question_bn": "লক্ষ্মণসেনের রাজসভায় কোন কবি ছিলেন?",
+      "answer_bn": "লক্ষ্মণসেনের রাজসভায় গীতগোবিন্দের রচয়িতা জয়দেবসহ শরণ, ধোয়ী ও গোবর্ধনের মতো কবিরা ছিলেন। লক্ষ্মণসেনই প্রথম সেন রাজা যিনি গৌড়েশ্বর উপাধি নেন।",
+      "question_en": "Which poets were at Lakshmanasena's court?",
+      "answer_en": "Lakshmanasena's court included Jayadeva, author of the Gitagovinda, along with Sharana, Dhoyi and Govardhana. He was the first Sena king to assume the title of Gaudeshvara.",
+      "source": "https://en.banglapedia.org/index.php/Sena_Dynasty"
+    },
+    {
+      "id": "history-124",
+      "topic": "সেন বংশের পতন",
+      "question_bn": "সেন রাজ্য কে শেষ করেন?",
+      "answer_bn": "১২০৪ খ্রিষ্টাব্দে মুহম্মদ বখতিয়ার খলজি সেন রাজ্যকে চূড়ান্ত আঘাত করেন। লক্ষ্মণসেন ১২০৬ সালে মারা যান এবং তাঁর পুত্ররা বঙ্গে আরও প্রায় ২৫ বছর শাসন করেন।",
+      "question_en": "Who ended the Sena kingdom?",
+      "answer_en": "In 1204 AD Muhammad Bakhtiyar Khalji gave the final blow to the Sena kingdom. Lakshmanasena died in 1206, and his sons ruled in Vanga for about twenty-five more years.",
+      "source": "https://en.banglapedia.org/index.php/Sena_Dynasty"
+    },
+    {
+      "id": "history-125",
+      "topic": "লালবাগ কেল্লা",
+      "question_bn": "লালবাগ কেল্লা কে, কখন নির্মাণ শুরু করেন?",
+      "answer_bn": "১৬৭৮ সালে মুঘল যুবরাজ মুহম্মদ আজম লালবাগ কেল্লার নির্মাণ শুরু করেন। আওরঙ্গজেব তাঁকে ফিরিয়ে নেওয়ায় কেল্লাটি অসম্পূর্ণ থেকে যায়।",
+      "question_en": "Who began building Lalbagh Fort, and when?",
+      "answer_en": "Prince Muhammad Azam began building Lalbagh Fort in 1678 AD during his fifteen-month viceroyalty of Bengal. He was recalled by Aurangzeb before he could complete it, so the fort remained unfinished.",
+      "source": "https://en.banglapedia.org/index.php/Lalbagh_Fort"
+    },
+    {
+      "id": "history-126",
+      "topic": "বিবি পরী",
+      "question_bn": "লালবাগ কেল্লার নির্মাণ কেন বন্ধ হয়ে যায়?",
+      "answer_bn": "শায়েস্তা খানের কন্যা বিবি পরী ১৬৮৪ সালে কেল্লায় মারা যান। এরপর শায়েস্তা খান কেল্লাটিকে অশুভ মনে করে নির্মাণকাজ আর এগিয়ে নেননি।",
+      "question_en": "Why did work on Lalbagh Fort stop?",
+      "answer_en": "Shaista Khan's daughter Bibi Pari died in the fort in 1684, and he considered the fort ominous, so he did not continue the work. The fort covers 18 acres and contains the mosque, the tomb of Bibi Pari and the Diwan-i-Aam.",
+      "source": "https://en.banglapedia.org/index.php/Lalbagh_Fort"
+    },
+    {
+      "id": "history-127",
+      "topic": "আহসান মঞ্জিল",
+      "question_bn": "আহসান মঞ্জিল কখন নির্মিত হয়?",
+      "answer_bn": "আহসান মঞ্জিলের নির্মাণ ১৮৫৯ সালে শুরু হয়ে ১৮৭২ সালে শেষ হয়। নবাব খাজা আবদুল গনি তাঁর পুত্র খাজা আহসানুল্লাহর নামে এর নামকরণ করেন।",
+      "question_en": "When was Ahsan Manzil built?",
+      "answer_en": "Construction of Ahsan Manzil began in 1859 and was completed in 1872. Nawab Khwaja Abdul Ghani named it after his son Khwaja Ahsanullah.",
+      "source": "https://en.banglapedia.org/index.php/Ahsan_Manzil"
+    },
+    {
+      "id": "history-128",
+      "topic": "আহসান মঞ্জিল জাদুঘর",
+      "question_bn": "আহসান মঞ্জিল কখন জাদুঘরে পরিণত হয়?",
+      "answer_bn": "১৯৮৫ সালে সরকার আহসান মঞ্জিল অধিগ্রহণ করে। সংস্কারের পর ২০ সেপ্টেম্বর ১৯৯২ সালে এটি বাংলাদেশ জাতীয় জাদুঘরের অধীনে জাদুঘর হিসেবে চালু হয়।",
+      "question_en": "When did Ahsan Manzil become a museum?",
+      "answer_en": "The government acquired Ahsan Manzil in 1985. After renovation, it came under the Bangladesh National Museum on 20 September 1992 and was turned into a museum.",
+      "source": "https://en.banglapedia.org/index.php/Ahsan_Manzil"
+    },
+    {
+      "id": "history-129",
+      "topic": "সোনারগাঁও সুলতানি",
+      "question_bn": "সোনারগাঁও কখন স্বাধীন বাংলার সালতানাতের রাজধানী হয়?",
+      "answer_bn": "১৩৩৮ সালে ফখরুদ্দিন মোবারক শাহের নেতৃত্বে সোনারগাঁও স্বাধীন বাংলার প্রথম সালতানাতের রাজধানী হয়। ১৩৫২ সালে শামসুদ্দিন ইলিয়াস শাহের কাছে এই রাজবংশের পতন ঘটে।",
+      "question_en": "When did Sonargaon become the capital of independent Bengal's sultanate?",
+      "answer_en": "In 1338 AD Sonargaon became the capital of the earliest independent sultanate of Bengal, founded by Fakhruddin Mubarak Shah. It held that status until the house of Fakhruddin fell to Shamsuddin Ilyas Shah in 1352 AD.",
+      "source": "https://en.banglapedia.org/index.php/Sonargaon"
+    },
+    {
+      "id": "history-130",
+      "topic": "সোনারগাঁও বাণিজ্য",
+      "question_bn": "ইবনে বতুতা সোনারগাঁও সম্পর্কে কী লিখেছেন?",
+      "answer_bn": "ইবনে বতুতা সোনারগাঁওকে একটি গুরুত্বপূর্ণ বন্দর-নগরী হিসেবে বর্ণনা করেন। চীন, জাভা ও মালদ্বীপের সঙ্গে এর সরাসরি বাণিজ্যিক সম্পর্ক ছিল।",
+      "question_en": "What did Ibn Battuta write about Sonargaon?",
+      "answer_en": "Ibn Battuta described Sonargaon as an important port-city with direct commercial relations with countries such as China, Java (Indonesia) and the Maldives.",
+      "source": "https://en.banglapedia.org/index.php/Sonargaon"
+    },
+    {
+      "id": "history-131",
+      "topic": "প্রথম বাংলা সংবাদপত্র",
+      "question_bn": "প্রথম বাংলা সংবাদপত্র কোনটি?",
+      "answer_bn": "সমাচার দর্পণ প্রথম বাংলা সংবাদপত্র হিসেবে পরিচিত। ১৮১৮ সালের ২৩ মে শ্রীরামপুরের ব্যাপটিস্ট মিশন প্রেস থেকে এটি প্রকাশিত হয় এবং এর সম্পাদক ছিলেন জন ক্লার্ক মার্শম্যান।",
+      "question_en": "What was the first Bengali newspaper?",
+      "answer_en": "Samachar Darpan is known as the first Bengali newspaper. Its first issue was published on 23 May 1818 from the Baptist Mission Press at Serampore, edited by John Clark Marshman.",
+      "source": "https://en.wikipedia.org/wiki/Samachar_Darpan"
+    },
+    {
+      "id": "history-132",
+      "topic": "দিগদর্শন পত্রিকা",
+      "question_bn": "প্রথম বাংলা সাময়িকী কোনটি?",
+      "answer_bn": "দিগদর্শন ছিল বাংলায় প্রকাশিত প্রথম সাময়িকী। ১৮১৮ সালের এপ্রিলে শ্রীরামপুর মিশন থেকে এটি প্রকাশিত হয়।",
+      "question_en": "What was the first Bengali magazine?",
+      "answer_en": "Digdarshan was the first magazine published in Bengali. It was brought out by the Serampore Mission in April 1818.",
+      "source": "https://en.banglapedia.org/index.php/Newspapers_and_Periodicals"
+    },
+    {
+      "id": "history-133",
+      "topic": "বেঙ্গল গেজেট",
+      "question_bn": "বাঙালি মালিকানায় প্রথম সংবাদপত্র কোনটি?",
+      "answer_bn": "বেঙ্গল গেজেট ছিল বাঙালি মালিকানায় প্রকাশিত প্রথম সংবাদপত্র। ১৮১৮ সালে গঙ্গাকিশোর ভট্টাচার্য এটি প্রকাশ করেন।",
+      "question_en": "What was the first newspaper under Bengali ownership?",
+      "answer_en": "The Bengal Gazette was the first newspaper under Bengali ownership. It was brought out in 1818 by Gangakishore Bhattacharya.",
+      "source": "https://en.banglapedia.org/index.php/Newspapers_and_Periodicals"
+    }
+  ]
+}

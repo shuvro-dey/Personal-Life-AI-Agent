@@ -1,0 +1,470 @@
+{
+  "version": "1.0",
+  "date": "2026-12-06",
+  "fetched_at": "2026-12-05T20:50:22.637703Z",
+  "note": "DATED SNAPSHOT — headlines only (headline + link + date), no article bodies. Goes stale; the registry in news_sources.json is the durable part.",
+  "counts": {
+    "total": 51
+  },
+  "entries": [
+    {
+      "id": "news-h-001",
+      "outlet": "Prothom Alo",
+      "headline": "‘অস্ট্রেলিয়ায় নেওয়া হবে ৩০ জনকে’, চটকদার বিজ্ঞাপনের ফাঁদে সর্বস্ব খোয়ালেন পোশাকশ্রমিক",
+      "language": "bn",
+      "url": "https://www.prothomalo.com/bangladesh/crime/sx0mqb9bxu",
+      "published": "Sat, 05 Dec 2026 20:17:19 +0000",
+      "source": "https://www.prothomalo.com/stories.rss"
+    },
+    {
+      "id": "news-h-002",
+      "outlet": "Prothom Alo",
+      "headline": "উরুগুয়ের বিপক্ষে আর্জেন্টিনার মেয়েদের দাপট",
+      "language": "bn",
+      "url": "https://www.prothomalo.com/photo/international/vac7uyari8",
+      "published": "Sat, 05 Dec 2026 20:02:56 +0000",
+      "source": "https://www.prothomalo.com/stories.rss"
+    },
+    {
+      "id": "news-h-003",
+      "outlet": "Prothom Alo",
+      "headline": "কুশিয়ারা নদীর সীমানা নিয়ে ভারতের নতুন জরিপের প্রস্তাব নাকচ বাংলাদেশের",
+      "language": "bn",
+      "url": "https://www.prothomalo.com/bangladesh/w7teyxhpgn",
+      "published": "Sat, 05 Dec 2026 19:47:58 +0000",
+      "source": "https://www.prothomalo.com/stories.rss"
+    },
+    {
+      "id": "news-h-004",
+      "outlet": "The Daily Star",
+      "headline": "Tarique urges party leaders to exercise restraint, obey law",
+      "language": "en",
+      "url": "https://www.thedailystar.net/news/politics/news/tarique-urges-party-leaders-exercise-restraint-obey-law-4353656",
+      "published": "Sun, 06 Dec 26 01:01:36 +0600",
+      "source": "https://www.thedailystar.net/news/rss.xml"
+    },
+    {
+      "id": "news-h-005",
+      "outlet": "The Daily Star",
+      "headline": "A life rooted in shifting sands",
+      "language": "en",
+      "url": "https://www.thedailystar.net/news/bangladesh/news/life-rooted-shifting-sands-4353696",
+      "published": "Sun, 06 Dec 26 00:00:00 +0600",
+      "source": "https://www.thedailystar.net/news/rss.xml"
+    },
+    {
+      "id": "news-h-006",
+      "outlet": "The Daily Star",
+      "headline": "Prisoner dies at hospital after falling ill",
+      "language": "en",
+      "url": "https://www.thedailystar.net/news/bangladesh/news/prisoner-dies-hospital-after-falling-ill-4353616",
+      "published": "Sun, 06 Dec 26 00:00:00 +0600",
+      "source": "https://www.thedailystar.net/news/rss.xml"
+    },
+    {
+      "id": "news-h-007",
+      "outlet": "BDNews24",
+      "headline": "United end winless run amid fan protest chaos",
+      "language": "en",
+      "url": "https://bdnews24.com/sport/h3xkypp0fq",
+      "published": "Sat, 05 Dec 2026 19:48:24 +0000",
+      "source": "https://bdnews24.com/stories.rss"
+    },
+    {
+      "id": "news-h-008",
+      "outlet": "BDNews24",
+      "headline": "A pay rise, then a wave of garment job cuts",
+      "language": "en",
+      "url": "https://bdnews24.com/bangladesh/1debi0cu0n",
+      "published": "Sat, 05 Dec 2026 18:45:36 +0000",
+      "source": "https://bdnews24.com/stories.rss"
+    },
+    {
+      "id": "news-h-009",
+      "outlet": "BDNews24",
+      "headline": "Scientists turn living brain cells into a computer: study",
+      "language": "en",
+      "url": "https://bdnews24.com/science/rgqgjmhbeo",
+      "published": "Sat, 05 Dec 2026 18:08:11 +0000",
+      "source": "https://bdnews24.com/stories.rss"
+    },
+    {
+      "id": "news-h-013",
+      "outlet": "Jagonews24",
+      "headline": "সিজারের কয়েকদিন পর প্রসূতির মৃত্যু, ভুল চিকিৎসার অভিযোগ স্বজনদের",
+      "language": "bn",
+      "url": "https://www.jagonews24.com/country/news/1187241",
+      "published": "Sat, 05 Dec 2026 20:36:32 GMT",
+      "source": "https://www.jagonews24.com/rss/rss.xml"
+    },
+    {
+      "id": "news-h-014",
+      "outlet": "Jagonews24",
+      "headline": "ফায়ারিং স্কোয়াডে মেজর নিদাল হাসানের মৃত্যুদণ্ড কার্যকর, কেন এই সাজা",
+      "language": "bn",
+      "url": "https://www.jagonews24.com/international/news/1187240",
+      "published": "Sat, 05 Dec 2026 20:10:17 GMT",
+      "source": "https://www.jagonews24.com/rss/rss.xml"
+    },
+    {
+      "id": "news-h-015",
+      "outlet": "Jagonews24",
+      "headline": "বাড়িতে ডাকাতির পর শিক্ষককে চিরকুট দিয়ে প্রাণনাশের হুমকি",
+      "language": "bn",
+      "url": "https://www.jagonews24.com/country/news/1187239",
+      "published": "Sat, 05 Dec 2026 19:50:09 GMT",
+      "source": "https://www.jagonews24.com/rss/rss.xml"
+    },
+    {
+      "id": "news-h-016",
+      "outlet": "BanglaNews24",
+      "headline": "গাঁজা সেবনে ক্যানসারের প্রবল শঙ্কা: ডব্লিউএইচও",
+      "language": "bn",
+      "url": "https://www.banglanews24.com/health/news/bd/1698048.details",
+      "published": "Sun, 06 Dec 2026 01:09:45",
+      "source": "https://banglanews24.com/rss.xml"
+    },
+    {
+      "id": "news-h-017",
+      "outlet": "BanglaNews24",
+      "headline": "মিরপুরে আওয়ামী লীগ ও ছাত্রলীগের তিন নেতাকর্মী গ্রেপ্তার",
+      "language": "bn",
+      "url": "https://www.banglanews24.com/national/news/bd/1698047.details",
+      "published": "Sun, 06 Dec 2026 00:53:25",
+      "source": "https://banglanews24.com/rss.xml"
+    },
+    {
+      "id": "news-h-018",
+      "outlet": "BanglaNews24",
+      "headline": "বাংলাদেশে আসছেন এরদোগানপুত্র বিলাল",
+      "language": "bn",
+      "url": "https://www.banglanews24.com/national/news/bd/1698046.details",
+      "published": "Sun, 06 Dec 2026 00:38:12",
+      "source": "https://banglanews24.com/rss.xml"
+    },
+    {
+      "id": "news-h-019",
+      "outlet": "Bangla Tribune",
+      "headline": "কুইয়ার জোড়া গোলে কভেন্ট্রিকে হারালো ম্যানচেস্টার ইউনাইটেড",
+      "language": "bn",
+      "url": "https://www.banglatribune.com/sport/football/985470/%E0%A6%95%E0%A7%81%E0%A6%87%E0%A7%9F%E0%A6%BE%E0%A6%B0-%E0%A6%9C%E0%A7%8B%E0%A7%9C%E0%A6%BE-%E0%A6%97%E0%A7%8B%E0%A6%B2%E0%A7%87-%E0%A6%95%E0%A6%AD%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%95%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%B2%E0%A7%8B-%E0%A6%AE%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A8%E0%A6%9A%E0%A7%87%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%B0",
+      "published": "Sun, 06 Dec 2026 02:45:00 +0600",
+      "source": "https://www.banglatribune.com/feed/"
+    },
+    {
+      "id": "news-h-020",
+      "outlet": "Bangla Tribune",
+      "headline": "পল্টনে ছিনতাইয়ের চেষ্টাকালে গ্রেফতার ২",
+      "language": "bn",
+      "url": "https://www.banglatribune.com/law-and-crime/985469/%E0%A6%AA%E0%A6%B2%E0%A7%8D%E0%A6%9F%E0%A6%A8%E0%A7%87-%E0%A6%9B%E0%A6%BF%E0%A6%A8%E0%A6%A4%E0%A6%BE%E0%A6%87%E0%A7%9F%E0%A7%87%E0%A6%B0-%E0%A6%9A%E0%A7%87%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A7%87-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%AB%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A7%A8",
+      "published": "Sun, 06 Dec 2026 02:25:25 +0600",
+      "source": "https://www.banglatribune.com/feed/"
+    },
+    {
+      "id": "news-h-021",
+      "outlet": "Bangla Tribune",
+      "headline": "ফায়ারিং স্কোয়াডে নিদাল হাসানের মৃত্যুদণ্ড কার্যকর",
+      "language": "bn",
+      "url": "https://www.banglatribune.com/foreign/america/985468/%E0%A6%AB%E0%A6%BE%E0%A7%9F%E0%A6%BE%E0%A6%B0%E0%A6%BF%E0%A6%82-%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A7%8B%E0%A7%9F%E0%A6%BE%E0%A6%A1%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%A6%E0%A6%BE%E0%A6%B2-%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81%E0%A6%A6%E0%A6%A3%E0%A7%8D%E0%A6%A1-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%95%E0%A6%B0%C2%A0",
+      "published": "Sun, 06 Dec 2026 01:49:19 +0600",
+      "source": "https://www.banglatribune.com/feed/"
+    },
+    {
+      "id": "news-h-022",
+      "outlet": "Dhaka Post",
+      "headline": "ফায়ারিং স্কোয়াডে কার্যকর হলো মেজর নিদাল হাসানের মৃত্যুদণ্ড",
+      "language": "bn",
+      "url": "https://www.dhakapost.com/international/503280",
+      "published": "2026-12-06T01:35:14+06:00",
+      "source": "https://www.dhakapost.com/rss/rss.xml"
+    },
+    {
+      "id": "news-h-023",
+      "outlet": "Dhaka Post",
+      "headline": "শেষ মুহূর্তে মৃতুদণ্ড স্থগিতে আপিল মেজর নিদালের, প্রত্যাখ্যান আদালতের",
+      "language": "bn",
+      "url": "https://www.dhakapost.com/international/503279",
+      "published": "2026-12-06T01:13:11+06:00",
+      "source": "https://www.dhakapost.com/rss/rss.xml"
+    },
+    {
+      "id": "news-h-024",
+      "outlet": "Dhaka Post",
+      "headline": "শেষ কথার পর হাত বেঁধে কালো টুপি পরিয়ে গুলি করা হবে মেজর নিদাল হাসানকে",
+      "language": "bn",
+      "url": "https://www.dhakapost.com/international/503278",
+      "published": "2026-12-06T00:41:39+06:00",
+      "source": "https://www.dhakapost.com/rss/rss.xml"
+    },
+    {
+      "id": "news-h-025",
+      "outlet": "RisingBD",
+      "headline": "পর্নোগ্রাফি মামলায় ৫ বছরের সাজাপ্রাপ্ত আসামি গ্রেপ্তার",
+      "language": "bn",
+      "url": "https://www.risingbd.com/bangladesh/news/674232",
+      "published": "Sun, 06 Dec 2026 02:24:51 +06:00",
+      "source": "https://www.risingbd.com/rss/rss.xml"
+    },
+    {
+      "id": "news-h-026",
+      "outlet": "RisingBD",
+      "headline": "মেজর নিদাল হাসানের মৃত্যুদণ্ড কার্যকর করা হয়েছে",
+      "language": "bn",
+      "url": "https://www.risingbd.com/international/news/674231",
+      "published": "Sun, 06 Dec 2026 02:11:54 +06:00",
+      "source": "https://www.risingbd.com/rss/rss.xml"
+    },
+    {
+      "id": "news-h-027",
+      "outlet": "RisingBD",
+      "headline": "জনগণের পাশে থাকতে নেতাকর্মীদের নির্দেশ প্রধানমন্ত্রীর",
+      "language": "bn",
+      "url": "https://www.risingbd.com/bangladesh/news/674230",
+      "published": "Sun, 06 Dec 2026 01:40:50 +06:00",
+      "source": "https://www.risingbd.com/rss/rss.xml"
+    },
+    {
+      "id": "news-h-028",
+      "outlet": "SaraBangla",
+      "headline": "দাদার মৃত্যুবার্ষিকীর ফুল আনতে গিয়ে সড়কে ২ ভাই নিহত",
+      "language": "bn",
+      "url": "https://sarabangla.net/bangladesh/post-1229733/",
+      "published": "Sat, 05 Dec 2026 18:07:42 +0000",
+      "source": "https://sarabangla.net/feed/"
+    },
+    {
+      "id": "news-h-029",
+      "outlet": "SaraBangla",
+      "headline": "তরুণ প্রজন্মকে বাংলাদেশের সঠিক ইতিহাস জানতে দেওয়া হয়নি: ঢাবি উপাচার্য",
+      "language": "bn",
+      "url": "https://sarabangla.net/education/post-1229729/",
+      "published": "Sat, 05 Dec 2026 17:26:10 +0000",
+      "source": "https://sarabangla.net/feed/"
+    },
+    {
+      "id": "news-h-030",
+      "outlet": "SaraBangla",
+      "headline": "খুলনায় ট্রাকচাপায় পাটশ্রমিক নিহত",
+      "language": "bn",
+      "url": "https://sarabangla.net/bangladesh/post-1229727/",
+      "published": "Sat, 05 Dec 2026 17:18:06 +0000",
+      "source": "https://sarabangla.net/feed/"
+    },
+    {
+      "id": "news-h-031",
+      "outlet": "Barta24",
+      "headline": "সাকিবের তিন শিকারেও ব্যর্থ লন্ডন",
+      "language": "bn",
+      "url": "https://barta24.com/details/sports/351171",
+      "published": "Sat, 05 Dec 2026 16:59:49 GMT",
+      "source": "https://www.barta24.com/rss/rss.xml"
+    },
+    {
+      "id": "news-h-032",
+      "outlet": "Barta24",
+      "headline": "স্বেচ্ছাশ্রমে অসহায় কৃষকের ধান কেটে দিলেন আনসার-ভিডিপি সদস্যরা",
+      "language": "bn",
+      "url": "https://barta24.com/details/national/351170",
+      "published": "Sat, 05 Dec 2026 16:05:31 GMT",
+      "source": "https://www.barta24.com/rss/rss.xml"
+    },
+    {
+      "id": "news-h-033",
+      "outlet": "Barta24",
+      "headline": "চাটমোহর উপজেলা স্টেডিয়ামের কার্যক্রম শুরুর আশ্বাস ক্রীড়া প্রতিমন্ত্রীর",
+      "language": "bn",
+      "url": "https://barta24.com/details/national/351169",
+      "published": "Sat, 05 Dec 2026 16:02:01 GMT",
+      "source": "https://www.barta24.com/rss/rss.xml"
+    },
+    {
+      "id": "news-h-034",
+      "outlet": "BD Journal",
+      "headline": "ডিসেম্বর হবে ফ্যাসিবাদ পতনের মাস: পররাষ্ট্র প্রতিমন্ত্রী",
+      "language": "bn",
+      "url": "https://www.bd-journal.com/bangladesh/316740/ডিসেম্বর-হবে-ফ্যাসিবাদ-পতনের-মাস-পররাষ্ট্র-প্রতিমন্ত্রী",
+      "published": "Sat, 05 Dec 2026, 22:54:15",
+      "source": "https://www.bd-journal.com/feed/latest-rss.xml"
+    },
+    {
+      "id": "news-h-035",
+      "outlet": "BD Journal",
+      "headline": "রাষ্ট্রপতি হওয়ার পর প্রথম বিদেশ সফরে জর্ডানের পথে রাষ্ট্রপতি",
+      "language": "bn",
+      "url": "https://www.bd-journal.com/bangladesh/316739/রাষ্ট্রপতি-হওয়ার-পর-প্রথম-বিদেশ-সফরে-জর্ডানের-পথে-রাষ্ট্রপতি",
+      "published": "Sat, 05 Dec 2026, 22:23:12",
+      "source": "https://www.bd-journal.com/feed/latest-rss.xml"
+    },
+    {
+      "id": "news-h-036",
+      "outlet": "BD Journal",
+      "headline": "হেলিকপ্টারে গ্রামের বাড়িতে নেওয়া হলো শহীদ বিজিবি সদস্য রাজনের লাশ",
+      "language": "bn",
+      "url": "https://www.bd-journal.com/bangladesh/316738/হেলিকপ্টারে-গ্রামের-বাড়িতে-নেওয়া-হলো-শহীদ-বিজিবি-সদস্য-রাজনের-লাশ",
+      "published": "Sat, 05 Dec 2026, 22:16:23",
+      "source": "https://www.bd-journal.com/feed/latest-rss.xml"
+    },
+    {
+      "id": "news-h-037",
+      "outlet": "Channel 24",
+      "headline": "ডিজিটাল ব্যাংকিংয়ের আড়ালে প্রতারক চক্রের ফাঁদ",
+      "language": "bn",
+      "url": "https://www.channel24bd.tv/economy/article/363255/ডিজিটাল-ব্যাংকিংয়ের-আড়ালে-প্রতারক-চক্রের-ফাঁদ",
+      "published": "Sunday, 6 December 2026, 01:30:00 +0600",
+      "source": "https://www.channel24bd.tv/rss/rss.xml"
+    },
+    {
+      "id": "news-h-038",
+      "outlet": "Channel 24",
+      "headline": "দেশ রক্ষায় যেকোনো চক্রান্ত মোকাবিলায় সবাইকে ঐক্যবদ্ধ থাকতে হবে: রিজভী",
+      "language": "bn",
+      "url": "https://www.channel24bd.tv/politics/article/363254/দেশ-রক্ষায়-যেকোনো-চক্রান্ত-মোকাবিলায়-সবাইকে-ঐক্যবদ্ধ-থাকতে-হবে:-রিজভী",
+      "published": "Sunday, 6 December 2026, 00:53:00 +0600",
+      "source": "https://www.channel24bd.tv/rss/rss.xml"
+    },
+    {
+      "id": "news-h-039",
+      "outlet": "Channel 24",
+      "headline": "যুক্তরাষ্ট্রের মানববিহীন নৌযান জব্দের দাবি ইরানের",
+      "language": "bn",
+      "url": "https://www.channel24bd.tv/international/article/363253/যুক্তরাষ্ট্রের-মানববিহীন-নৌযান-জব্দের-দাবি-ইরানের",
+      "published": "Sunday, 6 December 2026, 00:52:00 +0600",
+      "source": "https://www.channel24bd.tv/rss/rss.xml"
+    },
+    {
+      "id": "news-h-040",
+      "outlet": "BBC News",
+      "headline": "US military executes Fort Hood attacker by firing squad",
+      "language": "en",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 20:41:14 GMT",
+      "source": "https://feeds.bbci.co.uk/news/rss.xml"
+    },
+    {
+      "id": "news-h-041",
+      "outlet": "BBC News",
+      "headline": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
+      "language": "en",
+      "url": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 12:57:42 GMT",
+      "source": "https://feeds.bbci.co.uk/news/rss.xml"
+    },
+    {
+      "id": "news-h-042",
+      "outlet": "BBC News",
+      "headline": "Keep AI under human control or risk extinction, Anthropic investor warns",
+      "language": "en",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 10:59:40 GMT",
+      "source": "https://feeds.bbci.co.uk/news/rss.xml"
+    },
+    {
+      "id": "news-h-043",
+      "outlet": "The Guardian",
+      "headline": "Arrest of wildlife reserve head sparks debate over conservation in Kenya",
+      "language": "en",
+      "url": "https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe",
+      "published": "Fri, 04 Dec 2026 07:00:39 GMT",
+      "source": "https://www.theguardian.com/world/rss"
+    },
+    {
+      "id": "news-h-044",
+      "outlet": "The Guardian",
+      "headline": "Detention of Nigerian journalists under cyberstalking law prompts outrage",
+      "language": "en",
+      "url": "https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo",
+      "published": "Thu, 03 Dec 2026 16:13:15 GMT",
+      "source": "https://www.theguardian.com/world/rss"
+    },
+    {
+      "id": "news-h-045",
+      "outlet": "The Guardian",
+      "headline": "Voters prepare to drop their marbles in ‘uniquely Gambian’ electoral process",
+      "language": "en",
+      "url": "https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles",
+      "published": "Thu, 03 Dec 2026 05:00:42 GMT",
+      "source": "https://www.theguardian.com/world/rss"
+    },
+    {
+      "id": "news-h-046",
+      "outlet": "Al Jazeera",
+      "headline": "US Army executes Nidal Hasan by firing squad at Fort Hood",
+      "language": "en",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/us-army-executes-nidal-hasan-by-firing-squad-at-fort-hood?traffic_source=rss",
+      "published": "Sat, 05 Dec 2026 20:34:40 +0000",
+      "source": "https://www.aljazeera.com/xml/rss/all.xml"
+    },
+    {
+      "id": "news-h-047",
+      "outlet": "Al Jazeera",
+      "headline": "Protesters carry ‘coffins’ in march against UK immigration reforms",
+      "language": "en",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/protesters-carry-coffins-in-march-against-uk-immigration-reforms?traffic_source=rss",
+      "published": "Sat, 05 Dec 2026 20:34:22 +0000",
+      "source": "https://www.aljazeera.com/xml/rss/all.xml"
+    },
+    {
+      "id": "news-h-048",
+      "outlet": "Al Jazeera",
+      "headline": "Hezbollah supporters block roads in protest over disarmament",
+      "language": "en",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/hezbollah-supporters-block-roads-in-protest-over-disarmament?traffic_source=rss",
+      "published": "Sat, 05 Dec 2026 20:31:14 +0000",
+      "source": "https://www.aljazeera.com/xml/rss/all.xml"
+    },
+    {
+      "id": "news-h-049",
+      "outlet": "DW",
+      "headline": "DW",
+      "language": "en",
+      "url": "https://www.dw.com/english/?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-05T20:01:00Z",
+      "source": "https://rss.dw.com/rdf/rss-en-all"
+    },
+    {
+      "id": "news-h-050",
+      "outlet": "DW",
+      "headline": "US military executes Fort Hood shooter by firing squad",
+      "language": "en",
+      "url": "https://www.dw.com/en/us-military-executes-fort-hood-shooter-by-firing-squad/a-80151053?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-05T19:26:00Z",
+      "source": "https://rss.dw.com/rdf/rss-en-all"
+    },
+    {
+      "id": "news-h-051",
+      "outlet": "DW",
+      "headline": "Yemen: Saudi coalition launches operation against Houthis",
+      "language": "en",
+      "url": "https://www.dw.com/en/yemen-saudi-coalition-launches-operation-against-houthis/a-80150972?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-05T18:17:00Z",
+      "source": "https://rss.dw.com/rdf/rss-en-all"
+    },
+    {
+      "id": "news-h-052",
+      "outlet": "The Daily Star — Bangladesh",
+      "headline": "Efforts on to bring back the 3 taken by KNF",
+      "language": "en",
+      "url": "https://www.thedailystar.net/news/crime-justice/news/efforts-bring-back-the-3-taken-knf-4353781",
+      "published": "Sun, 06 Dec 26 00:00:00 +0600",
+      "source": "https://www.thedailystar.net/news/bangladesh/rss.xml"
+    },
+    {
+      "id": "news-h-053",
+      "outlet": "The Daily Star — Bangladesh",
+      "headline": "2 UN councils to discuss Rohingya crisis the same day",
+      "language": "en",
+      "url": "https://www.thedailystar.net/news/bangladesh/diplomacy/news/2-un-councils-discuss-rohingya-crisis-the-same-day-4353766",
+      "published": "Sun, 06 Dec 26 00:00:00 +0600",
+      "source": "https://www.thedailystar.net/news/bangladesh/rss.xml"
+    },
+    {
+      "id": "news-h-054",
+      "outlet": "The Daily Star — Bangladesh",
+      "headline": "President calls for decentralised healthcare",
+      "language": "en",
+      "url": "https://www.thedailystar.net/news/bangladesh/news/president-calls-decentralised-healthcare-4353741",
+      "published": "Sun, 06 Dec 26 00:00:00 +0600",
+      "source": "https://www.thedailystar.net/news/bangladesh/rss.xml"
+    }
+  ]
+}

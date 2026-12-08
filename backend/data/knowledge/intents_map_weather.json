@@ -1,0 +1,790 @@
+{
+  "version": "1.0",
+  "date": "2026-12-06",
+  "domain": "map, places, districts, weather and weather alerts",
+  "language": "bn+en",
+  "counts": {
+    "total": 97
+  },
+  "sources": [
+    "630-feature registry: hidden_files/features-part-A..G.json (his agent's own feature list)"
+  ],
+  "entries": [
+    {
+      "id": "map-weather-001",
+      "feature_id": "162",
+      "feature": "Local Tour & Places Guide",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "ঢাকার আশেপাশে ঘোরার জায়গা দেখাও",
+      "text_en": "Show me places to visit around Dhaka"
+    },
+    {
+      "id": "map-weather-002",
+      "feature_id": "162",
+      "feature": "Local Tour & Places Guide",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "কক্সবাজারে ঘোরার সেরা জায়গাগুলো কোনগুলো?",
+      "text_en": "What are the best places to visit in Cox's Bazar?"
+    },
+    {
+      "id": "map-weather-003",
+      "feature_id": "162",
+      "feature": "Local Tour & Places Guide",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "সিলেটের দর্শনীয় স্থানগুলোর তালিকা দাও",
+      "text_en": "Give me a list of tourist places in Sylhet"
+    },
+    {
+      "id": "map-weather-004",
+      "feature_id": "162",
+      "feature": "Local Tour & Places Guide",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "বান্দরবানে কোথায় কোথায় যাওয়া যায়?",
+      "text_en": "Where can I go in Bandarban?"
+    },
+    {
+      "id": "map-weather-005",
+      "feature_id": "162",
+      "feature": "Local Tour & Places Guide",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "সুন্দরবন ভ্রমণের পরিকল্পনা বানিয়ে দাও",
+      "text_en": "Make a plan to visit the Sundarbans"
+    },
+    {
+      "id": "map-weather-006",
+      "feature_id": "151",
+      "feature": "Daily Commute Optimisation",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "অফিসে যাওয়ার সবচেয়ে ভালো রাস্তা কোনটা?",
+      "text_en": "Which is the best route to the office?"
+    },
+    {
+      "id": "map-weather-007",
+      "feature_id": "151",
+      "feature": "Daily Commute Optimisation",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "আজ যাতায়াতে কত সময় লাগবে?",
+      "text_en": "How long will the commute take today?"
+    },
+    {
+      "id": "map-weather-008",
+      "feature_id": "151",
+      "feature": "Daily Commute Optimisation",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "বাসায় ফেরার সবচেয়ে দ্রুত পথ দেখাও",
+      "text_en": "Show me the fastest way back home"
+    },
+    {
+      "id": "map-weather-009",
+      "feature_id": "151",
+      "feature": "Daily Commute Optimisation",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "মেট্রোতে যাওয়া কি বাসের চেয়ে দ্রুত হবে?",
+      "text_en": "Would going by metro be faster than by bus?"
+    },
+    {
+      "id": "map-weather-010",
+      "feature_id": "152",
+      "feature": "Flight Search & Booking Draft",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "ঢাকা থেকে চট্টগ্রাম যাওয়ার ফ্লাইট খুঁজে দাও",
+      "text_en": "Find a flight from Dhaka to Chattogram"
+    },
+    {
+      "id": "map-weather-011",
+      "feature_id": "152",
+      "feature": "Flight Search & Booking Draft",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "সবচেয়ে সস্তা ফ্লাইট কোনটা?",
+      "text_en": "Which is the cheapest flight?"
+    },
+    {
+      "id": "map-weather-012",
+      "feature_id": "152",
+      "feature": "Flight Search & Booking Draft",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "আগামী সপ্তাহে ঢাকা-কক্সবাজার ফ্লাইটের ভাড়া কত?",
+      "text_en": "How much is the Dhaka-Cox's Bazar flight fare next week?"
+    },
+    {
+      "id": "map-weather-013",
+      "feature_id": "153",
+      "feature": "Hotel Booking Draft",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "কক্সবাজারে ভালো একটা হোটেল খুঁজে দাও",
+      "text_en": "Find a good hotel in Cox's Bazar"
+    },
+    {
+      "id": "map-weather-014",
+      "feature_id": "153",
+      "feature": "Hotel Booking Draft",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "ঢাকায় থাকার জন্য সস্তা হোটেল দেখাও",
+      "text_en": "Show me a cheap hotel to stay in Dhaka"
+    },
+    {
+      "id": "map-weather-015",
+      "feature_id": "153",
+      "feature": "Hotel Booking Draft",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "সিলেটে পরিবারের জন্য হোটেল বুক করতে সাহায্য করো",
+      "text_en": "Help me book a hotel for my family in Sylhet"
+    },
+    {
+      "id": "map-weather-016",
+      "feature_id": "156",
+      "feature": "Trip Itinerary Auto-Build",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "তিন দিনের সিলেট ভ্রমণের পরিকল্পনা বানিয়ে দাও",
+      "text_en": "Make a three-day Sylhet trip plan"
+    },
+    {
+      "id": "map-weather-017",
+      "feature_id": "156",
+      "feature": "Trip Itinerary Auto-Build",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "বান্দরবান ভ্রমণের রুটিন সাজিয়ে দাও",
+      "text_en": "Arrange the Bandarban trip routine"
+    },
+    {
+      "id": "map-weather-018",
+      "feature_id": "156",
+      "feature": "Trip Itinerary Auto-Build",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "ঢাকা থেকে সাজেক যাওয়ার ভ্রমণসূচি দাও",
+      "text_en": "Give me a travel itinerary from Dhaka to Sajek"
+    },
+    {
+      "id": "map-weather-019",
+      "feature_id": "157",
+      "feature": "Bus & Train Ticket Booking Draft",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "ঢাকা থেকে রাজশাহী যাওয়ার বাসের টিকিট খুঁজে দাও",
+      "text_en": "Find a bus ticket from Dhaka to Rajshahi"
+    },
+    {
+      "id": "map-weather-020",
+      "feature_id": "157",
+      "feature": "Bus & Train Ticket Booking Draft",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "ট্রেনের টিকিট বুক করতে সাহায্য করো",
+      "text_en": "Help me book a train ticket"
+    },
+    {
+      "id": "map-weather-021",
+      "feature_id": "157",
+      "feature": "Bus & Train Ticket Booking Draft",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "চট্টগ্রাম যাওয়ার ট্রেনের সময়সূচি দেখাও",
+      "text_en": "Show me the train schedule to Chattogram"
+    },
+    {
+      "id": "map-weather-022",
+      "feature_id": "158",
+      "feature": "Traffic & Departure Alert",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "রাস্তায় এখন কেমন জ্যাম?",
+      "text_en": "How is the traffic on the road right now?"
+    },
+    {
+      "id": "map-weather-023",
+      "feature_id": "158",
+      "feature": "Traffic & Departure Alert",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "বিমানবন্দরের রাস্তায় জ্যাম আছে কি?",
+      "text_en": "Is there traffic on the airport road?"
+    },
+    {
+      "id": "map-weather-024",
+      "feature_id": "158",
+      "feature": "Traffic & Departure Alert",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "অফিসে যেতে কত সময় লাগবে?",
+      "text_en": "How long will it take to reach the office?"
+    },
+    {
+      "id": "map-weather-025",
+      "feature_id": "159",
+      "feature": "Airport Check-in Reminder",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "ফ্লাইট চেক-ইনের শেষ সময় কখন?",
+      "text_en": "When is the last time to check in for the flight?"
+    },
+    {
+      "id": "map-weather-026",
+      "feature_id": "159",
+      "feature": "Airport Check-in Reminder",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "বিমানবন্দরে কখন পৌঁছাতে হবে?",
+      "text_en": "When should I reach the airport?"
+    },
+    {
+      "id": "map-weather-027",
+      "feature_id": "160",
+      "feature": "Travel Budget Tracker",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "ভ্রমণের বাজেট বানিয়ে দাও",
+      "text_en": "Make a travel budget"
+    },
+    {
+      "id": "map-weather-028",
+      "feature_id": "160",
+      "feature": "Travel Budget Tracker",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "সিলেট ট্রিপে কত খরচ হবে?",
+      "text_en": "How much will the Sylhet trip cost?"
+    },
+    {
+      "id": "map-weather-029",
+      "feature_id": "160",
+      "feature": "Travel Budget Tracker",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "ভ্রমণের খরচের হিসাব রাখো",
+      "text_en": "Keep a record of the travel expenses"
+    },
+    {
+      "id": "map-weather-030",
+      "feature_id": "161",
+      "feature": "Luggage Packing List",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "ভ্রমণের জন্য প্যাকিং তালিকা বানিয়ে দাও",
+      "text_en": "Make a packing list for the trip"
+    },
+    {
+      "id": "map-weather-031",
+      "feature_id": "161",
+      "feature": "Luggage Packing List",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "তিন দিনের ট্রিপে কী কী নেব, তালিকা দাও",
+      "text_en": "Give me a list of what to take on a three-day trip"
+    },
+    {
+      "id": "map-weather-032",
+      "feature_id": "163",
+      "feature": "Ride Cost Split",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "রাইডের ভাড়া সবার মধ্যে ভাগ করে দাও",
+      "text_en": "Split the ride fare among everyone"
+    },
+    {
+      "id": "map-weather-033",
+      "feature_id": "163",
+      "feature": "Ride Cost Split",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "উবারের ভাড়াটা ভাগ করে দাও",
+      "text_en": "Split the Uber fare"
+    },
+    {
+      "id": "map-weather-034",
+      "feature_id": "164",
+      "feature": "Fuel & EV Charging",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "কাছাকাছি পেট্রোল পাম্প কোথায়?",
+      "text_en": "Where is the nearest petrol pump?"
+    },
+    {
+      "id": "map-weather-035",
+      "feature_id": "164",
+      "feature": "Fuel & EV Charging",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "গাড়ির তেলের খরচের হিসাব রাখো",
+      "text_en": "Keep a record of the car's fuel expenses"
+    },
+    {
+      "id": "map-weather-036",
+      "feature_id": "167",
+      "feature": "Travel Insurance Draft",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "ভ্রমণ বীমার জন্য আবেদন লিখে দাও",
+      "text_en": "Write an application for travel insurance"
+    },
+    {
+      "id": "map-weather-037",
+      "feature_id": "167",
+      "feature": "Travel Insurance Draft",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "বিদেশ ভ্রমণের বীমা কীভাবে করব?",
+      "text_en": "How do I get insurance for travelling abroad?"
+    },
+    {
+      "id": "map-weather-038",
+      "feature_id": "168",
+      "feature": "Currency Exchange Best Rate",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "ডলারের সবচেয়ে ভালো রেট কোথায় পাব?",
+      "text_en": "Where can I get the best dollar rate?"
+    },
+    {
+      "id": "map-weather-039",
+      "feature_id": "168",
+      "feature": "Currency Exchange Best Rate",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "আজ ডলারের দাম কত?",
+      "text_en": "What is the price of the dollar today?"
+    },
+    {
+      "id": "map-weather-040",
+      "feature_id": "168",
+      "feature": "Currency Exchange Best Rate",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "টাকা থেকে ডলারে রূপান্তর করলে কত হবে?",
+      "text_en": "How much will it be if I convert taka to dollars?"
+    },
+    {
+      "id": "map-weather-041",
+      "feature_id": "169",
+      "feature": "Roaming, SIM & eSIM",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "বিদেশে গেলে রোমিং কীভাবে চালু করব?",
+      "text_en": "How do I turn on roaming when I go abroad?"
+    },
+    {
+      "id": "map-weather-042",
+      "feature_id": "169",
+      "feature": "Roaming, SIM & eSIM",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "ই-সিম কেনার ব্যবস্থা করে দাও",
+      "text_en": "Arrange to buy an eSIM"
+    },
+    {
+      "id": "map-weather-043",
+      "feature_id": "170",
+      "feature": "Flight & Hotel Price-Drop Alert",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "ফ্লাইটের ভাড়া কমলে আমাকে জানিও",
+      "text_en": "Let me know when the flight fare drops"
+    },
+    {
+      "id": "map-weather-044",
+      "feature_id": "170",
+      "feature": "Flight & Hotel Price-Drop Alert",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "হোটেলের দাম কমলে সতর্ক করো",
+      "text_en": "Alert me when the hotel price drops"
+    },
+    {
+      "id": "map-weather-045",
+      "feature_id": "171",
+      "feature": "Group Trip Coordination",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "বন্ধুদের সঙ্গে ট্রিপের পরিকল্পনা সাজিয়ে দাও",
+      "text_en": "Arrange the trip plan with my friends"
+    },
+    {
+      "id": "map-weather-046",
+      "feature_id": "171",
+      "feature": "Group Trip Coordination",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "গ্রুপ ট্রিপের খরচ ভাগ করে দাও",
+      "text_en": "Split the group trip expenses"
+    },
+    {
+      "id": "map-weather-047",
+      "feature_id": "172",
+      "feature": "Emergency Travel Help",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "বিদেশে বিপদে পড়লে কী করব?",
+      "text_en": "What should I do if I get into trouble abroad?"
+    },
+    {
+      "id": "map-weather-048",
+      "feature_id": "172",
+      "feature": "Emergency Travel Help",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "ভ্রমণের সময় জরুরি সাহায্যের নম্বরগুলো দেখাও",
+      "text_en": "Show me the emergency help numbers for travelling"
+    },
+    {
+      "id": "map-weather-049",
+      "feature_id": "173",
+      "feature": "Offline Navigation & Alternative Route",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "ইন্টারনেট ছাড়া রাস্তা দেখার ব্যবস্থা করো",
+      "text_en": "Arrange a way to see the road without internet"
+    },
+    {
+      "id": "map-weather-050",
+      "feature_id": "173",
+      "feature": "Offline Navigation & Alternative Route",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "বিকল্প রাস্তা দেখাও",
+      "text_en": "Show me an alternative route"
+    },
+    {
+      "id": "map-weather-051",
+      "feature_id": "173",
+      "feature": "Offline Navigation & Alternative Route",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "জ্যাম এড়িয়ে যাওয়ার পথ বলো",
+      "text_en": "Tell me a way to avoid the traffic jam"
+    },
+    {
+      "id": "map-weather-052",
+      "feature_id": "174",
+      "feature": "Monthly Transport Expense",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "এই মাসে যাতায়াতে কত খরচ হয়েছে?",
+      "text_en": "How much was spent on transport this month?"
+    },
+    {
+      "id": "map-weather-053",
+      "feature_id": "174",
+      "feature": "Monthly Transport Expense",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "যাতায়াতের খরচের হিসাব দেখাও",
+      "text_en": "Show me the transport expense account"
+    },
+    {
+      "id": "map-weather-054",
+      "feature_id": "175",
+      "feature": "Hajj & Umrah Planning",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "হজের পরিকল্পনা বানিয়ে দাও",
+      "text_en": "Make a plan for Hajj"
+    },
+    {
+      "id": "map-weather-055",
+      "feature_id": "175",
+      "feature": "Hajj & Umrah Planning",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "ওমরাহ যাওয়ার জন্য কী কী লাগবে?",
+      "text_en": "What do I need to go for Umrah?"
+    },
+    {
+      "id": "map-weather-056",
+      "feature_id": "175",
+      "feature": "Hajj & Umrah Planning",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "হজের খরচ কেমন হবে?",
+      "text_en": "How much will Hajj cost?"
+    },
+    {
+      "id": "map-weather-057",
+      "feature_id": "524",
+      "feature": "Exam Centre Travel Plan",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "পরীক্ষা কেন্দ্রে যাওয়ার রাস্তা দেখাও",
+      "text_en": "Show me the way to the exam centre"
+    },
+    {
+      "id": "map-weather-058",
+      "feature_id": "524",
+      "feature": "Exam Centre Travel Plan",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "পরীক্ষা কেন্দ্রে পৌঁছাতে কত সময় লাগবে?",
+      "text_en": "How long will it take to reach the exam centre?"
+    },
+    {
+      "id": "map-weather-059",
+      "feature_id": "582",
+      "feature": "Student Transport Pass & Metro Fare",
+      "section": "21. Students — ছাত্রজীবন, টাকা ও সুস্থতা",
+      "text_bn": "মেট্রোর ভাড়া কত?",
+      "text_en": "How much is the metro fare?"
+    },
+    {
+      "id": "map-weather-060",
+      "feature_id": "582",
+      "feature": "Student Transport Pass & Metro Fare",
+      "section": "21. Students — ছাত্রজীবন, টাকা ও সুস্থতা",
+      "text_bn": "ছাত্রদের জন্য পরিবহন পাস কীভাবে পাব?",
+      "text_en": "How can I get a student transport pass?"
+    },
+    {
+      "id": "map-weather-061",
+      "feature_id": "30",
+      "feature": "Travel Time Buffer Calculator",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "মিটিংয়ে যেতে কত আগে বের হতে হবে?",
+      "text_en": "How early should I leave for the meeting?"
+    },
+    {
+      "id": "map-weather-062",
+      "feature_id": "30",
+      "feature": "Travel Time Buffer Calculator",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "যাত্রার সময় হিসাব করে দাও",
+      "text_en": "Calculate the journey time for me"
+    },
+    {
+      "id": "map-weather-063",
+      "feature_id": "46",
+      "feature": "Leave-Now Location Reminder",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "এখনই বের হওয়ার সময় হয়েছে কি?",
+      "text_en": "Is it time to leave right now?"
+    },
+    {
+      "id": "map-weather-064",
+      "feature_id": "46",
+      "feature": "Leave-Now Location Reminder",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "ট্রাফিক দেখে বের হওয়ার সময় জানিও",
+      "text_en": "Check the traffic and tell me when to leave"
+    },
+    {
+      "id": "map-weather-065",
+      "feature_id": "601",
+      "feature": "Farmer Crop Disease and Weather Advice",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "আজকের আবহাওয়া কেমন হবে?",
+      "text_en": "How will the weather be today?"
+    },
+    {
+      "id": "map-weather-066",
+      "feature_id": "601",
+      "feature": "Farmer Crop Disease and Weather Advice",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "বৃষ্টি হবে কি? জানাও",
+      "text_en": "Will it rain? Tell me"
+    },
+    {
+      "id": "map-weather-067",
+      "feature_id": "601",
+      "feature": "Farmer Crop Disease and Weather Advice",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "ধানের পাতা হলুদ হয়ে যাচ্ছে, কী করব?",
+      "text_en": "The paddy leaves are turning yellow, what should I do?"
+    },
+    {
+      "id": "map-weather-068",
+      "feature_id": "601",
+      "feature": "Farmer Crop Disease and Weather Advice",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "আগামী সপ্তাহে আবহাওয়া কেমন থাকবে?",
+      "text_en": "How will the weather be next week?"
+    },
+    {
+      "id": "map-weather-069",
+      "feature_id": "609",
+      "feature": "Fisherman Sea Weather and Safe Fishing",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "সমুদ্রে যাওয়ার আগে আবহাওয়া দেখে দাও",
+      "text_en": "Check the weather before going to the sea"
+    },
+    {
+      "id": "map-weather-070",
+      "feature_id": "609",
+      "feature": "Fisherman Sea Weather and Safe Fishing",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "আজ মাছ ধরতে যাওয়া নিরাপদ হবে কি?",
+      "text_en": "Will it be safe to go fishing today?"
+    },
+    {
+      "id": "map-weather-071",
+      "feature_id": "609",
+      "feature": "Fisherman Sea Weather and Safe Fishing",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "সাগরে ঝড়ের সতর্কতা আছে কি?",
+      "text_en": "Is there a storm warning for the sea?"
+    },
+    {
+      "id": "map-weather-072",
+      "feature_id": "630",
+      "feature": "Flood Cyclone and Disaster Alert and Shelter",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "বন্যার সতর্কতা আছে কি?",
+      "text_en": "Is there a flood warning?"
+    },
+    {
+      "id": "map-weather-073",
+      "feature_id": "630",
+      "feature": "Flood Cyclone and Disaster Alert and Shelter",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "ঘূর্ণিঝড় আসছে কি?",
+      "text_en": "Is a cyclone coming?"
+    },
+    {
+      "id": "map-weather-074",
+      "feature_id": "630",
+      "feature": "Flood Cyclone and Disaster Alert and Shelter",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "কাছাকাছি আশ্রয়কেন্দ্র কোথায়?",
+      "text_en": "Where is the nearest shelter?"
+    },
+    {
+      "id": "map-weather-075",
+      "feature_id": "630",
+      "feature": "Flood Cyclone and Disaster Alert and Shelter",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "দুর্যোগের সময় কী করব?",
+      "text_en": "What should I do during a disaster?"
+    },
+    {
+      "id": "map-weather-076",
+      "feature_id": "369",
+      "feature": "Local Events & Fair Finder",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "কাছাকাছি কোনো মেলা হচ্ছে?",
+      "text_en": "Is there any fair happening nearby?"
+    },
+    {
+      "id": "map-weather-077",
+      "feature_id": "369",
+      "feature": "Local Events & Fair Finder",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "এই সপ্তাহে ঢাকায় কী কী অনুষ্ঠান আছে?",
+      "text_en": "What events are there in Dhaka this week?"
+    },
+    {
+      "id": "map-weather-078",
+      "feature_id": "133",
+      "feature": "Restaurant Discovery",
+      "section": "6. Food, Grocery & Kitchen",
+      "text_bn": "কাছাকাছি ভালো রেস্টুরেন্ট খুঁজে দাও",
+      "text_en": "Find a good restaurant nearby"
+    },
+    {
+      "id": "map-weather-079",
+      "feature_id": "133",
+      "feature": "Restaurant Discovery",
+      "section": "6. Food, Grocery & Kitchen",
+      "text_bn": "ঢাকায় ভালো বিরিয়ানি কোথায় পাব?",
+      "text_en": "Where can I get good biryani in Dhaka?"
+    },
+    {
+      "id": "map-weather-080",
+      "feature_id": "133",
+      "feature": "Restaurant Discovery",
+      "section": "6. Food, Grocery & Kitchen",
+      "text_bn": "পরিবারের জন্য ভালো রেস্টুরেন্টের পরামর্শ দাও",
+      "text_en": "Suggest a good restaurant for my family"
+    },
+    {
+      "id": "map-weather-081",
+      "feature_id": "150",
+      "feature": "Seasonal Bazar Guide",
+      "section": "6. Food, Grocery & Kitchen",
+      "text_bn": "এই মৌসুমে বাজারে কী কী পাওয়া যায়?",
+      "text_en": "What is available in the market this season?"
+    },
+    {
+      "id": "map-weather-082",
+      "feature_id": "150",
+      "feature": "Seasonal Bazar Guide",
+      "section": "6. Food, Grocery & Kitchen",
+      "text_bn": "শীতের সবজির দাম কেমন?",
+      "text_en": "How are the prices of winter vegetables?"
+    },
+    {
+      "id": "map-weather-083",
+      "feature_id": "627",
+      "feature": "Newcomer to a City Home Work and Routes Guide",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "ঢাকায় নতুন এসেছি, থাকার জায়গা খুঁজে দাও",
+      "text_en": "I am new to Dhaka, find me a place to stay"
+    },
+    {
+      "id": "map-weather-084",
+      "feature_id": "627",
+      "feature": "Newcomer to a City Home Work and Routes Guide",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "নতুন শহরে যাতায়াতের রাস্তা শেখাও",
+      "text_en": "Teach me the routes in the new city"
+    },
+    {
+      "id": "map-weather-085",
+      "feature_id": "627",
+      "feature": "Newcomer to a City Home Work and Routes Guide",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "চট্টগ্রামে নতুন, কাজ খুঁজতে সাহায্য করো",
+      "text_en": "I am new to Chattogram, help me find work"
+    },
+    {
+      "id": "map-weather-086",
+      "feature_id": "617",
+      "feature": "All-Religion Prayer Puja Fasting Calendar",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "আজকের নামাজের সময়সূচি দেখাও",
+      "text_en": "Show me today's prayer timetable"
+    },
+    {
+      "id": "map-weather-087",
+      "feature_id": "617",
+      "feature": "All-Religion Prayer Puja Fasting Calendar",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "আজ পূজার সময় কখন?",
+      "text_en": "When is the puja time today?"
+    },
+    {
+      "id": "map-weather-088",
+      "feature_id": "617",
+      "feature": "All-Religion Prayer Puja Fasting Calendar",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "রোজার সময়সূচি দেখাও",
+      "text_en": "Show me the fasting timetable"
+    },
+    {
+      "id": "map-weather-089",
+      "feature_id": "28",
+      "feature": "Prayer Time & Calendar Sync",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "ফজরের নামাজের সময় কখন?",
+      "text_en": "What time is the Fajr prayer?"
+    },
+    {
+      "id": "map-weather-090",
+      "feature_id": "28",
+      "feature": "Prayer Time & Calendar Sync",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "আজ মাগরিবের সময় জানাও",
+      "text_en": "Tell me today's Maghrib time"
+    },
+    {
+      "id": "map-weather-091",
+      "feature_id": "29",
+      "feature": "Bangladesh Holiday & Festival Calendar",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "আগামী ছুটির দিন কবে?",
+      "text_en": "When is the next holiday?"
+    },
+    {
+      "id": "map-weather-092",
+      "feature_id": "29",
+      "feature": "Bangladesh Holiday & Festival Calendar",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "এই মাসে কোনো সরকারি ছুটি আছে কি?",
+      "text_en": "Is there any public holiday this month?"
+    },
+    {
+      "id": "map-weather-093",
+      "feature_id": "29",
+      "feature": "Bangladesh Holiday & Festival Calendar",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "ঈদের ছুটি কবে থেকে শুরু হবে?",
+      "text_en": "When will the Eid holiday start?"
+    },
+    {
+      "id": "map-weather-094",
+      "feature_id": "43",
+      "feature": "Ramadan & Festival Planner",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "রমজানের পরিকল্পনা বানিয়ে দাও",
+      "text_en": "Make a plan for Ramadan"
+    },
+    {
+      "id": "map-weather-095",
+      "feature_id": "43",
+      "feature": "Ramadan & Festival Planner",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "সেহরি আর ইফতারের সময় জানাও",
+      "text_en": "Tell me the sehri and iftar times"
+    },
+    {
+      "id": "map-weather-096",
+      "feature_id": "334",
+      "feature": "Travel Safety Guide",
+      "section": "14. Personal Safety, Security & Privacy",
+      "text_bn": "একা ভ্রমণের সময় নিরাপদ থাকার উপায় বলো",
+      "text_en": "Tell me how to stay safe while travelling alone"
+    },
+    {
+      "id": "map-weather-097",
+      "feature_id": "334",
+      "feature": "Travel Safety Guide",
+      "section": "14. Personal Safety, Security & Privacy",
+      "text_bn": "রাতে ভ্রমণ করা নিরাপদ হবে কি?",
+      "text_en": "Will travelling at night be safe?"
+    }
+  ]
+}

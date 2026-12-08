@@ -1,0 +1,1182 @@
+{
+  "version": "1.0",
+  "date": "2026-12-06",
+  "domain": "assignments, paragraphs, essays, Word/PDF, file upload and reading",
+  "language": "bn+en",
+  "counts": {
+    "total": 146
+  },
+  "sources": [
+    "630-feature registry: hidden_files/features-part-A..G.json (his agent's own feature list)"
+  ],
+  "entries": [
+    {
+      "id": "documents-001",
+      "feature_id": "231",
+      "feature": "PDF Summarisation",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "এই পিডিএফটা পড়ে সংক্ষেপে বুঝিয়ে দাও",
+      "text_en": "Read this PDF and explain it to me briefly"
+    },
+    {
+      "id": "documents-002",
+      "feature_id": "231",
+      "feature": "PDF Summarisation",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "এই ফাইলটার মূল বিষয়গুলো সংক্ষেপে লিখে দাও",
+      "text_en": "Write the main points of this file briefly"
+    },
+    {
+      "id": "documents-003",
+      "feature_id": "231",
+      "feature": "PDF Summarisation",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "পিডিএফটার সারাংশ এক পৃষ্ঠায় দাও",
+      "text_en": "Give me a one-page summary of the PDF"
+    },
+    {
+      "id": "documents-004",
+      "feature_id": "231",
+      "feature": "PDF Summarisation",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "এই লম্বা ডকুমেন্টটা ছোট করে সাজিয়ে দাও",
+      "text_en": "Make this long document shorter and organised"
+    },
+    {
+      "id": "documents-005",
+      "feature_id": "231",
+      "feature": "PDF Summarisation",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "পিডিএফ থেকে গুরুত্বপূর্ণ লাইনগুলো বের করে দাও",
+      "text_en": "Pull out the important lines from the PDF"
+    },
+    {
+      "id": "documents-006",
+      "feature_id": "526",
+      "feature": "Assignment Question Breakdown and Outline",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "এই অ্যাসাইনমেন্টের প্রশ্নটা ভেঙে বুঝিয়ে দাও",
+      "text_en": "Break down this assignment question and explain it to me"
+    },
+    {
+      "id": "documents-007",
+      "feature_id": "526",
+      "feature": "Assignment Question Breakdown and Outline",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "অ্যাসাইনমেন্টটার আউটলাইন বানিয়ে দাও",
+      "text_en": "Make an outline for the assignment"
+    },
+    {
+      "id": "documents-008",
+      "feature_id": "526",
+      "feature": "Assignment Question Breakdown and Outline",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "প্রশ্নে ঠিক কী চাওয়া হয়েছে, সহজ করে বলো",
+      "text_en": "Tell me simply what exactly the question is asking for"
+    },
+    {
+      "id": "documents-009",
+      "feature_id": "526",
+      "feature": "Assignment Question Breakdown and Outline",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "অ্যাসাইনমেন্টের জন্য একটা কাঠামো সাজিয়ে দাও",
+      "text_en": "Set up a structure for the assignment"
+    },
+    {
+      "id": "documents-010",
+      "feature_id": "527",
+      "feature": "Assignment Draft from Your Own Sources",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "আমার নোট থেকে অ্যাসাইনমেন্টের খসড়া লিখে দাও",
+      "text_en": "Write a draft of the assignment from my own notes"
+    },
+    {
+      "id": "documents-011",
+      "feature_id": "527",
+      "feature": "Assignment Draft from Your Own Sources",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "এই বিষয়ে একটা অ্যাসাইনমেন্ট লিখে দাও",
+      "text_en": "Write an assignment on this topic for me"
+    },
+    {
+      "id": "documents-012",
+      "feature_id": "527",
+      "feature": "Assignment Draft from Your Own Sources",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "স্যারের দেওয়া টপিকে অ্যাসাইনমেন্টের প্রথম খসড়া বানাও",
+      "text_en": "Make the first draft of the assignment on the topic sir gave"
+    },
+    {
+      "id": "documents-013",
+      "feature_id": "527",
+      "feature": "Assignment Draft from Your Own Sources",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "অ্যাসাইনমেন্টটা আমার নিজের সোর্স দিয়ে লিখে দাও",
+      "text_en": "Write the assignment using my own sources"
+    },
+    {
+      "id": "documents-014",
+      "feature_id": "527",
+      "feature": "Assignment Draft from Your Own Sources",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "এই অ্যাসাইনমেন্টের ভূমিকা আর উপসংহার লিখে দাও",
+      "text_en": "Write the introduction and conclusion of this assignment"
+    },
+    {
+      "id": "documents-015",
+      "feature_id": "515",
+      "feature": "Bangla Essay and Paragraph Bank",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "বাংলাদেশের স্বাধীনতা নিয়ে একটা রচনা লিখে দাও",
+      "text_en": "Write an essay about the independence of Bangladesh"
+    },
+    {
+      "id": "documents-016",
+      "feature_id": "515",
+      "feature": "Bangla Essay and Paragraph Bank",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "পরিবেশ দূষণ নিয়ে একটা অনুচ্ছেদ লিখে দাও",
+      "text_en": "Write a paragraph about environmental pollution"
+    },
+    {
+      "id": "documents-017",
+      "feature_id": "515",
+      "feature": "Bangla Essay and Paragraph Bank",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "আমার প্রিয় শিক্ষক নিয়ে একটা অনুচ্ছেদ চাই",
+      "text_en": "I want a paragraph about my favourite teacher"
+    },
+    {
+      "id": "documents-018",
+      "feature_id": "515",
+      "feature": "Bangla Essay and Paragraph Bank",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "পরীক্ষায় আসার মতো ভালো রচনা লিখে দাও",
+      "text_en": "Write a good essay that could come in the exam"
+    },
+    {
+      "id": "documents-019",
+      "feature_id": "515",
+      "feature": "Bangla Essay and Paragraph Bank",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "বর্ষাকাল নিয়ে একটা সুন্দর অনুচ্ছেদ লিখো",
+      "text_en": "Write a beautiful paragraph about the rainy season"
+    },
+    {
+      "id": "documents-020",
+      "feature_id": "528",
+      "feature": "Lab Report Writer from Experiment Data",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "আমার ল্যাবের তথ্য দিয়ে রিপোর্ট লিখে দাও",
+      "text_en": "Write the lab report from my experiment data"
+    },
+    {
+      "id": "documents-021",
+      "feature_id": "528",
+      "feature": "Lab Report Writer from Experiment Data",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "এই পরীক্ষার রিপোর্টটা সাজিয়ে দাও",
+      "text_en": "Organise the report for this experiment"
+    },
+    {
+      "id": "documents-022",
+      "feature_id": "528",
+      "feature": "Lab Report Writer from Experiment Data",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "ল্যাব রিপোর্টের জন্য পর্যবেক্ষণ আর ফলাফল লিখে দাও",
+      "text_en": "Write the observations and results for the lab report"
+    },
+    {
+      "id": "documents-023",
+      "feature_id": "528",
+      "feature": "Lab Report Writer from Experiment Data",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "পদার্থবিজ্ঞানের ল্যাব রিপোর্টটা তৈরি করে দাও",
+      "text_en": "Prepare the physics lab report for me"
+    },
+    {
+      "id": "documents-024",
+      "feature_id": "529",
+      "feature": "Lab Data Table and Graph Builder",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "এই তথ্যগুলো দিয়ে একটা টেবিল বানিয়ে দাও",
+      "text_en": "Make a table from this data"
+    },
+    {
+      "id": "documents-025",
+      "feature_id": "529",
+      "feature": "Lab Data Table and Graph Builder",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "ল্যাবের ডেটা দিয়ে গ্রাফ এঁকে দাও",
+      "text_en": "Draw a graph from the lab data"
+    },
+    {
+      "id": "documents-026",
+      "feature_id": "529",
+      "feature": "Lab Data Table and Graph Builder",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "এই সংখ্যাগুলো একটা ছক আকারে সাজাও",
+      "text_en": "Arrange these numbers in a chart"
+    },
+    {
+      "id": "documents-027",
+      "feature_id": "531",
+      "feature": "Thesis Proposal Draft",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "থিসিসের প্রপোজাল লিখে দাও",
+      "text_en": "Write my thesis proposal"
+    },
+    {
+      "id": "documents-028",
+      "feature_id": "531",
+      "feature": "Thesis Proposal Draft",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "থিসিসের বিষয়টা নিয়ে একটা প্রাথমিক খসড়া বানাও",
+      "text_en": "Make an initial draft about the thesis topic"
+    },
+    {
+      "id": "documents-029",
+      "feature_id": "531",
+      "feature": "Thesis Proposal Draft",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "প্রপোজালের জন্য গবেষণার উদ্দেশ্য লিখে দাও",
+      "text_en": "Write the research objectives for the proposal"
+    },
+    {
+      "id": "documents-030",
+      "feature_id": "532",
+      "feature": "Literature Review Organiser by Theme",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "আমার পড়া গবেষণাগুলো থিম অনুযায়ী সাজিয়ে দাও",
+      "text_en": "Organise the research papers I read by theme"
+    },
+    {
+      "id": "documents-031",
+      "feature_id": "532",
+      "feature": "Literature Review Organiser by Theme",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "লিটারেচার রিভিউয়ের অংশটা গুছিয়ে লিখে দাও",
+      "text_en": "Write the literature review section in an organised way"
+    },
+    {
+      "id": "documents-032",
+      "feature_id": "532",
+      "feature": "Literature Review Organiser by Theme",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "এই পেপারগুলোর মূল কথা এক জায়গায় সাজাও",
+      "text_en": "Put the main points of these papers together in one place"
+    },
+    {
+      "id": "documents-033",
+      "feature_id": "533",
+      "feature": "Citation and Reference Formatter",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "এই রেফারেন্সগুলো APA স্টাইলে সাজিয়ে দাও",
+      "text_en": "Arrange these references in APA style"
+    },
+    {
+      "id": "documents-034",
+      "feature_id": "533",
+      "feature": "Citation and Reference Formatter",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "রেফারেন্স তালিকাটা ঠিক করে দাও",
+      "text_en": "Fix the reference list for me"
+    },
+    {
+      "id": "documents-035",
+      "feature_id": "533",
+      "feature": "Citation and Reference Formatter",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "সাইটেশন ঠিকমতো লেখা হয়েছে কি না দেখো",
+      "text_en": "Check whether the citations are written properly"
+    },
+    {
+      "id": "documents-036",
+      "feature_id": "535",
+      "feature": "Research Paper Section Draft",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "গবেষণা পত্রের ভূমিকা লিখে দাও",
+      "text_en": "Write the introduction of the research paper"
+    },
+    {
+      "id": "documents-037",
+      "feature_id": "535",
+      "feature": "Research Paper Section Draft",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "এই সেকশনটার খসড়া লিখে দাও",
+      "text_en": "Write a draft of this section"
+    },
+    {
+      "id": "documents-038",
+      "feature_id": "535",
+      "feature": "Research Paper Section Draft",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "পেপারের পদ্ধতি অংশটা লিখতে সাহায্য করো",
+      "text_en": "Help me write the methodology part of the paper"
+    },
+    {
+      "id": "documents-039",
+      "feature_id": "539",
+      "feature": "Fieldwork and Internship Report Writer",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "ইন্টার্নশিপ রিপোর্ট লিখে দাও",
+      "text_en": "Write my internship report"
+    },
+    {
+      "id": "documents-040",
+      "feature_id": "539",
+      "feature": "Fieldwork and Internship Report Writer",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "ফিল্ডওয়ার্কের রিপোর্টটা সাজিয়ে দাও",
+      "text_en": "Organise the fieldwork report"
+    },
+    {
+      "id": "documents-041",
+      "feature_id": "539",
+      "feature": "Fieldwork and Internship Report Writer",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "ইন্টার্নশিপে যা শিখেছি, তা দিয়ে রিপোর্ট বানাও",
+      "text_en": "Make a report from what I learned during the internship"
+    },
+    {
+      "id": "documents-042",
+      "feature_id": "541",
+      "feature": "Assignment Submission Receipt Keeper",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "অ্যাসাইনমেন্ট জমা দেওয়ার রসিদটা সংরক্ষণ করো",
+      "text_en": "Save the assignment submission receipt"
+    },
+    {
+      "id": "documents-043",
+      "feature_id": "541",
+      "feature": "Assignment Submission Receipt Keeper",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "আমার জমা দেওয়া অ্যাসাইনমেন্টগুলোর রেকর্ড রাখো",
+      "text_en": "Keep a record of the assignments I have submitted"
+    },
+    {
+      "id": "documents-044",
+      "feature_id": "541",
+      "feature": "Assignment Submission Receipt Keeper",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "গত সেমিস্টারে কোন অ্যাসাইনমেন্ট জমা দিয়েছিলাম, দেখাও",
+      "text_en": "Show me which assignments I submitted last semester"
+    },
+    {
+      "id": "documents-045",
+      "feature_id": "543",
+      "feature": "Certificate and Transcript Application Draft",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "ট্রান্সক্রিপ্টের জন্য আবেদনপত্র লিখে দাও",
+      "text_en": "Write an application letter for my transcript"
+    },
+    {
+      "id": "documents-046",
+      "feature_id": "543",
+      "feature": "Certificate and Transcript Application Draft",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "সার্টিফিকেট তোলার আবেদনটা তৈরি করে দাও",
+      "text_en": "Prepare the application to collect my certificate"
+    },
+    {
+      "id": "documents-047",
+      "feature_id": "543",
+      "feature": "Certificate and Transcript Application Draft",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "বিশ্ববিদ্যালয়ে সার্টিফিকেটের জন্য একটা দরখাস্ত লিখো",
+      "text_en": "Write an application to the university for my certificate"
+    },
+    {
+      "id": "documents-048",
+      "feature_id": "546",
+      "feature": "Conference Abstract Draft",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "কনফারেন্সের জন্য অ্যাবস্ট্রাক্ট লিখে দাও",
+      "text_en": "Write an abstract for the conference"
+    },
+    {
+      "id": "documents-049",
+      "feature_id": "546",
+      "feature": "Conference Abstract Draft",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "আমার গবেষণার সারাংশ ২০০ শব্দে লিখো",
+      "text_en": "Write a summary of my research in 200 words"
+    },
+    {
+      "id": "documents-050",
+      "feature_id": "548",
+      "feature": "Final Year Project Proposal and Milestone Tracker",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "ফাইনাল ইয়ার প্রজেক্টের প্রপোজাল লিখে দাও",
+      "text_en": "Write the final year project proposal"
+    },
+    {
+      "id": "documents-051",
+      "feature_id": "548",
+      "feature": "Final Year Project Proposal and Milestone Tracker",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "প্রজেক্টের ধাপগুলো তালিকা করে দাও",
+      "text_en": "List the steps of the project for me"
+    },
+    {
+      "id": "documents-052",
+      "feature_id": "548",
+      "feature": "Final Year Project Proposal and Milestone Tracker",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "প্রজেক্টের কাজ কতটুকু এগিয়েছে, দেখাও",
+      "text_en": "Show me how far the project work has progressed"
+    },
+    {
+      "id": "documents-053",
+      "feature_id": "230",
+      "feature": "CV & Cover Letter Drafting",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "আমার সিভি বানিয়ে দাও",
+      "text_en": "Make my CV for me"
+    },
+    {
+      "id": "documents-054",
+      "feature_id": "230",
+      "feature": "CV & Cover Letter Drafting",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "একটা কভার লেটার লিখে দাও",
+      "text_en": "Write a cover letter for me"
+    },
+    {
+      "id": "documents-055",
+      "feature_id": "230",
+      "feature": "CV & Cover Letter Drafting",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "সিভিটা নতুন করে সাজিয়ে দাও",
+      "text_en": "Redesign my CV"
+    },
+    {
+      "id": "documents-056",
+      "feature_id": "230",
+      "feature": "CV & Cover Letter Drafting",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "চাকরির আবেদনের জন্য সিভি আপডেট করো",
+      "text_en": "Update my CV for the job application"
+    },
+    {
+      "id": "documents-057",
+      "feature_id": "233",
+      "feature": "Presentation Creation Draft",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "ক্লাসের প্রেজেন্টেশনের স্লাইড বানিয়ে দাও",
+      "text_en": "Make slides for the class presentation"
+    },
+    {
+      "id": "documents-058",
+      "feature_id": "233",
+      "feature": "Presentation Creation Draft",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "এই বিষয়ে একটা প্রেজেন্টেশন তৈরি করো",
+      "text_en": "Create a presentation on this topic"
+    },
+    {
+      "id": "documents-059",
+      "feature_id": "233",
+      "feature": "Presentation Creation Draft",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "প্রেজেন্টেশনের জন্য মূল পয়েন্টগুলো সাজিয়ে দাও",
+      "text_en": "Arrange the main points for the presentation"
+    },
+    {
+      "id": "documents-060",
+      "feature_id": "266",
+      "feature": "Presentation Slide Creator",
+      "section": "11. Learning & Education",
+      "text_bn": "স্লাইডগুলো সুন্দর করে সাজিয়ে দাও",
+      "text_en": "Arrange the slides nicely"
+    },
+    {
+      "id": "documents-061",
+      "feature_id": "266",
+      "feature": "Presentation Slide Creator",
+      "section": "11. Learning & Education",
+      "text_bn": "প্রেজেন্টেশনে ছবি আর পয়েন্ট যোগ করো",
+      "text_en": "Add pictures and points to the presentation"
+    },
+    {
+      "id": "documents-062",
+      "feature_id": "266",
+      "feature": "Presentation Slide Creator",
+      "section": "11. Learning & Education",
+      "text_bn": "পাঁচটা স্লাইডে পুরো বিষয়টা বুঝিয়ে দাও",
+      "text_en": "Explain the whole topic in five slides"
+    },
+    {
+      "id": "documents-063",
+      "feature_id": "595",
+      "feature": "Class Presentation Draft for Students",
+      "section": "21. Students — ছাত্রজীবন, টাকা ও সুস্থতা",
+      "text_bn": "ক্লাসে বলার জন্য প্রেজেন্টেশনের খসড়া লিখে দাও",
+      "text_en": "Write a draft of the presentation to speak in class"
+    },
+    {
+      "id": "documents-064",
+      "feature_id": "595",
+      "feature": "Class Presentation Draft for Students",
+      "section": "21. Students — ছাত্রজীবন, টাকা ও সুস্থতা",
+      "text_bn": "প্রেজেন্টেশনের স্ক্রিপ্টটা লিখে দাও",
+      "text_en": "Write the script for the presentation"
+    },
+    {
+      "id": "documents-065",
+      "feature_id": "530",
+      "feature": "Class Presentation Q and A Rehearsal",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "প্রেজেন্টেশনের পর কী কী প্রশ্ন আসতে পারে, বলে দাও",
+      "text_en": "Tell me what questions might come after the presentation"
+    },
+    {
+      "id": "documents-066",
+      "feature_id": "530",
+      "feature": "Class Presentation Q and A Rehearsal",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "প্রশ্নোত্তর পর্বের জন্য আমাকে প্রস্তুত করো",
+      "text_en": "Prepare me for the question-and-answer session"
+    },
+    {
+      "id": "documents-067",
+      "feature_id": "241",
+      "feature": "Contract Review Highlights",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "এই চুক্তিটা পড়ে গুরুত্বপূর্ণ শর্তগুলো দেখিয়ে দাও",
+      "text_en": "Read this contract and point out the important conditions"
+    },
+    {
+      "id": "documents-068",
+      "feature_id": "241",
+      "feature": "Contract Review Highlights",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "চুক্তিতে কোনো ঝুঁকিপূর্ণ ধারা আছে কি?",
+      "text_en": "Is there any risky clause in the contract?"
+    },
+    {
+      "id": "documents-069",
+      "feature_id": "241",
+      "feature": "Contract Review Highlights",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "চুক্তিটার মূল বিষয়গুলো সংক্ষেপে বলো",
+      "text_en": "Tell me briefly the main points of the contract"
+    },
+    {
+      "id": "documents-070",
+      "feature_id": "232",
+      "feature": "Spreadsheet Auto-Fill",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "এই স্প্রেডশিটটা তথ্য দিয়ে পূরণ করে দাও",
+      "text_en": "Fill this spreadsheet with the data"
+    },
+    {
+      "id": "documents-071",
+      "feature_id": "232",
+      "feature": "Spreadsheet Auto-Fill",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "খরচের হিসাব একটা শিটে সাজিয়ে দাও",
+      "text_en": "Arrange the expense accounts in a sheet"
+    },
+    {
+      "id": "documents-072",
+      "feature_id": "232",
+      "feature": "Spreadsheet Auto-Fill",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "তথ্যগুলো এক্সেলের ছকে বসিয়ে দাও",
+      "text_en": "Put the data into an Excel table"
+    },
+    {
+      "id": "documents-073",
+      "feature_id": "234",
+      "feature": "Invoice & Billing (incl. bKash)",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "ক্লায়েন্টের জন্য একটা ইনভয়েস বানিয়ে দাও",
+      "text_en": "Make an invoice for the client"
+    },
+    {
+      "id": "documents-074",
+      "feature_id": "234",
+      "feature": "Invoice & Billing (incl. bKash)",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "এই মাসের বিলের তালিকা তৈরি করো",
+      "text_en": "Make a list of this month's bills"
+    },
+    {
+      "id": "documents-075",
+      "feature_id": "234",
+      "feature": "Invoice & Billing (incl. bKash)",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "বিকাশে পেমেন্টের রসিদটা সাজিয়ে দাও",
+      "text_en": "Organise the bKash payment receipt"
+    },
+    {
+      "id": "documents-076",
+      "feature_id": "245",
+      "feature": "E-Signature Draft",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "এই ডকুমেন্টে আমার স্বাক্ষর যোগ করার ব্যবস্থা করো",
+      "text_en": "Arrange to add my signature to this document"
+    },
+    {
+      "id": "documents-077",
+      "feature_id": "245",
+      "feature": "E-Signature Draft",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "ডিজিটাল স্বাক্ষরের জন্য ফাইলটা তৈরি করে দাও",
+      "text_en": "Prepare the file for digital signature"
+    },
+    {
+      "id": "documents-078",
+      "feature_id": "246",
+      "feature": "Tax / TIN Filing Checklist",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "ট্যাক্স ফাইলের জন্য কী কী কাগজ লাগবে, তালিকা দাও",
+      "text_en": "Give me a list of the documents needed for the tax file"
+    },
+    {
+      "id": "documents-079",
+      "feature_id": "246",
+      "feature": "Tax / TIN Filing Checklist",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "টিআইএন আবেদনের জন্য ফরমটা পূরণ করে দাও",
+      "text_en": "Fill in the form for the TIN application"
+    },
+    {
+      "id": "documents-080",
+      "feature_id": "246",
+      "feature": "Tax / TIN Filing Checklist",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "আয়কর রিটার্নের চেকলিস্ট বানিয়ে দাও",
+      "text_en": "Make a checklist for the income tax return"
+    },
+    {
+      "id": "documents-081",
+      "feature_id": "253",
+      "feature": "Flashcards from Notes",
+      "section": "11. Learning & Education",
+      "text_bn": "নোটগুলো পড়ে পরীক্ষার কার্ড বানাও",
+      "text_en": "Read the notes and make exam cards"
+    },
+    {
+      "id": "documents-082",
+      "feature_id": "253",
+      "feature": "Flashcards from Notes",
+      "section": "11. Learning & Education",
+      "text_bn": "মূল তথ্যগুলো ছোট ছোট কার্ডে সাজিয়ে দাও",
+      "text_en": "Arrange the key facts into small cards"
+    },
+    {
+      "id": "documents-083",
+      "feature_id": "253",
+      "feature": "Flashcards from Notes",
+      "section": "11. Learning & Education",
+      "text_bn": "কার্ড দিয়ে পড়ার উপকরণ তৈরি করো",
+      "text_en": "Create study material using cards"
+    },
+    {
+      "id": "documents-084",
+      "feature_id": "256",
+      "feature": "Book Summaries & Key Points",
+      "section": "11. Learning & Education",
+      "text_bn": "বইটার মূল বিষয়গুলো সংক্ষেপে লিখে দাও",
+      "text_en": "Write the book's main topics briefly"
+    },
+    {
+      "id": "documents-085",
+      "feature_id": "256",
+      "feature": "Book Summaries & Key Points",
+      "section": "11. Learning & Education",
+      "text_bn": "বই থেকে শেখার মতো পয়েন্টগুলো বের করো",
+      "text_en": "Pull out the learning points from the book"
+    },
+    {
+      "id": "documents-086",
+      "feature_id": "256",
+      "feature": "Book Summaries & Key Points",
+      "section": "11. Learning & Education",
+      "text_bn": "এই বইটা পড়ে কী বুঝলাম, গুছিয়ে বলো",
+      "text_en": "Explain in an organised way what I understood from reading this book"
+    },
+    {
+      "id": "documents-087",
+      "feature_id": "258",
+      "feature": "Research Paper Reader & Explainer",
+      "section": "11. Learning & Education",
+      "text_bn": "এই গবেষণা পত্রটা সহজ ভাষায় বুঝিয়ে দাও",
+      "text_en": "Explain this research paper in simple language"
+    },
+    {
+      "id": "documents-088",
+      "feature_id": "258",
+      "feature": "Research Paper Reader & Explainer",
+      "section": "11. Learning & Education",
+      "text_bn": "পেপারটার মূল ফলাফলটা কী?",
+      "text_en": "What is the main finding of the paper?"
+    },
+    {
+      "id": "documents-089",
+      "feature_id": "258",
+      "feature": "Research Paper Reader & Explainer",
+      "section": "11. Learning & Education",
+      "text_bn": "এই আর্টিকেলটা পড়ে আমাকে বুঝিয়ে বলো",
+      "text_en": "Read this article and explain it to me"
+    },
+    {
+      "id": "documents-090",
+      "feature_id": "261",
+      "feature": "Lecture Recording to Notes",
+      "section": "11. Learning & Education",
+      "text_bn": "লেকচারের রেকর্ডিং থেকে নোট বানিয়ে দাও",
+      "text_en": "Make notes from the lecture recording"
+    },
+    {
+      "id": "documents-091",
+      "feature_id": "261",
+      "feature": "Lecture Recording to Notes",
+      "section": "11. Learning & Education",
+      "text_bn": "ক্লাসের রেকর্ডিং শুনে মূল পয়েন্টগুলো লিখে দাও",
+      "text_en": "Listen to the class recording and write down the main points"
+    },
+    {
+      "id": "documents-092",
+      "feature_id": "261",
+      "feature": "Lecture Recording to Notes",
+      "section": "11. Learning & Education",
+      "text_bn": "এই অডিও থেকে নোট তৈরি করো",
+      "text_en": "Create notes from this audio"
+    },
+    {
+      "id": "documents-093",
+      "feature_id": "263",
+      "feature": "Spelling & Grammar Checker",
+      "section": "11. Learning & Education",
+      "text_bn": "লেখার ভুল বানানগুলো ধরে দাও",
+      "text_en": "Point out the wrong spellings in my writing"
+    },
+    {
+      "id": "documents-094",
+      "feature_id": "263",
+      "feature": "Spelling & Grammar Checker",
+      "section": "11. Learning & Education",
+      "text_bn": "এই লেখাটা ব্যাকরণ ঠিক করে সাজিয়ে দাও",
+      "text_en": "Fix the grammar and arrange this writing"
+    },
+    {
+      "id": "documents-095",
+      "feature_id": "263",
+      "feature": "Spelling & Grammar Checker",
+      "section": "11. Learning & Education",
+      "text_bn": "লেখায় কোনো ভুল আছে কি না পরীক্ষা করো",
+      "text_en": "Check whether there is any mistake in my writing"
+    },
+    {
+      "id": "documents-096",
+      "feature_id": "267",
+      "feature": "Thesis & Research Writing Help",
+      "section": "11. Learning & Education",
+      "text_bn": "থিসিস লেখার জন্য সাহায্য করো",
+      "text_en": "Help me write my thesis"
+    },
+    {
+      "id": "documents-097",
+      "feature_id": "267",
+      "feature": "Thesis & Research Writing Help",
+      "section": "11. Learning & Education",
+      "text_bn": "থিসিসের অধ্যায়গুলো কীভাবে সাজাব?",
+      "text_en": "How should I arrange the chapters of the thesis?"
+    },
+    {
+      "id": "documents-098",
+      "feature_id": "267",
+      "feature": "Thesis & Research Writing Help",
+      "section": "11. Learning & Education",
+      "text_bn": "গবেষণার লেখাটা আরও ভালো করে সাজিয়ে দাও",
+      "text_en": "Improve the organisation of my research writing"
+    },
+    {
+      "id": "documents-099",
+      "feature_id": "270",
+      "feature": "Certificates & Education Documents Vault",
+      "section": "11. Learning & Education",
+      "text_bn": "আমার সার্টিফিকেটগুলো নিরাপদে সংরক্ষণ করো",
+      "text_en": "Store my certificates safely"
+    },
+    {
+      "id": "documents-100",
+      "feature_id": "270",
+      "feature": "Certificates & Education Documents Vault",
+      "section": "11. Learning & Education",
+      "text_bn": "শিক্ষাগত কাগজপত্রগুলো এক জায়গায় গুছিয়ে রাখো",
+      "text_en": "Keep all my educational documents organised in one place"
+    },
+    {
+      "id": "documents-101",
+      "feature_id": "270",
+      "feature": "Certificates & Education Documents Vault",
+      "section": "11. Learning & Education",
+      "text_bn": "আমার এসএসসির সার্টিফিকেটটা খুঁজে দাও",
+      "text_en": "Find my SSC certificate for me"
+    },
+    {
+      "id": "documents-102",
+      "feature_id": "518",
+      "feature": "Board and Slide Photo to Notes",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "বোর্ডের ছবি থেকে নোট বানিয়ে দাও",
+      "text_en": "Make notes from the photo of the board"
+    },
+    {
+      "id": "documents-103",
+      "feature_id": "518",
+      "feature": "Board and Slide Photo to Notes",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "স্লাইডের ছবিটা পড়ে নোট করে দাও",
+      "text_en": "Read the slide photo and make notes from it"
+    },
+    {
+      "id": "documents-104",
+      "feature_id": "518",
+      "feature": "Board and Slide Photo to Notes",
+      "section": "21. Students — পড়াশোনা ও পরীক্ষা",
+      "text_bn": "ক্লাসে তোলা ছবিগুলো থেকে পড়ার নোট তৈরি করো",
+      "text_en": "Create study notes from the photos I took in class"
+    },
+    {
+      "id": "documents-105",
+      "feature_id": "240",
+      "feature": "Bengali-English Translation",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "এই বাংলা লেখাটা ইংরেজিতে অনুবাদ করে দাও",
+      "text_en": "Translate this Bengali writing into English"
+    },
+    {
+      "id": "documents-106",
+      "feature_id": "240",
+      "feature": "Bengali-English Translation",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "ইংরেজি অনুচ্ছেদটা বাংলায় অনুবাদ করো",
+      "text_en": "Translate the English paragraph into Bengali"
+    },
+    {
+      "id": "documents-107",
+      "feature_id": "240",
+      "feature": "Bengali-English Translation",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "এই বাক্যটা ইংরেজিতে কীভাবে বলব?",
+      "text_en": "How do I say this sentence in English?"
+    },
+    {
+      "id": "documents-108",
+      "feature_id": "7",
+      "feature": "Attachment Organizer",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "মেইল থেকে পাওয়া ফাইলগুলো গুছিয়ে রাখো",
+      "text_en": "Organise the files received by email"
+    },
+    {
+      "id": "documents-109",
+      "feature_id": "7",
+      "feature": "Attachment Organizer",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "অ্যাটাচমেন্টগুলো ফোল্ডারে সাজিয়ে দাও",
+      "text_en": "Arrange the attachments into folders"
+    },
+    {
+      "id": "documents-110",
+      "feature_id": "7",
+      "feature": "Attachment Organizer",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "এই ফাইলটা কোথায় সংরক্ষণ করব?",
+      "text_en": "Where should I save this file?"
+    },
+    {
+      "id": "documents-111",
+      "feature_id": "95",
+      "feature": "Receipt Scan & Storage",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "কেনাকাটার রসিদটা সংরক্ষণ করে রাখো",
+      "text_en": "Save the shopping receipt"
+    },
+    {
+      "id": "documents-112",
+      "feature_id": "95",
+      "feature": "Receipt Scan & Storage",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "রসিদের ছবি থেকে দামটা বের করে দাও",
+      "text_en": "Get the price from the receipt photo"
+    },
+    {
+      "id": "documents-113",
+      "feature_id": "95",
+      "feature": "Receipt Scan & Storage",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "গত মাসের রসিদগুলো একসঙ্গে সাজিয়ে দেখাও",
+      "text_en": "Arrange and show me all of last month's receipts together"
+    },
+    {
+      "id": "documents-114",
+      "feature_id": "102",
+      "feature": "Lab Report Storage & Comparison",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "ল্যাব রিপোর্টগুলো সংরক্ষণ করো",
+      "text_en": "Save the lab reports"
+    },
+    {
+      "id": "documents-115",
+      "feature_id": "102",
+      "feature": "Lab Report Storage & Comparison",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "আগের রিপোর্টের সঙ্গে নতুন রিপোর্টটা মিলিয়ে দেখাও",
+      "text_en": "Compare the new report with the previous one"
+    },
+    {
+      "id": "documents-116",
+      "feature_id": "102",
+      "feature": "Lab Report Storage & Comparison",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "আমার রক্ত পরীক্ষার রিপোর্টটা খুঁজে দাও",
+      "text_en": "Find my blood test report for me"
+    },
+    {
+      "id": "documents-117",
+      "feature_id": "345",
+      "feature": "Emergency Documents Backup",
+      "section": "14. Personal Safety, Security & Privacy",
+      "text_bn": "জরুরি কাগজপত্রের ব্যাকআপ রাখো",
+      "text_en": "Keep a backup of my emergency documents"
+    },
+    {
+      "id": "documents-118",
+      "feature_id": "345",
+      "feature": "Emergency Documents Backup",
+      "section": "14. Personal Safety, Security & Privacy",
+      "text_bn": "পাসপোর্ট আর এনআইডির কপি নিরাপদে রাখো",
+      "text_en": "Keep copies of my passport and NID safely"
+    },
+    {
+      "id": "documents-119",
+      "feature_id": "431",
+      "feature": "Private Journaling",
+      "section": "18. Mental Health, Mindfulness & Personal Growth",
+      "text_bn": "আজকের দিনের কথা ডায়েরিতে লিখে রাখো",
+      "text_en": "Write today's events in the diary for me"
+    },
+    {
+      "id": "documents-120",
+      "feature_id": "431",
+      "feature": "Private Journaling",
+      "section": "18. Mental Health, Mindfulness & Personal Growth",
+      "text_bn": "আমার ব্যক্তিগত জার্নালে আজকের অনুভূতিটা লিখে দাও",
+      "text_en": "Write today's feelings in my personal journal"
+    },
+    {
+      "id": "documents-121",
+      "feature_id": "374",
+      "feature": "Diary & Journal Keeper",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "আমার ডায়েরির পুরনো লেখাগুলো দেখাও",
+      "text_en": "Show me the old entries of my diary"
+    },
+    {
+      "id": "documents-122",
+      "feature_id": "374",
+      "feature": "Diary & Journal Keeper",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "প্রতিদিনের ডায়েরি লেখার অভ্যাসটা ধরে রাখতে সাহায্য করো",
+      "text_en": "Help me keep up the habit of writing a diary every day"
+    },
+    {
+      "id": "documents-123",
+      "feature_id": "378",
+      "feature": "Birth Certificate Registration Service",
+      "section": "16. Government, Legal & Official Documents",
+      "text_bn": "জন্ম নিবন্ধনের জন্য আবেদন লিখে দাও",
+      "text_en": "Write an application for birth registration"
+    },
+    {
+      "id": "documents-124",
+      "feature_id": "378",
+      "feature": "Birth Certificate Registration Service",
+      "section": "16. Government, Legal & Official Documents",
+      "text_bn": "জন্ম সনদের আবেদন ফরম পূরণ করে দাও",
+      "text_en": "Fill in the birth certificate application form"
+    },
+    {
+      "id": "documents-125",
+      "feature_id": "380",
+      "feature": "Land Khatian Verification - CS, RS, BS",
+      "section": "16. Government, Legal & Official Documents",
+      "text_bn": "আমার জমির খতিয়ানটা যাচাই করে দাও",
+      "text_en": "Verify my land khatian for me"
+    },
+    {
+      "id": "documents-126",
+      "feature_id": "380",
+      "feature": "Land Khatian Verification - CS, RS, BS",
+      "section": "16. Government, Legal & Official Documents",
+      "text_bn": "সিএস আর আরএস খতিয়ানের তথ্য মিলিয়ে দেখাও",
+      "text_en": "Compare the CS and RS khatian information"
+    },
+    {
+      "id": "documents-127",
+      "feature_id": "393",
+      "feature": "Death Certificate & Inheritance Certificate",
+      "section": "16. Government, Legal & Official Documents",
+      "text_bn": "মৃত্যু সনদের জন্য আবেদনপত্র লিখে দাও",
+      "text_en": "Write an application for a death certificate"
+    },
+    {
+      "id": "documents-128",
+      "feature_id": "393",
+      "feature": "Death Certificate & Inheritance Certificate",
+      "section": "16. Government, Legal & Official Documents",
+      "text_bn": "ওয়ারিশ সনদ পেতে কী কী লাগবে, জানাও",
+      "text_en": "Tell me what is needed to get an inheritance certificate"
+    },
+    {
+      "id": "documents-129",
+      "feature_id": "403",
+      "feature": "Cover Letter Writing",
+      "section": "17. Career, Job & Business",
+      "text_bn": "চাকরির জন্য একটা কভার লেটার লিখে দাও",
+      "text_en": "Write a cover letter for the job"
+    },
+    {
+      "id": "documents-130",
+      "feature_id": "403",
+      "feature": "Cover Letter Writing",
+      "section": "17. Career, Job & Business",
+      "text_bn": "আমার অভিজ্ঞতা দিয়ে কভার লেটারটা সাজাও",
+      "text_en": "Arrange the cover letter with my experience"
+    },
+    {
+      "id": "documents-131",
+      "feature_id": "402",
+      "feature": "CV & Resume Auto-Tailoring",
+      "section": "17. Career, Job & Business",
+      "text_bn": "এই চাকরির জন্য সিভিটা মানানসই করে সাজিয়ে দাও",
+      "text_en": "Tailor my CV to suit this job"
+    },
+    {
+      "id": "documents-132",
+      "feature_id": "402",
+      "feature": "CV & Resume Auto-Tailoring",
+      "section": "17. Career, Job & Business",
+      "text_bn": "সিভিতে আমার দক্ষতাগুলো সুন্দর করে লেখো",
+      "text_en": "Write my skills nicely in the CV"
+    },
+    {
+      "id": "documents-133",
+      "feature_id": "575",
+      "feature": "First CV for Students with No Experience",
+      "section": "21. Students — ভর্তি, স্কলারশিপ ও ক্যারিয়ার",
+      "text_bn": "কোনো অভিজ্ঞতা ছাড়াই আমার প্রথম সিভি বানিয়ে দাও",
+      "text_en": "Make my first CV even though I have no experience"
+    },
+    {
+      "id": "documents-134",
+      "feature_id": "575",
+      "feature": "First CV for Students with No Experience",
+      "section": "21. Students — ভর্তি, স্কলারশিপ ও ক্যারিয়ার",
+      "text_bn": "ছাত্র হিসেবে সিভিতে কী লিখব?",
+      "text_en": "What should I write in my CV as a student?"
+    },
+    {
+      "id": "documents-135",
+      "feature_id": "569",
+      "feature": "Study Abroad SOP & Motivation Letter Draft",
+      "section": "21. Students — ভর্তি, স্কলারশিপ ও ক্যারিয়ার",
+      "text_bn": "বিদেশে পড়তে যাওয়ার জন্য এসওপি লিখে দাও",
+      "text_en": "Write an SOP for studying abroad"
+    },
+    {
+      "id": "documents-136",
+      "feature_id": "569",
+      "feature": "Study Abroad SOP & Motivation Letter Draft",
+      "section": "21. Students — ভর্তি, স্কলারশিপ ও ক্যারিয়ার",
+      "text_bn": "মোটিভেশন লেটারটা সুন্দর করে লিখে দাও",
+      "text_en": "Write the motivation letter nicely"
+    },
+    {
+      "id": "documents-137",
+      "feature_id": "545",
+      "feature": "Research Ethics Permission Letter Draft",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "গবেষণার নৈতিক অনুমতির জন্য চিঠি লিখে দাও",
+      "text_en": "Write a letter for research ethics permission"
+    },
+    {
+      "id": "documents-138",
+      "feature_id": "545",
+      "feature": "Research Ethics Permission Letter Draft",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "নৈতিক ছাড়পত্রের আবেদনটা তৈরি করো",
+      "text_en": "Prepare the application for the ethics clearance"
+    },
+    {
+      "id": "documents-139",
+      "feature_id": "425",
+      "feature": "Leave & Office Documents",
+      "section": "17. Career, Job & Business",
+      "text_bn": "ছুটির আবেদনপত্র লিখে দাও",
+      "text_en": "Write a leave application letter"
+    },
+    {
+      "id": "documents-140",
+      "feature_id": "425",
+      "feature": "Leave & Office Documents",
+      "section": "17. Career, Job & Business",
+      "text_bn": "অফিসে ছুটির দরখাস্তটা তৈরি করে দাও",
+      "text_en": "Prepare the leave application for the office"
+    },
+    {
+      "id": "documents-141",
+      "feature_id": "236",
+      "feature": "Job Search & Application Draft",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "চাকরির আবেদনপত্র লিখে দাও",
+      "text_en": "Write a job application letter"
+    },
+    {
+      "id": "documents-142",
+      "feature_id": "236",
+      "feature": "Job Search & Application Draft",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "এই পদের জন্য আবেদনের খসড়া বানাও",
+      "text_en": "Make a draft application for this post"
+    },
+    {
+      "id": "documents-143",
+      "feature_id": "249",
+      "feature": "Interview Preparation",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "ইন্টারভিউয়ের জন্য আমাকে প্রস্তুত করো",
+      "text_en": "Prepare me for the interview"
+    },
+    {
+      "id": "documents-144",
+      "feature_id": "249",
+      "feature": "Interview Preparation",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "ইন্টারভিউতে কী কী প্রশ্ন আসতে পারে?",
+      "text_en": "What questions might come up in the interview?"
+    },
+    {
+      "id": "documents-145",
+      "feature_id": "313",
+      "feature": "Love Notes & Letters Writer",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "একটা সুন্দর প্রেমপত্র লিখে দাও",
+      "text_en": "Write a beautiful love letter for me"
+    },
+    {
+      "id": "documents-146",
+      "feature_id": "313",
+      "feature": "Love Notes & Letters Writer",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "বিশেষ দিনের জন্য একটা চিঠি লিখো",
+      "text_en": "Write a letter for a special day"
+    }
+  ]
+}

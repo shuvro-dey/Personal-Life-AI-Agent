@@ -1,0 +1,3806 @@
+{
+  "version": "1.0",
+  "date": "2026-12-06",
+  "domain": "uncovered registry features (237 of 630 with no intent entry in v1)",
+  "language": "bn+en",
+  "counts": {
+    "total": 474
+  },
+  "sources": [
+    "630-feature registry: hidden_files/features-part-A..G.json (his agent's own feature list)"
+  ],
+  "entries": [
+    {
+      "id": "unc-001",
+      "feature_id": "26",
+      "feature": "Smart Calendar Auto-Fill",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "আমার মেইলে আসা মিটিংয়ের তারিখটা ক্যালেন্ডারে বসিয়ে দাও",
+      "text_en": "Add the meeting date from my email to my calendar"
+    },
+    {
+      "id": "unc-002",
+      "feature_id": "26",
+      "feature": "Smart Calendar Auto-Fill",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "আগামী শুক্রবার বিকেল ৪টার ইভেন্টটা ক্যালেন্ডারে যোগ করো",
+      "text_en": "Put Friday at 4pm on my calendar as an event"
+    },
+    {
+      "id": "unc-003",
+      "feature_id": "27",
+      "feature": "Meeting Conflict Resolver",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "আমার দুটো মিটিং একই সময়ে পড়ে গেছে, একটা সরিয়ে দাও",
+      "text_en": "Two of my meetings clash at the same time, move one of them"
+    },
+    {
+      "id": "unc-004",
+      "feature_id": "27",
+      "feature": "Meeting Conflict Resolver",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "কাল সকাল ১০টায় দুটো মিটিং আছে, কোনটা আগে করবো বলো",
+      "text_en": "I have two meetings tomorrow at 10am, tell me which one to do first"
+    },
+    {
+      "id": "unc-005",
+      "feature_id": "32",
+      "feature": "Recurring Event Detector",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "প্রতি শুক্রবারের বাজারটা ক্যালেন্ডারে পুনরাবৃত্ত ইভেন্ট হিসেবে বসাও",
+      "text_en": "Set my Friday grocery shopping as a repeating event on the calendar"
+    },
+    {
+      "id": "unc-006",
+      "feature_id": "32",
+      "feature": "Recurring Event Detector",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "এই কাজটা প্রতি মাসে হয়, এটাকে নিয়মিত ইভেন্ট বানিয়ে দাও",
+      "text_en": "This task happens every month, make it a recurring event"
+    },
+    {
+      "id": "unc-007",
+      "feature_id": "33",
+      "feature": "Meeting Prep Notes",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "কালকের মিটিংয়ের জন্য প্রস্তুতি নোট বানিয়ে দাও",
+      "text_en": "Make me a prep note for tomorrow's meeting"
+    },
+    {
+      "id": "unc-008",
+      "feature_id": "33",
+      "feature": "Meeting Prep Notes",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "পরের মিটিংয়ের এজেন্ডা আর আগের আলোচনার সারাংশ সাজিয়ে দাও",
+      "text_en": "Put together the agenda and a summary of the last discussion for the next meeting"
+    },
+    {
+      "id": "unc-009",
+      "feature_id": "34",
+      "feature": "Focus Time Blocker",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "সকালে দুই ঘণ্টা পড়ার জন্য ফোকাস সময় ব্লক করে দাও",
+      "text_en": "Block two hours in the morning as focus time for studying"
+    },
+    {
+      "id": "unc-010",
+      "feature_id": "34",
+      "feature": "Focus Time Blocker",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "দুপুর ৩টা থেকে ৫টা পর্যন্ত আমার ক্যালেন্ডারে ফোকাস টাইম রাখো",
+      "text_en": "Keep 3pm to 5pm on my calendar as focus time"
+    },
+    {
+      "id": "unc-011",
+      "feature_id": "39",
+      "feature": "Time Zone Converter for Family Abroad",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "ঢাকায় বিকেল ৪টা মানে লন্ডনে কয়টা হবে?",
+      "text_en": "If it is 4pm in Dhaka, what time is it in London?"
+    },
+    {
+      "id": "unc-012",
+      "feature_id": "39",
+      "feature": "Time Zone Converter for Family Abroad",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "আমার ভাই থাকে নিউইয়র্কে, আমাদের দুজনের জন্য মিটিংয়ের সময় বের করো",
+      "text_en": "My brother lives in New York, find a meeting time that works for both of us"
+    },
+    {
+      "id": "unc-013",
+      "feature_id": "40",
+      "feature": "Morning Daily Briefing",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "আজকের দিনের ব্রিফিং দাও",
+      "text_en": "Give me today's briefing"
+    },
+    {
+      "id": "unc-014",
+      "feature_id": "40",
+      "feature": "Morning Daily Briefing",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "সকালে ঘুম থেকে উঠে আজ কী কী আছে জানিয়ে দিও",
+      "text_en": "When I wake up in the morning, tell me what I have today"
+    },
+    {
+      "id": "unc-015",
+      "feature_id": "41",
+      "feature": "Meeting Reschedule Negotiator Draft",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "আজকের মিটিংটা পেছাতে হবে, অন্য পক্ষকে জানানোর মেসেজ লিখে দাও",
+      "text_en": "I need to push today's meeting back, write a message to let the other side know"
+    },
+    {
+      "id": "unc-016",
+      "feature_id": "41",
+      "feature": "Meeting Reschedule Negotiator Draft",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "মিটিংটা আগামীকাল সরিয়ে নেওয়ার জন্য তিনটা বিকল্প সময় বের করো",
+      "text_en": "Find three alternative times to move the meeting to tomorrow"
+    },
+    {
+      "id": "unc-017",
+      "feature_id": "45",
+      "feature": "Calendar Cleanup",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "আমার ক্যালেন্ডারের ডুপ্লিকেট ইভেন্টগুলো পরিষ্কার করে দাও",
+      "text_en": "Clean up the duplicate events on my calendar"
+    },
+    {
+      "id": "unc-018",
+      "feature_id": "45",
+      "feature": "Calendar Cleanup",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "ক্যালেন্ডারে পুরোনো ইভেন্টগুলো দেখিয়ে কোনগুলো মুছবো বলো",
+      "text_en": "Show me the old events on my calendar and tell me which ones to delete"
+    },
+    {
+      "id": "unc-019",
+      "feature_id": "47",
+      "feature": "Weekly Review Report",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "এই সপ্তাহে আমি কী কী করলাম, তার রিপোর্ট বানিয়ে দাও",
+      "text_en": "Make me a report of what I did this week"
+    },
+    {
+      "id": "unc-020",
+      "feature_id": "47",
+      "feature": "Weekly Review Report",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "সপ্তাহের পর্যালোচনা দাও, কী বাকি আছে আর পরের সপ্তাহে কী করবো",
+      "text_en": "Give me the weekly review, what is left and what I should do next week"
+    },
+    {
+      "id": "unc-021",
+      "feature_id": "49",
+      "feature": "Ticket to Calendar Event",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "এই কনসার্টের টিকিটটা দেখে ক্যালেন্ডারে ইভেন্ট বানিয়ে দাও",
+      "text_en": "Look at this concert ticket and make a calendar event from it"
+    },
+    {
+      "id": "unc-022",
+      "feature_id": "49",
+      "feature": "Ticket to Calendar Event",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "টিকিটের ছবি দিলাম, অনুষ্ঠানের তারিখ-সময় ক্যালেন্ডারে যোগ করো",
+      "text_en": "Here is a photo of the ticket, add the event date and time to my calendar"
+    },
+    {
+      "id": "unc-023",
+      "feature_id": "50",
+      "feature": "Meeting Recording Summary",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "গত মিটিংয়ের রেকর্ডিং থেকে সারাংশ আর করণীয় কাজের তালিকা বানাও",
+      "text_en": "Make a summary and a list of action items from the last meeting recording"
+    },
+    {
+      "id": "unc-024",
+      "feature_id": "50",
+      "feature": "Meeting Recording Summary",
+      "section": "2. Calendar, Scheduling & Time Management",
+      "text_bn": "মিটিংয়ের নোট থেকে কে কী করবে সেটা সাজিয়ে দাও",
+      "text_en": "From the meeting notes, sort out who will do what"
+    },
+    {
+      "id": "unc-025",
+      "feature_id": "52",
+      "feature": "Priority Auto-Ranking",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "আমার সব কাজ জরুরি অনুযায়ী সাজিয়ে দাও, কোনটা আগে করবো?",
+      "text_en": "Rank all my tasks by urgency, which one should I do first?"
+    },
+    {
+      "id": "unc-026",
+      "feature_id": "52",
+      "feature": "Priority Auto-Ranking",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "আজকের কাজগুলোর অগ্রাধিকারের তালিকা বানিয়ে দাও",
+      "text_en": "Make me a priority list of today's tasks"
+    },
+    {
+      "id": "unc-027",
+      "feature_id": "54",
+      "feature": "Habit Tracker & Streaks",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "আমার নামাজ আর হাঁটার অভ্যাস ট্র্যাক করো, স্ট্রিক কতদিন হলো?",
+      "text_en": "Track my prayer and walking habits, how long is my streak?"
+    },
+    {
+      "id": "unc-028",
+      "feature_id": "54",
+      "feature": "Habit Tracker & Streaks",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "আজকের অভ্যাসের চেকলিস্ট দেখাও, কী কী বাকি আছে",
+      "text_en": "Show me today's habit checklist, what is still left?"
+    },
+    {
+      "id": "unc-029",
+      "feature_id": "56",
+      "feature": "Big Project Breakdown",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "বাসা বদলের কাজটা ছোট ছোট ধাপে ভেঙে পরিকল্পনা বানিয়ে দাও",
+      "text_en": "Break the house-moving job into small steps and make a plan"
+    },
+    {
+      "id": "unc-030",
+      "feature_id": "56",
+      "feature": "Big Project Breakdown",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "এই বড় প্রজেক্টটাকে ধাপে ধাপে সাজিয়ে দাও, কবে কী করবো",
+      "text_en": "Split this big project into steps for me, what do I do and when?"
+    },
+    {
+      "id": "unc-031",
+      "feature_id": "57",
+      "feature": "End-of-Day Task Summary",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "আজ সারাদিন কী করলাম, দিনের শেষের সারাংশ দাও",
+      "text_en": "Give me an end-of-day summary of what I did today"
+    },
+    {
+      "id": "unc-032",
+      "feature_id": "57",
+      "feature": "End-of-Day Task Summary",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "আজ কী শেষ হলো আর কী বাকি রইলো, সেটা সাজিয়ে দাও",
+      "text_en": "Show me what got finished today and what is still left"
+    },
+    {
+      "id": "unc-033",
+      "feature_id": "60",
+      "feature": "Recurring Task Templates",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "সাপ্তাহিক রিপোর্টের কাজটা টেমপ্লেট বানিয়ে রাখো, প্রতিবার যেন একই ধাপ আসে",
+      "text_en": "Save the weekly report as a template so the same steps come up every time"
+    },
+    {
+      "id": "unc-034",
+      "feature_id": "60",
+      "feature": "Recurring Task Templates",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "মাসের বিলের কাজের টেমপ্লেট বানিয়ে দাও",
+      "text_en": "Make a template for the monthly bill task"
+    },
+    {
+      "id": "unc-035",
+      "feature_id": "62",
+      "feature": "Someday-Maybe List",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "এই কাজটা এখন না, পরে করবো তালিকায় রাখো",
+      "text_en": "Not this task now, put it on the do-it-later list"
+    },
+    {
+      "id": "unc-036",
+      "feature_id": "62",
+      "feature": "Someday-Maybe List",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "পরে করবো বলে রাখা কাজগুলো দেখাও, কোনটা অনেকদিন ধরে পড়ে আছে?",
+      "text_en": "Show me the someday-maybe list, which tasks have been sitting there for a long time?"
+    },
+    {
+      "id": "unc-037",
+      "feature_id": "63",
+      "feature": "Time Tracking & Daily Report",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "আজ কোন কাজে কত সময় দিলাম, তার হিসাব দাও",
+      "text_en": "Tell me how much time I spent on each task today"
+    },
+    {
+      "id": "unc-038",
+      "feature_id": "63",
+      "feature": "Time Tracking & Daily Report",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "আমার দিনের সময়ের রিপোর্ট বানাও, ফোনে কতক্ষণ গেল সেটাও দেখাও",
+      "text_en": "Make a report of my day's time, show how long I spent on the phone too"
+    },
+    {
+      "id": "unc-039",
+      "feature_id": "64",
+      "feature": "Checklist Builder",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "ভ্রমণের জন্য প্যাকিংয়ের চেকলিস্ট বানিয়ে দাও",
+      "text_en": "Make me a packing checklist for the trip"
+    },
+    {
+      "id": "unc-040",
+      "feature_id": "64",
+      "feature": "Checklist Builder",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "পরীক্ষার আগের দিনের চেকলিস্ট সাজিয়ে দাও, কী কী নিতে হবে?",
+      "text_en": "Make a checklist for the day before the exam, what do I need to take?"
+    },
+    {
+      "id": "unc-041",
+      "feature_id": "65",
+      "feature": "Step-by-Step Task Guide",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "বিরিয়ানি রান্নার ধাপগুলো এক এক করে বুঝিয়ে দাও",
+      "text_en": "Walk me through the steps of cooking biryani one by one"
+    },
+    {
+      "id": "unc-042",
+      "feature_id": "65",
+      "feature": "Step-by-Step Task Guide",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "এই কাজটা ধাপে ধাপে কীভাবে করবো, নির্দেশনা দাও",
+      "text_en": "Tell me step by step how to do this task"
+    },
+    {
+      "id": "unc-043",
+      "feature_id": "66",
+      "feature": "Goal Setting & Milestone Tracking",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "ওজন কমানোর লক্ষ্যটা মাইলফলকে ভেঙে ট্র্যাক করো",
+      "text_en": "Break my weight-loss goal into milestones and track it"
+    },
+    {
+      "id": "unc-044",
+      "feature_id": "66",
+      "feature": "Goal Setting & Milestone Tracking",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "আমার টাকা জমানোর লক্ষ্যের অগ্রগতি কতদূর, গ্রাফ দেখাও",
+      "text_en": "How far along is my savings goal, show me the progress graph"
+    },
+    {
+      "id": "unc-045",
+      "feature_id": "68",
+      "feature": "Voice Notes to Tasks",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "এই ভয়েস নোটটা শুনে কাজের তালিকায় যোগ করো",
+      "text_en": "Listen to this voice note and add it to my task list"
+    },
+    {
+      "id": "unc-046",
+      "feature_id": "68",
+      "feature": "Voice Notes to Tasks",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "মুখে বললাম, এটা টাস্ক হিসেবে লিখে রাখো",
+      "text_en": "I just said it out loud, write it down as a task"
+    },
+    {
+      "id": "unc-047",
+      "feature_id": "69",
+      "feature": "Notes to Tasks",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "আমার এই নোটটা থেকে করণীয় কাজগুলো বের করে দাও",
+      "text_en": "Pull the to-do items out of this note of mine"
+    },
+    {
+      "id": "unc-048",
+      "feature_id": "69",
+      "feature": "Notes to Tasks",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "নোটে লেখা তারিখগুলো দেখে রিমাইন্ডার বসিয়ে দাও",
+      "text_en": "Look at the dates written in my note and set reminders for them"
+    },
+    {
+      "id": "unc-049",
+      "feature_id": "70",
+      "feature": "Weekly Productivity Report",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "এই সপ্তাহে আমি কতটা কাজ শেষ করলাম, রিপোর্ট দাও",
+      "text_en": "Give me a report on how much work I finished this week"
+    },
+    {
+      "id": "unc-050",
+      "feature_id": "70",
+      "feature": "Weekly Productivity Report",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "সপ্তাহের উৎপাদনশীলতার হিসাব দেখাও, কোন দিন সবচেয়ে ভালো গেল?",
+      "text_en": "Show me the week's productivity, which day went best?"
+    },
+    {
+      "id": "unc-051",
+      "feature_id": "71",
+      "feature": "Sub-Tasks & Progress Percentage",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "এই কাজের ভেতরে সাব-টাস্কগুলো সাজিয়ে অগ্রগতি শতাংশে দেখাও",
+      "text_en": "Arrange the sub-tasks inside this task and show the progress in percent"
+    },
+    {
+      "id": "unc-052",
+      "feature_id": "71",
+      "feature": "Sub-Tasks & Progress Percentage",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "প্রজেক্টটা কত শতাংশ শেষ হলো, সাব-টাস্ক ধরে হিসাব দাও",
+      "text_en": "How many percent of the project is done, calculate it from the sub-tasks"
+    },
+    {
+      "id": "unc-053",
+      "feature_id": "72",
+      "feature": "Waiting-For List",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "কার উত্তরের অপেক্ষায় আছি, সেই তালিকাটা দেখাও",
+      "text_en": "Show me the list of things I am waiting to hear back about"
+    },
+    {
+      "id": "unc-054",
+      "feature_id": "72",
+      "feature": "Waiting-For List",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "তিন দিন ধরে উত্তরের অপেক্ষায় আছি, ফলো-আপের খসড়া লিখে দাও",
+      "text_en": "I have been waiting three days for a reply, write a follow-up draft"
+    },
+    {
+      "id": "unc-055",
+      "feature_id": "73",
+      "feature": "Replan Day on Urgent Task",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "হঠাৎ জরুরি কাজ এসে গেছে, আজকের পরিকল্পনাটা নতুন করে সাজিয়ে দাও",
+      "text_en": "An urgent task just came up, replan my day"
+    },
+    {
+      "id": "unc-056",
+      "feature_id": "73",
+      "feature": "Replan Day on Urgent Task",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "জরুরি কাজটা ঢুকিয়ে আজকের বাকি কাজগুলো আবার সাজাও",
+      "text_en": "Fit the urgent task in and rearrange the rest of today's tasks"
+    },
+    {
+      "id": "unc-057",
+      "feature_id": "74",
+      "feature": "Habit Analytics Report",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "আমার অভ্যাসগুলো কেমন চলছে, বিশ্লেষণ করে রিপোর্ট দাও",
+      "text_en": "Analyse how my habits are going and give me a report"
+    },
+    {
+      "id": "unc-058",
+      "feature_id": "74",
+      "feature": "Habit Analytics Report",
+      "section": "3. Tasks, Reminders & Habit Tracking",
+      "text_bn": "কোন অভ্যাসটা বারবার ভেঙে যাচ্ছে, সেটা দেখাও",
+      "text_en": "Show me which habit keeps breaking"
+    },
+    {
+      "id": "unc-059",
+      "feature_id": "88",
+      "feature": "Travel Budget & Currency Calculator",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "কক্সবাজার ঘুরতে যাবো, ভ্রমণের বাজেট আর টাকার হিসাব বানিয়ে দাও",
+      "text_en": "I am going to Cox's Bazar, make a travel budget and work out the money"
+    },
+    {
+      "id": "unc-060",
+      "feature_id": "88",
+      "feature": "Travel Budget & Currency Calculator",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "সিঙ্গাপুর যাবো, ডলারে কত খরচ হবে হিসাব করে দাও",
+      "text_en": "I am going to Singapore, work out how much it will cost in dollars"
+    },
+    {
+      "id": "unc-061",
+      "feature_id": "103",
+      "feature": "Daily Steps Tracker",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "আজ কত ধাপ হাঁটলাম, দেখাও",
+      "text_en": "Show me how many steps I walked today"
+    },
+    {
+      "id": "unc-062",
+      "feature_id": "103",
+      "feature": "Daily Steps Tracker",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "আমার দৈনিক হাঁটার লক্ষ্য ৮০০০ ধাপ ঠিক করে দাও",
+      "text_en": "Set my daily walking goal to 8000 steps"
+    },
+    {
+      "id": "unc-063",
+      "feature_id": "104",
+      "feature": "Food & Nutrition Diary",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "আজ দুপুরে ভাত-মাছ খেলাম, খাবারের ডায়েরিতে লিখে রাখো",
+      "text_en": "I had rice and fish for lunch today, write it in my food diary"
+    },
+    {
+      "id": "unc-064",
+      "feature_id": "104",
+      "feature": "Food & Nutrition Diary",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "আজ কী কী খেলাম আর কত পুষ্টি পেলাম, হিসাব দাও",
+      "text_en": "Tell me what I ate today and how much nutrition I got"
+    },
+    {
+      "id": "unc-065",
+      "feature_id": "105",
+      "feature": "Sleep Tracker & Planner",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "গত রাতে কতক্ষণ ঘুমালাম, দেখাও",
+      "text_en": "Show me how long I slept last night"
+    },
+    {
+      "id": "unc-066",
+      "feature_id": "105",
+      "feature": "Sleep Tracker & Planner",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "আমার ঘুমের হিসাব রাখো আর ভালো ঘুমের পরিকল্পনা বানিয়ে দাও",
+      "text_en": "Keep track of my sleep and make a plan for better sleep"
+    },
+    {
+      "id": "unc-067",
+      "feature_id": "106",
+      "feature": "Weight Tracker",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "আজ আমার ওজন ৭০ কেজি, লিখে রাখো",
+      "text_en": "My weight today is 70 kg, write it down"
+    },
+    {
+      "id": "unc-068",
+      "feature_id": "106",
+      "feature": "Weight Tracker",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "এই সপ্তাহে ওজন কত কমলো, গ্রাফ দেখাও",
+      "text_en": "Show me the graph of how much weight I lost this week"
+    },
+    {
+      "id": "unc-069",
+      "feature_id": "107",
+      "feature": "Exercise Planner",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "সপ্তাহে তিন দিনের ব্যায়ামের পরিকল্পনা বানিয়ে দাও",
+      "text_en": "Make me an exercise plan for three days a week"
+    },
+    {
+      "id": "unc-070",
+      "feature_id": "107",
+      "feature": "Exercise Planner",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "আমার জন্য হাঁটা আর যোগব্যায়ামের সাপ্তাহিক রুটিন সাজাও",
+      "text_en": "Arrange a weekly routine of walking and yoga for me"
+    },
+    {
+      "id": "unc-071",
+      "feature_id": "109",
+      "feature": "Blood Pressure & Sugar Log",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "আজ সকালে প্রেসার ১৩০/৮০, লগে লিখে রাখো",
+      "text_en": "My blood pressure this morning was 130/80, write it in the log"
+    },
+    {
+      "id": "unc-072",
+      "feature_id": "109",
+      "feature": "Blood Pressure & Sugar Log",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "আজকের সুগার মাপলাম ৭.৫, রেকর্ড করে গ্রাফ দেখাও",
+      "text_en": "My sugar today is 7.5, record it and show me the graph"
+    },
+    {
+      "id": "unc-073",
+      "feature_id": "111",
+      "feature": "Mental Wellness Diary",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "আজ মনটা খারাপ, মানসিক সুস্থতার ডায়েরিতে লিখে রাখো",
+      "text_en": "I am feeling low today, write it in my mental wellness diary"
+    },
+    {
+      "id": "unc-074",
+      "feature_id": "111",
+      "feature": "Mental Wellness Diary",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "আজকের মনের অবস্থা মাঝারি, এটা নোট করে রাখো",
+      "text_en": "My mood today is middling, note that down"
+    },
+    {
+      "id": "unc-075",
+      "feature_id": "112",
+      "feature": "Meditation & Breathing Practice",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "সকালে ১০ মিনিটের ধ্যানের সেশন চালু করো",
+      "text_en": "Start a 10-minute meditation session in the morning"
+    },
+    {
+      "id": "unc-076",
+      "feature_id": "112",
+      "feature": "Meditation & Breathing Practice",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "ঘুমের আগে গভীর শ্বাসের ব্যায়ামটা শিখিয়ে দাও",
+      "text_en": "Teach me the deep breathing exercise before sleep"
+    },
+    {
+      "id": "unc-077",
+      "feature_id": "113",
+      "feature": "Sick-Day Care Plan",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "জ্বর এসেছে, অসুস্থতার যত্নের পরিকল্পনা বানিয়ে দাও",
+      "text_en": "I have a fever, make me a sick-day care plan"
+    },
+    {
+      "id": "unc-078",
+      "feature_id": "113",
+      "feature": "Sick-Day Care Plan",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "সর্দি লেগেছে, বিশ্রাম আর ওষুধের সময়টা সাজিয়ে দাও",
+      "text_en": "I have a cold, arrange my rest and medicine times"
+    },
+    {
+      "id": "unc-079",
+      "feature_id": "114",
+      "feature": "Emergency Health Card",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "আমার জরুরি স্বাস্থ্য-কার্ড বানাও, রক্তের গ্রুপ আর অ্যালার্জি লিখে রাখো",
+      "text_en": "Make my emergency health card, write down my blood group and allergies"
+    },
+    {
+      "id": "unc-080",
+      "feature_id": "114",
+      "feature": "Emergency Health Card",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "আমার ডাক্তারের নম্বর আর রক্তের গ্রুপ এক কার্ডে সাজিয়ে রাখো",
+      "text_en": "Put my doctor's number and blood group together on one card"
+    },
+    {
+      "id": "unc-081",
+      "feature_id": "118",
+      "feature": "Mother & Child Care Tracker",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "শিশুর পরের টিকার তারিখ কবে, মনে করিয়ে দাও",
+      "text_en": "When is the baby's next vaccination date, remind me"
+    },
+    {
+      "id": "unc-082",
+      "feature_id": "118",
+      "feature": "Mother & Child Care Tracker",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "গর্ভাবস্থার চেকআপের তারিখগুলো ট্র্যাক করে রাখো",
+      "text_en": "Keep track of the pregnancy checkup dates"
+    },
+    {
+      "id": "unc-083",
+      "feature_id": "119",
+      "feature": "Elderly Parents Health Care",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "বাবার ওষুধের সময়সূচি আর চেকআপের তারিখ সাজিয়ে দাও",
+      "text_en": "Arrange my father's medicine schedule and checkup dates"
+    },
+    {
+      "id": "unc-084",
+      "feature_id": "119",
+      "feature": "Elderly Parents Health Care",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "মায়ের প্রেসারের হিসাব রাখো আর ডাক্তারের ভিজিট মনে করিয়ে দিও",
+      "text_en": "Keep track of my mother's blood pressure and remind me about the doctor's visit"
+    },
+    {
+      "id": "unc-085",
+      "feature_id": "120",
+      "feature": "Allergy List",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "আমার চিনাবাদামে অ্যালার্জি আছে, তালিকায় যোগ করো",
+      "text_en": "I am allergic to peanuts, add it to the list"
+    },
+    {
+      "id": "unc-086",
+      "feature_id": "120",
+      "feature": "Allergy List",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "আমার অ্যালার্জির তালিকাটা দেখাও, ডাক্তারকে দেখাবো",
+      "text_en": "Show me my allergy list, I need to show it to the doctor"
+    },
+    {
+      "id": "unc-087",
+      "feature_id": "121",
+      "feature": "Healthy Weekly Meal Plan",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "ওজন কমানোর জন্য সপ্তাহের স্বাস্থ্যকর মেনু বানিয়ে দাও",
+      "text_en": "Make a healthy weekly menu for losing weight"
+    },
+    {
+      "id": "unc-088",
+      "feature_id": "121",
+      "feature": "Healthy Weekly Meal Plan",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "সুগার নিয়ন্ত্রণে রাখতে এই সপ্তাহে কী খাবো, সাজিয়ে দাও",
+      "text_en": "Plan what I should eat this week to keep my sugar under control"
+    },
+    {
+      "id": "unc-089",
+      "feature_id": "122",
+      "feature": "Morning Walk Planner",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "কাল সকালের হাঁটার পরিকল্পনা বানাও, কখন বের হবো আর কোন পথে যাবো",
+      "text_en": "Plan tomorrow morning's walk, when I leave and which route to take"
+    },
+    {
+      "id": "unc-090",
+      "feature_id": "122",
+      "feature": "Morning Walk Planner",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "সকাল ৬টায় হাঁটার রিমাইন্ডার দিও",
+      "text_en": "Remind me to go for my walk at 6am"
+    },
+    {
+      "id": "unc-091",
+      "feature_id": "123",
+      "feature": "Monthly Health Report",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "এই মাসের স্বাস্থ্য-রিপোর্ট বানাও, ঘুম-হাঁটা-ওষুধ সব মিলিয়ে",
+      "text_en": "Make this month's health report, with sleep, walking and medicine all together"
+    },
+    {
+      "id": "unc-092",
+      "feature_id": "123",
+      "feature": "Monthly Health Report",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "মাস শেষে আমার ওজন আর প্রেসারের গ্রাফ দেখাও",
+      "text_en": "At the end of the month show me the graphs of my weight and blood pressure"
+    },
+    {
+      "id": "unc-093",
+      "feature_id": "124",
+      "feature": "Emergency Health Assistance Draft",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "বাবা হঠাৎ অসুস্থ, কাছের হাসপাতাল আর জরুরি নম্বর দেখাও",
+      "text_en": "My father is suddenly ill, show me the nearest hospital and emergency numbers"
+    },
+    {
+      "id": "unc-094",
+      "feature_id": "124",
+      "feature": "Emergency Health Assistance Draft",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "জরুরি অবস্থায় পরিবারকে জানানোর বার্তার খসড়া লিখে দাও",
+      "text_en": "Write a draft message to inform the family in an emergency"
+    },
+    {
+      "id": "unc-095",
+      "feature_id": "125",
+      "feature": "Health Goals & Milestones",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "আমার স্বাস্থ্যের লক্ষ্য ঠিক করো, ওজন কমানো আর ঘুম ঠিক করা",
+      "text_en": "Set my health goals, losing weight and fixing my sleep"
+    },
+    {
+      "id": "unc-096",
+      "feature_id": "125",
+      "feature": "Health Goals & Milestones",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "ধূমপান ছাড়ার লক্ষ্যের অগ্রগতি কতদূর, দেখাও",
+      "text_en": "Show me how far I have come on my goal to quit smoking"
+    },
+    {
+      "id": "unc-097",
+      "feature_id": "126",
+      "feature": "Weekly Meal Planning",
+      "section": "6. Food, Grocery & Kitchen",
+      "text_bn": "এই সপ্তাহের খাবারের মেনু সাজিয়ে দাও, ভাত-ডাল-মাছ-মাংস মিলিয়ে",
+      "text_en": "Plan this week's meals, with rice, dal, fish and meat mixed in"
+    },
+    {
+      "id": "unc-098",
+      "feature_id": "126",
+      "feature": "Weekly Meal Planning",
+      "section": "6. Food, Grocery & Kitchen",
+      "text_bn": "পরিবারের পছন্দ আর বাজেট মিলিয়ে সাত দিনের মেনু বানাও",
+      "text_en": "Make a seven-day menu matching the family's tastes and budget"
+    },
+    {
+      "id": "unc-099",
+      "feature_id": "127",
+      "feature": "Fridge Inventory Tracking",
+      "section": "6. Food, Grocery & Kitchen",
+      "text_bn": "ফ্রিজের ছবি দিলাম, ভেতরে কী কী আছে তার তালিকা বানাও",
+      "text_en": "Here is a photo of the fridge, make a list of what is inside"
+    },
+    {
+      "id": "unc-100",
+      "feature_id": "127",
+      "feature": "Fridge Inventory Tracking",
+      "section": "6. Food, Grocery & Kitchen",
+      "text_bn": "ফ্রিজে কী আছে দেখে আজ কী রান্না করা যায় বলো",
+      "text_en": "Look at what is in the fridge and tell me what I can cook today"
+    },
+    {
+      "id": "unc-101",
+      "feature_id": "128",
+      "feature": "Expiry Alerts and Use-It-Up Recipes",
+      "section": "6. Food, Grocery & Kitchen",
+      "text_bn": "দুধের মেয়াদ কাল শেষ হচ্ছে, এটা দিয়ে কী রান্না করবো?",
+      "text_en": "The milk expires tomorrow, what can I cook with it?"
+    },
+    {
+      "id": "unc-102",
+      "feature_id": "128",
+      "feature": "Expiry Alerts and Use-It-Up Recipes",
+      "section": "6. Food, Grocery & Kitchen",
+      "text_bn": "মেয়াদ শেষ হতে যাওয়া জিনিসগুলোর সতর্কতা দাও আর রেসিপি বলো",
+      "text_en": "Warn me about the things about to expire and give me recipes for them"
+    },
+    {
+      "id": "unc-103",
+      "feature_id": "132",
+      "feature": "foodpanda Repeat Order",
+      "section": "6. Food, Grocery & Kitchen",
+      "text_bn": "আগেরবারের মতো ফুডপান্ডা থেকে একই খাবার অর্ডার করো",
+      "text_en": "Order the same food from foodpanda as last time"
+    },
+    {
+      "id": "unc-104",
+      "feature_id": "132",
+      "feature": "foodpanda Repeat Order",
+      "section": "6. Food, Grocery & Kitchen",
+      "text_bn": "গতবার যে বিরিয়ানিটা অর্ডার করেছিলাম, সেটা আবার অর্ডারের খসড়া বানাও",
+      "text_en": "Make a draft to reorder the biryani I ordered last time"
+    },
+    {
+      "id": "unc-105",
+      "feature_id": "134",
+      "feature": "Calorie and Diet Tracking",
+      "section": "6. Food, Grocery & Kitchen",
+      "text_bn": "দুপুরের বিরিয়ানিতে কত ক্যালোরি আছে, হিসাব করে দাও",
+      "text_en": "Work out how many calories are in the lunch biryani"
+    },
+    {
+      "id": "unc-106",
+      "feature_id": "134",
+      "feature": "Calorie and Diet Tracking",
+      "section": "6. Food, Grocery & Kitchen",
+      "text_bn": "আজ সারাদিন কত ক্যালোরি খেলাম, হিসাব দেখাও",
+      "text_en": "Show me how many calories I ate all day today"
+    },
+    {
+      "id": "unc-107",
+      "feature_id": "135",
+      "feature": "Diabetes and Health Diet",
+      "section": "6. Food, Grocery & Kitchen",
+      "text_bn": "ডায়াবেটিস আছে, আজ কী খাবো সেটা সাজিয়ে দাও",
+      "text_en": "I have diabetes, plan what I should eat today"
+    },
+    {
+      "id": "unc-108",
+      "feature_id": "135",
+      "feature": "Diabetes and Health Diet",
+      "section": "6. Food, Grocery & Kitchen",
+      "text_bn": "প্রেসার বেশি, লবণ কম খাবারের তালিকা বানাও",
+      "text_en": "My blood pressure is high, make a list of low-salt foods"
+    },
+    {
+      "id": "unc-109",
+      "feature_id": "136",
+      "feature": "Ramadan Sehri and Iftar Planning",
+      "section": "6. Food, Grocery & Kitchen",
+      "text_bn": "রমজানে আজকের সেহরি আর ইফতারের মেনু সাজিয়ে দাও",
+      "text_en": "Plan today's sehri and iftar menu for Ramadan"
+    },
+    {
+      "id": "unc-110",
+      "feature_id": "136",
+      "feature": "Ramadan Sehri and Iftar Planning",
+      "section": "6. Food, Grocery & Kitchen",
+      "text_bn": "ইফতারে ছোলা-পিয়াজু-বেগুনি ছাড়া আর কী বানাতে পারি?",
+      "text_en": "What else can I make for iftar besides chola, piyaju and beguni?"
+    },
+    {
+      "id": "unc-111",
+      "feature_id": "137",
+      "feature": "Guest Meal Planning",
+      "section": "6. Food, Grocery & Kitchen",
+      "text_bn": "শুক্রবার দশজন অতিথি আসবে, খাবারের মেনু আর বাজারের তালিকা বানাও",
+      "text_en": "Ten guests are coming on Friday, make the food menu and shopping list"
+    },
+    {
+      "id": "unc-112",
+      "feature_id": "137",
+      "feature": "Guest Meal Planning",
+      "section": "6. Food, Grocery & Kitchen",
+      "text_bn": "দাওয়াতের জন্য পোলাও-কোরমার পরিমাণ হিসাব করে দাও",
+      "text_en": "Work out the quantities of polao and korma for the feast"
+    },
+    {
+      "id": "unc-113",
+      "feature_id": "138",
+      "feature": "Leftover Food Reuse",
+      "section": "6. Food, Grocery & Kitchen",
+      "text_bn": "বাসি ভাত বেঁচে গেছে, এটা দিয়ে কী বানাতে পারি?",
+      "text_en": "There is leftover rice, what can I make with it?"
+    },
+    {
+      "id": "unc-114",
+      "feature_id": "138",
+      "feature": "Leftover Food Reuse",
+      "section": "6. Food, Grocery & Kitchen",
+      "text_bn": "বাকি ডাল আর তরকারি দিয়ে পরের বেলার খাবার সাজিয়ে দাও",
+      "text_en": "Plan the next meal using the leftover dal and curry"
+    },
+    {
+      "id": "unc-115",
+      "feature_id": "139",
+      "feature": "Pantry and Spice Stock",
+      "section": "6. Food, Grocery & Kitchen",
+      "text_bn": "রান্নাঘরের মসলার স্টক দেখাও, কোনটা শেষ হতে যাচ্ছে?",
+      "text_en": "Show me the spice stock in the kitchen, what is about to run out?"
+    },
+    {
+      "id": "unc-116",
+      "feature_id": "139",
+      "feature": "Pantry and Spice Stock",
+      "section": "6. Food, Grocery & Kitchen",
+      "text_bn": "হলুদ-মরিচ-জিরার হিসাব রাখো, শেষ হলে জানিও",
+      "text_en": "Keep track of the turmeric, chilli and cumin, let me know when they run out"
+    },
+    {
+      "id": "unc-117",
+      "feature_id": "140",
+      "feature": "Cooking Step Guidance and Timers",
+      "section": "6. Food, Grocery & Kitchen",
+      "text_bn": "খিচুড়ি রান্না করছি, ধাপে ধাপে নির্দেশনা দাও আর টাইমার চালাও",
+      "text_en": "I am cooking khichuri, guide me step by step and run the timer"
+    },
+    {
+      "id": "unc-118",
+      "feature_id": "140",
+      "feature": "Cooking Step Guidance and Timers",
+      "section": "6. Food, Grocery & Kitchen",
+      "text_bn": "মাছের ঝোল রান্নার প্রতিটা ধাপ বাংলায় বুঝিয়ে দাও",
+      "text_en": "Explain each step of cooking fish curry in Bangla"
+    },
+    {
+      "id": "unc-119",
+      "feature_id": "141",
+      "feature": "Recipe Scaling for Guests",
+      "section": "6. Food, Grocery & Kitchen",
+      "text_bn": "এই বিরিয়ানির রেসিপিটা ৪ জনের বদলে ১০ জনের হিসাবে বদলে দাও",
+      "text_en": "Scale this biryani recipe from 4 people to 10 people"
+    },
+    {
+      "id": "unc-120",
+      "feature_id": "141",
+      "feature": "Recipe Scaling for Guests",
+      "section": "6. Food, Grocery & Kitchen",
+      "text_bn": "বিশজন অতিথির জন্য চাল-মাংস-মসলার পরিমাণ হিসাব করে দাও",
+      "text_en": "Work out the rice, meat and spice quantities for twenty guests"
+    },
+    {
+      "id": "unc-121",
+      "feature_id": "142",
+      "feature": "Kids Tiffin Planning",
+      "section": "6. Food, Grocery & Kitchen",
+      "text_bn": "এই সপ্তাহের বাচ্চার টিফিনের মেনু সাজিয়ে দাও",
+      "text_en": "Plan this week's tiffin menu for the kids"
+    },
+    {
+      "id": "unc-122",
+      "feature_id": "142",
+      "feature": "Kids Tiffin Planning",
+      "section": "6. Food, Grocery & Kitchen",
+      "text_bn": "সকালে ১৫ মিনিটে তৈরি হয় এমন টিফিনের আইডিয়া দাও",
+      "text_en": "Give me tiffin ideas I can make in 15 minutes in the morning"
+    },
+    {
+      "id": "unc-123",
+      "feature_id": "144",
+      "feature": "Allergy Safety",
+      "section": "6. Food, Grocery & Kitchen",
+      "text_bn": "আমার ছেলের ডিমে অ্যালার্জি, রেসিপিতে সতর্ক চিহ্ন দাও",
+      "text_en": "My son is allergic to eggs, mark a warning on the recipe"
+    },
+    {
+      "id": "unc-124",
+      "feature_id": "144",
+      "feature": "Allergy Safety",
+      "section": "6. Food, Grocery & Kitchen",
+      "text_bn": "চিংড়ি আছে এমন খাবার বাদ দিয়ে নিরাপদ মেনু বানাও",
+      "text_en": "Make a safe menu leaving out any food with prawns in it"
+    },
+    {
+      "id": "unc-125",
+      "feature_id": "145",
+      "feature": "Fresh Fish and Meat Market Order",
+      "section": "6. Food, Grocery & Kitchen",
+      "text_bn": "আজ রুই মাছ কিনতে চাই, তাজা মাছের দাম আর কাটার ধরন দেখাও",
+      "text_en": "I want to buy rui fish today, show me the fresh options, prices and cutting styles"
+    },
+    {
+      "id": "unc-126",
+      "feature_id": "145",
+      "feature": "Fresh Fish and Meat Market Order",
+      "section": "6. Food, Grocery & Kitchen",
+      "text_bn": "এক কেজি মুরগির মাংসের অর্ডারের খসড়া বানাও",
+      "text_en": "Make a draft order for one kilo of chicken"
+    },
+    {
+      "id": "unc-127",
+      "feature_id": "146",
+      "feature": "Monthly Kitchen Budget",
+      "section": "6. Food, Grocery & Kitchen",
+      "text_bn": "এই মাসের রান্নাঘরের বাজেট ভাগ করে দাও, চাল-ডাল-মাছ আলাদা করে",
+      "text_en": "Split this month's kitchen budget, rice-dal and fish-meat separately"
+    },
+    {
+      "id": "unc-128",
+      "feature_id": "146",
+      "feature": "Monthly Kitchen Budget",
+      "section": "6. Food, Grocery & Kitchen",
+      "text_bn": "এই মাসে বাজারে কত খরচ হলো, বাজেটের সঙ্গে তুলনা করে দেখাও",
+      "text_en": "Show me how much I spent on groceries this month compared to the budget"
+    },
+    {
+      "id": "unc-129",
+      "feature_id": "148",
+      "feature": "Festival Food (Eid, Pohela Boishakh)",
+      "section": "6. Food, Grocery & Kitchen",
+      "text_bn": "ঈদের মেনু সাজিয়ে দাও, সেমাই-পোলাও-কোরমা মিলিয়ে",
+      "text_en": "Plan the Eid menu, with semai, polao and korma"
+    },
+    {
+      "id": "unc-130",
+      "feature_id": "148",
+      "feature": "Festival Food (Eid, Pohela Boishakh)",
+      "section": "6. Food, Grocery & Kitchen",
+      "text_bn": "পহেলা বৈশাখের পান্তা-ইলিশের মেনু আর বাজারের তালিকা বানাও",
+      "text_en": "Make the Pohela Boishakh panta-ilish menu and shopping list"
+    },
+    {
+      "id": "unc-131",
+      "feature_id": "149",
+      "feature": "Food Waste Reduction",
+      "section": "6. Food, Grocery & Kitchen",
+      "text_bn": "এই সপ্তাহে কত খাবার ফেলা গেল, হিসাব রাখো আর কমানোর উপায় বলো",
+      "text_en": "Keep track of how much food got thrown away this week and tell me how to cut it down"
+    },
+    {
+      "id": "unc-132",
+      "feature_id": "149",
+      "feature": "Food Waste Reduction",
+      "section": "6. Food, Grocery & Kitchen",
+      "text_bn": "বেশি রান্না হয়ে যাচ্ছে, নিখুঁত পরিমাণের পরামর্শ দাও",
+      "text_en": "I keep cooking too much, suggest the right quantities"
+    },
+    {
+      "id": "unc-133",
+      "feature_id": "154",
+      "feature": "Visa Document Checklist",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "মালয়েশিয়ার ভিসার জন্য কী কী কাগজ লাগবে, চেকলিস্ট বানিয়ে দাও",
+      "text_en": "Make a checklist of the documents I need for a Malaysia visa"
+    },
+    {
+      "id": "unc-134",
+      "feature_id": "154",
+      "feature": "Visa Document Checklist",
+      "section": "7. Travel, Transport & Navigation",
+      "text_bn": "আমার পাসপোর্টের মেয়াদ আর ভিসার কাগজপত্র মিলিয়ে দেখাও কী বাকি আছে",
+      "text_en": "Check my passport validity and visa papers and show me what is still missing"
+    },
+    {
+      "id": "unc-135",
+      "feature_id": "182",
+      "feature": "Baby Products Subscription",
+      "section": "8. Shopping & E-commerce",
+      "text_bn": "শিশুর ডায়াপার প্রায় শেষ, সাবস্ক্রিপশনের অর্ডারের খসড়া বানাও",
+      "text_en": "The baby's diapers are almost finished, draft the subscription order"
+    },
+    {
+      "id": "unc-136",
+      "feature_id": "182",
+      "feature": "Baby Products Subscription",
+      "section": "8. Shopping & E-commerce",
+      "text_bn": "বাচ্চার বয়স অনুযায়ী সঠিক সাইজের ডায়াপার আর দুধের তালিকা দাও",
+      "text_en": "Give me the right diaper size and milk list for the baby's age"
+    },
+    {
+      "id": "unc-137",
+      "feature_id": "184",
+      "feature": "Beauty and Skincare Shopping",
+      "section": "8. Shopping & E-commerce",
+      "text_bn": "আমার ত্বক তৈলাক্ত, উপযুক্ত ফেসওয়াশ আর ক্রিম খুঁজে দাও",
+      "text_en": "My skin is oily, find me a suitable face wash and cream"
+    },
+    {
+      "id": "unc-138",
+      "feature_id": "184",
+      "feature": "Beauty and Skincare Shopping",
+      "section": "8. Shopping & E-commerce",
+      "text_bn": "সকাল-রাতের ত্বকের যত্নের রুটিন অনুযায়ী পণ্য সাজিয়ে দাও",
+      "text_en": "Arrange the products for my morning and night skincare routine"
+    },
+    {
+      "id": "unc-139",
+      "feature_id": "185",
+      "feature": "Furniture and Home Decor",
+      "section": "8. Shopping & E-commerce",
+      "text_bn": "বসার ঘরের জন্য সোফা খুঁজে দাও, মাপ আর বাজেট মিলিয়ে",
+      "text_en": "Find a sofa for the living room, matching the size and budget"
+    },
+    {
+      "id": "unc-140",
+      "feature_id": "185",
+      "feature": "Furniture and Home Decor",
+      "section": "8. Shopping & E-commerce",
+      "text_bn": "ঘরের মাপ অনুযায়ী খাট আর টেবিলের সেট বানিয়ে দেখাও",
+      "text_en": "Put together a bed and table set that fits the room size"
+    },
+    {
+      "id": "unc-141",
+      "feature_id": "191",
+      "feature": "Wardrobe and Outfit Shopping",
+      "section": "8. Shopping & E-commerce",
+      "text_bn": "ঈদের জন্য পুরো আউটফিট সাজিয়ে দাও, পাঞ্জাবি-জুতা মিলিয়ে",
+      "text_en": "Put together a full outfit for Eid, kurta and shoes matched"
+    },
+    {
+      "id": "unc-142",
+      "feature_id": "191",
+      "feature": "Wardrobe and Outfit Shopping",
+      "section": "8. Shopping & E-commerce",
+      "text_bn": "বিয়ের অনুষ্ঠানের জন্য শাড়ি আর ব্যাগ মিলিয়ে আউটফিট বানাও",
+      "text_en": "Make an outfit for the wedding with a matching saree and bag"
+    },
+    {
+      "id": "unc-143",
+      "feature_id": "192",
+      "feature": "Bulk and Wholesale Purchase",
+      "section": "8. Shopping & E-commerce",
+      "text_bn": "চাল-ডাল একসঙ্গে বেশি কিনতে চাই, পাইকারি দামের তুলনা দেখাও",
+      "text_en": "I want to buy rice and dal in bulk, show me the wholesale price comparison"
+    },
+    {
+      "id": "unc-144",
+      "feature_id": "192",
+      "feature": "Bulk and Wholesale Purchase",
+      "section": "8. Shopping & E-commerce",
+      "text_bn": "দোকানের মাল বাল্কে কিনলে কত সাশ্রয় হবে, হিসাব করে দাও",
+      "text_en": "Work out how much I will save buying the shop's stock in bulk"
+    },
+    {
+      "id": "unc-145",
+      "feature_id": "195",
+      "feature": "Custom and Personalised Order",
+      "section": "8. Shopping & E-commerce",
+      "text_bn": "নাম লেখা উপহারের কাস্টম অর্ডারের খসড়া বানাও",
+      "text_en": "Draft a custom order for a personalised gift with a name on it"
+    },
+    {
+      "id": "unc-146",
+      "feature_id": "195",
+      "feature": "Custom and Personalised Order",
+      "section": "8. Shopping & E-commerce",
+      "text_bn": "নিজের মাপের পাঞ্জাবির কাস্টম অর্ডার সাজিয়ে দাও",
+      "text_en": "Arrange a custom order for a panjabi in my own measurements"
+    },
+    {
+      "id": "unc-147",
+      "feature_id": "196",
+      "feature": "Subscription Box Management",
+      "section": "8. Shopping & E-commerce",
+      "text_bn": "আমার সব সাবস্ক্রিপশন বাক্স এক জায়গায় দেখাও, পরের বাক্স কবে আসবে?",
+      "text_en": "Show me all my subscription boxes in one place, when does the next box come?"
+    },
+    {
+      "id": "unc-148",
+      "feature_id": "196",
+      "feature": "Subscription Box Management",
+      "section": "8. Shopping & E-commerce",
+      "text_bn": "মাসের স্ন্যাকস বাক্সটা বদলাতে চাই, বিকল্প দেখাও",
+      "text_en": "I want to change the monthly snacks box, show me alternatives"
+    },
+    {
+      "id": "unc-149",
+      "feature_id": "201",
+      "feature": "Electricity Bill Payment Draft",
+      "section": "9. Home & Smart Home",
+      "text_bn": "ডেসকোর বিদ্যুৎ বিলের ছবি দিলাম, পরিমাণ আর শেষ তারিখ পড়ে পেমেন্টের খসড়া বানাও",
+      "text_en": "Here is a photo of the DESCO electricity bill, read the amount and due date and draft the payment"
+    },
+    {
+      "id": "unc-150",
+      "feature_id": "201",
+      "feature": "Electricity Bill Payment Draft",
+      "section": "9. Home & Smart Home",
+      "text_bn": "প্রিপেইড মিটারের ব্যালান্স কমে যাচ্ছে, সতর্ক করে দাও",
+      "text_en": "The prepaid meter balance is running low, warn me"
+    },
+    {
+      "id": "unc-151",
+      "feature_id": "202",
+      "feature": "Water and Gas Bill Management",
+      "section": "9. Home & Smart Home",
+      "text_bn": "ঢাকা ওয়াসার পানির বিল আর তিতাস গ্যাসের বিলের হিসাব একসঙ্গে দেখাও",
+      "text_en": "Show me the Dhaka WASA water bill and Titas gas bill together"
+    },
+    {
+      "id": "unc-152",
+      "feature_id": "202",
+      "feature": "Water and Gas Bill Management",
+      "section": "9. Home & Smart Home",
+      "text_bn": "গ্যাসের বিলের শেষ তারিখের আগে পেমেন্টের খসড়া বানিয়ে দাও",
+      "text_en": "Draft the gas bill payment before its due date"
+    },
+    {
+      "id": "unc-153",
+      "feature_id": "203",
+      "feature": "Rent and Landlord Management",
+      "section": "9. Home & Smart Home",
+      "text_bn": "এই মাসের ভাড়া আর সার্ভিস চার্জের হিসাব করে পেমেন্টের খসড়া বানাও",
+      "text_en": "Work out this month's rent and service charge and draft the payment"
+    },
+    {
+      "id": "unc-154",
+      "feature_id": "203",
+      "feature": "Rent and Landlord Management",
+      "section": "9. Home & Smart Home",
+      "text_bn": "ভাড়া দেওয়ার তিন দিন আগে মনে করিয়ে দিও",
+      "text_en": "Remind me three days before the rent is due"
+    },
+    {
+      "id": "unc-155",
+      "feature_id": "204",
+      "feature": "Cleaning Schedule and Maid Coordination",
+      "section": "9. Home & Smart Home",
+      "text_bn": "এই সপ্তাহের ঘর পরিষ্কারের তালিকা সাজিয়ে দাও",
+      "text_en": "Make this week's house cleaning list"
+    },
+    {
+      "id": "unc-156",
+      "feature_id": "204",
+      "feature": "Cleaning Schedule and Maid Coordination",
+      "section": "9. Home & Smart Home",
+      "text_bn": "কাজের লোক আজ আসেনি, বিকল্প দিনের পরিকল্পনা বানাও",
+      "text_en": "The house help did not come today, make a plan for an alternative day"
+    },
+    {
+      "id": "unc-157",
+      "feature_id": "205",
+      "feature": "AC and Appliance Energy Saving",
+      "section": "9. Home & Smart Home",
+      "text_bn": "এসি অনেকক্ষণ চলছে, বিদ্যুৎ সাশ্রয়ের পরামর্শ দাও",
+      "text_en": "The AC has been running a long time, give me energy-saving advice"
+    },
+    {
+      "id": "unc-158",
+      "feature_id": "205",
+      "feature": "AC and Appliance Energy Saving",
+      "section": "9. Home & Smart Home",
+      "text_bn": "কোন যন্ত্রপাতি সবচেয়ে বেশি বিদ্যুৎ খাচ্ছে, দেখাও",
+      "text_en": "Show me which appliance is using the most electricity"
+    },
+    {
+      "id": "unc-159",
+      "feature_id": "208",
+      "feature": "Door Lock and Guest Access",
+      "section": "9. Home & Smart Home",
+      "text_bn": "অতিথির জন্য আজকের জন্য অস্থায়ী দরজার কোড বানিয়ে দাও",
+      "text_en": "Make a temporary door code for the guest for today"
+    },
+    {
+      "id": "unc-160",
+      "feature_id": "208",
+      "feature": "Door Lock and Guest Access",
+      "section": "9. Home & Smart Home",
+      "text_bn": "ডেলিভারি কর্মীর জন্য একবারের প্রবেশের অনুমতি তৈরি করো",
+      "text_en": "Create a one-time entry permission for the delivery person"
+    },
+    {
+      "id": "unc-161",
+      "feature_id": "210",
+      "feature": "Water Tank and Pump Automation",
+      "section": "9. Home & Smart Home",
+      "text_bn": "পানির ট্যাংক প্রায় খালি, পাম্প চালানোর সময়সূচি বানাও",
+      "text_en": "The water tank is almost empty, make a schedule for running the pump"
+    },
+    {
+      "id": "unc-162",
+      "feature_id": "210",
+      "feature": "Water Tank and Pump Automation",
+      "section": "9. Home & Smart Home",
+      "text_bn": "ট্যাংক ভরে গেলে পাম্প বন্ধের রিমাইন্ডার দিও",
+      "text_en": "Remind me to switch the pump off when the tank is full"
+    },
+    {
+      "id": "unc-163",
+      "feature_id": "211",
+      "feature": "Internet and WiFi Troubleshooting",
+      "section": "9. Home & Smart Home",
+      "text_bn": "ইন্টারনেট খুব ধীর চলছে, সমস্যাটা খুঁজে সমাধানের ধাপ বলো",
+      "text_en": "The internet is very slow, find the problem and tell me the steps to fix it"
+    },
+    {
+      "id": "unc-164",
+      "feature_id": "211",
+      "feature": "Internet and WiFi Troubleshooting",
+      "section": "9. Home & Smart Home",
+      "text_bn": "ওয়াইফাই বারবার ছুটে যাচ্ছে, রাউটার চেক করার তালিকা দাও",
+      "text_en": "The WiFi keeps dropping, give me a checklist to check the router"
+    },
+    {
+      "id": "unc-165",
+      "feature_id": "212",
+      "feature": "Pest Control Scheduling",
+      "section": "9. Home & Smart Home",
+      "text_bn": "মশা বেড়ে গেছে, পেস্ট কন্ট্রোলের সময়সূচি বানাও",
+      "text_en": "Mosquitoes have increased, make a pest control schedule"
+    },
+    {
+      "id": "unc-166",
+      "feature_id": "212",
+      "feature": "Pest Control Scheduling",
+      "section": "9. Home & Smart Home",
+      "text_bn": "শেষ স্প্রের তিন মাস পার হয়েছে, আবার বুকিংয়ের খসড়া বানাও",
+      "text_en": "It has been three months since the last spray, draft a new booking"
+    },
+    {
+      "id": "unc-167",
+      "feature_id": "213",
+      "feature": "Gardening and Plant Care",
+      "section": "9. Home & Smart Home",
+      "text_bn": "বারান্দার গাছগুলোতে কখন পানি দেবো, যত্নের তালিকা বানাও",
+      "text_en": "Make a care list for the balcony plants, when do I water them?"
+    },
+    {
+      "id": "unc-168",
+      "feature_id": "213",
+      "feature": "Gardening and Plant Care",
+      "section": "9. Home & Smart Home",
+      "text_bn": "গাছের পাতা হলুদ হয়ে যাচ্ছে, ছবি দেখে কারণ বলো",
+      "text_en": "The plant leaves are turning yellow, look at the photo and tell me why"
+    },
+    {
+      "id": "unc-169",
+      "feature_id": "215",
+      "feature": "Moving House Checklist",
+      "section": "9. Home & Smart Home",
+      "text_bn": "বাড়ি বদলাচ্ছি, প্যাকিং আর ঠিকানা বদলের চেকলিস্ট বানিয়ে দাও",
+      "text_en": "I am moving house, make a checklist for packing and changing the address"
+    },
+    {
+      "id": "unc-170",
+      "feature_id": "215",
+      "feature": "Moving House Checklist",
+      "section": "9. Home & Smart Home",
+      "text_bn": "নতুন বাড়িতে প্রথম দিনের জরুরি জিনিসের ব্যাগের তালিকা দাও",
+      "text_en": "Give me the list for the first-day essentials bag in the new house"
+    },
+    {
+      "id": "unc-171",
+      "feature_id": "216",
+      "feature": "Interior Layout Planning",
+      "section": "9. Home & Smart Home",
+      "text_bn": "বসার ঘরটা নতুন করে সাজাতে চাই, মাপ অনুযায়ী নকশার খসড়া বানাও",
+      "text_en": "I want to rearrange the living room, draft a layout plan based on the measurements"
+    },
+    {
+      "id": "unc-172",
+      "feature_id": "216",
+      "feature": "Interior Layout Planning",
+      "section": "9. Home & Smart Home",
+      "text_bn": "ছোট ঘরে জায়গা বাঁচানোর আসবাবের বিকল্প দেখাও",
+      "text_en": "Show me space-saving furniture options for the small room"
+    },
+    {
+      "id": "unc-173",
+      "feature_id": "217",
+      "feature": "Noise and Neighbour Issue Log",
+      "section": "9. Home & Smart Home",
+      "text_bn": "রাতে পাশের বাসায় জোরে গান বাজে, ঘটনার রেকর্ড রাখো",
+      "text_en": "The neighbours play loud music at night, keep a record of it"
+    },
+    {
+      "id": "unc-174",
+      "feature_id": "217",
+      "feature": "Noise and Neighbour Issue Log",
+      "section": "9. Home & Smart Home",
+      "text_bn": "প্রতিবেশীকে শব্দ নিয়ে ভদ্রভাবে জানানোর মেসেজ লিখে দাও",
+      "text_en": "Write a polite message to the neighbour about the noise"
+    },
+    {
+      "id": "unc-175",
+      "feature_id": "219",
+      "feature": "Gas Cylinder Refill",
+      "section": "9. Home & Smart Home",
+      "text_bn": "গ্যাস সিলিন্ডার প্রায় শেষ, রিফিলের অর্ডারের খসড়া বানাও",
+      "text_en": "The gas cylinder is almost finished, draft a refill order"
+    },
+    {
+      "id": "unc-176",
+      "feature_id": "219",
+      "feature": "Gas Cylinder Refill",
+      "section": "9. Home & Smart Home",
+      "text_bn": "আশপাশের দোকানে গ্যাসের দাম তুলনা করে দেখাও",
+      "text_en": "Compare gas prices at the nearby shops"
+    },
+    {
+      "id": "unc-177",
+      "feature_id": "220",
+      "feature": "Furniture Repair Booking",
+      "section": "9. Home & Smart Home",
+      "text_bn": "চেয়ারটা ভেঙে গেছে, মেরামতের জন্য মিস্ত্রির তালিকা আর খরচের হিসাব দাও",
+      "text_en": "The chair is broken, give me a list of carpenters and an estimate for the repair"
+    },
+    {
+      "id": "unc-178",
+      "feature_id": "220",
+      "feature": "Furniture Repair Booking",
+      "section": "9. Home & Smart Home",
+      "text_bn": "দরজার কবজা নষ্ট হয়েছে, মেরামতের খসড়া পরিকল্পনা বানাও",
+      "text_en": "The door hinge is broken, draft a repair plan"
+    },
+    {
+      "id": "unc-179",
+      "feature_id": "221",
+      "feature": "Home Safety for Children and Elderly",
+      "section": "9. Home & Smart Home",
+      "text_bn": "শিশুর জন্য বাড়ির নিরাপত্তার চেকলিস্ট বানাও, সিঁড়ি আর বারান্দা মিলিয়ে",
+      "text_en": "Make a home safety checklist for the child, covering the stairs and balcony"
+    },
+    {
+      "id": "unc-180",
+      "feature_id": "221",
+      "feature": "Home Safety for Children and Elderly",
+      "section": "9. Home & Smart Home",
+      "text_bn": "বয়স্ক মায়ের জন্য বাথরুমে নিরাপত্তার ব্যবস্থার তালিকা দাও",
+      "text_en": "Give me a list of bathroom safety measures for my elderly mother"
+    },
+    {
+      "id": "unc-181",
+      "feature_id": "222",
+      "feature": "Solar and IPS Management",
+      "section": "9. Home & Smart Home",
+      "text_bn": "লোডশেডিংয়ে আইপিএসের ব্যাটারি কতক্ষণ চলবে, হিসাব দাও",
+      "text_en": "Tell me how long the IPS battery will last during load shedding"
+    },
+    {
+      "id": "unc-182",
+      "feature_id": "222",
+      "feature": "Solar and IPS Management",
+      "section": "9. Home & Smart Home",
+      "text_bn": "সোলার প্যানেলের আজকের উৎপাদন আর সাশ্রয়ের হিসাব দেখাও",
+      "text_en": "Show me today's solar panel output and savings"
+    },
+    {
+      "id": "unc-183",
+      "feature_id": "223",
+      "feature": "Storage and Decluttering",
+      "section": "9. Home & Smart Home",
+      "text_bn": "আলমারি ভরে গেছে, রাখা-দান-বিক্রির তালিকা বানিয়ে দাও",
+      "text_en": "The wardrobe is full, make a list of what to keep, donate and sell"
+    },
+    {
+      "id": "unc-184",
+      "feature_id": "223",
+      "feature": "Storage and Decluttering",
+      "section": "9. Home & Smart Home",
+      "text_bn": "ছয় মাস ব্যবহার হয়নি এমন জিনিসগুলো আলাদা করে চিহ্নিত করো",
+      "text_en": "Mark out the things I have not used in six months"
+    },
+    {
+      "id": "unc-185",
+      "feature_id": "224",
+      "feature": "Guest Room Preparation",
+      "section": "9. Home & Smart Home",
+      "text_bn": "শনিবার অতিথি আসবে, ঘর প্রস্তুতির চেকলিস্ট বানাও",
+      "text_en": "Guests are coming on Saturday, make a guest-room preparation checklist"
+    },
+    {
+      "id": "unc-186",
+      "feature_id": "224",
+      "feature": "Guest Room Preparation",
+      "section": "9. Home & Smart Home",
+      "text_bn": "অতিথির পছন্দ অনুযায়ী খাবারের মেনুর খসড়া তৈরি করো",
+      "text_en": "Draft a food menu based on the guest's preferences"
+    },
+    {
+      "id": "unc-187",
+      "feature_id": "225",
+      "feature": "Monthly Home Expense Report",
+      "section": "9. Home & Smart Home",
+      "text_bn": "এই মাসের বাড়ির সব খরচের রিপোর্ট বানাও, ভাড়া-বিল-বাজার মিলিয়ে",
+      "text_en": "Make this month's full home expense report, rent, bills and groceries together"
+    },
+    {
+      "id": "unc-188",
+      "feature_id": "225",
+      "feature": "Monthly Home Expense Report",
+      "section": "9. Home & Smart Home",
+      "text_bn": "গত মাসের তুলনায় কোন খাতে খরচ বেড়েছে, দেখাও",
+      "text_en": "Show me which category cost more than last month"
+    },
+    {
+      "id": "unc-189",
+      "feature_id": "227",
+      "feature": "Calendar Scheduling",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "ইমেইলে মিটিংয়ের প্রস্তাব এসেছে, সবার ফাঁকা সময় দেখে স্লট বের করো",
+      "text_en": "A meeting proposal came by email, check everyone's free time and find a slot"
+    },
+    {
+      "id": "unc-190",
+      "feature_id": "227",
+      "feature": "Calendar Scheduling",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "আগামীকাল দুপুরে একটা মিটিং বুক করার খসড়া বানাও",
+      "text_en": "Draft a meeting booking for tomorrow afternoon"
+    },
+    {
+      "id": "unc-191",
+      "feature_id": "228",
+      "feature": "Meeting Notes & Action Items",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "মিটিংয়ের রেকর্ডিং দিলাম, সারাংশ আর কে কী করবে সাজিয়ে দাও",
+      "text_en": "Here is the meeting recording, make a summary and sort out who does what"
+    },
+    {
+      "id": "unc-192",
+      "feature_id": "228",
+      "feature": "Meeting Notes & Action Items",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "মিটিংয়ের নোট থেকে সিদ্ধান্ত আর করণীয় কাজের তালিকা বানাও",
+      "text_en": "Make a list of decisions and action items from the meeting notes"
+    },
+    {
+      "id": "unc-193",
+      "feature_id": "229",
+      "feature": "Task Prioritisation",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "আজকের কাজগুলো অগ্রাধিকার অনুযায়ী সাজিয়ে দাও, কোনটা আগে করবো?",
+      "text_en": "Arrange today's tasks by priority, which one do I do first?"
+    },
+    {
+      "id": "unc-194",
+      "feature_id": "229",
+      "feature": "Task Prioritisation",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "সকালের কাজের তালিকা দেখে দিনের পরিকল্পনা বানিয়ে দাও",
+      "text_en": "Look at the morning task list and make a plan for the day"
+    },
+    {
+      "id": "unc-195",
+      "feature_id": "235",
+      "feature": "Freelance Client Management",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "নতুন ক্লায়েন্টের কাজ, বাজেট আর সময়সীমা এক জায়গায় গুছিয়ে রাখো",
+      "text_en": "Keep the new client's work, budget and deadline organised in one place"
+    },
+    {
+      "id": "unc-196",
+      "feature_id": "235",
+      "feature": "Freelance Client Management",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "ক্লায়েন্টের পেমেন্টের অবস্থা আর পরের ধাপ দেখাও",
+      "text_en": "Show me the client's payment status and the next step"
+    },
+    {
+      "id": "unc-197",
+      "feature_id": "237",
+      "feature": "Leave & Attendance Tracking",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "এই মাসে আমার কতদিন ছুটি বাকি আছে, হিসাব দাও",
+      "text_en": "Tell me how many leave days I have left this month"
+    },
+    {
+      "id": "unc-198",
+      "feature_id": "237",
+      "feature": "Leave & Attendance Tracking",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "অসুস্থতার ছুটির আবেদনপত্রের খসড়া লিখে দাও",
+      "text_en": "Write a draft leave application for sick leave"
+    },
+    {
+      "id": "unc-199",
+      "feature_id": "238",
+      "feature": "Focus Timer / Pomodoro",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "২৫ মিনিটের ফোকাস টাইমার চালু করো, তারপর ৫ মিনিট বিরতি",
+      "text_en": "Start a 25-minute focus timer, then a 5-minute break"
+    },
+    {
+      "id": "unc-200",
+      "feature_id": "238",
+      "feature": "Focus Timer / Pomodoro",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "পড়ার জন্য পোমোডোরো চক্র চালাও",
+      "text_en": "Run a Pomodoro cycle for studying"
+    },
+    {
+      "id": "unc-201",
+      "feature_id": "242",
+      "feature": "Research Assistant",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "এই বিষয়ে আমার নোট আর ফাইল থেকে প্রাসঙ্গিক তথ্য খুঁজে গুছিয়ে দাও",
+      "text_en": "Find the relevant information on this topic from my notes and files and organise it"
+    },
+    {
+      "id": "unc-202",
+      "feature_id": "242",
+      "feature": "Research Assistant",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "অ্যাসাইনমেন্টের জন্য বিষয়টির মূল তথ্য আর উৎস সাজিয়ে দাও",
+      "text_en": "Arrange the key facts and sources on this topic for my assignment"
+    },
+    {
+      "id": "unc-203",
+      "feature_id": "247",
+      "feature": "Work Goal & Habit Tracking",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "এই মাসের কাজের লক্ষ্য ঠিক করে সাপ্তাহিক ভাগে ভাগ করো",
+      "text_en": "Set this month's work goals and split them into weekly parts"
+    },
+    {
+      "id": "unc-204",
+      "feature_id": "247",
+      "feature": "Work Goal & Habit Tracking",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "আমার কাজের অভ্যাসের অগ্রগতি কেমন চলছে, দেখাও",
+      "text_en": "Show me how my work habits are progressing"
+    },
+    {
+      "id": "unc-205",
+      "feature_id": "248",
+      "feature": "Team Collaboration Summary",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "দলের মেসেজগুলো থেকে কাজের অগ্রগতির সারাংশ বানাও",
+      "text_en": "Make a summary of the team's progress from the group messages"
+    },
+    {
+      "id": "unc-206",
+      "feature_id": "248",
+      "feature": "Team Collaboration Summary",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "সপ্তাহের দলীয় আপডেটের খসড়া সাজিয়ে দাও, কে কী করলো",
+      "text_en": "Draft the weekly team update, who did what"
+    },
+    {
+      "id": "unc-207",
+      "feature_id": "250",
+      "feature": "Daily Briefing & End-of-Day Report",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "আজ সকালের ব্রিফিং দাও, মিটিং আর কাজগুলো সাজিয়ে",
+      "text_en": "Give me this morning's briefing, with the meetings and tasks arranged"
+    },
+    {
+      "id": "unc-208",
+      "feature_id": "250",
+      "feature": "Daily Briefing & End-of-Day Report",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "দিনের শেষে কী শেষ হলো আর কী বাকি, তার রিপোর্ট বানাও",
+      "text_en": "At the end of the day make a report of what finished and what is left"
+    },
+    {
+      "id": "unc-209",
+      "feature_id": "268",
+      "feature": "Stories & Learning Games for Kids",
+      "section": "11. Learning & Education",
+      "text_bn": "আমার মেয়ের নাম দিয়ে একটা শিক্ষামূলক গল্প বানাও",
+      "text_en": "Make an educational story using my daughter's name"
+    },
+    {
+      "id": "unc-210",
+      "feature_id": "268",
+      "feature": "Stories & Learning Games for Kids",
+      "section": "11. Learning & Education",
+      "text_bn": "সাত বছরের বাচ্চার জন্য গণিত শেখার মজার খেলা বানাও",
+      "text_en": "Make a fun maths learning game for a seven-year-old"
+    },
+    {
+      "id": "unc-211",
+      "feature_id": "310",
+      "feature": "Family Financial Decision Helper",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "ফ্রিজ কিনবো না টিভি কিনবো, পরিবারের বাজেট মিলিয়ে তুলনা করে দাও",
+      "text_en": "Should I buy a fridge or a TV, compare them against the family budget"
+    },
+    {
+      "id": "unc-212",
+      "feature_id": "310",
+      "feature": "Family Financial Decision Helper",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "বড় খরচের সিদ্ধান্তে সবার মতামত নিয়ে ভালো-খারাপ দিক সাজিয়ে দাও",
+      "text_en": "Gather everyone's opinions on the big expense and lay out the pros and cons"
+    },
+    {
+      "id": "unc-213",
+      "feature_id": "339",
+      "feature": "Driving Safety Helper",
+      "section": "14. Personal Safety, Security & Privacy",
+      "text_bn": "ঢাকা থেকে চট্টগ্রাম গাড়ি চালিয়ে যাবো, রাস্তা আর আবহাওয়ার নিরাপত্তা তথ্য দাও",
+      "text_en": "I am driving from Dhaka to Chattogram, give me the road and weather safety information"
+    },
+    {
+      "id": "unc-214",
+      "feature_id": "339",
+      "feature": "Driving Safety Helper",
+      "section": "14. Personal Safety, Security & Privacy",
+      "text_bn": "লম্বা যাত্রায় কখন বিরতি নেবো, মনে করিয়ে দিও",
+      "text_en": "On the long drive, remind me when to take a break"
+    },
+    {
+      "id": "unc-215",
+      "feature_id": "340",
+      "feature": "Medicine & Health Data Privacy",
+      "section": "14. Personal Safety, Security & Privacy",
+      "text_bn": "আমার স্বাস্থ্য রিপোর্টগুলো নিরাপদে সংরক্ষণ করো, ডাক্তার ছাড়া কাউকে দেখিও না",
+      "text_en": "Store my health reports safely, do not show them to anyone except the doctor"
+    },
+    {
+      "id": "unc-216",
+      "feature_id": "340",
+      "feature": "Medicine & Health Data Privacy",
+      "section": "14. Personal Safety, Security & Privacy",
+      "text_bn": "ডাক্তারকে দেখানোর জন্য আমার ওষুধের তথ্য সাজিয়ে দাও",
+      "text_en": "Arrange my medicine information to show the doctor"
+    },
+    {
+      "id": "unc-217",
+      "feature_id": "341",
+      "feature": "Safe Online Shopping Checker",
+      "section": "14. Personal Safety, Security & Privacy",
+      "text_bn": "এই অনলাইন দোকানটা কি বিশ্বাসযোগ্য, রিভিউ আর দাম যাচাই করে বলো",
+      "text_en": "Is this online shop trustworthy, check the reviews and price and tell me"
+    },
+    {
+      "id": "unc-218",
+      "feature_id": "341",
+      "feature": "Safe Online Shopping Checker",
+      "section": "14. Personal Safety, Security & Privacy",
+      "text_bn": "ফেসবুকের এই অফারটা আসল নাকি ভুয়া, যাচাই করে দাও",
+      "text_en": "Check whether this Facebook offer is real or fake"
+    },
+    {
+      "id": "unc-219",
+      "feature_id": "342",
+      "feature": "Staying Home Alone Safety",
+      "section": "14. Personal Safety, Security & Privacy",
+      "text_bn": "আজ বাসায় একা থাকবো, নিরাপত্তা চেকলিস্ট দাও",
+      "text_en": "I will be home alone today, give me a safety checklist"
+    },
+    {
+      "id": "unc-220",
+      "feature_id": "342",
+      "feature": "Staying Home Alone Safety",
+      "section": "14. Personal Safety, Security & Privacy",
+      "text_bn": "অপরিচিত কেউ দরজায় এলে কী করবো, জানিয়ে দাও",
+      "text_en": "Tell me what to do if a stranger comes to the door"
+    },
+    {
+      "id": "unc-221",
+      "feature_id": "347",
+      "feature": "Safe Support in Stressful Moments",
+      "section": "14. Personal Safety, Security & Privacy",
+      "text_bn": "খুব চাপ লাগছে, শান্ত হওয়ার উপায় আর সাহায্যের তথ্য দাও",
+      "text_en": "I am feeling very stressed, give me ways to calm down and help information"
+    },
+    {
+      "id": "unc-222",
+      "feature_id": "347",
+      "feature": "Safe Support in Stressful Moments",
+      "section": "14. Personal Safety, Security & Privacy",
+      "text_bn": "মনটা খুব খারাপ, কাছের মানুষকে জানানোর বার্তা লিখে দাও",
+      "text_en": "I am feeling really low, write a message to let someone close to me know"
+    },
+    {
+      "id": "unc-223",
+      "feature_id": "355",
+      "feature": "Cooking Recipes & Menu Planner",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "ফ্রিজে ডিম আর আলু আছে, এটা দিয়ে কী রান্না করবো বলো",
+      "text_en": "I have eggs and potatoes in the fridge, tell me what to cook with them"
+    },
+    {
+      "id": "unc-224",
+      "feature_id": "355",
+      "feature": "Cooking Recipes & Menu Planner",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "এই সপ্তাহের রান্নার মেনু আর রেসিপি সাজিয়ে দাও",
+      "text_en": "Plan this week's cooking menu and recipes"
+    },
+    {
+      "id": "unc-225",
+      "feature_id": "359",
+      "feature": "Gardening & Plant Care",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "আমার মানি প্ল্যান্ট গাছটার যত্নের নিয়ম বলো, কখন পানি দেবো?",
+      "text_en": "Tell me how to care for my money plant, when do I water it?"
+    },
+    {
+      "id": "unc-226",
+      "feature_id": "359",
+      "feature": "Gardening & Plant Care",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "এই মৌসুমে বারান্দায় কী গাছ লাগানো যায়, পরামর্শ দাও",
+      "text_en": "Suggest what plants I can grow on the balcony this season"
+    },
+    {
+      "id": "unc-227",
+      "feature_id": "362",
+      "feature": "Exercise & Sports Hobbies",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "এই সপ্তাহে ক্রিকেট খেলার সময় আর সঙ্গীদের তালিকা সাজিয়ে দাও",
+      "text_en": "Arrange this week's cricket time and the list of players"
+    },
+    {
+      "id": "unc-228",
+      "feature_id": "362",
+      "feature": "Exercise & Sports Hobbies",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "আমার ফিটনেস অনুযায়ী কোন খেলাটা ভালো হবে, পরামর্শ দাও",
+      "text_en": "Suggest which sport suits my fitness level"
+    },
+    {
+      "id": "unc-229",
+      "feature_id": "376",
+      "feature": "NID Correction & Smart Card Service",
+      "section": "16. Government, Legal & Official Documents",
+      "text_bn": "আমার এনআইডিতে নামের বানান ভুল আছে, সংশোধনের ফরম পূরণ করে দাও",
+      "text_en": "My name is spelled wrong on my NID, fill in the correction form for me"
+    },
+    {
+      "id": "unc-230",
+      "feature_id": "376",
+      "feature": "NID Correction & Smart Card Service",
+      "section": "16. Government, Legal & Official Documents",
+      "text_bn": "হারানো এনআইডি পুনঃইস্যুর আবেদন তৈরি করো, কী কী কাগজ লাগবে?",
+      "text_en": "Make an application to reissue my lost NID, what documents do I need?"
+    },
+    {
+      "id": "unc-231",
+      "feature_id": "377",
+      "feature": "Passport Application & Renewal",
+      "section": "16. Government, Legal & Official Documents",
+      "text_bn": "আমার পাসপোর্টের মেয়াদ শেষ হচ্ছে, নবায়নের ফরম আর ফি'র হিসাব দাও",
+      "text_en": "My passport is expiring, give me the renewal form and the fee calculation"
+    },
+    {
+      "id": "unc-232",
+      "feature_id": "377",
+      "feature": "Passport Application & Renewal",
+      "section": "16. Government, Legal & Official Documents",
+      "text_bn": "নতুন ই-পাসপোর্টের আবেদন করতে চাই, অ্যাপয়েন্টমেন্টের খালি স্লট খুঁজে দাও",
+      "text_en": "I want to apply for a new e-passport, find me a free appointment slot"
+    },
+    {
+      "id": "unc-233",
+      "feature_id": "379",
+      "feature": "TIN & Income Tax Return",
+      "section": "16. Government, Legal & Official Documents",
+      "text_bn": "আমার টিআইএন খুলে দাও আর আয়কর রিটার্নের হিসাব বানাও",
+      "text_en": "Open a TIN for me and work out my income tax return"
+    },
+    {
+      "id": "unc-234",
+      "feature_id": "379",
+      "feature": "TIN & Income Tax Return",
+      "section": "16. Government, Legal & Official Documents",
+      "text_bn": "এই বছর আয়কর কত দিতে হবে, বেতন স্লিপ থেকে হিসাব করে দাও",
+      "text_en": "Work out from my salary slips how much income tax I owe this year"
+    },
+    {
+      "id": "unc-235",
+      "feature_id": "381",
+      "feature": "Mutation & Namjari Application",
+      "section": "16. Government, Legal & Official Documents",
+      "text_bn": "জমি কিনেছি, নামজারির আবেদন ফরম পূরণ করে দাও",
+      "text_en": "I bought land, fill in the mutation application form for me"
+    },
+    {
+      "id": "unc-236",
+      "feature_id": "381",
+      "feature": "Mutation & Namjari Application",
+      "section": "16. Government, Legal & Official Documents",
+      "text_bn": "নামজারির জন্য কী কী কাগজ লাগবে, তালিকা বানিয়ে দাও",
+      "text_en": "Make a list of the documents I need for the mutation"
+    },
+    {
+      "id": "unc-237",
+      "feature_id": "382",
+      "feature": "Driving Licence Service",
+      "section": "16. Government, Legal & Official Documents",
+      "text_bn": "লার্নার ড্রাইভিং লাইসেন্সের আবেদন করতে চাই, ফরম পূরণ করে দাও",
+      "text_en": "I want to apply for a learner driving licence, fill in the form for me"
+    },
+    {
+      "id": "unc-238",
+      "feature_id": "382",
+      "feature": "Driving Licence Service",
+      "section": "16. Government, Legal & Official Documents",
+      "text_bn": "আমার লাইসেন্সের মেয়াদ কবে শেষ হবে, মনে করিয়ে দিও",
+      "text_en": "Remind me when my licence expires"
+    },
+    {
+      "id": "unc-239",
+      "feature_id": "383",
+      "feature": "Trade Licence Application & Renewal",
+      "section": "16. Government, Legal & Official Documents",
+      "text_bn": "নতুন দোকানের ট্রেড লাইসেন্সের আবেদন ফরম পূরণ করে দাও",
+      "text_en": "Fill in the trade licence application form for my new shop"
+    },
+    {
+      "id": "unc-240",
+      "feature_id": "383",
+      "feature": "Trade Licence Application & Renewal",
+      "section": "16. Government, Legal & Official Documents",
+      "text_bn": "ট্রেড লাইসেন্স নবায়নের ফি কত, হিসাব করে দাও",
+      "text_en": "Work out the trade licence renewal fee for me"
+    },
+    {
+      "id": "unc-241",
+      "feature_id": "384",
+      "feature": "Visa Application & Checking",
+      "section": "16. Government, Legal & Official Documents",
+      "text_bn": "থাইল্যান্ডের ট্যুরিস্ট ভিসার জন্য কী কী কাগজ লাগবে, তালিকা বানাও",
+      "text_en": "Make a list of the documents I need for a Thailand tourist visa"
+    },
+    {
+      "id": "unc-242",
+      "feature_id": "384",
+      "feature": "Visa Application & Checking",
+      "section": "16. Government, Legal & Official Documents",
+      "text_bn": "ভিসার আবেদন ফরম পূরণ করে দাও আর অ্যাপয়েন্টমেন্টের তারিখ খুঁজে দাও",
+      "text_en": "Fill in the visa application form and find an appointment date"
+    },
+    {
+      "id": "unc-243",
+      "feature_id": "385",
+      "feature": "Police Clearance Certificate",
+      "section": "16. Government, Legal & Official Documents",
+      "text_bn": "বিদেশে চাকরির জন্য পুলিশ ক্লিয়ারেন্স সার্টিফিকেটের আবেদন করো",
+      "text_en": "Apply for a police clearance certificate for my job abroad"
+    },
+    {
+      "id": "unc-244",
+      "feature_id": "385",
+      "feature": "Police Clearance Certificate",
+      "section": "16. Government, Legal & Official Documents",
+      "text_bn": "পুলিশ ক্লিয়ারেন্সের স্ট্যাটাস চেক করে জানাও",
+      "text_en": "Check the status of my police clearance and let me know"
+    },
+    {
+      "id": "unc-245",
+      "feature_id": "386",
+      "feature": "Court Case Tracking",
+      "section": "16. Government, Legal & Official Documents",
+      "text_bn": "আমার মামলার পরের শুনানির তারিখ কবে, খুঁজে জানাও",
+      "text_en": "Find out when my court case's next hearing date is"
+    },
+    {
+      "id": "unc-246",
+      "feature_id": "386",
+      "feature": "Court Case Tracking",
+      "section": "16. Government, Legal & Official Documents",
+      "text_bn": "মামলার নম্বর দিলাম, অবস্থা আর শুনানির তারিখ ট্র্যাক করে রাখো",
+      "text_en": "Here is my case number, track the status and hearing dates for me"
+    },
+    {
+      "id": "unc-247",
+      "feature_id": "387",
+      "feature": "Pension & Retirement Benefits",
+      "section": "16. Government, Legal & Official Documents",
+      "text_bn": "অবসরের পর পেনশন কত পাবো, হিসাব করে দাও",
+      "text_en": "Work out how much pension I will get after retirement"
+    },
+    {
+      "id": "unc-248",
+      "feature_id": "387",
+      "feature": "Pension & Retirement Benefits",
+      "section": "16. Government, Legal & Official Documents",
+      "text_bn": "পেনশনের আবেদন ফরম পূরণ করে দাও, কী কী কাগজ লাগবে?",
+      "text_en": "Fill in the pension application form, what documents do I need?"
+    },
+    {
+      "id": "unc-249",
+      "feature_id": "388",
+      "feature": "Government Allowances - Old Age, Widow & Disability",
+      "section": "16. Government, Legal & Official Documents",
+      "text_bn": "আমার মায়ের বয়স্ক ভাতার আবেদন করতে চাই, ফরম পূরণ করে দাও",
+      "text_en": "I want to apply for the old-age allowance for my mother, fill in the form"
+    },
+    {
+      "id": "unc-250",
+      "feature_id": "388",
+      "feature": "Government Allowances - Old Age, Widow & Disability",
+      "section": "16. Government, Legal & Official Documents",
+      "text_bn": "বিধবা ভাতার যোগ্যতা যাচাই করে দাও, কী কী কাগজ লাগবে?",
+      "text_en": "Check my eligibility for the widow allowance, what documents do I need?"
+    },
+    {
+      "id": "unc-251",
+      "feature_id": "389",
+      "feature": "MyGov, Union Digital Centre & 333 Service Hub",
+      "section": "16. Government, Legal & Official Documents",
+      "text_bn": "জন্ম নিবন্ধন করতে চাই, মাইগভে কোন সেবাটা লাগবে খুঁজে দাও",
+      "text_en": "I want to register a birth, find which service I need on MyGov"
+    },
+    {
+      "id": "unc-252",
+      "feature_id": "389",
+      "feature": "MyGov, Union Digital Centre & 333 Service Hub",
+      "section": "16. Government, Legal & Official Documents",
+      "text_bn": "৩৩৩ নম্বরে অভিযোগ করতে চাই, খসড়া লিখে দাও",
+      "text_en": "I want to complain on the 333 number, write me a draft"
+    },
+    {
+      "id": "unc-253",
+      "feature_id": "390",
+      "feature": "Land Development Tax - Khajna Payment",
+      "section": "16. Government, Legal & Official Documents",
+      "text_bn": "জমির খাজনা কত বাকি আছে, দাগ নম্বর দিয়ে বের করে দাও",
+      "text_en": "Find out how much land tax I owe using the dag number"
+    },
+    {
+      "id": "unc-254",
+      "feature_id": "390",
+      "feature": "Land Development Tax - Khajna Payment",
+      "section": "16. Government, Legal & Official Documents",
+      "text_bn": "খাজনা পরিশোধের খসড়া বানাও আর রসিদ সংরক্ষণ করো",
+      "text_en": "Draft the khajna payment and save the receipt"
+    },
+    {
+      "id": "unc-255",
+      "feature_id": "391",
+      "feature": "Holding Tax & City Corporation Services",
+      "section": "16. Government, Legal & Official Documents",
+      "text_bn": "বাড়ির হোল্ডিং ট্যাক্স কত বাকি, হোল্ডিং নম্বর দিয়ে বের করো",
+      "text_en": "Find out how much holding tax is due on the house using the holding number"
+    },
+    {
+      "id": "unc-256",
+      "feature_id": "391",
+      "feature": "Holding Tax & City Corporation Services",
+      "section": "16. Government, Legal & Official Documents",
+      "text_bn": "সিটি করপোরেশনের হোল্ডিং ট্যাক্স পেমেন্টের খসড়া বানিয়ে দাও",
+      "text_en": "Draft the city corporation holding tax payment"
+    },
+    {
+      "id": "unc-257",
+      "feature_id": "392",
+      "feature": "Marriage Registration & Kabin Nama",
+      "section": "16. Government, Legal & Official Documents",
+      "text_bn": "বিয়ে নিবন্ধন করতে চাই, কাবিননামার ফরম পূরণ করে দাও",
+      "text_en": "I want to register the marriage, fill in the kabin nama form"
+    },
+    {
+      "id": "unc-258",
+      "feature_id": "392",
+      "feature": "Marriage Registration & Kabin Nama",
+      "section": "16. Government, Legal & Official Documents",
+      "text_bn": "কাবিননামার সার্টিফায়েড কপির আবেদন তৈরি করো",
+      "text_en": "Make an application for a certified copy of the kabin nama"
+    },
+    {
+      "id": "unc-259",
+      "feature_id": "394",
+      "feature": "Citizenship & Character Certificate",
+      "section": "16. Government, Legal & Official Documents",
+      "text_bn": "চাকরির জন্য নাগরিকত্ব সনদ লাগবে, আবেদন ফরম পূরণ করে দাও",
+      "text_en": "I need a citizenship certificate for a job, fill in the application form"
+    },
+    {
+      "id": "unc-260",
+      "feature_id": "394",
+      "feature": "Citizenship & Character Certificate",
+      "section": "16. Government, Legal & Official Documents",
+      "text_bn": "চারিত্রিক সনদের আবেদন করতে কী কী কাগজ লাগবে, তালিকা দাও",
+      "text_en": "Give me the list of documents needed to apply for a character certificate"
+    },
+    {
+      "id": "unc-261",
+      "feature_id": "395",
+      "feature": "Education Certificate Correction & Attestation",
+      "section": "16. Government, Legal & Official Documents",
+      "text_bn": "এসএসসি সনদে আমার নামের বানান ভুল, সংশোধনের ফরম পূরণ করো",
+      "text_en": "My name is spelled wrong on my SSC certificate, fill in the correction form"
+    },
+    {
+      "id": "unc-262",
+      "feature_id": "395",
+      "feature": "Education Certificate Correction & Attestation",
+      "section": "16. Government, Legal & Official Documents",
+      "text_bn": "সনদ সত্যায়নের জন্য বোর্ডের ধাপগুলো সাজিয়ে দাও",
+      "text_en": "Arrange the steps for getting my certificate attested by the board"
+    },
+    {
+      "id": "unc-263",
+      "feature_id": "396",
+      "feature": "Government Job Application",
+      "section": "16. Government, Legal & Official Documents",
+      "text_bn": "বিসিএসের আবেদন করতে চাই, ফরম পূরণ আর ফি'র হিসাব দাও",
+      "text_en": "I want to apply for the BCS exam, fill in the form and work out the fee"
+    },
+    {
+      "id": "unc-264",
+      "feature_id": "396",
+      "feature": "Government Job Application",
+      "section": "16. Government, Legal & Official Documents",
+      "text_bn": "সরকারি চাকরির বিজ্ঞপ্তি খুঁজে দাও, আমার যোগ্যতা মিলিয়ে",
+      "text_en": "Find government job circulars matching my qualifications"
+    },
+    {
+      "id": "unc-265",
+      "feature_id": "397",
+      "feature": "Mouza Map & Plot Information",
+      "section": "16. Government, Legal & Official Documents",
+      "text_bn": "মৌজা ম্যাপে আমার জমির দাগের অবস্থান দেখাও",
+      "text_en": "Show me my land plot's location on the mouza map"
+    },
+    {
+      "id": "unc-266",
+      "feature_id": "397",
+      "feature": "Mouza Map & Plot Information",
+      "section": "16. Government, Legal & Official Documents",
+      "text_bn": "দাগ নম্বর দিলাম, জমির আয়তন আর সীমানা যাচাই করে দাও",
+      "text_en": "Here is the dag number, verify the land's size and boundaries"
+    },
+    {
+      "id": "unc-267",
+      "feature_id": "398",
+      "feature": "Legal Aid & Consumer Complaint",
+      "section": "16. Government, Legal & Official Documents",
+      "text_bn": "দোকানদার ঠকিয়েছে, ভোক্তা অধিকারে অভিযোগের খসড়া লিখে দাও",
+      "text_en": "The shopkeeper cheated me, write a draft complaint to the consumer rights office"
+    },
+    {
+      "id": "unc-268",
+      "feature_id": "398",
+      "feature": "Legal Aid & Consumer Complaint",
+      "section": "16. Government, Legal & Official Documents",
+      "text_bn": "বিনামূল্যে আইনি সহায়তা পাবো কি না, যোগ্যতা যাচাই করে দাও",
+      "text_en": "Check whether I qualify for free legal aid"
+    },
+    {
+      "id": "unc-269",
+      "feature_id": "399",
+      "feature": "Vehicle Registration & Fitness - BRTA",
+      "section": "16. Government, Legal & Official Documents",
+      "text_bn": "নতুন গাড়ির রেজিস্ট্রেশনের ফরম পূরণ করে দাও, বিআরটিএর",
+      "text_en": "Fill in the BRTA registration form for my new car"
+    },
+    {
+      "id": "unc-270",
+      "feature_id": "399",
+      "feature": "Vehicle Registration & Fitness - BRTA",
+      "section": "16. Government, Legal & Official Documents",
+      "text_bn": "গাড়ির ফিটনেস সার্টিফিকেট নবায়নের আবেদন তৈরি করো",
+      "text_en": "Make an application to renew the car's fitness certificate"
+    },
+    {
+      "id": "unc-271",
+      "feature_id": "400",
+      "feature": "Expatriate Services - BMET & Wage Earners",
+      "section": "16. Government, Legal & Official Documents",
+      "text_bn": "বিদেশে কাজে যেতে বিএমইটি রেজিস্ট্রেশনের আবেদন করো",
+      "text_en": "Apply for BMET registration so I can work abroad"
+    },
+    {
+      "id": "unc-272",
+      "feature_id": "400",
+      "feature": "Expatriate Services - BMET & Wage Earners",
+      "section": "16. Government, Legal & Official Documents",
+      "text_bn": "প্রবাসী কল্যাণ বোর্ডের কী কী সুবিধা পাবো, জানিয়ে দাও",
+      "text_en": "Tell me what benefits I can get from the Wage Earners' Welfare Board"
+    },
+    {
+      "id": "unc-273",
+      "feature_id": "401",
+      "feature": "BDJobs & LinkedIn Job Search",
+      "section": "17. Career, Job & Business",
+      "text_bn": "ঢাকায় অ্যাকাউন্ট্যান্টের চাকরি খুঁজে দাও, বিডিজবস আর লিংকডইনে",
+      "text_en": "Find accountant jobs in Dhaka on Bdjobs and LinkedIn"
+    },
+    {
+      "id": "unc-274",
+      "feature_id": "401",
+      "feature": "BDJobs & LinkedIn Job Search",
+      "section": "17. Career, Job & Business",
+      "text_bn": "আমার সিভির সঙ্গে মিলিয়ে নতুন চাকরিগুলো সাজিয়ে দাও",
+      "text_en": "Sort the new jobs by how well they match my CV"
+    },
+    {
+      "id": "unc-275",
+      "feature_id": "404",
+      "feature": "Interview Preparation & Mock Interview",
+      "section": "17. Career, Job & Business",
+      "text_bn": "ব্যাংকের চাকরির ইন্টারভিউয়ের জন্য সম্ভাব্য প্রশ্নের তালিকা বানাও",
+      "text_en": "Make a list of likely interview questions for the bank job"
+    },
+    {
+      "id": "unc-276",
+      "feature_id": "404",
+      "feature": "Interview Preparation & Mock Interview",
+      "section": "17. Career, Job & Business",
+      "text_bn": "আমার সঙ্গে মক ইন্টারভিউ নাও, উত্তর কেমন হলো জানিও",
+      "text_en": "Do a mock interview with me and tell me how my answers were"
+    },
+    {
+      "id": "unc-277",
+      "feature_id": "405",
+      "feature": "Salary Negotiation Support",
+      "section": "17. Career, Job & Business",
+      "text_bn": "ঢাকায় মার্কেটিং ম্যানেজারের বেতন কত চলে, বাজারদর বলো",
+      "text_en": "Tell me the going salary for a marketing manager in Dhaka"
+    },
+    {
+      "id": "unc-278",
+      "feature_id": "405",
+      "feature": "Salary Negotiation Support",
+      "section": "17. Career, Job & Business",
+      "text_bn": "বেতন বাড়ানোর কথা বলতে চাই, যুক্তি আর বাক্যগুলো সাজিয়ে দাও",
+      "text_en": "I want to ask for a raise, arrange the arguments and what to say"
+    },
+    {
+      "id": "unc-279",
+      "feature_id": "406",
+      "feature": "Upwork & Fiverr Proposal Writing",
+      "section": "17. Career, Job & Business",
+      "text_bn": "এই আপওয়ার্কের কাজটার জন্য প্রপোজাল লিখে দাও",
+      "text_en": "Write a proposal for this Upwork job"
+    },
+    {
+      "id": "unc-280",
+      "feature_id": "406",
+      "feature": "Upwork & Fiverr Proposal Writing",
+      "section": "17. Career, Job & Business",
+      "text_bn": "ফাইভারে আমার গিগের দাম আর সময় ঠিক করে দাও",
+      "text_en": "Set the price and delivery time for my Fiverr gig"
+    },
+    {
+      "id": "unc-281",
+      "feature_id": "408",
+      "feature": "Business Registration & RJSC",
+      "section": "17. Career, Job & Business",
+      "text_bn": "নতুন ব্যবসা শুরু করতে চাই, রেজিস্ট্রেশনের কাগজপত্রের তালিকা দাও",
+      "text_en": "I want to start a new business, give me the list of registration documents"
+    },
+    {
+      "id": "unc-282",
+      "feature_id": "408",
+      "feature": "Business Registration & RJSC",
+      "section": "17. Career, Job & Business",
+      "text_bn": "কোম্পানি নিবন্ধনের জন্য আরজেএসসির ফরমের খসড়া বানাও",
+      "text_en": "Draft the RJSC form to register the company"
+    },
+    {
+      "id": "unc-283",
+      "feature_id": "409",
+      "feature": "Trade Licence Renewal",
+      "section": "17. Career, Job & Business",
+      "text_bn": "আমার ট্রেড লাইসেন্সের মেয়াদ শেষ হচ্ছে, নবায়নের আবেদন বানাও",
+      "text_en": "My trade licence is expiring, make the renewal application"
+    },
+    {
+      "id": "unc-284",
+      "feature_id": "409",
+      "feature": "Trade Licence Renewal",
+      "section": "17. Career, Job & Business",
+      "text_bn": "ট্রেড লাইসেন্স নবায়নের ফি কত হবে, হিসাব করে দাও",
+      "text_en": "Work out how much the trade licence renewal fee will be"
+    },
+    {
+      "id": "unc-285",
+      "feature_id": "412",
+      "feature": "VAT & Income Tax Return",
+      "section": "17. Career, Job & Business",
+      "text_bn": "এই মাসের ভ্যাটের হিসাব করে দাও",
+      "text_en": "Work out this month's VAT for me"
+    },
+    {
+      "id": "unc-286",
+      "feature_id": "412",
+      "feature": "VAT & Income Tax Return",
+      "section": "17. Career, Job & Business",
+      "text_bn": "আয়কর রিটার্ন জমার ডেডলাইন কবে, মনে করিয়ে দিও",
+      "text_en": "Remind me when the income tax return deadline is"
+    },
+    {
+      "id": "unc-287",
+      "feature_id": "413",
+      "feature": "Employee Attendance Management",
+      "section": "17. Career, Job & Business",
+      "text_bn": "কর্মচারীদের আজকের হাজিরার হিসাব রাখো",
+      "text_en": "Keep today's attendance record for the employees"
+    },
+    {
+      "id": "unc-288",
+      "feature_id": "413",
+      "feature": "Employee Attendance Management",
+      "section": "17. Career, Job & Business",
+      "text_bn": "এই মাসের হাজিরার সারাংশ বানাও, কে কতদিন ছুটি নিলো?",
+      "text_en": "Make this month's attendance summary, who took how many days off?"
+    },
+    {
+      "id": "unc-289",
+      "feature_id": "414",
+      "feature": "Employee Payroll & Salary",
+      "section": "17. Career, Job & Business",
+      "text_bn": "কর্মচারীদের এই মাসের বেতন হিসাব করে পে-স্লিপ বানাও",
+      "text_en": "Calculate this month's salary for the employees and make their pay slips"
+    },
+    {
+      "id": "unc-290",
+      "feature_id": "414",
+      "feature": "Employee Payroll & Salary",
+      "section": "17. Career, Job & Business",
+      "text_bn": "ওভারটাইম আর বোনাস মিলিয়ে রহিমের বেতন কত হলো?",
+      "text_en": "How much is Rahim's salary with overtime and bonus included?"
+    },
+    {
+      "id": "unc-291",
+      "feature_id": "415",
+      "feature": "Meeting Scheduling & Notes",
+      "section": "17. Career, Job & Business",
+      "text_bn": "আগামীকাল সবার ফাঁকা সময় দেখে মিটিং সাজাও",
+      "text_en": "Arrange the meeting for tomorrow by checking everyone's free time"
+    },
+    {
+      "id": "unc-292",
+      "feature_id": "415",
+      "feature": "Meeting Scheduling & Notes",
+      "section": "17. Career, Job & Business",
+      "text_bn": "মিটিংয়ের আমন্ত্রণ আর এজেন্ডা লিখে দাও",
+      "text_en": "Write the meeting invitation and agenda"
+    },
+    {
+      "id": "unc-293",
+      "feature_id": "421",
+      "feature": "Client Management & CRM",
+      "section": "17. Career, Job & Business",
+      "text_bn": "ক্লায়েন্টদের তালিকা দেখাও, কার পেমেন্ট বাকি আছে?",
+      "text_en": "Show me the client list, whose payment is still due?"
+    },
+    {
+      "id": "unc-294",
+      "feature_id": "421",
+      "feature": "Client Management & CRM",
+      "section": "17. Career, Job & Business",
+      "text_bn": "এই ক্লায়েন্টকে ফলো-আপের সময় হয়েছে, মেসেজের খসড়া লিখে দাও",
+      "text_en": "It is time to follow up with this client, write a draft message"
+    },
+    {
+      "id": "unc-295",
+      "feature_id": "423",
+      "feature": "Tender & Government Work Alerts",
+      "section": "17. Career, Job & Business",
+      "text_bn": "আমার ব্যবসার জন্য নতুন সরকারি টেন্ডার খুঁজে দাও",
+      "text_en": "Find new government tenders for my business"
+    },
+    {
+      "id": "unc-296",
+      "feature_id": "423",
+      "feature": "Tender & Government Work Alerts",
+      "section": "17. Career, Job & Business",
+      "text_bn": "এই টেন্ডারের শর্তগুলো সহজ ভাষায় বুঝিয়ে দাও",
+      "text_en": "Explain this tender's conditions in simple language"
+    },
+    {
+      "id": "unc-297",
+      "feature_id": "424",
+      "feature": "Career Roadmap & Skill Learning",
+      "section": "17. Career, Job & Business",
+      "text_bn": "সফটওয়্যার ইঞ্জিনিয়ার হতে চাই, ধাপে ধাপে ক্যারিয়ার রোডম্যাপ বানাও",
+      "text_en": "I want to become a software engineer, make a step-by-step career roadmap"
+    },
+    {
+      "id": "unc-298",
+      "feature_id": "424",
+      "feature": "Career Roadmap & Skill Learning",
+      "section": "17. Career, Job & Business",
+      "text_bn": "কোন দক্ষতাগুলো শিখলে আমার লক্ষ্য পদটা পাবো, তালিকা দাও",
+      "text_en": "List the skills I need to learn to reach my target job"
+    },
+    {
+      "id": "unc-299",
+      "feature_id": "426",
+      "feature": "Daily Mood Tracking",
+      "section": "18. Mental Health, Mindfulness & Personal Growth",
+      "text_bn": "আজ আমার মুড ভালো না, রেকর্ড করে রাখো",
+      "text_en": "My mood is not good today, record it"
+    },
+    {
+      "id": "unc-300",
+      "feature_id": "426",
+      "feature": "Daily Mood Tracking",
+      "section": "18. Mental Health, Mindfulness & Personal Growth",
+      "text_bn": "এই সপ্তাহের মুডের চার্ট দেখাও, কোন দিন সবচেয়ে খারাপ গেল?",
+      "text_en": "Show me this week's mood chart, which day was the worst?"
+    },
+    {
+      "id": "unc-301",
+      "feature_id": "427",
+      "feature": "Stress and Anxiety Detection from Usage Patterns",
+      "section": "18. Mental Health, Mindfulness & Personal Growth",
+      "text_bn": "ইদানীং রাতে ঘুম কম হচ্ছে আর ফোন বেশি চালাচ্ছি, চাপের কারণটা বের করে দাও",
+      "text_en": "Lately I sleep less at night and use the phone more, work out what is causing the stress"
+    },
+    {
+      "id": "unc-302",
+      "feature_id": "427",
+      "feature": "Stress and Anxiety Detection from Usage Patterns",
+      "section": "18. Mental Health, Mindfulness & Personal Growth",
+      "text_bn": "আজ খুব চাপে আছি মনে হচ্ছে, একটু শান্ত করার পরামর্শ দাও",
+      "text_en": "I feel very stressed today, give me something to calm down"
+    },
+    {
+      "id": "unc-303",
+      "feature_id": "428",
+      "feature": "Guided Breathing Exercises",
+      "section": "18. Mental Health, Mindfulness & Personal Growth",
+      "text_bn": "পরীক্ষার আগে দুই মিনিটের শ্বাসের ব্যায়াম শিখিয়ে দাও",
+      "text_en": "Teach me a two-minute breathing exercise before the exam"
+    },
+    {
+      "id": "unc-304",
+      "feature_id": "428",
+      "feature": "Guided Breathing Exercises",
+      "section": "18. Mental Health, Mindfulness & Personal Growth",
+      "text_bn": "ঘুমের আগে ধীর শ্বাসের সেশন চালু করো",
+      "text_en": "Start a slow breathing session before sleep"
+    },
+    {
+      "id": "unc-305",
+      "feature_id": "429",
+      "feature": "Guided Meditation and Mindfulness",
+      "section": "18. Mental Health, Mindfulness & Personal Growth",
+      "text_bn": "সকালে ১০ মিনিটের ধ্যানের সেশন শুরু করো",
+      "text_en": "Start a 10-minute meditation session in the morning"
+    },
+    {
+      "id": "unc-306",
+      "feature_id": "429",
+      "feature": "Guided Meditation and Mindfulness",
+      "section": "18. Mental Health, Mindfulness & Personal Growth",
+      "text_bn": "মনোযোগের জন্য গাইডেড ধ্যানের অডিও বানিয়ে দাও",
+      "text_en": "Make a guided meditation audio for focus"
+    },
+    {
+      "id": "unc-307",
+      "feature_id": "430",
+      "feature": "Sleep Coaching",
+      "section": "18. Mental Health, Mindfulness & Personal Growth",
+      "text_bn": "আমার ঘুমের অভ্যাস ঠিক করতে পরিকল্পনা বানাও",
+      "text_en": "Make a plan to fix my sleep habits"
+    },
+    {
+      "id": "unc-308",
+      "feature_id": "430",
+      "feature": "Sleep Coaching",
+      "section": "18. Mental Health, Mindfulness & Personal Growth",
+      "text_bn": "রাতে ঘুমের আগে স্ক্রিন কমানোর রিমাইন্ডার দিও",
+      "text_en": "Remind me to cut down screen time before bed at night"
+    },
+    {
+      "id": "unc-309",
+      "feature_id": "432",
+      "feature": "Gratitude Practice",
+      "section": "18. Mental Health, Mindfulness & Personal Growth",
+      "text_bn": "আজকের তিনটি ভালো ঘটনা লিখে কৃতজ্ঞতার তালিকা বানাও",
+      "text_en": "Write today's three good moments into a gratitude list"
+    },
+    {
+      "id": "unc-310",
+      "feature_id": "432",
+      "feature": "Gratitude Practice",
+      "section": "18. Mental Health, Mindfulness & Personal Growth",
+      "text_bn": "আজ কঠিন দিন গেল, তবু ভালো কী কী হলো খুঁজে দাও",
+      "text_en": "Today was a hard day, still find what good things happened"
+    },
+    {
+      "id": "unc-311",
+      "feature_id": "433",
+      "feature": "Habit Building",
+      "section": "18. Mental Health, Mindfulness & Personal Growth",
+      "text_bn": "প্রতিদিন হাঁটার অভ্যাস গড়তে চাই, ছোট ধাপের পরিকল্পনা বানাও",
+      "text_en": "I want to build a daily walking habit, make a small-steps plan"
+    },
+    {
+      "id": "unc-312",
+      "feature_id": "433",
+      "feature": "Habit Building",
+      "section": "18. Mental Health, Mindfulness & Personal Growth",
+      "text_bn": "নতুন অভ্যাস শুরু করলাম, রিমাইন্ডার আর স্ট্রিক ট্র্যাক করো",
+      "text_en": "I started a new habit, track the reminders and the streak"
+    },
+    {
+      "id": "unc-313",
+      "feature_id": "436",
+      "feature": "Focus Sessions",
+      "section": "18. Mental Health, Mindfulness & Personal Growth",
+      "text_bn": "পড়ার জন্য ৪৫ মিনিটের ফোকাস সেশন চালু করো",
+      "text_en": "Start a 45-minute focus session for studying"
+    },
+    {
+      "id": "unc-314",
+      "feature_id": "436",
+      "feature": "Focus Sessions",
+      "section": "18. Mental Health, Mindfulness & Personal Growth",
+      "text_bn": "ফোকাসের সময় অপ্রয়োজনীয় নোটিফিকেশন বন্ধ করে দাও",
+      "text_en": "Silence unnecessary notifications during focus time"
+    },
+    {
+      "id": "unc-315",
+      "feature_id": "437",
+      "feature": "Therapy Session Prep and Notes",
+      "section": "18. Mental Health, Mindfulness & Personal Growth",
+      "text_bn": "সুপারভাইজারের মিটিংয়ের আগে আলোচনার বিষয় আর প্রশ্নের তালিকা বানাও",
+      "text_en": "Make a list of discussion topics and questions before the supervisor meeting"
+    },
+    {
+      "id": "unc-316",
+      "feature_id": "437",
+      "feature": "Therapy Session Prep and Notes",
+      "section": "18. Mental Health, Mindfulness & Personal Growth",
+      "text_bn": "থেরাপি সেশনের পরের নোট লিখে রাখো, কী পরামর্শ দিলেন",
+      "text_en": "Write down the notes after the therapy session, what advice was given"
+    },
+    {
+      "id": "unc-317",
+      "feature_id": "438",
+      "feature": "Crisis Support Resources",
+      "section": "18. Mental Health, Mindfulness & Personal Growth",
+      "text_bn": "খুব খারাপ লাগছে, সাহায্যের জন্য হেল্পলাইনের নম্বর দাও",
+      "text_en": "I am feeling really bad, give me the helpline numbers for help"
+    },
+    {
+      "id": "unc-318",
+      "feature_id": "438",
+      "feature": "Crisis Support Resources",
+      "section": "18. Mental Health, Mindfulness & Personal Growth",
+      "text_bn": "এই মুহূর্তে শান্ত হওয়ার ধাপগুলো বলো, ৫-৪-৩-২-১ পদ্ধতিটা শেখাও",
+      "text_en": "Tell me the steps to calm down right now, teach me the 5-4-3-2-1 method"
+    },
+    {
+      "id": "unc-319",
+      "feature_id": "439",
+      "feature": "Self-Compassion Practice",
+      "section": "18. Mental Health, Mindfulness & Personal Growth",
+      "text_bn": "নিজেকে খুব দোষ দিচ্ছি, কথাগুলো দয়ালু করে লিখে দাও",
+      "text_en": "I am blaming myself a lot, rewrite those words kindly"
+    },
+    {
+      "id": "unc-320",
+      "feature_id": "439",
+      "feature": "Self-Compassion Practice",
+      "section": "18. Mental Health, Mindfulness & Personal Growth",
+      "text_bn": "ভুলটা থেকে কী শিখলাম, সেটা লিখে রাখতে সাহায্য করো",
+      "text_en": "Help me write down what I learned from the mistake"
+    },
+    {
+      "id": "unc-321",
+      "feature_id": "440",
+      "feature": "Confidence Building",
+      "section": "18. Mental Health, Mindfulness & Personal Growth",
+      "text_bn": "ইন্টারভিউয়ের আগে আত্মবিশ্বাস বাড়ানোর পরিকল্পনা বানাও",
+      "text_en": "Make a confidence-building plan before the interview"
+    },
+    {
+      "id": "unc-322",
+      "feature_id": "440",
+      "feature": "Confidence Building",
+      "section": "18. Mental Health, Mindfulness & Personal Growth",
+      "text_bn": "আমার আগের ছোট সফলতাগুলো মনে করিয়ে দাও",
+      "text_en": "Remind me of my past small successes"
+    },
+    {
+      "id": "unc-323",
+      "feature_id": "441",
+      "feature": "Learning Goals",
+      "section": "18. Mental Health, Mindfulness & Personal Growth",
+      "text_bn": "ইংরেজি শিখতে চাই, সপ্তাহভিত্তিক শেখার পরিকল্পনা বানাও",
+      "text_en": "I want to learn English, make a week-by-week learning plan"
+    },
+    {
+      "id": "unc-324",
+      "feature_id": "441",
+      "feature": "Learning Goals",
+      "section": "18. Mental Health, Mindfulness & Personal Growth",
+      "text_bn": "প্রতিদিন ৩০ মিনিট কোডিং শেখার লক্ষ্য ঠিক করে দাও",
+      "text_en": "Set a goal of learning coding for 30 minutes a day"
+    },
+    {
+      "id": "unc-325",
+      "feature_id": "442",
+      "feature": "Reading Plans",
+      "section": "18. Mental Health, Mindfulness & Personal Growth",
+      "text_bn": "এই বইটা শেষ করতে দৈনিক পড়ার লক্ষ্য ঠিক করে দাও",
+      "text_en": "Set a daily reading goal so I can finish this book"
+    },
+    {
+      "id": "unc-326",
+      "feature_id": "442",
+      "feature": "Reading Plans",
+      "section": "18. Mental Health, Mindfulness & Personal Growth",
+      "text_bn": "পড়ার স্ট্রিক দেখাও, এই মাসে কটা বই পড়লাম?",
+      "text_en": "Show me my reading streak, how many books did I read this month?"
+    },
+    {
+      "id": "unc-327",
+      "feature_id": "443",
+      "feature": "Skill Practice Tracker",
+      "section": "18. Mental Health, Mindfulness & Personal Growth",
+      "text_bn": "গিটার অনুশীলনের সময় আর অগ্রগতি ট্র্যাক করো",
+      "text_en": "Track my guitar practice time and progress"
+    },
+    {
+      "id": "unc-328",
+      "feature_id": "443",
+      "feature": "Skill Practice Tracker",
+      "section": "18. Mental Health, Mindfulness & Personal Growth",
+      "text_bn": "আঁকার অনুশীলনে কঠিন অংশটা ধীরে ধীরে শেখার ধাপ সাজিয়ে দাও",
+      "text_en": "Arrange step-by-step practice for the hard part of my drawing"
+    },
+    {
+      "id": "unc-329",
+      "feature_id": "444",
+      "feature": "Daily Reflection Review",
+      "section": "18. Mental Health, Mindfulness & Personal Growth",
+      "text_bn": "আজকের দিনটা কেমন গেল, প্রতিফলনের সারাংশ বানাও",
+      "text_en": "Make a reflection summary of how today went"
+    },
+    {
+      "id": "unc-330",
+      "feature_id": "444",
+      "feature": "Daily Reflection Review",
+      "section": "18. Mental Health, Mindfulness & Personal Growth",
+      "text_bn": "আজ কী শিখলাম আর আগামীকালের সবচেয়ে গুরুত্বপূর্ণ কাজটা কী, বলো",
+      "text_en": "Tell me what I learned today and what tomorrow's most important task is"
+    },
+    {
+      "id": "unc-331",
+      "feature_id": "445",
+      "feature": "Weekly Reflection Review",
+      "section": "18. Mental Health, Mindfulness & Personal Growth",
+      "text_bn": "এই সপ্তাহের সারাংশ বানাও, মুড আর অভ্যাস মিলিয়ে",
+      "text_en": "Make a summary of this week, mood and habits together"
+    },
+    {
+      "id": "unc-332",
+      "feature_id": "445",
+      "feature": "Weekly Reflection Review",
+      "section": "18. Mental Health, Mindfulness & Personal Growth",
+      "text_bn": "পরের সপ্তাহের তিনটা লক্ষ্য সাজিয়ে দাও",
+      "text_en": "Set three goals for next week"
+    },
+    {
+      "id": "unc-333",
+      "feature_id": "446",
+      "feature": "Monthly Personal Growth Review",
+      "section": "18. Mental Health, Mindfulness & Personal Growth",
+      "text_bn": "এই মাসে আমি কী কী শিখলাম, মাসিক বৃদ্ধির রিপোর্ট বানাও",
+      "text_en": "Make a monthly growth report of what I learned this month"
+    },
+    {
+      "id": "unc-334",
+      "feature_id": "446",
+      "feature": "Monthly Personal Growth Review",
+      "section": "18. Mental Health, Mindfulness & Personal Growth",
+      "text_bn": "মাসের মুড আর অভ্যাসের চার্ট দেখাও, পরের মাসের লক্ষ্য ঠিক করো",
+      "text_en": "Show me the month's mood and habit chart and set next month's goals"
+    },
+    {
+      "id": "unc-335",
+      "feature_id": "447",
+      "feature": "Burnout Detection and Recovery",
+      "section": "18. Mental Health, Mindfulness & Personal Growth",
+      "text_bn": "টানা ক্লান্ত লাগছে, বার্নআউট হচ্ছে কি না বুঝিয়ে বলো",
+      "text_en": "I feel exhausted all the time, tell me if this could be burnout"
+    },
+    {
+      "id": "unc-336",
+      "feature_id": "447",
+      "feature": "Burnout Detection and Recovery",
+      "section": "18. Mental Health, Mindfulness & Personal Growth",
+      "text_bn": "কাজের বোঝা কমিয়ে বিশ্রামের পরিকল্পনা বানিয়ে দাও",
+      "text_en": "Make a rest plan by cutting down my workload"
+    },
+    {
+      "id": "unc-337",
+      "feature_id": "448",
+      "feature": "Relationship Wellbeing",
+      "section": "18. Mental Health, Mindfulness & Personal Growth",
+      "text_bn": "অনেকদিন মায়ের সঙ্গে কথা হয়নি, মনে করিয়ে দিও",
+      "text_en": "Remind me, I have not spoken to my mother in a long time"
+    },
+    {
+      "id": "unc-338",
+      "feature_id": "448",
+      "feature": "Relationship Wellbeing",
+      "section": "18. Mental Health, Mindfulness & Personal Growth",
+      "text_bn": "ঝগড়ার পর বন্ধুকে শান্তভাবে মেসেজ করার খসড়া লিখে দাও",
+      "text_en": "Write a draft message to reach out calmly to my friend after the fight"
+    },
+    {
+      "id": "unc-339",
+      "feature_id": "449",
+      "feature": "Anger and Emotion Regulation",
+      "section": "18. Mental Health, Mindfulness & Personal Growth",
+      "text_bn": "খুব রাগ হচ্ছে, শান্ত হওয়ার ধাপগুলো বলো",
+      "text_en": "I am very angry, tell me the steps to calm down"
+    },
+    {
+      "id": "unc-340",
+      "feature_id": "449",
+      "feature": "Anger and Emotion Regulation",
+      "section": "18. Mental Health, Mindfulness & Personal Growth",
+      "text_bn": "রাগের কারণটা লিখে রাখো আর পরেরবার কী করবো সাজিয়ে দাও",
+      "text_en": "Write down what caused the anger and plan what I will do next time"
+    },
+    {
+      "id": "unc-341",
+      "feature_id": "450",
+      "feature": "Mindful Morning Routine and Evening Wind-Down",
+      "section": "18. Mental Health, Mindfulness & Personal Growth",
+      "text_bn": "সকালের মাইন্ডফুল রুটিন বানাও, ১০ মিনিটের শান্ত শুরু",
+      "text_en": "Make a mindful morning routine, a calm 10-minute start"
+    },
+    {
+      "id": "unc-342",
+      "feature_id": "450",
+      "feature": "Mindful Morning Routine and Evening Wind-Down",
+      "section": "18. Mental Health, Mindfulness & Personal Growth",
+      "text_bn": "রাতে ঘুমের আগে ১৫ মিনিটের প্রশান্তির রুটিন সাজিয়ে দাও",
+      "text_en": "Arrange a 15-minute wind-down routine before sleep at night"
+    },
+    {
+      "id": "unc-343",
+      "feature_id": "455",
+      "feature": "Proactive Morning Briefing",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "সকালের ব্রিফিং দাও, আজকের আবহাওয়া আর মিটিংগুলো জানিয়ে",
+      "text_en": "Give me the morning briefing, with today's weather and meetings"
+    },
+    {
+      "id": "unc-344",
+      "feature_id": "455",
+      "feature": "Proactive Morning Briefing",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "ঘুম থেকে উঠলাম, আজকের দিনের সারাংশ শুনিয়ে দাও",
+      "text_en": "I just woke up, read me the summary of the day"
+    },
+    {
+      "id": "unc-345",
+      "feature_id": "456",
+      "feature": "Proactive Evening Briefing & Day Recap",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "সন্ধ্যার দিনের হিসাব দাও, কী শেষ হলো আর কাল কী করতে হবে",
+      "text_en": "Give me the evening recap, what finished and what I need to do tomorrow"
+    },
+    {
+      "id": "unc-346",
+      "feature_id": "456",
+      "feature": "Proactive Evening Briefing & Day Recap",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "আজ সারাদিনের কাজ আর খরচের সারাংশ বানাও",
+      "text_en": "Make a summary of today's work and spending"
+    },
+    {
+      "id": "unc-347",
+      "feature_id": "463",
+      "feature": "Call Screening",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "অচেনা নম্বর থেকে কল এসেছে, কে ফোন করেছে জেনে জানাও",
+      "text_en": "A call came from an unknown number, find out who it is and tell me"
+    },
+    {
+      "id": "unc-348",
+      "feature_id": "463",
+      "feature": "Call Screening",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "স্প্যাম কল হলে নিজে থেকে কেটে দিও আর কারণ লিখে রাখো",
+      "text_en": "If it is a spam call, cut it off yourself and note the reason"
+    },
+    {
+      "id": "unc-349",
+      "feature_id": "464",
+      "feature": "Voicemail Summary",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "ভয়েসমেইলটা শুনে লিখে দাও, কে কী বলেছে",
+      "text_en": "Listen to the voicemail and write down who said what"
+    },
+    {
+      "id": "unc-350",
+      "feature_id": "464",
+      "feature": "Voicemail Summary",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "মিস করা ভয়েসমেইলগুলোর সারাংশ দাও, জরুরি কোনটা?",
+      "text_en": "Summarise the missed voicemails, which one is urgent?"
+    },
+    {
+      "id": "unc-351",
+      "feature_id": "470",
+      "feature": "Follow-Up Tracking",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "রহিম টাকা দেবে বলেছিল, এটা মনে রেখো আর সময়মতো জানিও",
+      "text_en": "Rahim said he would pay the money, remember that and let me know in time"
+    },
+    {
+      "id": "unc-352",
+      "feature_id": "470",
+      "feature": "Follow-Up Tracking",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "কে কী দেওয়ার প্রতিশ্রুতি দিয়েছে, ফলো-আপের তালিকা দেখাও",
+      "text_en": "Show me the follow-up list of who promised to give what"
+    },
+    {
+      "id": "unc-353",
+      "feature_id": "471",
+      "feature": "Contact Intelligence",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "এই নম্বরটা কার, নাম আর শেষ কথার সারাংশ দেখাও",
+      "text_en": "Whose number is this, show me the name and a summary of our last conversation"
+    },
+    {
+      "id": "unc-354",
+      "feature_id": "471",
+      "feature": "Contact Intelligence",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "অনেকদিন কথা হয়নি এমন পরিচিতদের তালিকা দাও",
+      "text_en": "Give me the list of contacts I have not spoken to in a long time"
+    },
+    {
+      "id": "unc-355",
+      "feature_id": "478",
+      "feature": "Calendar Sync and Smart Scheduling",
+      "section": "20. Automation, Integrations & Control Center",
+      "text_bn": "গুগল ক্যালেন্ডারের নতুন ইভেন্টটা আমার রুটিনের সঙ্গে মিলিয়ে দেখাও",
+      "text_en": "Match the new Google Calendar event against my daily routine"
+    },
+    {
+      "id": "unc-356",
+      "feature_id": "478",
+      "feature": "Calendar Sync and Smart Scheduling",
+      "section": "20. Automation, Integrations & Control Center",
+      "text_bn": "মেইল থেকে মিটিংয়ের সময় পেলে ক্যালেন্ডারে যোগ করার খসড়া বানাও",
+      "text_en": "When you find a meeting time in an email, draft adding it to the calendar"
+    },
+    {
+      "id": "unc-357",
+      "feature_id": "479",
+      "feature": "bKash and Bank Transaction Automation",
+      "section": "20. Automation, Integrations & Control Center",
+      "text_bn": "বিকাশে টাকা ঢুকেছে, লেনদেনটা সাজিয়ে দেখাও",
+      "text_en": "Money came into bKash, organise the transaction and show me"
+    },
+    {
+      "id": "unc-358",
+      "feature_id": "479",
+      "feature": "bKash and Bank Transaction Automation",
+      "section": "20. Automation, Integrations & Control Center",
+      "text_bn": "অস্বাভাবিক বড় লেনদেন হলে সঙ্গে সঙ্গে সতর্ক করে দিও",
+      "text_en": "Warn me immediately if there is an unusually large transaction"
+    },
+    {
+      "id": "unc-359",
+      "feature_id": "497",
+      "feature": "Bill Payment Automation",
+      "section": "20. Automation, Integrations & Control Center",
+      "text_bn": "বিদ্যুৎ বিলের তারিখ এসেছে, পেমেন্টের খসড়া বানিয়ে দেখাও",
+      "text_en": "The electricity bill date has come, draft the payment and show me"
+    },
+    {
+      "id": "unc-360",
+      "feature_id": "497",
+      "feature": "Bill Payment Automation",
+      "section": "20. Automation, Integrations & Control Center",
+      "text_bn": "সব বিলের তারিখ আর পরিমাণ এক তালিকায় দেখাও",
+      "text_en": "Show me all the bills' dates and amounts in one list"
+    },
+    {
+      "id": "unc-361",
+      "feature_id": "534",
+      "feature": "Self Plagiarism Check on Your Own Draft",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "আমার লেখাটা আগের খসড়ার সঙ্গে মিলিয়ে দেখো, কোন বাক্য হুবহু কপি হয়েছে?",
+      "text_en": "Check my writing against my earlier draft, which sentences are copied word for word?"
+    },
+    {
+      "id": "unc-362",
+      "feature_id": "534",
+      "feature": "Self Plagiarism Check on Your Own Draft",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "কপি হয়ে যাওয়া বাক্যগুলো নিজের ভাষায় লেখার পরামর্শ দাও",
+      "text_en": "Suggest how to rewrite the copied sentences in my own words"
+    },
+    {
+      "id": "unc-363",
+      "feature_id": "536",
+      "feature": "Supervisor Meeting Prep and Minutes",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "সুপারভাইজারের মিটিংয়ের জন্য প্রশ্নের তালিকা আর অগ্রগতির সারাংশ বানাও",
+      "text_en": "Make a list of questions and a progress summary for the supervisor meeting"
+    },
+    {
+      "id": "unc-364",
+      "feature_id": "536",
+      "feature": "Supervisor Meeting Prep and Minutes",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "মিটিংয়ের পর সিদ্ধান্ত আর পরের কাজের বিবরণী লিখে রাখো",
+      "text_en": "After the meeting, write down the decisions and the next tasks as minutes"
+    },
+    {
+      "id": "unc-365",
+      "feature_id": "537",
+      "feature": "Research Survey Form Builder",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "গবেষণার জরিপ-ফরম বানাও, প্রশ্ন আর উত্তরের বিকল্প সাজিয়ে",
+      "text_en": "Make a research survey form, with the questions and answer options arranged"
+    },
+    {
+      "id": "unc-366",
+      "feature_id": "537",
+      "feature": "Research Survey Form Builder",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "জরিপের প্রশ্নগুলো যেন পক্ষপাতদুষ্ট না হয়, সেভাবে সাজিয়ে দাও",
+      "text_en": "Arrange the survey questions so they are not biased"
+    },
+    {
+      "id": "unc-367",
+      "feature_id": "538",
+      "feature": "Survey Response Analyser",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "জরিপের উত্তরগুলো বিশ্লেষণ করে শতাংশের হিসাব দেখাও",
+      "text_en": "Analyse the survey answers and show the percentage breakdown"
+    },
+    {
+      "id": "unc-368",
+      "feature_id": "538",
+      "feature": "Survey Response Analyser",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "জরিপের ফলাফলের এক লাইনের সারাংশ বানিয়ে দাও",
+      "text_en": "Make a one-line summary of the survey results"
+    },
+    {
+      "id": "unc-369",
+      "feature_id": "547",
+      "feature": "Internship Finder and Application Draft",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "মার্কেটিংয়ে ইন্টার্নশিপ খুঁজে দাও, প্রতিষ্ঠানের তালিকা আর আবেদনের খসড়া বানাও",
+      "text_en": "Find marketing internships for me, with a list of organisations and an application draft"
+    },
+    {
+      "id": "unc-370",
+      "feature_id": "547",
+      "feature": "Internship Finder and Application Draft",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "ইন্টার্নশিপের আবেদনের শেষ তারিখগুলো মনে করিয়ে দিও",
+      "text_en": "Remind me of the internship application deadlines"
+    },
+    {
+      "id": "unc-371",
+      "feature_id": "549",
+      "feature": "Thesis Defense Rehearsal Coach",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "থিসিস ডিফেন্সের মহড়া নাও, পরীক্ষকরা কী কঠিন প্রশ্ন করতে পারে বলো",
+      "text_en": "Rehearse my thesis defence with me, tell me what tough questions the examiners might ask"
+    },
+    {
+      "id": "unc-372",
+      "feature_id": "549",
+      "feature": "Thesis Defense Rehearsal Coach",
+      "section": "21. Students — অ্যাসাইনমেন্ট, থিসিস ও রিসার্চ",
+      "text_bn": "আমার থিসিসের দুর্বল জায়গাগুলো ধরে প্রশ্নের তালিকা বানাও",
+      "text_en": "Make a list of questions targeting the weak spots in my thesis"
+    },
+    {
+      "id": "unc-373",
+      "feature_id": "551",
+      "feature": "DU Admission Prep — Units A/B/C",
+      "section": "21. Students — ভর্তি, স্কলারশিপ ও ক্যারিয়ার",
+      "text_bn": "ঢাকা বিশ্ববিদ্যালয়ের বি ইউনিটের ভর্তি প্রস্তুতির পরিকল্পনা বানাও",
+      "text_en": "Make a preparation plan for Dhaka University admission, Unit B"
+    },
+    {
+      "id": "unc-374",
+      "feature_id": "551",
+      "feature": "DU Admission Prep — Units A/B/C",
+      "section": "21. Students — ভর্তি, স্কলারশিপ ও ক্যারিয়ার",
+      "text_bn": "গত বছরের কাট-মার্কস মিলিয়ে আমার কোন ইউনিটে সুযোগ বেশি, বলো",
+      "text_en": "Compare last year's cut marks and tell me which unit I have the best chance in"
+    },
+    {
+      "id": "unc-375",
+      "feature_id": "552",
+      "feature": "BUET & Engineering Admission Prep",
+      "section": "21. Students — ভর্তি, স্কলারশিপ ও ক্যারিয়ার",
+      "text_bn": "বুয়েট ভর্তি পরীক্ষার প্রস্তুতি সাজাও, গণিত-পদার্থবিদ্যার গুরুত্বপূর্ণ অধ্যায় মিলিয়ে",
+      "text_en": "Arrange my BUET admission prep, with the important maths and physics chapters"
+    },
+    {
+      "id": "unc-376",
+      "feature_id": "552",
+      "feature": "BUET & Engineering Admission Prep",
+      "section": "21. Students — ভর্তি, স্কলারশিপ ও ক্যারিয়ার",
+      "text_bn": "বুয়েটের প্রিলি আর লিখিত পরীক্ষার নম্বর-বণ্টন দেখাও",
+      "text_en": "Show me the BUET preliminary and written exam mark distribution"
+    },
+    {
+      "id": "unc-377",
+      "feature_id": "553",
+      "feature": "Medical & Dental Admission Prep",
+      "section": "21. Students — ভর্তি, স্কলারশিপ ও ক্যারিয়ার",
+      "text_bn": "মেডিকেল ভর্তি পরীক্ষার জন্য জীববিজ্ঞানের পড়ার পরিকল্পনা বানাও",
+      "text_en": "Make a study plan for the medical admission test, focused on biology"
+    },
+    {
+      "id": "unc-378",
+      "feature_id": "553",
+      "feature": "Medical & Dental Admission Prep",
+      "section": "21. Students — ভর্তি, স্কলারশিপ ও ক্যারিয়ার",
+      "text_bn": "আমার GPA থেকে ২০০ নম্বরের হিসাবটা করে দাও",
+      "text_en": "Work out the 200-mark calculation from my GPA"
+    },
+    {
+      "id": "unc-379",
+      "feature_id": "554",
+      "feature": "GST & Other Public University Admission",
+      "section": "21. Students — ভর্তি, স্কলারশিপ ও ক্যারিয়ার",
+      "text_bn": "গুচ্ছ ভর্তি পরীক্ষার বিশ্ববিদ্যালয়গুলোর তুলনা বানাও",
+      "text_en": "Compare the universities under the GST admission test"
+    },
+    {
+      "id": "unc-380",
+      "feature_id": "554",
+      "feature": "GST & Other Public University Admission",
+      "section": "21. Students — ভর্তি, স্কলারশিপ ও ক্যারিয়ার",
+      "text_bn": "জাহাঙ্গীরনগর আর রাজশাহী বিশ্ববিদ্যালয়ের পরীক্ষার তারিখ আর ফি দেখাও",
+      "text_en": "Show me the exam dates and fees for Jahangirnagar and Rajshahi universities"
+    },
+    {
+      "id": "unc-381",
+      "feature_id": "555",
+      "feature": "Private University Admission & Fee Comparison",
+      "section": "21. Students — ভর্তি, স্কলারশিপ ও ক্যারিয়ার",
+      "text_bn": "বেসরকারি বিশ্ববিদ্যালয়ের টিউশন ফি তুলনা করে দেখাও, আমার বাজেট মিলিয়ে",
+      "text_en": "Compare private university tuition fees against my budget"
+    },
+    {
+      "id": "unc-382",
+      "feature_id": "555",
+      "feature": "Private University Admission & Fee Comparison",
+      "section": "21. Students — ভর্তি, স্কলারশিপ ও ক্যারিয়ার",
+      "text_bn": "HSC ফলের ওপর কোন বিশ্ববিদ্যালয়ে ওয়েভার পাবো, খুঁজে দাও",
+      "text_en": "Find which universities will give me a waiver based on my HSC result"
+    },
+    {
+      "id": "unc-383",
+      "feature_id": "556",
+      "feature": "National University & Seven College Honours Admission",
+      "section": "21. Students — ভর্তি, স্কলারশিপ ও ক্যারিয়ার",
+      "text_bn": "জাতীয় বিশ্ববিদ্যালয়ে অনার্সে ভর্তির জন্য আমার GPA অনুযায়ী কলেজ পছন্দের ক্রম সাজাও",
+      "text_en": "Arrange the college preference order for National University honours admission based on my GPA"
+    },
+    {
+      "id": "unc-384",
+      "feature_id": "556",
+      "feature": "National University & Seven College Honours Admission",
+      "section": "21. Students — ভর্তি, স্কলারশিপ ও ক্যারিয়ার",
+      "text_bn": "সাত কলেজের ভর্তি পরীক্ষার নিয়ম আর তারিখ জানিয়ে দাও",
+      "text_en": "Tell me the admission exam rules and dates for the Seven Colleges"
+    },
+    {
+      "id": "unc-385",
+      "feature_id": "557",
+      "feature": "Government Scholarship Search & Application Draft",
+      "section": "21. Students — ভর্তি, স্কলারশিপ ও ক্যারিয়ার",
+      "text_bn": "আমার জন্য কোন সরকারি বৃত্তিতে আবেদন করা যাবে, খুঁজে দাও",
+      "text_en": "Find which government scholarships I can apply for"
+    },
+    {
+      "id": "unc-386",
+      "feature_id": "557",
+      "feature": "Government Scholarship Search & Application Draft",
+      "section": "21. Students — ভর্তি, স্কলারশিপ ও ক্যারিয়ার",
+      "text_bn": "বোর্ড বৃত্তির আবেদনের খসড়া বানাও, কাগজপত্রের তালিকাসহ",
+      "text_en": "Draft a board scholarship application, with the document list"
+    },
+    {
+      "id": "unc-387",
+      "feature_id": "558",
+      "feature": "Foreign Govt Scholarships — MEXT, Chevening, Erasmus, DAAD",
+      "section": "21. Students — ভর্তি, স্কলারশিপ ও ক্যারিয়ার",
+      "text_bn": "জাপানের MEXT বৃত্তির শর্ত আর শেষ তারিখ জানিয়ে দাও",
+      "text_en": "Tell me the conditions and deadline for Japan's MEXT scholarship"
+    },
+    {
+      "id": "unc-388",
+      "feature_id": "558",
+      "feature": "Foreign Govt Scholarships — MEXT, Chevening, Erasmus, DAAD",
+      "section": "21. Students — ভর্তি, স্কলারশিপ ও ক্যারিয়ার",
+      "text_bn": "Chevening আর Erasmus বৃত্তির তুলনা বানাও, আমার যোগ্যতা মিলিয়ে",
+      "text_en": "Compare the Chevening and Erasmus scholarships against my qualifications"
+    },
+    {
+      "id": "unc-389",
+      "feature_id": "559",
+      "feature": "Private & NGO Scholarships",
+      "section": "21. Students — ভর্তি, স্কলারশিপ ও ক্যারিয়ার",
+      "text_bn": "ব্র্যাকের বৃত্তি আছে কি না খুঁজে দাও",
+      "text_en": "Find out if there is a BRAC scholarship available"
+    },
+    {
+      "id": "unc-390",
+      "feature_id": "559",
+      "feature": "Private & NGO Scholarships",
+      "section": "21. Students — ভর্তি, স্কলারশিপ ও ক্যারিয়ার",
+      "text_bn": "বেসরকারি বৃত্তির তালিকা বানাও, আমার ফল আর আয় মিলিয়ে",
+      "text_en": "Make a list of private scholarships matching my results and family income"
+    },
+    {
+      "id": "unc-391",
+      "feature_id": "560",
+      "feature": "Education Loan Application Draft",
+      "section": "21. Students — ভর্তি, স্কলারশিপ ও ক্যারিয়ার",
+      "text_bn": "শিক্ষা-ঋণ নিতে চাই, ব্যাংকভেদে সুদের হার আর কিস্তির তুলনা দাও",
+      "text_en": "I want to take an education loan, compare the interest rates and instalments across banks"
+    },
+    {
+      "id": "unc-392",
+      "feature_id": "560",
+      "feature": "Education Loan Application Draft",
+      "section": "21. Students — ভর্তি, স্কলারশিপ ও ক্যারিয়ার",
+      "text_bn": "শিক্ষা-ঋণের আবেদনের খসড়া বানাও",
+      "text_en": "Draft an education loan application"
+    },
+    {
+      "id": "unc-393",
+      "feature_id": "561",
+      "feature": "Education Loan Repayment Planner",
+      "section": "21. Students — ভর্তি, স্কলারশিপ ও ক্যারিয়ার",
+      "text_bn": "শিক্ষা-ঋণের কিস্তি শোধের পরিকল্পনা বানাও, আমার আয় মিলিয়ে",
+      "text_en": "Make an education loan repayment plan based on my income"
+    },
+    {
+      "id": "unc-394",
+      "feature_id": "561",
+      "feature": "Education Loan Repayment Planner",
+      "section": "21. Students — ভর্তি, স্কলারশিপ ও ক্যারিয়ার",
+      "text_bn": "আগে ঋণ শোধ করলে সুদ কত কমবে, হিসাব করে দাও",
+      "text_en": "Work out how much interest I will save by repaying the loan early"
+    },
+    {
+      "id": "unc-395",
+      "feature_id": "562",
+      "feature": "Admission Coaching & Online Course Comparison",
+      "section": "21. Students — ভর্তি, স্কলারশিপ ও ক্যারিয়ার",
+      "text_bn": "ঢাকায় ভালো ভর্তি-কোচিংয়ের তুলনা বানাও, ফি আর মডেল টেস্ট মিলিয়ে",
+      "text_en": "Compare the good admission coaching centres in Dhaka, by fee and model tests"
+    },
+    {
+      "id": "unc-396",
+      "feature_id": "562",
+      "feature": "Admission Coaching & Online Course Comparison",
+      "section": "21. Students — ভর্তি, স্কলারশিপ ও ক্যারিয়ার",
+      "text_bn": "অনলাইন কোর্স ভালো হবে নাকি অফলাইন, তুলনা করে বলো",
+      "text_en": "Tell me whether an online or offline course would be better, with a comparison"
+    },
+    {
+      "id": "unc-397",
+      "feature_id": "563",
+      "feature": "Admission Admit Card & Exam-Day Checklist",
+      "section": "21. Students — ভর্তি, স্কলারশিপ ও ক্যারিয়ার",
+      "text_bn": "ভর্তি পরীক্ষার অ্যাডমিট কার্ড ডাউনলোডের শেষ তারিখ কবে, মনে করিয়ে দিও",
+      "text_en": "Remind me of the last date to download the admission test admit card"
+    },
+    {
+      "id": "unc-398",
+      "feature_id": "563",
+      "feature": "Admission Admit Card & Exam-Day Checklist",
+      "section": "21. Students — ভর্তি, স্কলারশিপ ও ক্যারিয়ার",
+      "text_bn": "পরীক্ষার দিনের চেকলিস্ট বানাও, কেন্দ্রে কী কী নিতে হবে?",
+      "text_en": "Make an exam-day checklist, what do I need to take to the centre?"
+    },
+    {
+      "id": "unc-399",
+      "feature_id": "564",
+      "feature": "Subject Choice Counselling — Interest vs Job Market",
+      "section": "21. Students — ভর্তি, স্কলারশিপ ও ক্যারিয়ার",
+      "text_bn": "কম্পিউটার সায়েন্স নাকি বিবিএ পড়বো, আগ্রহ আর চাকরির বাজার মিলিয়ে পরামর্শ দাও",
+      "text_en": "Should I study computer science or BBA, advise me based on my interest and the job market"
+    },
+    {
+      "id": "unc-400",
+      "feature_id": "564",
+      "feature": "Subject Choice Counselling — Interest vs Job Market",
+      "section": "21. Students — ভর্তি, স্কলারশিপ ও ক্যারিয়ার",
+      "text_bn": "এই বিষয়টা পড়লে ভবিষ্যতে কী কী চাকরি পাওয়া যাবে, তুলনা করে বলো",
+      "text_en": "Compare what jobs I could get in future if I study this subject"
+    },
+    {
+      "id": "unc-401",
+      "feature_id": "565",
+      "feature": "HSC/SSC Result-Based Admission Eligibility Checker",
+      "section": "21. Students — ভর্তি, স্কলারশিপ ও ক্যারিয়ার",
+      "text_bn": "আমার HSC GPA দিয়ে কোন কোন বিশ্ববিদ্যালয়ে আবেদন করতে পারবো, যাচাই করে দাও",
+      "text_en": "Check which universities I can apply to with my HSC GPA"
+    },
+    {
+      "id": "unc-402",
+      "feature_id": "565",
+      "feature": "HSC/SSC Result-Based Admission Eligibility Checker",
+      "section": "21. Students — ভর্তি, স্কলারশিপ ও ক্যারিয়ার",
+      "text_bn": "গণিতে A না থাকলে বুয়েটে আবেদন করা যাবে কি না, দেখে বলো",
+      "text_en": "Tell me whether I can apply to BUET without an A in maths"
+    },
+    {
+      "id": "unc-403",
+      "feature_id": "566",
+      "feature": "Quota Admission Help",
+      "section": "21. Students — ভর্তি, স্কলারশিপ ও ক্যারিয়ার",
+      "text_bn": "মুক্তিযোদ্ধা কোটায় ভর্তির জন্য কী কী সনদ লাগবে, তালিকা বানাও",
+      "text_en": "Make a list of the certificates needed for admission under the freedom fighter quota"
+    },
+    {
+      "id": "unc-404",
+      "feature_id": "566",
+      "feature": "Quota Admission Help",
+      "section": "21. Students — ভর্তি, স্কলারশিপ ও ক্যারিয়ার",
+      "text_bn": "উপজাতি কোটার শর্ত আর আসন-সংখ্যা জানিয়ে দাও",
+      "text_en": "Tell me the conditions and seat numbers for the tribal quota"
+    },
+    {
+      "id": "unc-405",
+      "feature_id": "567",
+      "feature": "Diploma, Polytechnic & Nursing Admission",
+      "section": "21. Students — ভর্তি, স্কলারশিপ ও ক্যারিয়ার",
+      "text_bn": "পলিটেকনিকে কোন ট্রেড ভালো হবে, আমার SSC ফল মিলিয়ে বলো",
+      "text_en": "Tell me which polytechnic trade would be best, based on my SSC result"
+    },
+    {
+      "id": "unc-406",
+      "feature_id": "567",
+      "feature": "Diploma, Polytechnic & Nursing Admission",
+      "section": "21. Students — ভর্তি, স্কলারশিপ ও ক্যারিয়ার",
+      "text_bn": "নার্সিংয়ে ভর্তির শর্ত আর ফি জানিয়ে দাও",
+      "text_en": "Tell me the admission conditions and fees for nursing"
+    },
+    {
+      "id": "unc-407",
+      "feature_id": "568",
+      "feature": "Study Abroad — Country Comparison",
+      "section": "21. Students — ভর্তি, স্কলারশিপ ও ক্যারিয়ার",
+      "text_bn": "বিদেশে পড়তে চাই, দেশগুলোর খরচ আর ভিসার তুলনা বানাও",
+      "text_en": "I want to study abroad, compare the countries by cost and visa rules"
+    },
+    {
+      "id": "unc-408",
+      "feature_id": "568",
+      "feature": "Study Abroad — Country Comparison",
+      "section": "21. Students — ভর্তি, স্কলারশিপ ও ক্যারিয়ার",
+      "text_bn": "জার্মানিতে পড়ার খরচ আর খণ্ডকালীন কাজের নিয়ম বলো",
+      "text_en": "Tell me the cost of studying in Germany and the part-time work rules"
+    },
+    {
+      "id": "unc-409",
+      "feature_id": "570",
+      "feature": "Study Abroad Application Tracker",
+      "section": "21. Students — ভর্তি, স্কলারশিপ ও ক্যারিয়ার",
+      "text_bn": "আমার বিদেশের বিশ্ববিদ্যালয়ের আবেদনগুলো এক ট্র্যাকারে সাজিয়ে রাখো",
+      "text_en": "Put all my foreign university applications into one tracker"
+    },
+    {
+      "id": "unc-410",
+      "feature_id": "570",
+      "feature": "Study Abroad Application Tracker",
+      "section": "21. Students — ভর্তি, স্কলারশিপ ও ক্যারিয়ার",
+      "text_bn": "কোন আবেদনে কী কাগজ বাকি আছে, দেখাও",
+      "text_en": "Show me which application is still missing which documents"
+    },
+    {
+      "id": "unc-411",
+      "feature_id": "571",
+      "feature": "Internship Finder for Students",
+      "section": "21. Students — ভর্তি, স্কলারশিপ ও ক্যারিয়ার",
+      "text_bn": "আমার বিষয়ে ইন্টার্নশিপ খুঁজে দাও, বেতনসহ গুলো আগে দেখাও",
+      "text_en": "Find internships in my subject, show the paid ones first"
+    },
+    {
+      "id": "unc-412",
+      "feature_id": "571",
+      "feature": "Internship Finder for Students",
+      "section": "21. Students — ভর্তি, স্কলারশিপ ও ক্যারিয়ার",
+      "text_bn": "ব্যাংকে ইন্টার্নশিপের আবেদনের খসড়া বানাও",
+      "text_en": "Draft an internship application for a bank"
+    },
+    {
+      "id": "unc-413",
+      "feature_id": "572",
+      "feature": "Part-Time Job Finder for Students",
+      "section": "21. Students — ভর্তি, স্কলারশিপ ও ক্যারিয়ার",
+      "text_bn": "পড়ার পাশাপাশি খণ্ডকালীন চাকরি খুঁজে দাও, ক্লাসের সঙ্গে সংঘাত যেন না হয়",
+      "text_en": "Find me a part-time job alongside my studies, one that does not clash with classes"
+    },
+    {
+      "id": "unc-414",
+      "feature_id": "572",
+      "feature": "Part-Time Job Finder for Students",
+      "section": "21. Students — ভর্তি, স্কলারশিপ ও ক্যারিয়ার",
+      "text_bn": "ক্যাম্পাসের কাছাকাছি কাজের তালিকা বানাও",
+      "text_en": "Make a list of jobs near the campus"
+    },
+    {
+      "id": "unc-415",
+      "feature_id": "573",
+      "feature": "Campus Ambassador & Student Club Leadership",
+      "section": "21. Students — ভর্তি, স্কলারশিপ ও ক্যারিয়ার",
+      "text_bn": "ক্যাম্পাস অ্যাম্বাসেডরের আবেদনের খসড়া বানাও",
+      "text_en": "Draft an application for the campus ambassador role"
+    },
+    {
+      "id": "unc-416",
+      "feature_id": "573",
+      "feature": "Campus Ambassador & Student Club Leadership",
+      "section": "21. Students — ভর্তি, স্কলারশিপ ও ক্যারিয়ার",
+      "text_bn": "ডিবেট ক্লাবের নেতৃত্বের সুযোগ আছে কি না, খুঁজে দাও",
+      "text_en": "Find out if there is a leadership opportunity in the debate club"
+    },
+    {
+      "id": "unc-417",
+      "feature_id": "576",
+      "feature": "Mess & Hostel Finder and Roommate Matching",
+      "section": "21. Students — ছাত্রজীবন, টাকা ও সুস্থতা",
+      "text_bn": "ক্যাম্পাসের কাছে সস্তা মেস খুঁজে দাও, ভাড়ার তুলনাসহ",
+      "text_en": "Find a cheap mess near the campus, with a rent comparison"
+    },
+    {
+      "id": "unc-418",
+      "feature_id": "576",
+      "feature": "Mess & Hostel Finder and Roommate Matching",
+      "section": "21. Students — ছাত্রজীবন, টাকা ও সুস্থতা",
+      "text_bn": "রুমমেট খুঁজে দাও, আমার অভ্যাস আর সময় মিলিয়ে",
+      "text_en": "Find me a roommate matching my habits and schedule"
+    },
+    {
+      "id": "unc-419",
+      "feature_id": "581",
+      "feature": "Private Tuition Student Finder & Schedule",
+      "section": "21. Students — ছাত্রজীবন, টাকা ও সুস্থতা",
+      "text_bn": "নতুন টিউশনি ছাত্র খুঁজে দাও, আমার বিষয় আর এলাকা মিলিয়ে",
+      "text_en": "Find me new tuition students matching my subject and area"
+    },
+    {
+      "id": "unc-420",
+      "feature_id": "581",
+      "feature": "Private Tuition Student Finder & Schedule",
+      "section": "21. Students — ছাত্রজীবন, টাকা ও সুস্থতা",
+      "text_bn": "টিউশনির সময়সূচি সাজিয়ে দাও, দুই ছাত্রের সময় যেন না মেলে",
+      "text_en": "Arrange my tuition schedule so two students do not clash"
+    },
+    {
+      "id": "unc-421",
+      "feature_id": "585",
+      "feature": "Library Membership & Book Issue Tracker",
+      "section": "21. Students — ছাত্রজীবন, টাকা ও সুস্থতা",
+      "text_bn": "লাইব্রেরি থেকে নেওয়া বইগুলোর ফেরতের তারিখ মনে করিয়ে দিও",
+      "text_en": "Remind me of the return dates for the books I borrowed from the library"
+    },
+    {
+      "id": "unc-422",
+      "feature_id": "585",
+      "feature": "Library Membership & Book Issue Tracker",
+      "section": "21. Students — ছাত্রজীবন, টাকা ও সুস্থতা",
+      "text_bn": "এই বইটা লাইব্রেরিতে আছে কি না, দেখে জানাও",
+      "text_en": "Check whether this book is available in the library"
+    },
+    {
+      "id": "unc-423",
+      "feature_id": "589",
+      "feature": "Monthly Parent Report — Result, Attendance, Expense",
+      "section": "21. Students — ছাত্রজীবন, টাকা ও সুস্থতা",
+      "text_bn": "বাবা-মাকে পাঠানোর মাসিক রিপোর্টের খসড়া বানাও, ফল-হাজিরা-খরচ মিলিয়ে",
+      "text_en": "Draft the monthly report for my parents, with results, attendance and expenses"
+    },
+    {
+      "id": "unc-424",
+      "feature_id": "589",
+      "feature": "Monthly Parent Report — Result, Attendance, Expense",
+      "section": "21. Students — ছাত্রজীবন, টাকা ও সুস্থতা",
+      "text_bn": "এই মাসের খরচের হিসাব সাজিয়ে রিপোর্টে যোগ করো",
+      "text_en": "Arrange this month's expense breakdown and add it to the report"
+    },
+    {
+      "id": "unc-425",
+      "feature_id": "596",
+      "feature": "Student Health — Tiffin, Sleep, Eye Care",
+      "section": "21. Students — ছাত্রজীবন, টাকা ও সুস্থতা",
+      "text_bn": "পরীক্ষার সময় ঘুম আর টিফিনের স্বাস্থ্য-পরিকল্পনা বানাও",
+      "text_en": "Make a health plan for exam time, with sleep and tiffin"
+    },
+    {
+      "id": "unc-426",
+      "feature_id": "596",
+      "feature": "Student Health — Tiffin, Sleep, Eye Care",
+      "section": "21. Students — ছাত্রজীবন, টাকা ও সুস্থতা",
+      "text_bn": "দীর্ঘক্ষণ পড়ার পর চোখের বিশ্রামের নিয়ম মনে করিয়ে দিও",
+      "text_en": "Remind me of the eye-rest rules after long study hours"
+    },
+    {
+      "id": "unc-427",
+      "feature_id": "597",
+      "feature": "Student Mental Wellness — Homesickness & Loneliness",
+      "section": "21. Students — ছাত্রজীবন, টাকা ও সুস্থতা",
+      "text_bn": "মেসে একা লাগছে, মন ভালো করার ছোট কাজগুলো সাজিয়ে দাও",
+      "text_en": "I feel lonely in the mess, arrange small things to lift my mood"
+    },
+    {
+      "id": "unc-428",
+      "feature_id": "597",
+      "feature": "Student Mental Wellness — Homesickness & Loneliness",
+      "section": "21. Students — ছাত্রজীবন, টাকা ও সুস্থতা",
+      "text_bn": "বাড়ির সঙ্গে নিয়মিত কথা বলার সময় ঠিক করে দাও",
+      "text_en": "Set a regular time for me to talk to my family back home"
+    },
+    {
+      "id": "unc-429",
+      "feature_id": "599",
+      "feature": "Student Emergency Fund — Exam Fee, Books, Medical",
+      "section": "21. Students — ছাত্রজীবন, টাকা ও সুস্থতা",
+      "text_bn": "পরীক্ষার ফির জন্য জরুরি তহবিলের পরিকল্পনা বানাও, প্রতি মাসে কত জমাবো?",
+      "text_en": "Make an emergency fund plan for exam fees, how much should I save each month?"
+    },
+    {
+      "id": "unc-430",
+      "feature_id": "599",
+      "feature": "Student Emergency Fund — Exam Fee, Books, Medical",
+      "section": "21. Students — ছাত্রজীবন, টাকা ও সুস্থতা",
+      "text_bn": "হঠাৎ বই কিনতে টাকা লাগবে, জরুরি তহবিলে কত জমেছে দেখাও",
+      "text_en": "I suddenly need money for books, show me how much is in the emergency fund"
+    },
+    {
+      "id": "unc-431",
+      "feature_id": "602",
+      "feature": "Farmer Market Price and Best Selling Time",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "আজ ধানের হাটের দর কত, জানিয়ে দাও",
+      "text_en": "Tell me today's paddy price at the haat"
+    },
+    {
+      "id": "unc-432",
+      "feature_id": "602",
+      "feature": "Farmer Market Price and Best Selling Time",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "ফসল কোথায় বেচলে বেশি লাভ হবে, দর মিলিয়ে বলো",
+      "text_en": "Tell me where I will make the most profit selling the crop, comparing the prices"
+    },
+    {
+      "id": "unc-433",
+      "feature_id": "603",
+      "feature": "Day Labourer Work Search and Daily Wage Record",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "আজ আশপাশে কোনো কাজ আছে কি?",
+      "text_en": "Is there any work nearby today?"
+    },
+    {
+      "id": "unc-434",
+      "feature_id": "603",
+      "feature": "Day Labourer Work Search and Daily Wage Record",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "আজকের মজুরির টাকাটা খাতায় লিখে রাখো",
+      "text_en": "Write today's wage money in the ledger"
+    },
+    {
+      "id": "unc-435",
+      "feature_id": "604",
+      "feature": "Rickshaw Van and CNG Driver Income and Vehicle Care",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "আজ রিকশা চালিয়ে কত আয় হলো, খরচ বাদ দিয়ে হিসাব দাও",
+      "text_en": "How much did I earn driving the rickshaw today, work it out after the expenses"
+    },
+    {
+      "id": "unc-436",
+      "feature_id": "604",
+      "feature": "Rickshaw Van and CNG Driver Income and Vehicle Care",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "সিএনজির গ্যাসের খরচ আর জমার হিসাব রাখো",
+      "text_en": "Keep track of the CNG gas cost and the daily deposit"
+    },
+    {
+      "id": "unc-437",
+      "feature_id": "605",
+      "feature": "Homemaker Household Routine and Budget",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "আজ সংসারে কী কী করতে হবে, সময় ধরে সাজিয়ে দাও",
+      "text_en": "Arrange what I need to do in the household today, with the timings"
+    },
+    {
+      "id": "unc-438",
+      "feature_id": "605",
+      "feature": "Homemaker Household Routine and Budget",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "এই মাসের সংসার খরচের হিসাব রাখো, বাজারের টাকাসহ",
+      "text_en": "Keep this month's household expense account, including the grocery money"
+    },
+    {
+      "id": "unc-439",
+      "feature_id": "608",
+      "feature": "Expatriate Worker Job Abroad and Family Connection",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "আমার চুক্তিপত্রের শর্তগুলো সহজ বাংলায় বুঝিয়ে দাও",
+      "text_en": "Explain my contract's conditions in simple Bangla"
+    },
+    {
+      "id": "unc-440",
+      "feature_id": "608",
+      "feature": "Expatriate Worker Job Abroad and Family Connection",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "দেশে টাকা পাঠালে কত খরচ হবে আর রেট কত, তুলনা করে দেখাও",
+      "text_en": "Show me the cost and exchange rate for sending money home, with a comparison"
+    },
+    {
+      "id": "unc-441",
+      "feature_id": "610",
+      "feature": "Garment Worker Shift Overtime and Salary Record",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "এই মাসে ওভারটাইম কত ঘণ্টা হলো, বেতনের হিসাব মিলিয়ে দেখাও",
+      "text_en": "How many overtime hours did I do this month, show me against the salary calculation"
+    },
+    {
+      "id": "unc-442",
+      "feature_id": "610",
+      "feature": "Garment Worker Shift Overtime and Salary Record",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "বেতন কম এসেছে, স্লিপের সঙ্গে আমার হিসাব মিলিয়ে গরমিল দেখাও",
+      "text_en": "My salary came short, compare it with my own calculation and show the mismatch"
+    },
+    {
+      "id": "unc-443",
+      "feature_id": "611",
+      "feature": "Small Shopkeeper Daily Accounts and Credit Ledger",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "আজ দোকানে কত বেচলাম আর কে বাকি নিলো, খাতায় লিখে রাখো",
+      "text_en": "Write in the ledger how much the shop sold today and who bought on credit"
+    },
+    {
+      "id": "unc-444",
+      "feature_id": "611",
+      "feature": "Small Shopkeeper Daily Accounts and Credit Ledger",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "কার কাছে কত পাওনা আছে, বাকির তালিকা দেখাও",
+      "text_en": "Show me the credit list, who owes how much"
+    },
+    {
+      "id": "unc-445",
+      "feature_id": "613",
+      "feature": "Unemployed Youth Job and Skill Learning Path",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "আমার দক্ষতা অনুযায়ী কাছের চাকরির খবর দাও",
+      "text_en": "Give me job news nearby matching my skills"
+    },
+    {
+      "id": "unc-446",
+      "feature_id": "613",
+      "feature": "Unemployed Youth Job and Skill Learning Path",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "ফ্রি প্রশিক্ষণ বা কোর্স কী কী আছে, তালিকা বানাও",
+      "text_en": "Make a list of the free training and courses available"
+    },
+    {
+      "id": "unc-447",
+      "feature_id": "614",
+      "feature": "Newly Married Couple First Year Household Plan",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "আমাদের দুজনের আয় মিলিয়ে প্রথম বছরের সংসার বাজেট বানাও",
+      "text_en": "Make a first-year household budget combining both our incomes"
+    },
+    {
+      "id": "unc-448",
+      "feature_id": "614",
+      "feature": "Newly Married Couple First Year Household Plan",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "বিয়ে পরবর্তী সঞ্চয় আর ভবিষ্যৎ পরিকল্পনা সাজিয়ে দাও",
+      "text_en": "Arrange our savings and future plans after the wedding"
+    },
+    {
+      "id": "unc-449",
+      "feature_id": "615",
+      "feature": "Pregnant Mother Week-by-Week Care and Hospital Preparation",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "গর্ভাবস্থার এই সপ্তাহে কী খেতে হবে আর কোন পরীক্ষা আছে, জানিয়ে দাও",
+      "text_en": "Tell me what to eat this week of the pregnancy and which tests are due"
+    },
+    {
+      "id": "unc-450",
+      "feature_id": "615",
+      "feature": "Pregnant Mother Week-by-Week Care and Hospital Preparation",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "প্রসবের জন্য হাসপাতালের ব্যাগের চেকলিস্ট বানাও",
+      "text_en": "Make a checklist for the hospital bag for the delivery"
+    },
+    {
+      "id": "unc-451",
+      "feature_id": "616",
+      "feature": "New Parents Newborn Feeding Sleep and Vaccine Log",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "এখন বাচ্চাকে খাওয়ালাম, সময়টা লিখে রাখো",
+      "text_en": "I just fed the baby, write down the time"
+    },
+    {
+      "id": "unc-452",
+      "feature_id": "616",
+      "feature": "New Parents Newborn Feeding Sleep and Vaccine Log",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "শিশুর পরের টিকার তারিখ কবে, মনে করিয়ে দিও",
+      "text_en": "Remind me when the baby's next vaccine date is"
+    },
+    {
+      "id": "unc-453",
+      "feature_id": "618",
+      "feature": "Village People Low-Internet Offline Service",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "নেট ছাড়াই ভয়েসে কথা বলো আর হিসাব রাখো",
+      "text_en": "Talk to me by voice and keep the accounts without internet"
+    },
+    {
+      "id": "unc-454",
+      "feature_id": "618",
+      "feature": "Village People Low-Internet Offline Service",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "নেট এলে নতুন খবর আর বাজারদর এনে দেখাও",
+      "text_en": "When the net comes back, fetch the new news and market prices"
+    },
+    {
+      "id": "unc-455",
+      "feature_id": "619",
+      "feature": "Domestic Worker Work Salary and Leave Record",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "এই বাড়িতে কতদিন কাজ করলাম, বেতনের হিসাব সাজিয়ে দাও",
+      "text_en": "Arrange the salary calculation for how many days I worked at this house"
+    },
+    {
+      "id": "unc-456",
+      "feature_id": "619",
+      "feature": "Domestic Worker Work Salary and Leave Record",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "বেতন বাকি আছে, মালিককে ভদ্রভাবে মনে করানোর বার্তা লিখে দাও",
+      "text_en": "My salary is still due, write a polite message to remind the employer"
+    },
+    {
+      "id": "unc-457",
+      "feature_id": "620",
+      "feature": "Street Food Vendor Price Hygiene and Sales",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "আজ ফুচকা কত বেচলাম, খরচ বাদ দিয়ে লাভের হিসাব দাও",
+      "text_en": "How many fuchka did I sell today, work out the profit after the costs"
+    },
+    {
+      "id": "unc-458",
+      "feature_id": "620",
+      "feature": "Street Food Vendor Price Hygiene and Sales",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "রাস্তার খাবারের দাম ঠিক রাখতে কাঁচামালের দাম দেখে পরামর্শ দাও",
+      "text_en": "Advise me on keeping the street food price right, based on the raw material prices"
+    },
+    {
+      "id": "unc-459",
+      "feature_id": "621",
+      "feature": "Single Mother and Widow Support and Benefits Finder",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "বিধবা ভাতা আর শিশুর উপবৃত্তির জন্য কী কী কাগজ লাগবে, তালিকা দাও",
+      "text_en": "Give me the list of documents needed for the widow allowance and the child's stipend"
+    },
+    {
+      "id": "unc-460",
+      "feature_id": "621",
+      "feature": "Single Mother and Widow Support and Benefits Finder",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "আমার জন্য কোন সরকারি সহায়তা আছে, খুঁজে দাও",
+      "text_en": "Find what government support is available for me"
+    },
+    {
+      "id": "unc-461",
+      "feature_id": "622",
+      "feature": "Retired Person Life After Pension",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "পেনশন দিয়ে এই মাসের বাজেট সাজিয়ে দাও, ওষুধের খরচ আলাদা করে",
+      "text_en": "Arrange this month's budget from the pension, with the medicine cost separate"
+    },
+    {
+      "id": "unc-462",
+      "feature_id": "622",
+      "feature": "Retired Person Life After Pension",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "অবসর সময়ের দৈনিক রুটিন বানাও, হাঁটা আর পড়া মিলিয়ে",
+      "text_en": "Make a daily routine for my retired life, with walking and reading"
+    },
+    {
+      "id": "unc-463",
+      "feature_id": "623",
+      "feature": "Livestock Poultry and Fish Farmer Care",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "গরুর খাবার আর টিকার সময়সূচি সাজিয়ে দাও",
+      "text_en": "Arrange the feeding and vaccination schedule for the cows"
+    },
+    {
+      "id": "unc-464",
+      "feature_id": "623",
+      "feature": "Livestock Poultry and Fish Farmer Care",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "মুরগি অসুস্থ মনে হচ্ছে, লক্ষণ দেখে করণীয় বলো",
+      "text_en": "The chickens look sick, tell me what to do based on the symptoms"
+    },
+    {
+      "id": "unc-465",
+      "feature_id": "624",
+      "feature": "Construction Worker Safety Wage and Work Record",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "এই সাইটে কত ঘণ্টা কাজ করলাম, মজুরির হিসাব দাও",
+      "text_en": "Give me the wage calculation for the hours I worked at this site"
+    },
+    {
+      "id": "unc-466",
+      "feature_id": "624",
+      "feature": "Construction Worker Safety Wage and Work Record",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "নির্মাণের কাজে নিরাপত্তার চেকলিস্ট মনে করিয়ে দাও",
+      "text_en": "Remind me of the safety checklist for the construction work"
+    },
+    {
+      "id": "unc-467",
+      "feature_id": "625",
+      "feature": "Caregiver Support for Looking After a Sick Relative",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "অসুস্থ বাবার ওষুধের তালিকা আর ডাক্তারের তারিখ সাজিয়ে দাও",
+      "text_en": "Arrange my sick father's medicine list and doctor's dates"
+    },
+    {
+      "id": "unc-468",
+      "feature_id": "625",
+      "feature": "Caregiver Support for Looking After a Sick Relative",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "রোগীর অবস্থার সারাংশ লিখে দাও, ডাক্তারকে দেখাবো",
+      "text_en": "Write a summary of the patient's condition to show the doctor"
+    },
+    {
+      "id": "unc-469",
+      "feature_id": "626",
+      "feature": "Parents of Disabled Child Therapy and School Finder",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "আমার শিশুর জন্য কাছের থেরাপি কেন্দ্র আর বিশেষ স্কুল খুঁজে দাও",
+      "text_en": "Find a nearby therapy centre and special school for my child"
+    },
+    {
+      "id": "unc-470",
+      "feature_id": "626",
+      "feature": "Parents of Disabled Child Therapy and School Finder",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "থেরাপির অগ্রগতির রেকর্ড রাখো আর বাড়িতে অনুশীলনের নির্দেশনা দাও",
+      "text_en": "Keep a record of the therapy progress and give home practice instructions"
+    },
+    {
+      "id": "unc-471",
+      "feature_id": "628",
+      "feature": "Street Hawker Spot Sales and Safety",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "আজ ফুটপাতে কত বেচলাম, লাভের হিসাব দাও",
+      "text_en": "Tell me how much I sold on the footpath today, with the profit calculation"
+    },
+    {
+      "id": "unc-472",
+      "feature_id": "628",
+      "feature": "Street Hawker Spot Sales and Safety",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "কোন জায়গায় আর কোন সময়ে বিক্রি বেশি হয়, পরামর্শ দাও",
+      "text_en": "Advise me where and when sales are best"
+    },
+    {
+      "id": "unc-473",
+      "feature_id": "629",
+      "feature": "Weaver and Artisan Orders Pricing and Sales",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "তাঁতের এই অর্ডারের দাম ঠিক করো, কাঁচামালের খরচ ধরে",
+      "text_en": "Set the price for this weaving order, based on the raw material cost"
+    },
+    {
+      "id": "unc-474",
+      "feature_id": "629",
+      "feature": "Weaver and Artisan Orders Pricing and Sales",
+      "section": "22. সকল শ্রেণির মানুষের জন্য — নতুন ৩০টি ফিচার",
+      "text_bn": "হস্তশিল্পের অর্ডারের তালিকা আর ডেলিভারির তারিখ মনে করিয়ে দিও",
+      "text_en": "Remind me of the handicraft orders list and the delivery dates"
+    }
+  ]
+}

@@ -1,0 +1,902 @@
+{
+  "version": "1.0",
+  "date": "2026-12-06",
+  "domain": "music, videos, storage and files",
+  "language": "bn+en",
+  "counts": {
+    "total": 111
+  },
+  "sources": [
+    "630-feature registry: hidden_files/features-part-A..G.json (his agent's own feature list)"
+  ],
+  "entries": [
+    {
+      "id": "media-storage-001",
+      "feature_id": "352",
+      "feature": "Music Listening & Playlist Maker",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "আমার জন্য একটা গানের প্লেলিস্ট বানিয়ে দাও",
+      "text_en": "Make a music playlist for me"
+    },
+    {
+      "id": "media-storage-002",
+      "feature_id": "352",
+      "feature": "Music Listening & Playlist Maker",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "ভালো একটা বাংলা গান চালাও",
+      "text_en": "Play a good Bengali song"
+    },
+    {
+      "id": "media-storage-003",
+      "feature_id": "352",
+      "feature": "Music Listening & Playlist Maker",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "ঘুমানোর আগে শান্ত গানের তালিকা দাও",
+      "text_en": "Give me a list of calm songs for bedtime"
+    },
+    {
+      "id": "media-storage-004",
+      "feature_id": "352",
+      "feature": "Music Listening & Playlist Maker",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "আজকের মুড অনুযায়ী গান বাজাও",
+      "text_en": "Play songs according to today's mood"
+    },
+    {
+      "id": "media-storage-005",
+      "feature_id": "352",
+      "feature": "Music Listening & Playlist Maker",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "আমার পছন্দের গানগুলো এক জায়গায় সাজিয়ে রাখো",
+      "text_en": "Keep my favourite songs arranged in one place"
+    },
+    {
+      "id": "media-storage-006",
+      "feature_id": "351",
+      "feature": "Movie & Series Finder by Taste",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "আজ রাতে দেখার মতো একটা ভালো সিনেমা খুঁজে দাও",
+      "text_en": "Find a good movie to watch tonight"
+    },
+    {
+      "id": "media-storage-007",
+      "feature_id": "351",
+      "feature": "Movie & Series Finder by Taste",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "আমার পছন্দ অনুযায়ী সিরিজের পরামর্শ দাও",
+      "text_en": "Suggest a series based on my taste"
+    },
+    {
+      "id": "media-storage-008",
+      "feature_id": "351",
+      "feature": "Movie & Series Finder by Taste",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "ভালো একটা বাংলা সিনেমা দেখাও",
+      "text_en": "Show me a good Bengali movie"
+    },
+    {
+      "id": "media-storage-009",
+      "feature_id": "351",
+      "feature": "Movie & Series Finder by Taste",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "কমেডি সিনেমা খুঁজে দাও",
+      "text_en": "Find a comedy movie"
+    },
+    {
+      "id": "media-storage-010",
+      "feature_id": "353",
+      "feature": "Reading List & Book Club",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "পড়ার জন্য ভালো বইয়ের তালিকা দাও",
+      "text_en": "Give me a list of good books to read"
+    },
+    {
+      "id": "media-storage-011",
+      "feature_id": "353",
+      "feature": "Reading List & Book Club",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "আমার পড়ার তালিকায় এই বইটা যোগ করো",
+      "text_en": "Add this book to my reading list"
+    },
+    {
+      "id": "media-storage-012",
+      "feature_id": "353",
+      "feature": "Reading List & Book Club",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "এই সপ্তাহে কোন বইটা পড়ব?",
+      "text_en": "Which book should I read this week?"
+    },
+    {
+      "id": "media-storage-013",
+      "feature_id": "354",
+      "feature": "Sports Watching & Score Updates",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "আজকের ক্রিকেট ম্যাচের স্কোর কত?",
+      "text_en": "What is today's cricket match score?"
+    },
+    {
+      "id": "media-storage-014",
+      "feature_id": "354",
+      "feature": "Sports Watching & Score Updates",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "বাংলাদেশের খেলার খবর দাও",
+      "text_en": "Give me the news of Bangladesh's match"
+    },
+    {
+      "id": "media-storage-015",
+      "feature_id": "354",
+      "feature": "Sports Watching & Score Updates",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "ফুটবল ম্যাচের ফলাফল জানাও",
+      "text_en": "Tell me the football match result"
+    },
+    {
+      "id": "media-storage-016",
+      "feature_id": "354",
+      "feature": "Sports Watching & Score Updates",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "খেলা শুরু হলে আমাকে জানিও",
+      "text_en": "Let me know when the match starts"
+    },
+    {
+      "id": "media-storage-017",
+      "feature_id": "356",
+      "feature": "Travel Stories & Photo Organiser",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "ভ্রমণের ছবিগুলো গুছিয়ে রাখো",
+      "text_en": "Organise the travel photos"
+    },
+    {
+      "id": "media-storage-018",
+      "feature_id": "356",
+      "feature": "Travel Stories & Photo Organiser",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "সিলেট ট্রিপের ছবিগুলো এক অ্যালবামে সাজাও",
+      "text_en": "Arrange the Sylhet trip photos in one album"
+    },
+    {
+      "id": "media-storage-019",
+      "feature_id": "356",
+      "feature": "Travel Stories & Photo Organiser",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "ভ্রমণের গল্পগুলো লিখে সংরক্ষণ করো",
+      "text_en": "Write and save the travel stories"
+    },
+    {
+      "id": "media-storage-020",
+      "feature_id": "357",
+      "feature": "Drawing & Craft Learning",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "ছবি আঁকা শেখাও",
+      "text_en": "Teach me drawing"
+    },
+    {
+      "id": "media-storage-021",
+      "feature_id": "357",
+      "feature": "Drawing & Craft Learning",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "হস্তশিল্প শেখার পরিকল্পনা দাও",
+      "text_en": "Give me a plan to learn handicrafts"
+    },
+    {
+      "id": "media-storage-022",
+      "feature_id": "357",
+      "feature": "Drawing & Craft Learning",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "বাচ্চাদের জন্য সহজ আঁকার পাঠ দাও",
+      "text_en": "Give me easy drawing lessons for children"
+    },
+    {
+      "id": "media-storage-023",
+      "feature_id": "358",
+      "feature": "Gaming & Screen Time Balance",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "গেম খেলার সময়সীমা ঠিক করে দাও",
+      "text_en": "Set a time limit for gaming"
+    },
+    {
+      "id": "media-storage-024",
+      "feature_id": "358",
+      "feature": "Gaming & Screen Time Balance",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "স্ক্রিন টাইম কমাতে সাহায্য করো",
+      "text_en": "Help me reduce screen time"
+    },
+    {
+      "id": "media-storage-025",
+      "feature_id": "358",
+      "feature": "Gaming & Screen Time Balance",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "আজ কতক্ষণ গেম খেলেছি?",
+      "text_en": "How long did I play games today?"
+    },
+    {
+      "id": "media-storage-026",
+      "feature_id": "360",
+      "feature": "Photography Learning & Photo Editing",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "ছবি তোলা শেখাও",
+      "text_en": "Teach me photography"
+    },
+    {
+      "id": "media-storage-027",
+      "feature_id": "360",
+      "feature": "Photography Learning & Photo Editing",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "এই ছবিটা সুন্দর করে এডিট করে দাও",
+      "text_en": "Edit this photo nicely"
+    },
+    {
+      "id": "media-storage-028",
+      "feature_id": "360",
+      "feature": "Photography Learning & Photo Editing",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "ছবির আলো ঠিক করে দাও",
+      "text_en": "Fix the lighting of the photo"
+    },
+    {
+      "id": "media-storage-029",
+      "feature_id": "361",
+      "feature": "Musical Instrument Learning & Practice",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "গিটার বাজানো শেখাও",
+      "text_en": "Teach me to play the guitar"
+    },
+    {
+      "id": "media-storage-030",
+      "feature_id": "361",
+      "feature": "Musical Instrument Learning & Practice",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "হারমোনিয়াম শেখার অনুশীলন দাও",
+      "text_en": "Give me practice to learn the harmonium"
+    },
+    {
+      "id": "media-storage-031",
+      "feature_id": "361",
+      "feature": "Musical Instrument Learning & Practice",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "আজকের অনুশীলনের তালিকা দাও",
+      "text_en": "Give me today's practice list"
+    },
+    {
+      "id": "media-storage-032",
+      "feature_id": "363",
+      "feature": "Weekly Entertainment Planner",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "এই সপ্তাহের বিনোদনের পরিকল্পনা বানিয়ে দাও",
+      "text_en": "Make this week's entertainment plan"
+    },
+    {
+      "id": "media-storage-033",
+      "feature_id": "363",
+      "feature": "Weekly Entertainment Planner",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "সপ্তাহান্তে কী করব, পরামর্শ দাও",
+      "text_en": "Suggest what to do on the weekend"
+    },
+    {
+      "id": "media-storage-034",
+      "feature_id": "364",
+      "feature": "Comedy & Humour Content",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "একটা মজার ভিডিও দেখাও",
+      "text_en": "Show me a funny video"
+    },
+    {
+      "id": "media-storage-035",
+      "feature_id": "364",
+      "feature": "Comedy & Humour Content",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "হাসির কিছু শোনাও",
+      "text_en": "Tell me something funny"
+    },
+    {
+      "id": "media-storage-036",
+      "feature_id": "364",
+      "feature": "Comedy & Humour Content",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "ভালো একটা কমেডি শো খুঁজে দাও",
+      "text_en": "Find a good comedy show"
+    },
+    {
+      "id": "media-storage-037",
+      "feature_id": "365",
+      "feature": "New Hobby Discovery & Starter Guide",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "নতুন একটা শখ খুঁজে দিতে সাহায্য করো",
+      "text_en": "Help me find a new hobby"
+    },
+    {
+      "id": "media-storage-038",
+      "feature_id": "365",
+      "feature": "New Hobby Discovery & Starter Guide",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "আমার জন্য উপযুক্ত শখ কোনটা হবে?",
+      "text_en": "Which hobby would suit me?"
+    },
+    {
+      "id": "media-storage-039",
+      "feature_id": "365",
+      "feature": "New Hobby Discovery & Starter Guide",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "বাগান করা শুরু করতে কী কী লাগবে?",
+      "text_en": "What do I need to start gardening?"
+    },
+    {
+      "id": "media-storage-040",
+      "feature_id": "366",
+      "feature": "Audiobook & Story Listening",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "একটা অডিওবুক চালিয়ে দাও",
+      "text_en": "Play an audiobook"
+    },
+    {
+      "id": "media-storage-041",
+      "feature_id": "366",
+      "feature": "Audiobook & Story Listening",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "ঘুমানোর আগে গল্প শুনতে চাই",
+      "text_en": "I want to listen to a story before sleeping"
+    },
+    {
+      "id": "media-storage-042",
+      "feature_id": "366",
+      "feature": "Audiobook & Story Listening",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "ভালো একটা গল্পের অডিও খুঁজে দাও",
+      "text_en": "Find a good story audio"
+    },
+    {
+      "id": "media-storage-043",
+      "feature_id": "367",
+      "feature": "Festival & Holiday Entertainment",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "ঈদের ছুটিতে কী করব, পরিকল্পনা দাও",
+      "text_en": "Give me a plan for what to do during the Eid holiday"
+    },
+    {
+      "id": "media-storage-044",
+      "feature_id": "367",
+      "feature": "Festival & Holiday Entertainment",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "পহেলা বৈশাখের অনুষ্ঠানের খবর দাও",
+      "text_en": "Give me the news of the Pohela Boishakh events"
+    },
+    {
+      "id": "media-storage-045",
+      "feature_id": "368",
+      "feature": "Collection Hobby Manager",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "আমার সংগ্রহের তালিকা রাখো",
+      "text_en": "Keep a list of my collection"
+    },
+    {
+      "id": "media-storage-046",
+      "feature_id": "368",
+      "feature": "Collection Hobby Manager",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "ডাকটিকিট সংগ্রহের হিসাব দেখাও",
+      "text_en": "Show me the account of my stamp collection"
+    },
+    {
+      "id": "media-storage-047",
+      "feature_id": "369",
+      "feature": "Local Events & Fair Finder",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "কাছাকাছি কোনো অনুষ্ঠান হচ্ছে কি?",
+      "text_en": "Is any event happening nearby?"
+    },
+    {
+      "id": "media-storage-048",
+      "feature_id": "369",
+      "feature": "Local Events & Fair Finder",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "এই সপ্তাহান্তে কোথায় মেলা হবে?",
+      "text_en": "Where will there be a fair this weekend?"
+    },
+    {
+      "id": "media-storage-049",
+      "feature_id": "370",
+      "feature": "Puzzles & Brain Games",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "একটা ধাঁধা খেলতে চাই",
+      "text_en": "I want to play a puzzle"
+    },
+    {
+      "id": "media-storage-050",
+      "feature_id": "370",
+      "feature": "Puzzles & Brain Games",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "মস্তিষ্কের ব্যায়ামের জন্য গেম দাও",
+      "text_en": "Give me a game for brain exercise"
+    },
+    {
+      "id": "media-storage-051",
+      "feature_id": "370",
+      "feature": "Puzzles & Brain Games",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "সুডোকু খেলার ব্যবস্থা করো",
+      "text_en": "Arrange a Sudoku game"
+    },
+    {
+      "id": "media-storage-052",
+      "feature_id": "371",
+      "feature": "Personal Video Channel Manager",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "আমার ভিডিও চ্যানেলের পরিসংখ্যান দেখাও",
+      "text_en": "Show me my video channel's statistics"
+    },
+    {
+      "id": "media-storage-053",
+      "feature_id": "371",
+      "feature": "Personal Video Channel Manager",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "নতুন ভিডিও আপলোডের পরিকল্পনা বানিয়ে দাও",
+      "text_en": "Make a plan to upload a new video"
+    },
+    {
+      "id": "media-storage-054",
+      "feature_id": "372",
+      "feature": "Pet Care & Play Planner",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "বিড়ালের যত্নের পরিকল্পনা দাও",
+      "text_en": "Give me a plan to care for the cat"
+    },
+    {
+      "id": "media-storage-055",
+      "feature_id": "372",
+      "feature": "Pet Care & Play Planner",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "কুকুরের খাবারের সময়সূচি বানিয়ে দাও",
+      "text_en": "Make a feeding schedule for the dog"
+    },
+    {
+      "id": "media-storage-056",
+      "feature_id": "373",
+      "feature": "At-Home Concert & Show Watching",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "বাড়িতে বসে কনসার্ট দেখার ব্যবস্থা করো",
+      "text_en": "Arrange a concert to watch at home"
+    },
+    {
+      "id": "media-storage-057",
+      "feature_id": "373",
+      "feature": "At-Home Concert & Show Watching",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "লাইভ শো দেখার লিংক খুঁজে দাও",
+      "text_en": "Find a link to watch the live show"
+    },
+    {
+      "id": "media-storage-058",
+      "feature_id": "374",
+      "feature": "Diary & Journal Keeper",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "আজকের ঘটনাগুলো ডায়েরিতে লিখে রাখো",
+      "text_en": "Write today's happenings in the diary"
+    },
+    {
+      "id": "media-storage-059",
+      "feature_id": "374",
+      "feature": "Diary & Journal Keeper",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "আমার পুরনো ডায়েরির লেখাগুলো দেখাও",
+      "text_en": "Show me my old diary entries"
+    },
+    {
+      "id": "media-storage-060",
+      "feature_id": "375",
+      "feature": "Monthly Leisure Summary",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "এই মাসে অবসরে কী কী করেছি, সারাংশ দাও",
+      "text_en": "Summarise what I did in my leisure time this month"
+    },
+    {
+      "id": "media-storage-061",
+      "feature_id": "375",
+      "feature": "Monthly Leisure Summary",
+      "section": "15. Entertainment, Media & Hobbies",
+      "text_bn": "মাসের বিনোদনের হিসাব দেখাও",
+      "text_en": "Show me the month's entertainment account"
+    },
+    {
+      "id": "media-storage-062",
+      "feature_id": "243",
+      "feature": "File Organisation & Search",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "আমার ফাইলগুলো গুছিয়ে দাও",
+      "text_en": "Organise my files"
+    },
+    {
+      "id": "media-storage-063",
+      "feature_id": "243",
+      "feature": "File Organisation & Search",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "গত সপ্তাহের ডকুমেন্টটা খুঁজে দাও",
+      "text_en": "Find last week's document"
+    },
+    {
+      "id": "media-storage-064",
+      "feature_id": "243",
+      "feature": "File Organisation & Search",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "ছবিগুলো ফোল্ডার অনুযায়ী সাজিয়ে দাও",
+      "text_en": "Arrange the photos by folder"
+    },
+    {
+      "id": "media-storage-065",
+      "feature_id": "243",
+      "feature": "File Organisation & Search",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "হারিয়ে যাওয়া ফাইলটা খুঁজে বের করো",
+      "text_en": "Find the lost file"
+    },
+    {
+      "id": "media-storage-066",
+      "feature_id": "244",
+      "feature": "Backup Automation",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "আমার ফাইলগুলোর ব্যাকআপ রাখো",
+      "text_en": "Keep a backup of my files"
+    },
+    {
+      "id": "media-storage-067",
+      "feature_id": "244",
+      "feature": "Backup Automation",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "ছবিগুলোর ব্যাকআপ নিয়েছ কি?",
+      "text_en": "Have you backed up the photos?"
+    },
+    {
+      "id": "media-storage-068",
+      "feature_id": "244",
+      "feature": "Backup Automation",
+      "section": "10. Work, Productivity & Documents",
+      "text_bn": "স্বয়ংক্রিয় ব্যাকআপ চালু করে দাও",
+      "text_en": "Turn on automatic backup"
+    },
+    {
+      "id": "media-storage-069",
+      "feature_id": "489",
+      "feature": "Data Export and Backup",
+      "section": "20. Automation, Integrations & Control Center",
+      "text_bn": "আমার সব ডেটা এক্সপোর্ট করে দাও",
+      "text_en": "Export all my data"
+    },
+    {
+      "id": "media-storage-070",
+      "feature_id": "489",
+      "feature": "Data Export and Backup",
+      "section": "20. Automation, Integrations & Control Center",
+      "text_bn": "চ্যাটের ব্যাকআপ ডাউনলোড করতে চাই",
+      "text_en": "I want to download a backup of my chats"
+    },
+    {
+      "id": "media-storage-071",
+      "feature_id": "320",
+      "feature": "Family Photo & Memory Album",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "পরিবারের ছবিগুলো এক অ্যালবামে সাজিয়ে দাও",
+      "text_en": "Arrange the family photos in one album"
+    },
+    {
+      "id": "media-storage-072",
+      "feature_id": "320",
+      "feature": "Family Photo & Memory Album",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "গত ঈদের ছবিগুলো দেখাও",
+      "text_en": "Show me last Eid's photos"
+    },
+    {
+      "id": "media-storage-073",
+      "feature_id": "320",
+      "feature": "Family Photo & Memory Album",
+      "section": "13. Family, Relationships & Social Life",
+      "text_bn": "ছবির অ্যালবামটা তৈরি করে দাও",
+      "text_en": "Make the photo album"
+    },
+    {
+      "id": "media-storage-074",
+      "feature_id": "337",
+      "feature": "Private Files & Photos Privacy",
+      "section": "14. Personal Safety, Security & Privacy",
+      "text_bn": "আমার ব্যক্তিগত ছবিগুলো লুকিয়ে রাখো",
+      "text_en": "Hide my private photos"
+    },
+    {
+      "id": "media-storage-075",
+      "feature_id": "337",
+      "feature": "Private Files & Photos Privacy",
+      "section": "14. Personal Safety, Security & Privacy",
+      "text_bn": "গুরুত্বপূর্ণ ফাইলগুলো লক করে রাখো",
+      "text_en": "Lock the important files"
+    },
+    {
+      "id": "media-storage-076",
+      "feature_id": "345",
+      "feature": "Emergency Documents Backup",
+      "section": "14. Personal Safety, Security & Privacy",
+      "text_bn": "জরুরি কাগজের ব্যাকআপ কপি রাখো",
+      "text_en": "Keep backup copies of the emergency papers"
+    },
+    {
+      "id": "media-storage-077",
+      "feature_id": "345",
+      "feature": "Emergency Documents Backup",
+      "section": "14. Personal Safety, Security & Privacy",
+      "text_bn": "পাসপোর্টের কপি নিরাপদে সংরক্ষণ করো",
+      "text_en": "Store a copy of the passport safely"
+    },
+    {
+      "id": "media-storage-078",
+      "feature_id": "270",
+      "feature": "Certificates & Education Documents Vault",
+      "section": "11. Learning & Education",
+      "text_bn": "আমার সার্টিফিকেটগুলো সংরক্ষণ করো",
+      "text_en": "Store my certificates"
+    },
+    {
+      "id": "media-storage-079",
+      "feature_id": "270",
+      "feature": "Certificates & Education Documents Vault",
+      "section": "11. Learning & Education",
+      "text_bn": "শিক্ষাগত কাগজপত্র এক জায়গায় রাখো",
+      "text_en": "Keep the educational documents in one place"
+    },
+    {
+      "id": "media-storage-080",
+      "feature_id": "102",
+      "feature": "Lab Report Storage & Comparison",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "ল্যাব রিপোর্টগুলো এক ফোল্ডারে সংরক্ষণ করো",
+      "text_en": "Save the lab reports in one folder"
+    },
+    {
+      "id": "media-storage-081",
+      "feature_id": "102",
+      "feature": "Lab Report Storage & Comparison",
+      "section": "5. Health, Fitness & Wellness",
+      "text_bn": "নতুন রিপোর্টটা পুরনো রিপোর্টের সঙ্গে তুলনা করে দেখাও",
+      "text_en": "Compare the new report against the old report"
+    },
+    {
+      "id": "media-storage-082",
+      "feature_id": "95",
+      "feature": "Receipt Scan & Storage",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "রসিদের ছবি তুলে সংরক্ষণ করো",
+      "text_en": "Take a photo of the receipt and save it"
+    },
+    {
+      "id": "media-storage-083",
+      "feature_id": "95",
+      "feature": "Receipt Scan & Storage",
+      "section": "4. Finance, Bills & Budgeting",
+      "text_bn": "কেনাকাটার রসিদগুলো এক জায়গায় রাখো",
+      "text_en": "Keep the shopping receipts in one place"
+    },
+    {
+      "id": "media-storage-084",
+      "feature_id": "7",
+      "feature": "Attachment Organizer",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "মেইলের অ্যাটাচমেন্টগুলো এক জায়গায় গুছিয়ে রাখো",
+      "text_en": "Organise the email attachments in one place"
+    },
+    {
+      "id": "media-storage-085",
+      "feature_id": "7",
+      "feature": "Attachment Organizer",
+      "section": "1. Email & Communication Automation",
+      "text_bn": "ডাউনলোড করা ফাইলগুলো সাজিয়ে দাও",
+      "text_en": "Arrange the downloaded files"
+    },
+    {
+      "id": "media-storage-086",
+      "feature_id": "277",
+      "feature": "Reels & Short Video Ideas and Scripts",
+      "section": "12. Social Media & Content",
+      "text_bn": "রিলসের জন্য ভিডিও আইডিয়া দাও",
+      "text_en": "Give me video ideas for Reels"
+    },
+    {
+      "id": "media-storage-087",
+      "feature_id": "277",
+      "feature": "Reels & Short Video Ideas and Scripts",
+      "section": "12. Social Media & Content",
+      "text_bn": "শর্ট ভিডিওর স্ক্রিপ্ট লিখে দাও",
+      "text_en": "Write a script for the short video"
+    },
+    {
+      "id": "media-storage-088",
+      "feature_id": "277",
+      "feature": "Reels & Short Video Ideas and Scripts",
+      "section": "12. Social Media & Content",
+      "text_bn": "ভাইরাল হওয়ার মতো ভিডিও আইডিয়া বলো",
+      "text_en": "Tell me video ideas that could go viral"
+    },
+    {
+      "id": "media-storage-089",
+      "feature_id": "293",
+      "feature": "Video Subtitles & Translation",
+      "section": "12. Social Media & Content",
+      "text_bn": "ভিডিওতে সাবটাইটেল যোগ করো",
+      "text_en": "Add subtitles to the video"
+    },
+    {
+      "id": "media-storage-090",
+      "feature_id": "293",
+      "feature": "Video Subtitles & Translation",
+      "section": "12. Social Media & Content",
+      "text_bn": "ভিডিওর কথাগুলো বাংলায় অনুবাদ করে দাও",
+      "text_en": "Translate the video's words into Bengali"
+    },
+    {
+      "id": "media-storage-091",
+      "feature_id": "286",
+      "feature": "Live Video Planning & Announcement",
+      "section": "12. Social Media & Content",
+      "text_bn": "লাইভ ভিডিওর পরিকল্পনা বানিয়ে দাও",
+      "text_en": "Make a plan for the live video"
+    },
+    {
+      "id": "media-storage-092",
+      "feature_id": "286",
+      "feature": "Live Video Planning & Announcement",
+      "section": "12. Social Media & Content",
+      "text_bn": "লাইভে যাওয়ার ঘোষণা লিখে দাও",
+      "text_en": "Write an announcement for going live"
+    },
+    {
+      "id": "media-storage-093",
+      "feature_id": "298",
+      "feature": "Podcast Planning & Scripting",
+      "section": "12. Social Media & Content",
+      "text_bn": "পডকাস্টের স্ক্রিপ্ট লিখে দাও",
+      "text_en": "Write a podcast script"
+    },
+    {
+      "id": "media-storage-094",
+      "feature_id": "298",
+      "feature": "Podcast Planning & Scripting",
+      "section": "12. Social Media & Content",
+      "text_bn": "পডকাস্টের বিষয় ঠিক করতে সাহায্য করো",
+      "text_en": "Help me decide the podcast topic"
+    },
+    {
+      "id": "media-storage-095",
+      "feature_id": "297",
+      "feature": "Blog Writing & Publishing",
+      "section": "12. Social Media & Content",
+      "text_bn": "একটা ব্লগ পোস্ট লিখে দাও",
+      "text_en": "Write a blog post"
+    },
+    {
+      "id": "media-storage-096",
+      "feature_id": "297",
+      "feature": "Blog Writing & Publishing",
+      "section": "12. Social Media & Content",
+      "text_bn": "ব্লগে প্রকাশের জন্য লেখাটা সাজিয়ে দাও",
+      "text_en": "Arrange the writing for publishing on the blog"
+    },
+    {
+      "id": "media-storage-097",
+      "feature_id": "290",
+      "feature": "Story & Status Creator",
+      "section": "12. Social Media & Content",
+      "text_bn": "ফেসবুক স্টোরির জন্য কিছু লিখে দাও",
+      "text_en": "Write something for my Facebook story"
+    },
+    {
+      "id": "media-storage-098",
+      "feature_id": "290",
+      "feature": "Story & Status Creator",
+      "section": "12. Social Media & Content",
+      "text_bn": "স্ট্যাটাসের জন্য সুন্দর লাইন দাও",
+      "text_en": "Give me a nice line for my status"
+    },
+    {
+      "id": "media-storage-099",
+      "feature_id": "283",
+      "feature": "Photo & Video Caption Writer",
+      "section": "12. Social Media & Content",
+      "text_bn": "এই ছবির জন্য ভালো ক্যাপশন লিখে দাও",
+      "text_en": "Write a good caption for this photo"
+    },
+    {
+      "id": "media-storage-100",
+      "feature_id": "283",
+      "feature": "Photo & Video Caption Writer",
+      "section": "12. Social Media & Content",
+      "text_bn": "ভিডিওর ক্যাপশনটা সুন্দর করে সাজাও",
+      "text_en": "Make the video caption nice"
+    },
+    {
+      "id": "media-storage-101",
+      "feature_id": "214",
+      "feature": "Home Inventory and Warranty List",
+      "section": "9. Home & Smart Home",
+      "text_bn": "বাড়ির জিনিসপত্রের তালিকা রাখো",
+      "text_en": "Keep a list of the household items"
+    },
+    {
+      "id": "media-storage-102",
+      "feature_id": "214",
+      "feature": "Home Inventory and Warranty List",
+      "section": "9. Home & Smart Home",
+      "text_bn": "ফ্রিজের ওয়ারেন্টি কবে শেষ হবে?",
+      "text_en": "When does the fridge warranty expire?"
+    },
+    {
+      "id": "media-storage-103",
+      "feature_id": "474",
+      "feature": "Voice Search Across Chats, Files & Photos",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "আমার ফাইলগুলোর মধ্যে খুঁজে দাও",
+      "text_en": "Search through my files"
+    },
+    {
+      "id": "media-storage-104",
+      "feature_id": "474",
+      "feature": "Voice Search Across Chats, Files & Photos",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "ছবির মধ্যে ঐ ছবিটা খুঁজে বের করো",
+      "text_en": "Find that photo among my photos"
+    },
+    {
+      "id": "media-storage-105",
+      "feature_id": "474",
+      "feature": "Voice Search Across Chats, Files & Photos",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "চ্যাটে ঐ মেসেজটা খুঁজে দাও",
+      "text_en": "Find that message in the chat"
+    },
+    {
+      "id": "media-storage-106",
+      "feature_id": "468",
+      "feature": "Personal Knowledge Base",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "আমার সংরক্ষিত তথ্যগুলো খুঁজে দাও",
+      "text_en": "Find my saved information"
+    },
+    {
+      "id": "media-storage-107",
+      "feature_id": "468",
+      "feature": "Personal Knowledge Base",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "আগে সংরক্ষণ করা নোটটা দেখাও",
+      "text_en": "Show me the note I saved earlier"
+    },
+    {
+      "id": "media-storage-108",
+      "feature_id": "466",
+      "feature": "Multi-Device Sync",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "ফোন আর ল্যাপটপের তথ্য একসঙ্গে মিলিয়ে দাও",
+      "text_en": "Sync the phone and laptop information together"
+    },
+    {
+      "id": "media-storage-109",
+      "feature_id": "466",
+      "feature": "Multi-Device Sync",
+      "section": "19. Voice, Chat & Personal Assistant Core",
+      "text_bn": "অন্য ডিভাইসে আমার ফাইলগুলো দেখতে চাই",
+      "text_en": "I want to see my files on the other device"
+    },
+    {
+      "id": "media-storage-110",
+      "feature_id": "482",
+      "feature": "Device Sync Across Phone and Laptop",
+      "section": "20. Automation, Integrations & Control Center",
+      "text_bn": "ল্যাপটপের ফাইল ফোনে দেখার ব্যবস্থা করো",
+      "text_en": "Arrange to view the laptop files on my phone"
+    },
+    {
+      "id": "media-storage-111",
+      "feature_id": "482",
+      "feature": "Device Sync Across Phone and Laptop",
+      "section": "20. Automation, Integrations & Control Center",
+      "text_bn": "দুটো ডিভাইসের মধ্যে ছবি সিঙ্ক করো",
+      "text_en": "Sync the photos between the two devices"
+    }
+  ]
+}
