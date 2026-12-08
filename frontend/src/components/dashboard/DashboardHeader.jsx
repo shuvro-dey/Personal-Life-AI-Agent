@@ -61,39 +61,41 @@ export function DashboardHeader({
   };
 
   return (
-    <header className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-4 pb-6 border-b border-edge-light dark:border-edge-dark">
-      {/* Left: Editorial Welcome & Daily Context */}
+    <header className="rounded-card-lg bg-gradient-to-br from-blue-50/80 via-surface-light to-surface-warm dark:from-blue-950/30 dark:via-surface-dark dark:to-surface-dark border border-edge-light dark:border-edge-dark p-5 sm:p-6 shadow-subtle flex flex-col lg:flex-row lg:items-end lg:justify-between gap-4">
+      {/* Left: Reference Hero Welcome & Daily Context */}
       <div className="space-y-1.5">
-        <div className="flex flex-wrap items-center gap-2.5 text-xs text-ink-secondary dark:text-stone-400">
-          <span className="font-semibold uppercase tracking-[0.1em] text-[11px] text-forest-700 dark:text-forest-300">
+        <div className="inline-flex flex-wrap items-center gap-2 px-3 py-1 rounded-full bg-surface-light dark:bg-slate-900 border border-edge-light dark:border-edge-dark shadow-subtle text-xs">
+          <span className="w-2 h-2 rounded-full bg-gradient-to-r from-blue-400 to-blue-700 shrink-0" />
+          <span className="font-bold text-ink-primary dark:text-slate-100">
             {formattedDay}
           </span>
           {currentTime && (
             <>
-              <span className="text-edge-strong dark:text-stone-700">•</span>
-              <span className="inline-flex items-center gap-1 font-mono text-[11px] text-ink-muted dark:text-stone-400">
-                <Clock className="w-3 h-3 text-forest-700 dark:text-forest-300" />
+              <span className="text-edge-strong dark:text-slate-700">•</span>
+              <span className="inline-flex items-center gap-1 font-mono text-[11px] text-blue-600 dark:text-blue-400 font-semibold">
+                <Clock className="w-3 h-3" />
                 <span>{currentTime} Dhaka</span>
               </span>
             </>
           )}
         </div>
 
-        <h1 className="font-display text-3xl sm:text-4xl font-medium tracking-tight text-ink-primary dark:text-stone-100 leading-[1.15]">
+        <h1 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-ink-primary dark:text-white leading-[1.15] pt-1">
           {greeting}
         </h1>
+        <div className="w-16 h-[4px] rounded-full bg-gradient-to-r from-blue-400 via-blue-600 to-blue-800" />
 
-        <p className="text-xs sm:text-sm text-ink-secondary dark:text-stone-400 flex flex-wrap items-center gap-x-2 gap-y-1 pt-0.5">
+        <p className="text-xs sm:text-sm text-ink-secondary dark:text-slate-400 flex flex-wrap items-center gap-x-2 gap-y-1 pt-1">
           <span>
             {dueCount > 0
               ? `${formatNumber(dueCount)} ${dueCount === 1 ? "priority" : "priorities"} scheduled today`
               : "Your schedule is clear for today"}
           </span>
-          <span className="text-edge-strong dark:text-stone-700">•</span>
+          <span className="text-edge-strong dark:text-slate-700">•</span>
           <span>
             {formatNumber(shoppingCount)} shopping {shoppingCount === 1 ? "list" : "lists"}
           </span>
-          <span className="text-edge-strong dark:text-stone-700">•</span>
+          <span className="text-edge-strong dark:text-slate-700">•</span>
           <span>
             {formatNumber(studyCount)} study {studyCount === 1 ? "session" : "sessions"}
           </span>

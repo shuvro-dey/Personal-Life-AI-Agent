@@ -331,13 +331,13 @@ export function StoragePage() {
 
   return (
     <div className="space-y-6">
-      {/* Editorial Header */}
-      <header className="pb-5 border-b border-edge-light dark:border-edge-dark">
-        <h1 className="font-display text-3xl sm:text-4xl font-medium tracking-tight text-ink-primary dark:text-stone-100">
+      {/* Reference Glass Header */}
+      <header className="rounded-card-lg bg-gradient-to-br from-blue-50/80 via-surface-light to-surface-warm dark:from-blue-950/30 dark:via-surface-dark dark:to-surface-dark border border-edge-light dark:border-edge-dark p-6 shadow-subtle">
+        <h1 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-ink-primary dark:text-white">
           {t("storage.title")}
         </h1>
-        <div className="mt-2 w-12 h-[3px] rounded-full bg-forest-700 dark:bg-forest-400" />
-        <p className="mt-3 text-xs sm:text-sm text-ink-secondary dark:text-stone-400 max-w-2xl leading-relaxed">
+        <div className="mt-2 w-14 h-[4px] rounded-full bg-gradient-to-r from-blue-400 to-blue-700" />
+        <p className="mt-3 text-xs sm:text-sm text-ink-secondary dark:text-slate-400 max-w-2xl leading-relaxed">
           {t("storage.subtitle")}
         </p>
       </header>

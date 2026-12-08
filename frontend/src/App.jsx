@@ -14,6 +14,9 @@ import { RemindersPage } from "./pages/RemindersPage";
 import { StudyPage } from "./pages/StudyPage";
 import { StoragePage } from "./pages/StoragePage";
 import { MapPage } from "./pages/MapPage";
+import { AIAssistantPage } from "./pages/AIAssistantPage";
+import { ProfilePage } from "./pages/ProfilePage";
+import { AuditLogPage } from "./pages/AuditLogPage";
 import { SettingsPage } from "./pages/SettingsPage";
 
 function MainContent() {
@@ -55,6 +58,9 @@ function MainContent() {
           {currentTab === "study" && <StudyPage />}
           {currentTab === "storage" && <StoragePage />}
           {currentTab === "map" && <MapPage />}
+          {currentTab === "ai" && <AIAssistantPage onNavigateTab={(tab) => setCurrentTab(tab)} />}
+          {currentTab === "profile" && <ProfilePage onNavigateTab={(tab) => setCurrentTab(tab)} />}
+          {currentTab === "audit" && <AuditLogPage />}
           {currentTab === "settings" && <SettingsPage />}
         </motion.div>
       </AnimatePresence>
