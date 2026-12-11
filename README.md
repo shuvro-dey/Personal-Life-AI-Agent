@@ -1,251 +1,648 @@
-# Personal Life AI Agent
+# AIVERSE — Personal Life AI Agent
 
-Academic prototype web application unifying three daily task management modules: Shopping Manager, Reminder Tracker, and Study Assistant.
+AIVERSE is a bilingual personal life AI agent developed by **Team Galaxy** for the Software Engineering Design Capstone Project (SE-331) at Daffodil International University.
 
-Developed according to the architectural principles and reliability boundaries specified in the System Analysis & Design Capstone Project proposal.
+Most assistant applications still leave most of the work to the user. The user has to search, compare, copy information, prepare documents, remember deadlines and repeat the same steps in different places. AIVERSE follows a different rule:
 
----
+> **The AI agent should do about 80% of the work. The user should do no more than 20%.**
 
-## 1. System Overview and Core Principles
+The user's part is intentionally small:
 
-The Personal Life AI Agent demonstrates how an AI-assisted coordinator can manage everyday responsibilities while maintaining strict software engineering reliability:
-- **Reliability Boundary**: The language model (Google Gemini Interactions API) proposes structured data. Deterministic backend logic calculates costs, evaluates quiz scores, enforces access control, and executes database mutations.
-- **User Isolation**: Every database table includes an indexed `user_id` foreign key. A user can never read or mutate another user's records.
-- **Security & Privacy**: Passwords are stored strictly as bcrypt hashes (`password_hash`), never in plain text. JWT bearer tokens secure all API endpoints. Secrets such as `GEMINI_API_KEY` reside exclusively in the backend `.env` file and are never sent to the client.
-- **Design Restraint**: A quiet, utilitarian interface inspired by Linear and Stripe Dashboard. Zero emojis, neutral slate surfaces, single primary accent (`#1D4ED8`), responsive layout for mobile and desktop, and typography using Inter for English and Hind Siliguri for Bangla.
+1. Connect an account once, when a feature needs it.
+2. State the need in one line.
+3. Review the prepared result and approve it.
 
----
+The agent handles the larger part: collecting information, reading connected sources, researching open sources, comparing options, preparing drafts and documents, creating reminders and following up. Nothing is sent, submitted, paid, booked or deleted without the user's preview and approval.
 
-## 2. Technology Stack
-
-- **Backend**:
-  - Python 3.11+ / FastAPI
-  - SQLite via SQLAlchemy ORM (`backend/app.db`)
-  - Bcrypt password hashing and PyJWT token management
-  - APScheduler for background reminder checks
-  - PyPDF for text extraction from PDF documents
-  - Google GenAI SDK (`google-genai`) Interactions API
-- **Frontend**:
-  - React 18, Vite
-  - Tailwind CSS with light and dark mode support
-  - Lucide React (restrained utility line icons only)
-  - Framer Motion (subtle 120-180ms ease-out transitions only)
-  - Axios with JWT request and response interceptors
+AIVERSE is designed for Bengali and English users from the beginning. It runs at zero cost and does not depend on a paid or third-party AI API.
 
 ---
 
-## 3. Directory Structure
+## Table of Contents
 
+- [Problem](#problem)
+- [Proposed Solution](#proposed-solution)
+- [Main Design Principles](#main-design-principles)
+- [Features](#features)
+- [How AIVERSE Works](#how-aiverse-works)
+- [System Architecture](#system-architecture)
+- [Technology Stack](#technology-stack)
+- [Project Structure](#project-structure)
+- [Installation and Setup](#installation-and-setup)
+- [How to Use](#how-to-use)
+- [Security and Approval](#security-and-approval)
+- [Testing and Verification](#testing-and-verification)
+- [Honest Limitations](#honest-limitations)
+- [Future Work](#future-work)
+- [Team Galaxy](#team-galaxy)
+- [Academic Information](#academic-information)
+
+---
+
+## Problem
+
+Daily digital work is scattered across email, university portals, search engines, documents, reminders and shopping websites. A student, for example, may need to:
+
+- check email for a teacher's assignment;
+- open the university portal to confirm the deadline;
+- read the assignment brief and attachments;
+- search several sources for reliable information;
+- prepare a document in a professional format;
+- remember the submission date;
+- review everything before submitting.
+
+Each step is small, but together they take time and attention. Similar problems appear in shopping, study planning, health routines and daily planning. Existing tools often provide a screen or a chatbot answer, but the user still has to do most of the actual work.
+
+AIVERSE was built to reduce that manual work while keeping the user in control of important decisions.
+
+---
+
+## Proposed Solution
+
+AIVERSE brings 11 AI-automated features into one web application. Each feature is designed around a short user input and a prepared result.
+
+For example:
+
+- A teacher sends an assignment by email. The Email Agent reads the message, identifies the task and deadline, prepares the required brief and shows it for approval.
+- A new assignment appears in BLC. The BLC Agent detects it, reads the instructions and creates a reminder.
+- A user writes only an item, a budget and a quality level. The Shopping Assistant researches open sources, compares available products and explains the recommendation with evidence.
+- A user describes a health or lifestyle situation in one line. The Habit Tracker prepares a food, exercise and routine plan, then follows up through check-ins.
+- A user asks a question in Bengali or English. The AI Assistant searches several sources, compares the information and prepares one clear answer instead of returning a list of links.
+
+Login, profile, settings and audit history support these features. They are infrastructure and are not counted as separate AI features.
+
+---
+
+## Main Design Principles
+
+### 1. Agent first, chatbot second
+
+AIVERSE is not only a question-answering chatbot. It is designed to perform tasks: read, detect, research, compare, prepare, remind and follow up.
+
+### 2. Eighty percent agent work
+
+The user connects once, gives a short statement and approves. The agent performs the repetitive and time-consuming parts.
+
+### 3. Preview before action
+
+The agent may prepare work automatically, but it must show a preview before sending an email, submitting an assignment, posting a reply, placing an order, making a payment, booking anything or deleting data.
+
+### 4. Bengali and English together
+
+The interface and assistant support Bengali and English. An answer requested in English stays in English, and an answer requested in Bengali stays in Bengali.
+
+### 5. Zero-cost design
+
+The final web version uses Python's standard library and local data. It does not require a paid AI API or another company's AI service.
+
+### 6. Evidence instead of invented facts
+
+Prices, deadlines and other changing facts must come from a source. The system should not invent a product price, a deadline or a result when the information is unavailable.
+
+### 7. Honest limitations
+
+Features that cannot be completed fully at zero cost are described honestly. AIVERSE does not pretend that a partial function is complete.
+
+---
+
+## Features
+
+AIVERSE contains exactly **11 AI-automated features**.
+
+| No. | Feature | User input | Work performed by the agent |
+| --- | --- | --- | --- |
+| 1 | Email Agent | Connect email once | Reads and analyses mail, detects tasks, prepares drafts and briefs |
+| 2 | BLC Agent | Connect BLC once | Detects assignments and deadlines, reads briefs, prepares replies |
+| 3 | Shopping Assistant | Item, budget and level | Researches and compares products, prices and sellers |
+| 4 | Student Assistant | Short study request | Prepares study help, assignment support and assessment guidance |
+| 5 | AI Assistant | One question | Searches many sources and prepares a clear answer |
+| 6 | Document Maker | Document request or uploaded file | Creates a formatted document with Word and PDF download |
+| 7 | Daily Briefing | Open or schedule briefing | Summarises deadlines, urgent mail, weather and news |
+| 8 | Smart Reminder | One-line statement or detected deadline | Creates, follows up and manages reminders |
+| 9 | Voice Assistant | Spoken request | Converts speech to a request and can read the answer aloud |
+| 10 | Automation Rules | Rule defined by the user | Runs repeated agent actions automatically |
+| 11 | Habit Tracker | One-line situation statement | Builds a routine plan and follows up with check-ins |
+
+### 1. Email Agent
+
+The Email Agent connects to the user's mailbox and analyses incoming messages. It tries to understand what the sender is asking for instead of only showing the email text.
+
+It can:
+
+- detect assignment and assessment instructions;
+- identify deadlines and required files;
+- read supported text, PDF and Word attachments;
+- prepare an assignment brief or reply draft;
+- create related reminders;
+- show the prepared work for approval before anything is sent.
+
+The agent does not send a reply or submit completed work automatically. The user reviews the result first.
+
+### 2. BLC Agent
+
+The BLC Agent connects to Daffodil International University's BLC portal using the normal web-login method. It watches for new course activities and deadlines.
+
+It can:
+
+- detect new assignments and assessments;
+- read assignment instructions;
+- identify submission dates and file requirements;
+- prepare forum or teacher reply drafts;
+- connect deadlines with Smart Reminder and Daily Briefing;
+- prepare work for user review.
+
+Nothing is posted or submitted to BLC without approval.
+
+### 3. Shopping Assistant
+
+The Shopping Assistant asks for only three things:
+
+1. the item;
+2. the budget in taka;
+3. the preferred level: high, medium or low.
+
+The agent then researches open sources, compares products and sellers, checks the available price evidence and recommends a suitable option. It explains why the product fits the budget and level.
+
+Prices must come from sources. If a current price cannot be verified, the system should say so instead of inventing one. The assistant prepares an order draft, but payment and ordering require user approval.
+
+### 4. Student Assistant
+
+The Student Assistant supports common academic work from a short request. It can help organise study material, explain topics, prepare assignment structures and support assessment preparation.
+
+The aim is not to hide the learning process. The assistant prepares guidance and structured material that the student can review, understand and improve.
+
+### 5. AI Assistant
+
+The AI Assistant answers questions by collecting information from several open sources. Depending on the question, it may check Bengali Wikipedia, English Wikipedia, Wikidata, web search results, news sources and local structured data.
+
+It then:
+
+- compares the information;
+- prefers the more authoritative source when sources disagree;
+- removes unnecessary repetition;
+- organises the answer with a clear title and sections;
+- follows the requested language;
+- follows the requested length when the user gives one;
+- avoids returning only a list of links.
+
+Short questions can receive short answers. Detailed questions receive a fuller explanation. A request such as "explain in detail" expands the previous topic.
+
+### 6. Document Maker
+
+The Document Maker prepares professional documents from a user request. It can create content such as paragraphs, assignments, essays, reports and other structured documents.
+
+Main functions include:
+
+- clean title and section formatting;
+- readable body text and lists;
+- Word (`.docx`) download;
+- PDF (`.pdf`) download;
+- reading supported uploaded PDF, Word and text files;
+- using uploaded material to prepare a requested document.
+
+Scanned image-only documents cannot be read reliably because the zero-cost local version does not include OCR.
+
+### 7. Daily Briefing
+
+Daily Briefing gives the user one organised summary for the day. It can include:
+
+- upcoming assignment and assessment deadlines;
+- urgent or important email;
+- reminders due that day;
+- weather information;
+- important news;
+- other time-sensitive items detected by connected features.
+
+The purpose is to prevent the user from opening several applications every morning just to understand what needs attention.
+
+### 8. Smart Reminder
+
+Smart Reminder creates reminders from user statements and detected events. A user does not need to fill a long form for every task.
+
+It can:
+
+- understand a one-line reminder request;
+- use deadlines detected from email and BLC;
+- show upcoming and overdue tasks;
+- follow up when a task remains unfinished;
+- connect reminders with Daily Briefing and Habit Tracker check-ins.
+
+### 9. Voice Assistant
+
+Voice Assistant allows the user to speak instead of typing. The spoken request is converted to text and passed to the assistant. Answers can also be read aloud when the browser supports speech output.
+
+Voice recognition quality depends on the browser, device, microphone and language support. Bengali speech recognition may not work equally well in every browser.
+
+### 10. Automation Rules
+
+Automation Rules let the user define repeated actions. For example, a rule can watch for a type of email, create a reminder from a detected deadline or prepare a daily summary at a selected time.
+
+Automation reduces repeated manual work, but the approval rule still applies. A rule cannot silently send, submit, pay, book or delete on behalf of the user.
+
+### 11. Habit Tracker
+
+Habit Tracker begins with a short statement about the user's situation. The agent researches suitable general wellness information and prepares a practical plan covering:
+
+- food routine;
+- exercise or physical activity;
+- daily schedule;
+- sleep and recovery habits;
+- reminders;
+- daily check-ins;
+- progress review and adjustment.
+
+Habit Tracker provides general wellness guidance only. It does not diagnose disease, prescribe medicine or replace a doctor. A user with a medical condition should consult a qualified health professional.
+
+---
+
+## How AIVERSE Works
+
+The normal workflow is:
+
+```text
+User connects once
+        |
+        v
+User gives a one-line need
+        |
+        v
+Agent reads connected data and open sources
+        |
+        v
+Agent researches, compares and prepares the result
+        |
+        v
+User sees a preview
+        |
+        v
+User approves, edits or rejects
+        |
+        v
+Agent completes the approved action and records it
 ```
-personal-life-ai-agent/
-├── backend/
-│   ├── app/
-│   │   ├── api/             # REST endpoints (auth, shopping, reminders, study, dashboard)
-│   │   ├── models/          # SQLAlchemy ORM models with user_id foreign keys
-│   │   ├── schemas/         # Pydantic validation schemas
-│   │   ├── services/        # Business logic, auth, AI wrapper, scheduler, document reader
-│   │   ├── utils/           # Timezone calculations (Asia/Dhaka)
-│   │   ├── config.py        # Environment settings
-│   │   ├── database.py      # SQLite engine with foreign key enforcement
-│   │   └── main.py          # FastAPI application entry point
-│   ├── requirements.txt
-│   ├── .env.example
-│   ├── .gitignore
-│   ├── test_auth.py
-│   ├── test_shopping.py
-│   ├── test_reminders.py
-│   ├── test_study.py
-│   └── test_dashboard.py
-├── frontend/
-│   ├── src/
-│   │   ├── components/      # Common, shopping, reminders, study, and layout components
-│   │   ├── context/         # Auth, i18n, Theme, and Notification contexts
-│   │   ├── i18n/            # English (en.json) and Bangla (bn.json) dictionaries
-│   │   ├── pages/           # Dashboard, Shopping, Reminders, Study, Settings, Auth
-│   │   ├── services/        # API client modules
-│   │   ├── App.jsx
-│   │   └── index.css
-│   ├── package.json
-│   ├── tailwind.config.js
-│   └── vite.config.js
-└── README.md
+
+For knowledge questions, the agent searches several sources and prepares one organised answer. For tasks involving email, BLC, shopping or documents, it prepares the work first and waits at the approval gate.
+
+---
+
+## System Architecture
+
+AIVERSE's final version is a web application. The browser interface and backend are served by the same Python application.
+
+```text
+Browser Interface
+       |
+       v
+Python Web Server
+       |
+       +-- Authentication and User Profile
+       +-- AI Engine and Multi-Source Retrieval
+       +-- Email Connector
+       +-- BLC Connector
+       +-- Feature Modules
+       +-- Scheduler and Automation
+       +-- Document Generation
+       |
+       v
+SQLite Database and Local Data
 ```
 
----
+### Main components
 
-## 4. Setup and Installation
-
-### Prerequisites
-- Python 3.11 or newer
-- Node.js 18 or newer and npm
-
-### Backend Setup
-1. Navigate to the backend directory:
-   ```bash
-   cd backend
-   ```
-2. Create and activate a Python virtual environment:
-   - On Windows (PowerShell):
-     ```powershell
-     python -m venv venv
-     .\venv\Scripts\Activate.ps1
-     ```
-   - On macOS/Linux:
-     ```bash
-     python3 -m venv venv
-     source venv/bin/activate
-     ```
-3. Install dependencies:
-   ```bash
-   pip install -r requirements.txt
-   ```
-4. Configure environment variables:
-   ```bash
-   cp .env.example .env
-   ```
-   Open `.env` and set your credentials:
-   - `GEMINI_API_KEY`: Your Google AI Studio API key. (If left unset, the backend will operate using calm deterministic heuristic fallbacks for testing).
-   - `GEMINI_MODEL`: Defaults to `gemini-4-hydrogen` or `gemini-2.5-flash`.
-   - `JWT_SECRET`: A secure random secret string.
-
-### Frontend Setup
-1. Navigate to the frontend directory:
-   ```bash
-   cd ../frontend
-   ```
-2. Install npm dependencies:
-   ```bash
-   npm install
-   ```
+- **Web interface:** HTML, CSS and JavaScript pages for the 11 features.
+- **Python server:** Handles requests, sessions, feature actions and background work.
+- **AI engine:** Understands intent, searches sources, compares information and composes answers.
+- **Feature modules:** Separate modules for shopping, student support, documents, voice, tasks, automation and other functions.
+- **Email connector:** Reads and analyses connected mail.
+- **BLC connector:** Reads course activities, assignments and deadlines.
+- **Scheduler:** Runs reminders, briefings and automation checks.
+- **SQLite database:** Stores users and feature data with per-user isolation.
+- **Local datasets:** Support intent matching and structured local knowledge.
+- **Security layer:** Handles account validation, verification, picture password support and approval checks.
 
 ---
 
-## 5. Running the Application
+## Technology Stack
 
-### Option A: Run Backend Server
-In the `backend` directory (with virtual environment active):
+| Area | Technology |
+| --- | --- |
+| Backend | Python 3.12 |
+| Backend libraries | Python standard library |
+| Frontend | HTML, CSS, JavaScript |
+| Database | SQLite |
+| Data format | JSON, JSONL and GeoJSON where required |
+| Documents | Generated Word and PDF files |
+| Email | IMAP-based connection with user approval controls |
+| University portal | BLC web-login connection |
+| Knowledge sources | Wikipedia, Wikidata, web search, news and local datasets |
+| Voice | Browser speech recognition and speech synthesis |
+| Testing | Python test scripts and browser-based verification |
+
+The final web version does not require installing third-party Python packages for normal use.
+
+---
+
+## Project Structure
+
+The structure below follows the final 11-feature web version.
+
+```text
+app/
+|-- server.py                 # Main web server and application entry point
+|-- ai_engine.py              # AI understanding, retrieval and answer composition
+|-- agent_automation.py       # Agent actions and automation support
+|-- email_connect.py          # Email connection and analysis
+|-- blc_connect.py            # BLC connection and deadline detection
+|-- scheduler.py              # Reminders, briefing and scheduled checks
+|-- db.py                     # SQLite database access
+|-- small_model.py            # Local small-model support
+|-- identity_validation.py    # Name and email validation
+|-- verification.py           # Account verification support
+|-- picture_password.py       # Picture password support
+|-- captcha.py                # Captcha support
+|
+|-- modules/
+|   |-- mod_automation.py
+|   |-- mod_docgen.py
+|   |-- mod_docs.py
+|   |-- mod_knowledge.py
+|   |-- mod_shopping.py
+|   |-- mod_student.py
+|   |-- mod_tasks.py
+|   |-- mod_teacher_assignment.py
+|   |-- mod_voice.py
+|   |-- mod_zerotouch_daily.py
+|   |-- mod_zerotouch_mail.py
+|   `-- zt_common.py
+|
+|-- static/
+|   |-- index.html            # Main web interface
+|   |-- app.js                # Main frontend behaviour
+|   |-- aiverse.js            # AIVERSE interface behaviour
+|   |-- styles.css            # Main styles
+|   |-- aiverse.css           # AIVERSE styles
+|   `-- favicon.svg
+|
+|-- data/
+|   |-- courses.json
+|   |-- events.json
+|   |-- lectures.json
+|   |-- places.json
+|   |-- numbers.json
+|   |-- small_model.json
+|   |-- small_model_training.jsonl
+|   |-- wordlist_bn.json
+|   `-- wordlist_en.json
+|
+|-- tests/                    # Feature and regression tests
+|-- scripts/                  # Data collection and preparation scripts
+|-- training/                 # Small-model training material
+|-- API_CONTRACT.md
+|-- FEATURE-COVERAGE.md
+|-- SECURITY.md
+|-- TEST-REPORT.md
+`-- README.md
+```
+
+Runtime files such as the local database, uploads, cache files and private connection data should not be shared publicly.
+
+> Repository note: this GitHub repository also contains earlier capstone prototype work. The final AIVERSE demonstration version is the 11-feature web application described in this README.
+
+---
+
+## Installation and Setup
+
+### Requirements
+
+- Python 3.12 or a compatible Python 3 version
+- A modern web browser
+- Internet access for live email, BLC, shopping research, news and multi-source knowledge retrieval
+
+No paid AI API key is required.
+
+### Run the application
+
+Clone or download the project, open a terminal in the final web application folder and run:
+
 ```bash
-python -m uvicorn app.main:app --host 127.0.0.1 --port 8000 --reload
+cd app
+python server.py
 ```
-The backend API and interactive documentation will be accessible at:
-- API Base: `http://127.0.0.1:8000`
-- Swagger Documentation: `http://127.0.0.1:8000/docs`
 
-### Option B: Run Frontend Development Server
-In the `frontend` directory:
+On Linux or macOS, use:
+
 ```bash
-npm run dev
+cd app
+python3 server.py
 ```
-The web application will be accessible at:
-- Frontend Application URL: `http://localhost:5173`
+
+Then open:
+
+```text
+http://localhost:8000
+```
+
+Create an account, log in and open the feature you need.
+
+### Important setup notes
+
+- Do not open the project through VS Code Live Server or another static file server. AIVERSE needs its own Python server.
+- Keep the terminal running while using the application.
+- Background reminders and scheduled checks work only while the server is running.
+- Use a fresh project folder when testing a new copy.
+- Do not share the runtime `data/app.db` file or private connection files with another person.
+- Email and BLC features require the user to connect those accounts from inside AIVERSE.
 
 ---
 
-## 6. Ten Comprehensive Test Scenarios
+## How to Use
 
-Run all backend automated test suites to verify end-to-end functionality:
-```powershell
-backend\venv\Scripts\python backend\test_auth.py
-backend\venv\Scripts\python backend\test_shopping.py
-backend\venv\Scripts\python backend\test_reminders.py
-backend\venv\Scripts\python backend\test_study.py
-backend\venv\Scripts\python backend\test_dashboard.py
+### First use
+
+1. Start the Python server.
+2. Open `http://localhost:8000`.
+3. Create an account with a real name and valid email.
+4. Complete the required verification step.
+5. Log in and review the 11 features.
+6. Connect email or BLC only if you want to use those features.
+
+### Example requests
+
+**AI Assistant**
+
+```text
+Write a paragraph about Bangladesh.
 ```
 
-### Scenario 1: User Registration and Password Security
-- **Steps**:
-  1. Open `http://localhost:5173` and click "Sign up".
-  2. Register with email `student@example.com`, name `Student`, and password `SecurePassword123`.
-  3. Inspect `backend/app.db` using SQLite tools.
-- **Expected Result**: User account is created. The `password_hash` column contains a bcrypt string starting with `$2b$`. Plaintext passwords never appear in the database or server logs.
+```text
+বাংলাদেশ সম্পর্কে বিস্তারিত বলো।
+```
 
-### Scenario 2: User Login and Profile Localization
-- **Steps**:
-  1. Sign in with the registered credentials.
-  2. Switch the interface language from English to Bangla using the top-right globe button.
-- **Expected Result**: JWT token is issued and stored in `localStorage`. All navigation labels, buttons, and status messages render in natural Bangla without page reload. Numerals render in Bengali script (e.g. ১২৩).
+**Shopping Assistant**
 
-### Scenario 3: Shopping List Creation and Deterministic Total Cost
-- **Steps**:
-  1. Navigate to the "Shopping" tab.
-  2. Create a list named "Weekly Groceries".
-  3. Add Item 1: `Rice`, Quantity: `2.0`, Unit: `kg`, Price: `70` BDT.
-  4. Add Item 2: `Eggs`, Quantity: `1.0`, Unit: `dozen`, Price: `150` BDT.
-- **Expected Result**: Backend code computes `(2.0 * 70) + (1.0 * 150) = 290.00 BDT`. The total is displayed on the list card and detail header. Toggling an item marks it as completed with strike-through styling.
+```text
+Item: wireless earbuds
+Budget: 3000 taka
+Level: medium
+```
 
-### Scenario 4: Natural Language Smart Shopping Parser
-- **Steps**:
-  1. Open the "Weekly Groceries" list and click "Smart add".
-  2. Enter natural text in Bangla: `২ কেজি ডাল, ১ লিটার সয়াবিন তেল, লবণ ৩৫ টাকা`.
-  3. Click "Parse items".
-  4. Review the editable preview table, modify any quantity, and click "Save to list".
-- **Expected Result**: Gemini/parser extracts an items array. The user verifies quantities and prices before confirming. Upon confirmation, items are batch-inserted and the total estimated cost updates deterministically.
+**Habit Tracker**
 
-### Scenario 5: Scheduled Reminder Creation in Asia/Dhaka Timezone
-- **Steps**:
-  1. Navigate to the "Reminders" tab.
-  2. Click "New reminder".
-  3. Enter Title: `Submit Software Architecture Report`, Due Date: Tomorrow's date, Due Time: `16:00`, Repeat: `none`.
-  4. Click "Save reminder".
-- **Expected Result**: Reminder record is saved with status `pending`. It immediately appears in the "Upcoming" view tab. Times and dates strictly adhere to `Asia/Dhaka` timezone.
+```text
+I have been suffering from this problem for six to seven months and want a daily routine.
+```
 
-### Scenario 6: Smart Reminder Clarification Handling (No Guessing)
-- **Steps**:
-  1. Click "Smart add" in the Reminders tab.
-  2. Enter an ambiguous request without a time: `Remind me to call project partner`.
-  3. Click "Extract reminder".
-- **Expected Result**: The system refuses to guess an arbitrary time. A calm callout displays: `Please specify the date and time for this reminder.` (or Bengali equivalent). Input fields open to allow the user to provide the exact date and time before saving.
+**Smart Reminder**
 
-### Scenario 7: Background APScheduler and Notification Alerts
-- **Steps**:
-  1. Create a reminder scheduled for the current time.
-  2. Allow browser notifications when prompted by the application header banner.
-  3. Wait 30 seconds for the background APScheduler scanner.
-- **Expected Result**: The background scanner detects the due reminder. The frontend receives an in-app toast notification and a native browser alert popup. The reminder's `notified_at` timestamp is updated in the database.
+```text
+Remind me to submit the assignment tomorrow evening.
+```
 
-### Scenario 8: Study Session Creation and Document Text Extraction
-- **Steps**:
-  1. Navigate to the "Study" tab.
-  2. Click "New study session".
-  3. Upload a sample `.txt` or `.pdf` file (or paste text on Operating Systems / Algorithms).
-  4. Select Output Language: `English` or `Bangla`.
-  5. Click "Start session".
-- **Expected Result**: Backend `document_service` extracts text cleanly from the document. The session appears in the sessions sidebar with a document type badge. Source text is accessible via a collapsible viewer.
+**Document Maker**
 
-### Scenario 9: Summary, Explanation, and Interactive Quiz Grading
-- **Steps**:
-  1. In the active study session, click "Generate summary" in the Summary tab.
-  2. Switch to "Simple explanation" and generate conceptual analogies.
-  3. Switch to "Practice quiz" and generate questions.
-  4. Answer the multiple-choice questions by selecting radio options and click "Submit answers".
-- **Expected Result**: The backend deterministically compares answers against stored records, calculates the exact percentage score (e.g., `3 / 4, 75.0%`), highlights correct and incorrect selections, and reveals the explanation rationale for each question.
+```text
+Write a professional assignment on the impact of artificial intelligence in education and make Word and PDF files.
+```
 
-### Scenario 10: Multi-Turn Streaming Follow-Up Study Chat
-- **Steps**:
-  1. Inside the active study session, click the "Follow-up chat" tab.
-  2. Ask a conceptual question: `Can you explain virtual memory paging based on the text?`.
-  3. Send a follow-up question referencing the prior answer.
-- **Expected Result**: The response streams in real-time chunk by chunk via Server-Sent Events. The backend maintains stateful conversation context using `gemini_interaction_id` via Google GenAI Interactions API.
+### Approval step
+
+When AIVERSE prepares an email, BLC action, order or another important result, it shows a preview. Check the preview carefully. Approve it only when the information is correct. If something is wrong, edit or reject it instead of approving.
 
 ---
 
-## 7. Cross-User Data Isolation Verification
+## Security and Approval
 
-The backend enforces user isolation at the database query level:
-```python
-# All database operations strictly match the authenticated user's ID
-item = db.query(ShoppingItem).filter(
-    ShoppingItem.id == item_id,
-    ShoppingItem.user_id == current_user.id
-).first()
-if not item:
-    raise HTTPException(status_code=404, detail="Shopping item not found")
-```
-When User B attempts to read, edit, or delete any record created by User A, the backend returns `404 Not Found`, ensuring total cross-user data isolation.
+Security is part of the project design, not an extra screen added at the end.
+
+### Account protection
+
+- Each user's data is separated from other users.
+- Registration checks for realistic names and valid email addresses.
+- Temporary email addresses are rejected.
+- Real university email addresses should not be rejected only because they look unusual.
+- Verification is required where the account flow asks for it.
+- Picture password support adds another login protection option.
+
+### Connected accounts
+
+- Email and BLC are connected only by the user.
+- AIVERSE should access only the account or course information needed for the selected feature.
+- WhatsApp-style group access, if added in the future, must be limited to groups named by the user in advance.
+- Private phone data, photos, contacts and files are not accessed unless the user explicitly provides or requests a specific item.
+
+### Approval gate
+
+The agent must not independently:
+
+- send an email;
+- submit an assignment;
+- post a forum reply;
+- place an order;
+- make a payment;
+- book a service;
+- delete user data.
+
+It prepares the work, shows a preview and waits for approval.
+
+### Data sharing warning
+
+Do not send another person a copy of a running project folder that contains a local database or private connection files. Share only a clean project package without personal runtime data.
 
 ---
 
-## 8. Emojis and Visual Restraint Compliance
+## Testing and Verification
 
-- **Zero Emojis**: The entire codebase (backend Python code, frontend JSX, Tailwind styles, JSON translation files, test scripts, and documentation) has been scanned and verified to contain exactly zero emojis or decorative unicode symbols.
-- **Color Discipline**: Single deep blue accent (`#1D4ED8`), neutral slate surfaces, 8px radius cards, 6px radius buttons/inputs, and visible focus rings.
+AIVERSE was tested feature by feature because a visible screen alone does not prove that the agent completed the work.
+
+Testing covered areas such as:
+
+- account registration and login;
+- per-user data isolation;
+- Bengali and English answer behaviour;
+- typo-tolerant question understanding;
+- multi-source answer preparation;
+- document generation and downloads;
+- email and BLC deadline detection;
+- shopping input handling;
+- reminders and daily briefing;
+- voice interface behaviour;
+- automation rules;
+- habit plan preparation;
+- approval-before-action behaviour.
+
+The final 11-feature web version passed its recorded API smoke verification and browser rendering checks. Test material is kept in the `tests/` folder, with additional notes in `TEST-REPORT.md` and `FEATURE-COVERAGE.md`.
+
+Testing an AI agent is different from testing a normal form-based application. A feature is considered useful only when a real input produces a correct and usable result, not when the page merely opens.
+
+---
+
+## Honest Limitations
+
+AIVERSE is a capstone project and an academic prototype. Its limitations are stated clearly:
+
+- **Shopping:** There is no free live Bangladesh shopping price API in the zero-cost version. Prices come from available open sources and may change. The system prepares an order draft instead of completing payment automatically.
+- **Voice:** Speech recognition and speech output depend on browser and device support.
+- **Documents:** Scanned image-only PDFs cannot be read reliably without OCR.
+- **Habit Tracker:** The system cannot sense physical activity directly. It depends on user check-ins. It provides general wellness guidance, not medical diagnosis or treatment.
+- **Background work:** Reminders and scheduled checks require the local web server to remain running.
+- **Email and BLC:** Connected-account features depend on the provider allowing the connection and on the portal or mailbox being reachable.
+- **Knowledge answers:** Open sources can contain outdated or conflicting information. AIVERSE compares sources, but important academic, medical, legal or financial information should still be checked by the user.
+- **Dataset review:** The Habit Tracker dataset has not completed clinician review or full native-language review, and its accuracy target has not been measured as a production medical system.
+
+These limits are part of the project record. They should not be hidden during demonstration or evaluation.
+
+---
+
+## Future Work
+
+Possible future improvements include:
+
+- a properly reviewed and measured health dataset;
+- stronger Bengali speech recognition;
+- OCR for scanned documents and images;
+- official email OAuth integration;
+- official university portal integration where available;
+- live shopping price and stock integration through approved services;
+- mobile push notifications;
+- stronger automation with clearer rule history;
+- improved accessibility;
+- deployment with production-grade hosting, monitoring and backup;
+- wider user testing with students from different departments.
+
+Future work should keep the same principles: low user effort, clear preview, explicit approval and honest reporting.
+
+---
+
+## Team Galaxy
+
+| Name | Student ID | Main responsibilities |
+| --- | --- | --- |
+| Shuvro Dey | 0242310005341069 | BLC Agent, Email Agent, project security, AI Assistant and Voice Assistant |
+| Md. Saifullah Mansoor | 241-35-408 | Frontend, UI/UX design, feature placement, testing, Daily Briefing and Smart Reminder |
+| Sumaiya Rashid | 0242310005341259 | Shopping Assistant, Habit Tracker and Student Assistant |
+
+All three members are from Batch 42, Section A2.
+
+---
+
+## Academic Information
+
+- **Project:** AIVERSE — Personal Life AI Agent
+- **Team:** Team Galaxy
+- **Course:** SE-331, Software Engineering Design Capstone Project
+- **Department:** Department of Software Engineering
+- **University:** Daffodil International University
+- **Semester:** Fall 2026
+- **Batch:** 42
+- **Section:** A2
+- **Course teacher:** Rahat Uddin Azad, Lecturer, Department of Software Engineering
+
+---
+
+## Final Note
+
+AIVERSE was built around one practical question:
+
+> If an AI agent can read, research, compare, prepare and remind, why should the user still have to do almost everything manually?
+
+The answer in this project is a working 11-feature web agent where the user gives direction and approval, while the system performs the larger share of the work.
